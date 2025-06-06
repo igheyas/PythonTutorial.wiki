@@ -17,7 +17,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="680" data-end="704"><a data-start="680" data-end="704" class="cursor-pointer" rel="noopener" href="Data Types">Data Types</a></p>
 </li>
 <li data-start="705" data-end="743">
-<p data-start="707" data-end="743"><a data-start="707" data-end="743" class="cursor-pointer" rel="noopener">Input and Output</a></p>
+<p data-start="707" data-end="743"><a data-start="707" data-end="743" class="cursor-pointer" rel="noopener" href="Input and Output">Input and Output</a></p>
 </li>
 <li data-start="744" data-end="792">
 <p data-start="746" data-end="792"><a data-start="746" data-end="792" class="cursor-pointer" rel="noopener">Control Flow: if Statements</a></p>
