@@ -14,7 +14,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="655" data-end="677"><a data-start="655" data-end="677" class="" rel="noopener" href="Variables">Variables</a></p>
 </li>
 <li data-start="678" data-end="704">
-<p data-start="680" data-end="704"><a data-start="680" data-end="704" class="cursor-pointer" rel="noopener">Data Types</a></p>
+<p data-start="680" data-end="704"><a data-start="680" data-end="704" class="cursor-pointer" rel="noopener" href="Data Types">Data Types</a></p>
 </li>
 <li data-start="705" data-end="743">
 <p data-start="707" data-end="743"><a data-start="707" data-end="743" class="cursor-pointer" rel="noopener">Input and Output</a></p>
