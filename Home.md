@@ -23,10 +23,10 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="746" data-end="792"><a data-start="746" data-end="792" class="cursor-pointer" rel="noopener" href="if statements">Control Flow: if Statements</a></p>
 </li>
 <li data-start="793" data-end="838">
-<p data-start="795" data-end="838"><a data-start="795" data-end="838" class="cursor-pointer" rel="noopener">Control Flow: for Loops</a></p>
+<p data-start="795" data-end="838"><a data-start="795" data-end="838" class="cursor-pointer" rel="noopener" href="For loops">Control Flow: for Loops</a></p>
 </li>
 <li data-start="839" data-end="888">
-<p data-start="841" data-end="888"><a data-start="841" data-end="888" class="cursor-pointer" rel="noopener">Control Flow: while Loops</a></p>
+<p data-start="841" data-end="888"><a data-start="841" data-end="888" class="cursor-pointer" rel="noopener" href="While loops">Control Flow: while Loops</a></p>
 </li>
 <li data-start="889" data-end="928">
 <p data-start="891" data-end="928"><a data-start="891" data-end="928" class="cursor-pointer" rel="noopener">Functions: Basics</a></p>
