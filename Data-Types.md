@@ -9,6 +9,8 @@
 ![image](https://github.com/user-attachments/assets/9b60f41c-41dc-492e-a68f-984cd4307593)
 ![image](https://github.com/user-attachments/assets/0110a553-3fb6-4fa9-b58d-393a3aef41a4)
 ![image](https://github.com/user-attachments/assets/4c0a1ae4-283a-48c3-a31f-ffa1d989f51a)
+![image](https://github.com/user-attachments/assets/ac9a79f8-d381-47c8-9119-c954538252b8)
+
 ![image](https://github.com/user-attachments/assets/21e4efb4-5ced-4668-880a-b8a2a729a2fb)
 📚 Python Collection Types
 Below are the four primary built-in collection data types in Python. Click each to learn more:
