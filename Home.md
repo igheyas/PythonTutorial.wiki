@@ -1,267 +1,265 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-start="334" data-end="390">🧭 Python Learning Roadmap (Beginner to Deep Learning)</h1>
-<p data-start="392" data-end="498">Welcome to your personal <strong data-start="417" data-end="443">Python mastery journey</strong> 🐍! Click on each topic to explore its dedicated page.</p>
-<hr data-start="500" data-end="503">
-<h2 data-start="505" data-end="558">🟢 Level 1: Core Python (Beginner to Intermediate)</h2>
-<p data-start="560" data-end="573">✅ <strong data-start="562" data-end="573">Topics:</strong></p>
-<ol data-start="575" data-end="1834">
-<li data-start="575" data-end="624">
-<p data-start="578" data-end="624"><a data-start="578" data-end="622" class="cursor-pointer" rel="noopener">Python Setup &amp; IDEs</a></p>
+<!--StartFragment--><h1 data-start="289" data-end="345">🧭 Python Learning Roadmap (Beginner to Deep Learning)</h1>
+<p data-start="347" data-end="529">Welcome to your personal <strong data-start="372" data-end="398">Python mastery journey</strong> 🐍!<br data-start="402" data-end="405">
+Click on each topic to explore its dedicated page (make sure to create those <code data-start="482" data-end="487">.md</code> files in your wiki with matching titles).</p>
+<hr data-start="531" data-end="534">
+<h2 data-start="536" data-end="589">🟢 Level 1: Core Python (Beginner to Intermediate)</h2>
+<p data-start="591" data-end="604">✅ <strong data-start="593" data-end="604">Topics:</strong></p>
+<ul data-start="606" data-end="1764">
+<li data-start="606" data-end="652">
+<p data-start="608" data-end="652"><a data-start="608" data-end="652" class="cursor-pointer" rel="noopener">Python Setup &amp; IDEs</a></p>
 </li>
-<li data-start="625" data-end="652">
-<p data-start="628" data-end="652"><a data-start="628" data-end="650" class="" rel="noopener" href="Variables">
-[Variables](Variables)
-</a></p>
+<li data-start="653" data-end="677">
+<p data-start="655" data-end="677"><a data-start="655" data-end="677" class="" rel="noopener" href="Variables">Variables</a></p>
 </li>
-<li data-start="653" data-end="682">
-<p data-start="656" data-end="682"><a data-start="656" data-end="680" class="cursor-pointer" rel="noopener">Data Types</a></p>
+<li data-start="678" data-end="704">
+<p data-start="680" data-end="704"><a data-start="680" data-end="704" class="cursor-pointer" rel="noopener">Data Types</a></p>
 </li>
-<li data-start="683" data-end="724">
-<p data-start="686" data-end="724"><a data-start="686" data-end="722" class="cursor-pointer" rel="noopener">Input and Output</a></p>
+<li data-start="705" data-end="743">
+<p data-start="707" data-end="743"><a data-start="707" data-end="743" class="cursor-pointer" rel="noopener">Input and Output</a></p>
 </li>
-<li data-start="725" data-end="776">
-<p data-start="728" data-end="776"><a data-start="728" data-end="774" class="cursor-pointer" rel="noopener">Control Flow: if Statements</a></p>
+<li data-start="744" data-end="792">
+<p data-start="746" data-end="792"><a data-start="746" data-end="792" class="cursor-pointer" rel="noopener">Control Flow: if Statements</a></p>
 </li>
-<li data-start="777" data-end="825">
-<p data-start="780" data-end="825"><a data-start="780" data-end="823" class="cursor-pointer" rel="noopener">Control Flow: for Loops</a></p>
+<li data-start="793" data-end="838">
+<p data-start="795" data-end="838"><a data-start="795" data-end="838" class="cursor-pointer" rel="noopener">Control Flow: for Loops</a></p>
 </li>
-<li data-start="826" data-end="878">
-<p data-start="829" data-end="878"><a data-start="829" data-end="876" class="cursor-pointer" rel="noopener">Control Flow: while Loops</a></p>
+<li data-start="839" data-end="888">
+<p data-start="841" data-end="888"><a data-start="841" data-end="888" class="cursor-pointer" rel="noopener">Control Flow: while Loops</a></p>
 </li>
-<li data-start="879" data-end="921">
-<p data-start="882" data-end="921"><a data-start="882" data-end="919" class="cursor-pointer" rel="noopener">Functions: Basics</a></p>
+<li data-start="889" data-end="928">
+<p data-start="891" data-end="928"><a data-start="891" data-end="928" class="cursor-pointer" rel="noopener">Functions: Basics</a></p>
 </li>
-<li data-start="922" data-end="1001">
-<p data-start="925" data-end="1001"><a data-start="925" data-end="999" class="cursor-pointer" rel="noopener">Functions: Parameters and Return Values</a></p>
+<li data-start="929" data-end="1005">
+<p data-start="931" data-end="1005"><a data-start="931" data-end="1005" class="cursor-pointer" rel="noopener">Functions: Parameters and Return Values</a></p>
 </li>
-<li data-start="1002" data-end="1064">
-<p data-start="1006" data-end="1064"><a data-start="1006" data-end="1062" class="cursor-pointer" rel="noopener">Scope and Global Variables</a></p>
+<li data-start="1006" data-end="1064">
+<p data-start="1008" data-end="1064"><a data-start="1008" data-end="1064" class="cursor-pointer" rel="noopener">Scope and Global Variables</a></p>
 </li>
-<li data-start="1065" data-end="1085">
-<p data-start="1069" data-end="1085"><a data-start="1069" data-end="1083" class="" rel="noopener" href="Lists">Lists</a></p>
+<li data-start="1065" data-end="1081">
+<p data-start="1067" data-end="1081"><a data-start="1067" data-end="1081" class="" rel="noopener" href="Lists">Lists</a></p>
 </li>
-<li data-start="1086" data-end="1108">
-<p data-start="1090" data-end="1108"><a data-start="1090" data-end="1106" class="" rel="noopener" href="Tuples">Tuples</a></p>
+<li data-start="1082" data-end="1100">
+<p data-start="1084" data-end="1100"><a data-start="1084" data-end="1100" class="" rel="noopener" href="Tuples">Tuples</a></p>
 </li>
-<li data-start="1109" data-end="1127">
-<p data-start="1113" data-end="1127"><a data-start="1113" data-end="1125" class="" rel="noopener" href="Sets">Sets</a></p>
+<li data-start="1101" data-end="1115">
+<p data-start="1103" data-end="1115"><a data-start="1103" data-end="1115" class="" rel="noopener" href="Sets">Sets</a></p>
 </li>
-<li data-start="1128" data-end="1162">
-<p data-start="1132" data-end="1162"><a data-start="1132" data-end="1160" class="cursor-pointer" rel="noopener">Dictionaries</a></p>
+<li data-start="1116" data-end="1146">
+<p data-start="1118" data-end="1146"><a data-start="1118" data-end="1146" class="cursor-pointer" rel="noopener">Dictionaries</a></p>
 </li>
-<li data-start="1163" data-end="1211">
-<p data-start="1167" data-end="1211"><a data-start="1167" data-end="1209" class="cursor-pointer" rel="noopener">List Comprehensions</a></p>
+<li data-start="1147" data-end="1191">
+<p data-start="1149" data-end="1191"><a data-start="1149" data-end="1191" class="cursor-pointer" rel="noopener">List Comprehensions</a></p>
 </li>
-<li data-start="1212" data-end="1276">
-<p data-start="1216" data-end="1276"><a data-start="1216" data-end="1274" class="cursor-pointer" rel="noopener">Set and Dict Comprehensions</a></p>
+<li data-start="1192" data-end="1252">
+<p data-start="1194" data-end="1252"><a data-start="1194" data-end="1252" class="cursor-pointer" rel="noopener">Set and Dict Comprehensions</a></p>
 </li>
-<li data-start="1277" data-end="1321">
-<p data-start="1281" data-end="1321"><a data-start="1281" data-end="1319" class="cursor-pointer" rel="noopener">String Formatting</a></p>
+<li data-start="1253" data-end="1293">
+<p data-start="1255" data-end="1293"><a data-start="1255" data-end="1293" class="cursor-pointer" rel="noopener">String Formatting</a></p>
 </li>
-<li data-start="1322" data-end="1360">
-<p data-start="1326" data-end="1360"><a data-start="1326" data-end="1358" class="cursor-pointer" rel="noopener">String Methods</a></p>
+<li data-start="1294" data-end="1328">
+<p data-start="1296" data-end="1328"><a data-start="1296" data-end="1328" class="cursor-pointer" rel="noopener">String Methods</a></p>
 </li>
-<li data-start="1361" data-end="1426">
-<p data-start="1365" data-end="1426"><a data-start="1365" data-end="1424" class="cursor-pointer" rel="noopener">Error Handling with try/except</a></p>
+<li data-start="1329" data-end="1390">
+<p data-start="1331" data-end="1390"><a data-start="1331" data-end="1390" class="cursor-pointer" rel="noopener">Error Handling with try/except</a></p>
 </li>
-<li data-start="1427" data-end="1473">
-<p data-start="1431" data-end="1473"><a data-start="1431" data-end="1471" class="cursor-pointer" rel="noopener">Raising Exceptions</a></p>
+<li data-start="1391" data-end="1433">
+<p data-start="1393" data-end="1433"><a data-start="1393" data-end="1433" class="cursor-pointer" rel="noopener">Raising Exceptions</a></p>
 </li>
-<li data-start="1474" data-end="1524">
-<p data-start="1478" data-end="1524"><a data-start="1478" data-end="1522" class="cursor-pointer" rel="noopener">Modules &amp; Importing</a></p>
+<li data-start="1434" data-end="1480">
+<p data-start="1436" data-end="1480"><a data-start="1436" data-end="1480" class="cursor-pointer" rel="noopener">Modules &amp; Importing</a></p>
 </li>
-<li data-start="1525" data-end="1553">
-<p data-start="1529" data-end="1553"><a data-start="1529" data-end="1551" class="cursor-pointer" rel="noopener">Using pip</a></p>
+<li data-start="1481" data-end="1505">
+<p data-start="1483" data-end="1505"><a data-start="1483" data-end="1505" class="cursor-pointer" rel="noopener">Using pip</a></p>
 </li>
-<li data-start="1554" data-end="1590">
-<p data-start="1558" data-end="1590"><a data-start="1558" data-end="1588" class="cursor-pointer" rel="noopener">Reading Files</a></p>
+<li data-start="1506" data-end="1538">
+<p data-start="1508" data-end="1538"><a data-start="1508" data-end="1538" class="cursor-pointer" rel="noopener">Reading Files</a></p>
 </li>
-<li data-start="1591" data-end="1627">
-<p data-start="1595" data-end="1627"><a data-start="1595" data-end="1625" class="cursor-pointer" rel="noopener">Writing Files</a></p>
+<li data-start="1539" data-end="1571">
+<p data-start="1541" data-end="1571"><a data-start="1541" data-end="1571" class="cursor-pointer" rel="noopener">Writing Files</a></p>
 </li>
-<li data-start="1628" data-end="1676">
-<p data-start="1632" data-end="1676"><a data-start="1632" data-end="1674" class="cursor-pointer" rel="noopener">Classes and Objects</a></p>
+<li data-start="1572" data-end="1616">
+<p data-start="1574" data-end="1616"><a data-start="1574" data-end="1616" class="cursor-pointer" rel="noopener">Classes and Objects</a></p>
 </li>
-<li data-start="1677" data-end="1723">
-<p data-start="1681" data-end="1723"><a data-start="1681" data-end="1721" class="cursor-pointer" rel="noopener">Inheritance in OOP</a></p>
+<li data-start="1617" data-end="1659">
+<p data-start="1619" data-end="1659"><a data-start="1619" data-end="1659" class="cursor-pointer" rel="noopener">Inheritance in OOP</a></p>
 </li>
-<li data-start="1724" data-end="1789">
-<p data-start="1728" data-end="1789"><a data-start="1728" data-end="1787" class="cursor-pointer" rel="noopener">Virtual Environments with venv</a></p>
+<li data-start="1660" data-end="1721">
+<p data-start="1662" data-end="1721"><a data-start="1662" data-end="1721" class="cursor-pointer" rel="noopener">Virtual Environments with venv</a></p>
 </li>
-<li data-start="1790" data-end="1834">
-<p data-start="1794" data-end="1834"><a data-start="1794" data-end="1834" class="cursor-pointer" rel="noopener">Conda Environments</a></p>
-</li>
-</ol>
-<hr data-start="1836" data-end="1839">
-<h2 data-start="1841" data-end="1890">🔵 Level 2: Popular Standard Libraries &amp; Tools</h2>
-<p data-start="1892" data-end="1905">✅ <strong data-start="1894" data-end="1905">Topics:</strong></p>
-<ol data-start="1907" data-end="2524">
-<li data-start="1907" data-end="1941">
-<p data-start="1910" data-end="1941"><a data-start="1910" data-end="1939" class="cursor-pointer" rel="noopener">NumPy: Arrays</a></p>
-</li>
-<li data-start="1942" data-end="1988">
-<p data-start="1945" data-end="1988"><a data-start="1945" data-end="1986" class="cursor-pointer" rel="noopener">NumPy: Broadcasting</a></p>
-</li>
-<li data-start="1989" data-end="2039">
-<p data-start="1992" data-end="2039"><a data-start="1992" data-end="2037" class="cursor-pointer" rel="noopener">NumPy: Indexing and Slicing</a></p>
-</li>
-<li data-start="2040" data-end="2084">
-<p data-start="2043" data-end="2084"><a data-start="2043" data-end="2082" class="cursor-pointer" rel="noopener">Pandas: DataFrames</a></p>
-</li>
-<li data-start="2085" data-end="2133">
-<p data-start="2088" data-end="2133"><a data-start="2088" data-end="2131" class="cursor-pointer" rel="noopener">Pandas: CSV &amp; Excel</a></p>
-</li>
-<li data-start="2134" data-end="2184">
-<p data-start="2137" data-end="2184"><a data-start="2137" data-end="2182" class="cursor-pointer" rel="noopener">Pandas: Data Cleaning</a></p>
-</li>
-<li data-start="2185" data-end="2228">
-<p data-start="2188" data-end="2228"><a data-start="2188" data-end="2226" class="cursor-pointer" rel="noopener">Matplotlib Basics</a></p>
-</li>
-<li data-start="2229" data-end="2266">
-<p data-start="2232" data-end="2266"><a data-start="2232" data-end="2264" class="cursor-pointer" rel="noopener">Seaborn Basics</a></p>
-</li>
-<li data-start="2267" data-end="2300">
-<p data-start="2270" data-end="2300"><a data-start="2270" data-end="2298" class="cursor-pointer" rel="noopener">Regex Basics</a></p>
-</li>
-<li data-start="2301" data-end="2339">
-<p data-start="2305" data-end="2339"><a data-start="2305" data-end="2337" class="cursor-pointer" rel="noopener">Regex Patterns</a></p>
-</li>
-<li data-start="2340" data-end="2380">
-<p data-start="2344" data-end="2380"><a data-start="2344" data-end="2378" class="cursor-pointer" rel="noopener">Datetime Module</a></p>
-</li>
-<li data-start="2381" data-end="2427">
-<p data-start="2385" data-end="2427"><a data-start="2385" data-end="2425" class="cursor-pointer" rel="noopener">Working with Dates</a></p>
-</li>
-<li data-start="2428" data-end="2456">
-<p data-start="2432" data-end="2456"><a data-start="2432" data-end="2454" class="cursor-pointer" rel="noopener">OS Module</a></p>
-</li>
-<li data-start="2457" data-end="2487">
-<p data-start="2461" data-end="2487"><a data-start="2461" data-end="2485" class="cursor-pointer" rel="noopener">Sys Module</a></p>
-</li>
-<li data-start="2488" data-end="2524">
-<p data-start="2492" data-end="2524"><a data-start="2492" data-end="2524" class="cursor-pointer" rel="noopener">Python Logging</a></p>
-</li>
-</ol>
-<hr data-start="2526" data-end="2529">
-<h2 data-start="2531" data-end="2570">🟡 Level 3: Advanced Python Concepts</h2>
-<p data-start="2572" data-end="2585">✅ <strong data-start="2574" data-end="2585">Topics:</strong></p>
-<ol data-start="2587" data-end="3185">
-<li data-start="2587" data-end="2616">
-<p data-start="2590" data-end="2616"><a data-start="2590" data-end="2614" class="" rel="noopener" href="Decorators">Decorators</a></p>
-</li>
-<li data-start="2617" data-end="2646">
-<p data-start="2620" data-end="2646"><a data-start="2620" data-end="2644" class="" rel="noopener" href="Generators">Generators</a></p>
-</li>
-<li data-start="2647" data-end="2688">
-<p data-start="2650" data-end="2688"><a data-start="2650" data-end="2686" class="cursor-pointer" rel="noopener">Lambda Functions</a></p>
-</li>
-<li data-start="2689" data-end="2742">
-<p data-start="2692" data-end="2742"><a data-start="2692" data-end="2740" class="cursor-pointer" rel="noopener">Higher-Order Functions</a></p>
-</li>
-<li data-start="2743" data-end="2770">
-<p data-start="2746" data-end="2770"><a data-start="2746" data-end="2768" class="" rel="noopener" href="Iterators">Iterators</a></p>
-</li>
-<li data-start="2771" data-end="2812">
-<p data-start="2774" data-end="2812"><a data-start="2774" data-end="2810" class="cursor-pointer" rel="noopener">Context Managers</a></p>
-</li>
-<li data-start="2813" data-end="2850">
-<p data-start="2816" data-end="2850"><a data-start="2816" data-end="2848" class="" rel="noopener" href="Multithreading">Multithreading</a></p>
-</li>
-<li data-start="2851" data-end="2890">
-<p data-start="2854" data-end="2890"><a data-start="2854" data-end="2888" class="" rel="noopener" href="Multiprocessing">Multiprocessing</a></p>
-</li>
-<li data-start="2891" data-end="2924">
-<p data-start="2894" data-end="2924"><a data-start="2894" data-end="2922" class="cursor-pointer" rel="noopener">Type Hinting</a></p>
-</li>
-<li data-start="2925" data-end="2975">
-<p data-start="2929" data-end="2975"><a data-start="2929" data-end="2973" class="cursor-pointer" rel="noopener">Function Annotations</a></p>
-</li>
-<li data-start="2976" data-end="3033">
-<p data-start="2980" data-end="3033"><a data-start="2980" data-end="3031" class="cursor-pointer" rel="noopener">Unit Testing with unittest</a></p>
-</li>
-<li data-start="3034" data-end="3087">
-<p data-start="3038" data-end="3087"><a data-start="3038" data-end="3085" class="cursor-pointer" rel="noopener">Unit Testing with pytest</a></p>
-</li>
-<li data-start="3088" data-end="3135">
-<p data-start="3092" data-end="3135"><a data-start="3092" data-end="3133" class="cursor-pointer" rel="noopener">Profiling with timeit</a></p>
-</li>
-<li data-start="3136" data-end="3185">
-<p data-start="3140" data-end="3185"><a data-start="3140" data-end="3185" class="cursor-pointer" rel="noopener">Profiling with cProfile</a></p>
-</li>
-</ol>
-<hr data-start="3187" data-end="3190">
-<h2 data-start="3192" data-end="3250">🔴 Level 4: Machine Learning &amp; Deep Learning Frameworks</h2>
-<h3 data-start="3252" data-end="3286">⚙️ Scientific &amp; ML Foundations</h3>
-<ul data-start="3288" data-end="3385">
-<li data-start="3288" data-end="3338">
-<p data-start="3290" data-end="3338"><a data-start="3290" data-end="3336" class="cursor-pointer" rel="noopener">Scikit-learn Overview</a></p>
-</li>
-<li data-start="3339" data-end="3385">
-<p data-start="3341" data-end="3385"><a data-start="3341" data-end="3385" class="cursor-pointer" rel="noopener">Statsmodels Overview</a></p>
+<li data-start="1722" data-end="1764">
+<p data-start="1724" data-end="1764"><a data-start="1724" data-end="1764" class="cursor-pointer" rel="noopener">Conda Environments</a></p>
 </li>
 </ul>
-<hr data-start="3387" data-end="3390">
-<h3 data-start="3392" data-end="3423">🔬 Deep Learning Frameworks</h3>
-<ul data-start="3425" data-end="3688">
-<li data-start="3425" data-end="3461">
-<p data-start="3427" data-end="3461"><a data-start="3427" data-end="3459" class="cursor-pointer" rel="noopener">Keras Overview</a></p>
+<hr data-start="1766" data-end="1769">
+<h2 data-start="1771" data-end="1820">🔵 Level 2: Popular Standard Libraries &amp; Tools</h2>
+<p data-start="1822" data-end="1835">✅ <strong data-start="1824" data-end="1835">Topics:</strong></p>
+<ul data-start="1837" data-end="2405">
+<li data-start="1837" data-end="1868">
+<p data-start="1839" data-end="1868"><a data-start="1839" data-end="1868" class="cursor-pointer" rel="noopener">NumPy: Arrays</a></p>
 </li>
-<li data-start="3462" data-end="3508">
-<p data-start="3464" data-end="3508"><a data-start="3464" data-end="3506" class="cursor-pointer" rel="noopener">TensorFlow Overview</a></p>
+<li data-start="1869" data-end="1912">
+<p data-start="1871" data-end="1912"><a data-start="1871" data-end="1912" class="cursor-pointer" rel="noopener">NumPy: Broadcasting</a></p>
 </li>
-<li data-start="3509" data-end="3549">
-<p data-start="3511" data-end="3549"><a data-start="3511" data-end="3547" class="cursor-pointer" rel="noopener">PyTorch Overview</a></p>
+<li data-start="1913" data-end="1960">
+<p data-start="1915" data-end="1960"><a data-start="1915" data-end="1960" class="cursor-pointer" rel="noopener">NumPy: Indexing and Slicing</a></p>
 </li>
-<li data-start="3550" data-end="3592">
-<p data-start="3552" data-end="3592"><a data-start="3552" data-end="3590" class="cursor-pointer" rel="noopener">OpenCV for Vision</a></p>
+<li data-start="1961" data-end="2002">
+<p data-start="1963" data-end="2002"><a data-start="1963" data-end="2002" class="cursor-pointer" rel="noopener">Pandas: DataFrames</a></p>
 </li>
-<li data-start="3593" data-end="3651">
-<p data-start="3595" data-end="3651"><a data-start="3595" data-end="3649" class="cursor-pointer" rel="noopener">Hugging Face Transformers</a></p>
+<li data-start="2003" data-end="2048">
+<p data-start="2005" data-end="2048"><a data-start="2005" data-end="2048" class="cursor-pointer" rel="noopener">Pandas: CSV &amp; Excel</a></p>
 </li>
-<li data-start="3652" data-end="3688">
-<p data-start="3654" data-end="3688"><a data-start="3654" data-end="3688" class="cursor-pointer" rel="noopener">FastAI Overview</a></p>
+<li data-start="2049" data-end="2096">
+<p data-start="2051" data-end="2096"><a data-start="2051" data-end="2096" class="cursor-pointer" rel="noopener">Pandas: Data Cleaning</a></p>
 </li>
-</ul>
-<hr data-start="3690" data-end="3693">
-<h2 data-start="3695" data-end="3723">🧠 Deep Learning Concepts</h2>
-<ul data-start="3725" data-end="4265">
-<li data-start="3725" data-end="3773">
-<p data-start="3727" data-end="3773"><a data-start="3727" data-end="3771" class="cursor-pointer" rel="noopener">Tensors &amp; Gradients</a></p>
+<li data-start="2097" data-end="2137">
+<p data-start="2099" data-end="2137"><a data-start="2099" data-end="2137" class="cursor-pointer" rel="noopener">Matplotlib Basics</a></p>
 </li>
-<li data-start="3774" data-end="3822">
-<p data-start="3776" data-end="3822"><a data-start="3776" data-end="3820" class="cursor-pointer" rel="noopener">Activation Functions</a></p>
+<li data-start="2138" data-end="2172">
+<p data-start="2140" data-end="2172"><a data-start="2140" data-end="2172" class="cursor-pointer" rel="noopener">Seaborn Basics</a></p>
 </li>
-<li data-start="3823" data-end="3859">
-<p data-start="3825" data-end="3859"><a data-start="3825" data-end="3857" class="cursor-pointer" rel="noopener">Loss Functions</a></p>
+<li data-start="2173" data-end="2203">
+<p data-start="2175" data-end="2203"><a data-start="2175" data-end="2203" class="cursor-pointer" rel="noopener">Regex Basics</a></p>
 </li>
-<li data-start="3860" data-end="3909">
-<p data-start="3862" data-end="3909"><a data-start="3862" data-end="3907" class="cursor-pointer" rel="noopener">Optimizers (SGD, Adam)</a></p>
+<li data-start="2204" data-end="2238">
+<p data-start="2206" data-end="2238"><a data-start="2206" data-end="2238" class="cursor-pointer" rel="noopener">Regex Patterns</a></p>
 </li>
-<li data-start="3910" data-end="3948">
-<p data-start="3912" data-end="3948"><a data-start="3912" data-end="3946" class="" rel="noopener" href="Backpropagation">Backpropagation</a></p>
+<li data-start="2239" data-end="2275">
+<p data-start="2241" data-end="2275"><a data-start="2241" data-end="2275" class="cursor-pointer" rel="noopener">Datetime Module</a></p>
 </li>
-<li data-start="3949" data-end="3997">
-<p data-start="3951" data-end="3997"><a data-start="3951" data-end="3995" class="" rel="noopener" href="CNNs">CNNs (Convolutional Neural Networks)</a></p>
+<li data-start="2276" data-end="2318">
+<p data-start="2278" data-end="2318"><a data-start="2278" data-end="2318" class="cursor-pointer" rel="noopener">Working with Dates</a></p>
 </li>
-<li data-start="3998" data-end="4032">
-<p data-start="4000" data-end="4032"><a data-start="4000" data-end="4030" class="cursor-pointer" rel="noopener">RNNs &amp; LSTMs</a></p>
+<li data-start="2319" data-end="2343">
+<p data-start="2321" data-end="2343"><a data-start="2321" data-end="2343" class="cursor-pointer" rel="noopener">OS Module</a></p>
 </li>
-<li data-start="4033" data-end="4091">
-<p data-start="4035" data-end="4091"><a data-start="4035" data-end="4089" class="cursor-pointer" rel="noopener">Transformers &amp; Attention</a></p>
+<li data-start="2344" data-end="2370">
+<p data-start="2346" data-end="2370"><a data-start="2346" data-end="2370" class="cursor-pointer" rel="noopener">Sys Module</a></p>
 </li>
-<li data-start="4092" data-end="4144">
-<p data-start="4094" data-end="4144"><a data-start="4094" data-end="4142" class="cursor-pointer" rel="noopener">Training vs Validation</a></p>
-</li>
-<li data-start="4145" data-end="4211">
-<p data-start="4147" data-end="4211"><a data-start="4147" data-end="4209" class="cursor-pointer" rel="noopener">Overfitting &amp; Regularization</a></p>
-</li>
-<li data-start="4212" data-end="4265">
-<p data-start="4214" data-end="4265"><a data-start="4214" data-end="4265" class="cursor-pointer" rel="noopener">GPU Acceleration with CUDA</a></p>
+<li data-start="2371" data-end="2405">
+<p data-start="2373" data-end="2405"><a data-start="2373" data-end="2405" class="cursor-pointer" rel="noopener">Python Logging</a></p>
 </li>
 </ul>
-<hr data-start="4267" data-end="4270">
-<h2 data-start="4272" data-end="4304">🧪 Capstone Projects by Level</h2>
+<hr data-start="2407" data-end="2410">
+<h2 data-start="2412" data-end="2451">🟡 Level 3: Advanced Python Concepts</h2>
+<p data-start="2453" data-end="2466">✅ <strong data-start="2455" data-end="2466">Topics:</strong></p>
+<ul data-start="2468" data-end="3021">
+<li data-start="2468" data-end="2494">
+<p data-start="2470" data-end="2494"><a data-start="2470" data-end="2494" class="" rel="noopener" href="Decorators">Decorators</a></p>
+</li>
+<li data-start="2495" data-end="2521">
+<p data-start="2497" data-end="2521"><a data-start="2497" data-end="2521" class="" rel="noopener" href="Generators">Generators</a></p>
+</li>
+<li data-start="2522" data-end="2560">
+<p data-start="2524" data-end="2560"><a data-start="2524" data-end="2560" class="cursor-pointer" rel="noopener">Lambda Functions</a></p>
+</li>
+<li data-start="2561" data-end="2611">
+<p data-start="2563" data-end="2611"><a data-start="2563" data-end="2611" class="cursor-pointer" rel="noopener">Higher-Order Functions</a></p>
+</li>
+<li data-start="2612" data-end="2636">
+<p data-start="2614" data-end="2636"><a data-start="2614" data-end="2636" class="" rel="noopener" href="Iterators">Iterators</a></p>
+</li>
+<li data-start="2637" data-end="2675">
+<p data-start="2639" data-end="2675"><a data-start="2639" data-end="2675" class="cursor-pointer" rel="noopener">Context Managers</a></p>
+</li>
+<li data-start="2676" data-end="2710">
+<p data-start="2678" data-end="2710"><a data-start="2678" data-end="2710" class="" rel="noopener" href="Multithreading">Multithreading</a></p>
+</li>
+<li data-start="2711" data-end="2747">
+<p data-start="2713" data-end="2747"><a data-start="2713" data-end="2747" class="" rel="noopener" href="Multiprocessing">Multiprocessing</a></p>
+</li>
+<li data-start="2748" data-end="2778">
+<p data-start="2750" data-end="2778"><a data-start="2750" data-end="2778" class="cursor-pointer" rel="noopener">Type Hinting</a></p>
+</li>
+<li data-start="2779" data-end="2825">
+<p data-start="2781" data-end="2825"><a data-start="2781" data-end="2825" class="cursor-pointer" rel="noopener">Function Annotations</a></p>
+</li>
+<li data-start="2826" data-end="2879">
+<p data-start="2828" data-end="2879"><a data-start="2828" data-end="2879" class="cursor-pointer" rel="noopener">Unit Testing with unittest</a></p>
+</li>
+<li data-start="2880" data-end="2929">
+<p data-start="2882" data-end="2929"><a data-start="2882" data-end="2929" class="cursor-pointer" rel="noopener">Unit Testing with pytest</a></p>
+</li>
+<li data-start="2930" data-end="2973">
+<p data-start="2932" data-end="2973"><a data-start="2932" data-end="2973" class="cursor-pointer" rel="noopener">Profiling with timeit</a></p>
+</li>
+<li data-start="2974" data-end="3021">
+<p data-start="2976" data-end="3021"><a data-start="2976" data-end="3021" class="cursor-pointer" rel="noopener">Profiling with cProfile</a></p>
+</li>
+</ul>
+<hr data-start="3023" data-end="3026">
+<h2 data-start="3028" data-end="3086">🔴 Level 4: Machine Learning &amp; Deep Learning Frameworks</h2>
+<h3 data-start="3088" data-end="3122">⚙️ Scientific &amp; ML Foundations</h3>
+<ul data-start="3124" data-end="3219">
+<li data-start="3124" data-end="3172">
+<p data-start="3126" data-end="3172"><a data-start="3126" data-end="3172" class="cursor-pointer" rel="noopener">Scikit-learn Overview</a></p>
+</li>
+<li data-start="3173" data-end="3219">
+<p data-start="3175" data-end="3219"><a data-start="3175" data-end="3219" class="cursor-pointer" rel="noopener">Statsmodels Overview</a></p>
+</li>
+</ul>
+<h3 data-start="3221" data-end="3252">🔬 Deep Learning Frameworks</h3>
+<ul data-start="3254" data-end="3507">
+<li data-start="3254" data-end="3288">
+<p data-start="3256" data-end="3288"><a data-start="3256" data-end="3288" class="cursor-pointer" rel="noopener">Keras Overview</a></p>
+</li>
+<li data-start="3289" data-end="3333">
+<p data-start="3291" data-end="3333"><a data-start="3291" data-end="3333" class="cursor-pointer" rel="noopener">TensorFlow Overview</a></p>
+</li>
+<li data-start="3334" data-end="3372">
+<p data-start="3336" data-end="3372"><a data-start="3336" data-end="3372" class="cursor-pointer" rel="noopener">PyTorch Overview</a></p>
+</li>
+<li data-start="3373" data-end="3413">
+<p data-start="3375" data-end="3413"><a data-start="3375" data-end="3413" class="cursor-pointer" rel="noopener">OpenCV for Vision</a></p>
+</li>
+<li data-start="3414" data-end="3470">
+<p data-start="3416" data-end="3470"><a data-start="3416" data-end="3470" class="cursor-pointer" rel="noopener">Hugging Face Transformers</a></p>
+</li>
+<li data-start="3471" data-end="3507">
+<p data-start="3473" data-end="3507"><a data-start="3473" data-end="3507" class="cursor-pointer" rel="noopener">FastAI Overview</a></p>
+</li>
+</ul>
+<hr data-start="3509" data-end="3512">
+<h2 data-start="3514" data-end="3542">🧠 Deep Learning Concepts</h2>
+<ul data-start="3544" data-end="4050">
+<li data-start="3544" data-end="3590">
+<p data-start="3546" data-end="3590"><a data-start="3546" data-end="3590" class="cursor-pointer" rel="noopener">Tensors &amp; Gradients</a></p>
+</li>
+<li data-start="3591" data-end="3637">
+<p data-start="3593" data-end="3637"><a data-start="3593" data-end="3637" class="cursor-pointer" rel="noopener">Activation Functions</a></p>
+</li>
+<li data-start="3638" data-end="3672">
+<p data-start="3640" data-end="3672"><a data-start="3640" data-end="3672" class="cursor-pointer" rel="noopener">Loss Functions</a></p>
+</li>
+<li data-start="3673" data-end="3711">
+<p data-start="3675" data-end="3711"><a data-start="3675" data-end="3711" class="" rel="noopener" href="Optimizers">Optimizers (SGD, Adam)</a></p>
+</li>
+<li data-start="3712" data-end="3748">
+<p data-start="3714" data-end="3748"><a data-start="3714" data-end="3748" class="" rel="noopener" href="Backpropagation">Backpropagation</a></p>
+</li>
+<li data-start="3749" data-end="3795">
+<p data-start="3751" data-end="3795"><a data-start="3751" data-end="3795" class="" rel="noopener" href="CNNs">CNNs (Convolutional Neural Networks)</a></p>
+</li>
+<li data-start="3796" data-end="3828">
+<p data-start="3798" data-end="3828"><a data-start="3798" data-end="3828" class="cursor-pointer" rel="noopener">RNNs &amp; LSTMs</a></p>
+</li>
+<li data-start="3829" data-end="3885">
+<p data-start="3831" data-end="3885"><a data-start="3831" data-end="3885" class="cursor-pointer" rel="noopener">Transformers &amp; Attention</a></p>
+</li>
+<li data-start="3886" data-end="3936">
+<p data-start="3888" data-end="3936"><a data-start="3888" data-end="3936" class="cursor-pointer" rel="noopener">Training vs Validation</a></p>
+</li>
+<li data-start="3937" data-end="4001">
+<p data-start="3939" data-end="4001"><a data-start="3939" data-end="4001" class="cursor-pointer" rel="noopener">Overfitting &amp; Regularization</a></p>
+</li>
+<li data-start="4002" data-end="4050">
+<p data-start="4004" data-end="4050"><a data-start="4004" data-end="4050" class="cursor-pointer" rel="noopener">GPU Acceleration with CUDA</a></p>
+</li>
+</ul>
+<hr data-start="4052" data-end="4055">
+<h2 data-start="4057" data-end="4089">🧪 Capstone Projects by Level</h2>
 <div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
 Level | Sample Projects
 -- | --
@@ -270,10 +268,12 @@ Level 2 Projects | Data dashboard, Weather API CLI, CSV Cleaner
 Level 3 Projects | Web scraper, Regex text extractor, Chatbot
 Level 4 Projects | Image classifier, Text sentiment model, GANs
 
-</div></div><!--EndFragment-->
+<div class="sticky end-(--thread-content-margin) h-0 self-end select-none"><div class="absolute end-0 flex items-end"><span class="" data-state="closed"><button class="bg-token-bg-primary hover:bg-token-bg-tertiary text-token-text-secondary my-1 rounded-sm p-1 transition-opacity group-[:not(:hover):not(:focus-within)]:pointer-events-none group-[:not(:hover):not(:focus-within)]:opacity-0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-md-heavy"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg></button></span></div></div></div></div>
+<!--EndFragment-->
 </body>
 </html>🧭 Python Learning Roadmap (Beginner to Deep Learning)
-Welcome to your personal Python mastery journey 🐍! Click on each topic to explore its dedicated page.
+Welcome to your personal Python mastery journey 🐍!
+Click on each topic to explore its dedicated page (make sure to create those .md files in your wiki with matching titles).
 
 🟢 Level 1: Core Python (Beginner to Intermediate)
 ✅ Topics:
@@ -424,7 +424,7 @@ Activation Functions
 
 Loss Functions
 
-Optimizers (SGD, Adam)
+[Optimizers (SGD, Adam)](https://github.com/igheyas/PythonTutorial/wiki/Home/Optimizers)
 
 [Backpropagation](https://github.com/igheyas/PythonTutorial/wiki/Home/Backpropagation)
 
