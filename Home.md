@@ -20,7 +20,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="707" data-end="743"><a data-start="707" data-end="743" class="cursor-pointer" rel="noopener" href="Input and Output">Input and Output</a></p>
 </li>
 <li data-start="744" data-end="792">
-<p data-start="746" data-end="792"><a data-start="746" data-end="792" class="cursor-pointer" rel="noopener">Control Flow: if Statements</a></p>
+<p data-start="746" data-end="792"><a data-start="746" data-end="792" class="cursor-pointer" rel="noopener" href="if statements">Control Flow: if Statements</a></p>
 </li>
 <li data-start="793" data-end="838">
 <p data-start="795" data-end="838"><a data-start="795" data-end="838" class="cursor-pointer" rel="noopener">Control Flow: for Loops</a></p>
