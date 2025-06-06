@@ -10,7 +10,7 @@
 <p data-start="578" data-end="624"><a data-start="578" data-end="622" class="cursor-pointer" rel="noopener">Python Setup &amp; IDEs</a></p>
 </li>
 <li data-start="625" data-end="652">
-<p data-start="628" data-end="652"><a data-start="628" data-end="650" class="" rel="noopener" href="Variables">Variables</a></p>
+<p data-start="628" data-end="652"><a data-start="628" data-end="650" class="" rel="noopener" href="Variables">[Variables](Variables)</a></p>
 </li>
 <li data-start="653" data-end="682">
 <p data-start="656" data-end="682"><a data-start="656" data-end="680" class="cursor-pointer" rel="noopener">Data Types</a></p>
