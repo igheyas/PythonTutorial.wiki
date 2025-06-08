@@ -35,7 +35,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="931" data-end="1005"><a data-start="931" data-end="1005" class="cursor-pointer" rel="noopener" href="Functions_Parameters">Functions: Parameters and Return Values</a></p>
 </li>
 <li data-start="1006" data-end="1064">
-<p data-start="1008" data-end="1064"><a data-start="1008" data-end="1064" class="cursor-pointer" rel="noopener">Scope and Global Variables</a></p>
+<p data-start="1008" data-end="1064"><a data-start="1008" data-end="1064" class="cursor-pointer" rel="noopener" href="Variable Scope">Scope and Global Variables</a></p>
 </li>
 <li data-start="1065" data-end="1081">
 <p data-start="1067" data-end="1081"><a data-start="1067" data-end="1081" class="" rel="noopener" href="Lists">Lists</a></p>
