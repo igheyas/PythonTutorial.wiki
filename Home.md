@@ -32,7 +32,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="891" data-end="928"><a data-start="891" data-end="928" class="cursor-pointer" rel="noopener" href="Functions_Basics">Functions: Basics</a></p>
 </li>
 <li data-start="929" data-end="1005">
-<p data-start="931" data-end="1005"><a data-start="931" data-end="1005" class="cursor-pointer" rel="noopener">Functions: Parameters and Return Values</a></p>
+<p data-start="931" data-end="1005"><a data-start="931" data-end="1005" class="cursor-pointer" rel="noopener" href="Functions_Parameters">Functions: Parameters and Return Values</a></p>
 </li>
 <li data-start="1006" data-end="1064">
 <p data-start="1008" data-end="1064"><a data-start="1008" data-end="1064" class="cursor-pointer" rel="noopener">Scope and Global Variables</a></p>
