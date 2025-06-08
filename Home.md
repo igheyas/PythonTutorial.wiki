@@ -68,16 +68,16 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="1393" data-end="1433"><a data-start="1393" data-end="1433" class="cursor-pointer" rel="noopener" href="Raising Exceptions">Raising Exceptions</a></p>
 </li>
 <li data-start="1434" data-end="1480">
-<p data-start="1436" data-end="1480"><a data-start="1436" data-end="1480" class="cursor-pointer" rel="noopener">Modules &amp; Importing</a></p>
+<p data-start="1436" data-end="1480"><a data-start="1436" data-end="1480" class="cursor-pointer" rel="noopener" href="Modules and Importing">Modules &amp; Importing</a></p>
 </li>
 <li data-start="1481" data-end="1505">
-<p data-start="1483" data-end="1505"><a data-start="1483" data-end="1505" class="cursor-pointer" rel="noopener">Using pip</a></p>
+<p data-start="1483" data-end="1505"><a data-start="1483" data-end="1505" class="cursor-pointer" rel="noopener" href="Using pip">Using pip</a></p>
 </li>
 <li data-start="1506" data-end="1538">
-<p data-start="1508" data-end="1538"><a data-start="1508" data-end="1538" class="cursor-pointer" rel="noopener">Reading Files</a></p>
+<p data-start="1508" data-end="1538"><a data-start="1508" data-end="1538" class="cursor-pointer" rel="noopener" href="Reading Files">Reading Files</a></p>
 </li>
 <li data-start="1539" data-end="1571">
-<p data-start="1541" data-end="1571"><a data-start="1541" data-end="1571" class="cursor-pointer" rel="noopener">Writing Files</a></p>
+<p data-start="1541" data-end="1571"><a data-start="1541" data-end="1571" class="cursor-pointer" rel="noopener" href="Writing Files">Writing Files</a></p>
 </li>
 <li data-start="1572" data-end="1616">
 <p data-start="1574" data-end="1616"><a data-start="1574" data-end="1616" class="cursor-pointer" rel="noopener">Classes and Objects</a></p>
