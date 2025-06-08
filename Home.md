@@ -62,10 +62,10 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="1296" data-end="1328"><a data-start="1296" data-end="1328" class="cursor-pointer" rel="noopener" href="String Methods">String Methods</a></p>
 </li>
 <li data-start="1329" data-end="1390">
-<p data-start="1331" data-end="1390"><a data-start="1331" data-end="1390" class="cursor-pointer" rel="noopener">Error Handling with try/except</a></p>
+<p data-start="1331" data-end="1390"><a data-start="1331" data-end="1390" class="cursor-pointer" rel="noopener" href="Error Handling with try/except">Error Handling with try/except</a></p>
 </li>
 <li data-start="1391" data-end="1433">
-<p data-start="1393" data-end="1433"><a data-start="1393" data-end="1433" class="cursor-pointer" rel="noopener">Raising Exceptions</a></p>
+<p data-start="1393" data-end="1433"><a data-start="1393" data-end="1433" class="cursor-pointer" rel="noopener" href="Raising Exceptions">Raising Exceptions</a></p>
 </li>
 <li data-start="1434" data-end="1480">
 <p data-start="1436" data-end="1480"><a data-start="1436" data-end="1480" class="cursor-pointer" rel="noopener">Modules &amp; Importing</a></p>
