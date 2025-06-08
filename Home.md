@@ -29,7 +29,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="841" data-end="888"><a data-start="841" data-end="888" class="cursor-pointer" rel="noopener" href="While loops">Control Flow: while Loops</a></p>
 </li>
 <li data-start="889" data-end="928">
-<p data-start="891" data-end="928"><a data-start="891" data-end="928" class="cursor-pointer" rel="noopener">Functions: Basics</a></p>
+<p data-start="891" data-end="928"><a data-start="891" data-end="928" class="cursor-pointer" rel="noopener" href="Functions: Basics">Functions: Basics</a></p>
 </li>
 <li data-start="929" data-end="1005">
 <p data-start="931" data-end="1005"><a data-start="931" data-end="1005" class="cursor-pointer" rel="noopener">Functions: Parameters and Return Values</a></p>
