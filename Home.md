@@ -47,10 +47,10 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="1103" data-end="1115"><a data-start="1103" data-end="1115" class="" rel="noopener" href="Sets">Sets</a></p>
 </li>
 <li data-start="1116" data-end="1146">
-<p data-start="1118" data-end="1146"><a data-start="1118" data-end="1146" class="cursor-pointer" rel="noopener">Dictionaries</a></p>
+<p data-start="1118" data-end="1146"><a data-start="1118" data-end="1146" class="cursor-pointer" rel="noopener" href="Dictionaries">Dictionaries</a></p>
 </li>
 <li data-start="1147" data-end="1191">
-<p data-start="1149" data-end="1191"><a data-start="1149" data-end="1191" class="cursor-pointer" rel="noopener">List Comprehensions</a></p>
+<p data-start="1149" data-end="1191"><a data-start="1149" data-end="1191" class="cursor-pointer" rel="noopener" href="List Comprehensions">List Comprehensions</a></p>
 </li>
 <li data-start="1192" data-end="1252">
 <p data-start="1194" data-end="1252"><a data-start="1194" data-end="1252" class="cursor-pointer" rel="noopener">Set and Dict Comprehensions</a></p>
