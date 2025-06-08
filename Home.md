@@ -89,7 +89,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="1662" data-end="1721"><a data-start="1662" data-end="1721" class="cursor-pointer" rel="noopener" href="Virtual Environments">Virtual Environments with venv</a></p>
 </li>
 <li data-start="1722" data-end="1764">
-<p data-start="1724" data-end="1764"><a data-start="1724" data-end="1764" class="cursor-pointer" rel="noopener" href="Conda Environments">Conda Environments</a></p>
+<p data-start="1724" data-end="1764"><a data-start="1724" data-end="1764" class="cursor-pointer" rel="noopener" href="Virtual Environments">Conda Environments</a></p>
 </li>
 </ul>
 <hr data-start="1766" data-end="1769">
