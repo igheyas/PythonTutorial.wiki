@@ -80,16 +80,16 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="1541" data-end="1571"><a data-start="1541" data-end="1571" class="cursor-pointer" rel="noopener" href="Writing Files">Writing Files</a></p>
 </li>
 <li data-start="1572" data-end="1616">
-<p data-start="1574" data-end="1616"><a data-start="1574" data-end="1616" class="cursor-pointer" rel="noopener">Classes and Objects</a></p>
+<p data-start="1574" data-end="1616"><a data-start="1574" data-end="1616" class="cursor-pointer" rel="noopener" href="Classes and Objects">Classes and Objects</a></p>
 </li>
 <li data-start="1617" data-end="1659">
-<p data-start="1619" data-end="1659"><a data-start="1619" data-end="1659" class="cursor-pointer" rel="noopener">Inheritance in OOP</a></p>
+<p data-start="1619" data-end="1659"><a data-start="1619" data-end="1659" class="cursor-pointer" rel="noopener" href="Inheritance in OOP">Inheritance in OOP</a></p>
 </li>
 <li data-start="1660" data-end="1721">
-<p data-start="1662" data-end="1721"><a data-start="1662" data-end="1721" class="cursor-pointer" rel="noopener">Virtual Environments with venv</a></p>
+<p data-start="1662" data-end="1721"><a data-start="1662" data-end="1721" class="cursor-pointer" rel="noopener" href="Virtual Environments">Virtual Environments with venv</a></p>
 </li>
 <li data-start="1722" data-end="1764">
-<p data-start="1724" data-end="1764"><a data-start="1724" data-end="1764" class="cursor-pointer" rel="noopener">Conda Environments</a></p>
+<p data-start="1724" data-end="1764"><a data-start="1724" data-end="1764" class="cursor-pointer" rel="noopener" href="Conda Environments">Conda Environments</a></p>
 </li>
 </ul>
 <hr data-start="1766" data-end="1769">
