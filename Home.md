@@ -56,10 +56,10 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="1194" data-end="1252"><a data-start="1194" data-end="1252" class="cursor-pointer" rel="noopener" href="Set_Dictionary Comprehensions">Set and Dict Comprehensions</a></p>
 </li>
 <li data-start="1253" data-end="1293">
-<p data-start="1255" data-end="1293"><a data-start="1255" data-end="1293" class="cursor-pointer" rel="noopener">String Formatting</a></p>
+<p data-start="1255" data-end="1293"><a data-start="1255" data-end="1293" class="cursor-pointer" rel="noopener" href="String Formatting">String Formatting</a></p>
 </li>
 <li data-start="1294" data-end="1328">
-<p data-start="1296" data-end="1328"><a data-start="1296" data-end="1328" class="cursor-pointer" rel="noopener">String Methods</a></p>
+<p data-start="1296" data-end="1328"><a data-start="1296" data-end="1328" class="cursor-pointer" rel="noopener" href="String Methods">String Methods</a></p>
 </li>
 <li data-start="1329" data-end="1390">
 <p data-start="1331" data-end="1390"><a data-start="1331" data-end="1390" class="cursor-pointer" rel="noopener">Error Handling with try/except</a></p>
