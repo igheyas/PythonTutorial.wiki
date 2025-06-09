@@ -97,7 +97,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="1822" data-end="1835">✅ <strong data-start="1824" data-end="1835">Topics:</strong></p>
 <ul data-start="1837" data-end="2405">
 <li data-start="1837" data-end="1868">
-<p data-start="1839" data-end="1868"><a data-start="1839" data-end="1868" class="cursor-pointer" rel="noopener" href="NumPy: Arrays">NumPy: Arrays</a></p>
+<p data-start="1839" data-end="1868"><a data-start="1839" data-end="1868" class="cursor-pointer" rel="noopener" href="NumPy_Arrays">NumPy: Arrays</a></p>
 </li>
 <li data-start="1869" data-end="1912">
 <p data-start="1871" data-end="1912"><a data-start="1871" data-end="1912" class="cursor-pointer" rel="noopener">NumPy: Broadcasting</a></p>
