@@ -114,8 +114,11 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <li data-start="2049" data-end="2096">
 <p data-start="2051" data-end="2096"><a data-start="2051" data-end="2096" class="cursor-pointer" rel="noopener" href="Pandas Data Cleaning">Pandas: Data Cleaning</a></p>
 </li>
+<li data-start="2049" data-end="2096">
+<p data-start="2051" data-end="2096"><a data-start="2051" data-end="2096" class="cursor-pointer" rel="noopener" href="Pivot Tables with pandas">Pivot Tables with pandas</a></p>
+</li>
 <li data-start="2097" data-end="2137">
-<p data-start="2099" data-end="2137"><a data-start="2099" data-end="2137" class="cursor-pointer" rel="noopener">Matplotlib Basics</a></p>
+<p data-start="2099" data-end="2137"><a data-start="2099" data-end="2137" class="cursor-pointer" rel="noopener" href="Matplotlib Basics">Matplotlib Basics</a></p>
 </li>
 <li data-start="2138" data-end="2172">
 <p data-start="2140" data-end="2172"><a data-start="2140" data-end="2172" class="cursor-pointer" rel="noopener">Seaborn Basics</a></p>
