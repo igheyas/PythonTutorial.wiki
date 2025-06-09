@@ -106,13 +106,13 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="1915" data-end="1960"><a data-start="1915" data-end="1960" class="cursor-pointer" rel="noopener" href="NumPy Indexing and Slicing">NumPy: Indexing and Slicing</a></p>
 </li>
 <li data-start="1961" data-end="2002">
-<p data-start="1963" data-end="2002"><a data-start="1963" data-end="2002" class="cursor-pointer" rel="noopener">Pandas: DataFrames</a></p>
+<p data-start="1963" data-end="2002"><a data-start="1963" data-end="2002" class="cursor-pointer" rel="noopener" href="Pandas DataFrames">Pandas: DataFrames</a></p>
 </li>
 <li data-start="2003" data-end="2048">
-<p data-start="2005" data-end="2048"><a data-start="2005" data-end="2048" class="cursor-pointer" rel="noopener">Pandas: CSV &amp; Excel</a></p>
+<p data-start="2005" data-end="2048"><a data-start="2005" data-end="2048" class="cursor-pointer" rel="noopener" href="Pandas CSV">Pandas: CSV &amp; Excel</a></p>
 </li>
 <li data-start="2049" data-end="2096">
-<p data-start="2051" data-end="2096"><a data-start="2051" data-end="2096" class="cursor-pointer" rel="noopener">Pandas: Data Cleaning</a></p>
+<p data-start="2051" data-end="2096"><a data-start="2051" data-end="2096" class="cursor-pointer" rel="noopener" href="Pandas Data Cleaning">Pandas: Data Cleaning</a></p>
 </li>
 <li data-start="2097" data-end="2137">
 <p data-start="2099" data-end="2137"><a data-start="2099" data-end="2137" class="cursor-pointer" rel="noopener">Matplotlib Basics</a></p>
