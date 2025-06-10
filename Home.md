@@ -121,28 +121,28 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="2099" data-end="2137"><a data-start="2099" data-end="2137" class="cursor-pointer" rel="noopener" href="Matplotlib Basics">Matplotlib Basics</a></p>
 </li>
 <li data-start="2138" data-end="2172">
-<p data-start="2140" data-end="2172"><a data-start="2140" data-end="2172" class="cursor-pointer" rel="noopener">Seaborn Basics</a></p>
+<p data-start="2140" data-end="2172"><a data-start="2140" data-end="2172" class="cursor-pointer" rel="noopener" href="Seaborn Basics">Seaborn Basics</a></p>
 </li>
 <li data-start="2173" data-end="2203">
-<p data-start="2175" data-end="2203"><a data-start="2175" data-end="2203" class="cursor-pointer" rel="noopener">Regex Basics</a></p>
+<p data-start="2175" data-end="2203"><a data-start="2175" data-end="2203" class="cursor-pointer" rel="noopener" href="Regex Basics">Regex Basics</a></p>
 </li>
 <li data-start="2204" data-end="2238">
-<p data-start="2206" data-end="2238"><a data-start="2206" data-end="2238" class="cursor-pointer" rel="noopener">Regex Patterns</a></p>
+<p data-start="2206" data-end="2238"><a data-start="2206" data-end="2238" class="cursor-pointer" rel="noopener" href="Regex Patterns">Regex Patterns</a></p>
 </li>
 <li data-start="2239" data-end="2275">
-<p data-start="2241" data-end="2275"><a data-start="2241" data-end="2275" class="cursor-pointer" rel="noopener">Datetime Module</a></p>
+<p data-start="2241" data-end="2275"><a data-start="2241" data-end="2275" class="cursor-pointer" rel="noopener" href="Datetime Module">Datetime Module</a></p>
 </li>
 <li data-start="2276" data-end="2318">
-<p data-start="2278" data-end="2318"><a data-start="2278" data-end="2318" class="cursor-pointer" rel="noopener">Working with Dates</a></p>
+<p data-start="2278" data-end="2318"><a data-start="2278" data-end="2318" class="cursor-pointer" rel="noopener" href="Working with Dates">Working with Dates</a></p>
 </li>
 <li data-start="2319" data-end="2343">
-<p data-start="2321" data-end="2343"><a data-start="2321" data-end="2343" class="cursor-pointer" rel="noopener">OS Module</a></p>
+<p data-start="2321" data-end="2343"><a data-start="2321" data-end="2343" class="cursor-pointer" rel="noopener" href="OS Module">OS Module</a></p>
 </li>
 <li data-start="2344" data-end="2370">
-<p data-start="2346" data-end="2370"><a data-start="2346" data-end="2370" class="cursor-pointer" rel="noopener">Sys Module</a></p>
+<p data-start="2346" data-end="2370"><a data-start="2346" data-end="2370" class="cursor-pointer" rel="noopener" href="Sys Module">Sys Module</a></p>
 </li>
 <li data-start="2371" data-end="2405">
-<p data-start="2373" data-end="2405"><a data-start="2373" data-end="2405" class="cursor-pointer" rel="noopener">Python Logging</a></p>
+<p data-start="2373" data-end="2405"><a data-start="2373" data-end="2405" class="cursor-pointer" rel="noopener" href="Python Logging">Python Logging</a></p>
 </li>
 </ul>
 <hr data-start="2407" data-end="2410">
