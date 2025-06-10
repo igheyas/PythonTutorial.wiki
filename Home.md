@@ -156,16 +156,16 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="2497" data-end="2521"><a data-start="2497" data-end="2521" class="" rel="noopener" href="Generators">Generators</a></p>
 </li>
 <li data-start="2522" data-end="2560">
-<p data-start="2524" data-end="2560"><a data-start="2524" data-end="2560" class="cursor-pointer" rel="noopener">Lambda Functions</a></p>
+<p data-start="2524" data-end="2560"><a data-start="2524" data-end="2560" class="cursor-pointer" rel="noopener" href="Lambda Functions">Lambda Functions</a></p>
 </li>
 <li data-start="2561" data-end="2611">
-<p data-start="2563" data-end="2611"><a data-start="2563" data-end="2611" class="cursor-pointer" rel="noopener">Higher-Order Functions</a></p>
+<p data-start="2563" data-end="2611"><a data-start="2563" data-end="2611" class="cursor-pointer" rel="noopener" href="Higher Order Functions">Higher-Order Functions</a></p>
 </li>
 <li data-start="2612" data-end="2636">
 <p data-start="2614" data-end="2636"><a data-start="2614" data-end="2636" class="" rel="noopener" href="Iterators">Iterators</a></p>
 </li>
 <li data-start="2637" data-end="2675">
-<p data-start="2639" data-end="2675"><a data-start="2639" data-end="2675" class="cursor-pointer" rel="noopener">Context Managers</a></p>
+<p data-start="2639" data-end="2675"><a data-start="2639" data-end="2675" class="cursor-pointer" rel="noopener" href="Context Managers">Context Managers</a></p>
 </li>
 <li data-start="2676" data-end="2710">
 <p data-start="2678" data-end="2710"><a data-start="2678" data-end="2710" class="" rel="noopener" href="Multithreading">Multithreading</a></p>
@@ -174,22 +174,22 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="2713" data-end="2747"><a data-start="2713" data-end="2747" class="" rel="noopener" href="Multiprocessing">Multiprocessing</a></p>
 </li>
 <li data-start="2748" data-end="2778">
-<p data-start="2750" data-end="2778"><a data-start="2750" data-end="2778" class="cursor-pointer" rel="noopener">Type Hinting</a></p>
+<p data-start="2750" data-end="2778"><a data-start="2750" data-end="2778" class="cursor-pointer" rel="noopener" href="Type Hinting">Type Hinting</a></p>
 </li>
 <li data-start="2779" data-end="2825">
-<p data-start="2781" data-end="2825"><a data-start="2781" data-end="2825" class="cursor-pointer" rel="noopener">Function Annotations</a></p>
+<p data-start="2781" data-end="2825"><a data-start="2781" data-end="2825" class="cursor-pointer" rel="noopener" href="Function Annotations">Function Annotations</a></p>
 </li>
 <li data-start="2826" data-end="2879">
-<p data-start="2828" data-end="2879"><a data-start="2828" data-end="2879" class="cursor-pointer" rel="noopener">Unit Testing with unittest</a></p>
+<p data-start="2828" data-end="2879"><a data-start="2828" data-end="2879" class="cursor-pointer" rel="noopener" href="Unit Testing with unittest">Unit Testing with unittest</a></p>
 </li>
 <li data-start="2880" data-end="2929">
-<p data-start="2882" data-end="2929"><a data-start="2882" data-end="2929" class="cursor-pointer" rel="noopener">Unit Testing with pytest</a></p>
+<p data-start="2882" data-end="2929"><a data-start="2882" data-end="2929" class="cursor-pointer" rel="noopener" href="Unit Testing with pytest">Unit Testing with pytest</a></p>
 </li>
 <li data-start="2930" data-end="2973">
-<p data-start="2932" data-end="2973"><a data-start="2932" data-end="2973" class="cursor-pointer" rel="noopener">Profiling with timeit</a></p>
+<p data-start="2932" data-end="2973"><a data-start="2932" data-end="2973" class="cursor-pointer" rel="noopener" href="Profiling with timeit">Profiling with timeit</a></p>
 </li>
 <li data-start="2974" data-end="3021">
-<p data-start="2976" data-end="3021"><a data-start="2976" data-end="3021" class="cursor-pointer" rel="noopener">Profiling with cProfile</a></p>
+<p data-start="2976" data-end="3021"><a data-start="2976" data-end="3021" class="cursor-pointer" rel="noopener" href="Profiling with cProfile">Profiling with cProfile</a></p>
 </li>
 </ul>
 <hr data-start="3023" data-end="3026">
