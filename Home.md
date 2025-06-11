@@ -255,7 +255,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="3888" data-end="3936"><a data-start="3888" data-end="3936" class="cursor-pointer" rel="noopener" href="Training vs Validation">Training vs Validation</a></p>
 </li>
 <li data-start="3937" data-end="4001">
-<p data-start="3939" data-end="4001"><a data-start="3939" data-end="4001" class="cursor-pointer" rel="noopener" href="Regularization">Training vs Validation; Regularization</a></p>
+<p data-start="3939" data-end="4001"><a data-start="3939" data-end="4001" class="cursor-pointer" rel="noopener" href="Regularization">Overfitting & Regularization</a></p>
 </li>
 <li data-start="4002" data-end="4050">
 <p data-start="4004" data-end="4050"><a data-start="4004" data-end="4050" class="cursor-pointer" rel="noopener" href="GPU Acceleration with CUDA">GPU Acceleration with CUDA</a></p>
