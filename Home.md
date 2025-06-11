@@ -228,7 +228,7 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <h2 data-start="3514" data-end="3542">🧠 Deep Learning Concepts</h2>
 <ul data-start="3544" data-end="4050">
 <li data-start="3544" data-end="3590">
-<p data-start="3546" data-end="3590"><a data-start="3546" data-end="3590" class="cursor-pointer" rel="noopener">Tensors &amp; Gradients</a></p>
+<p data-start="3546" data-end="3590"><a data-start="3546" data-end="3590" class="cursor-pointer" rel="noopener" href="Tensors &amp">Tensors &amp; Gradients</a></p>
 </li>
 <li data-start="3591" data-end="3637">
 <p data-start="3593" data-end="3637"><a data-start="3593" data-end="3637" class="cursor-pointer" rel="noopener">Activation Functions</a></p>
