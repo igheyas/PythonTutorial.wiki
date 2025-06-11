@@ -118,6 +118,9 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="2051" data-end="2096"><a data-start="2051" data-end="2096" class="cursor-pointer" rel="noopener" href="Pivot Tables with pandas">Pivot Tables with pandas</a></p>
 </li>
 <li data-start="2049" data-end="2096">
+<p data-start="2051" data-end="2096"><a data-start="2051" data-end="2096" class="cursor-pointer" rel="noopener" href="Lifelines Library">Lifelines Library</a></p>
+</li>
+<li data-start="2049" data-end="2096">
 <p data-start="2051" data-end="2096"><a data-start="2051" data-end="2096" class="cursor-pointer" rel="noopener" href="Math">Math</a></p>
 </li>
 <li data-start="2097" data-end="2137">
