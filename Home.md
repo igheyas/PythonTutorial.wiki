@@ -197,31 +197,31 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <h3 data-start="3088" data-end="3122">⚙️ Scientific &amp; ML Foundations</h3>
 <ul data-start="3124" data-end="3219">
 <li data-start="3124" data-end="3172">
-<p data-start="3126" data-end="3172"><a data-start="3126" data-end="3172" class="cursor-pointer" rel="noopener">Scikit-learn Overview</a></p>
+<p data-start="3126" data-end="3172"><a data-start="3126" data-end="3172" class="cursor-pointer" rel="noopener" href="Scikitlearn Overview">Scikit-learn Overview</a></p>
 </li>
 <li data-start="3173" data-end="3219">
-<p data-start="3175" data-end="3219"><a data-start="3175" data-end="3219" class="cursor-pointer" rel="noopener">Statsmodels Overview</a></p>
+<p data-start="3175" data-end="3219"><a data-start="3175" data-end="3219" class="cursor-pointer" rel="noopener" href="Statsmodels Overview">Statsmodels Overview</a></p>
 </li>
 </ul>
 <h3 data-start="3221" data-end="3252">🔬 Deep Learning Frameworks</h3>
 <ul data-start="3254" data-end="3507">
 <li data-start="3254" data-end="3288">
-<p data-start="3256" data-end="3288"><a data-start="3256" data-end="3288" class="cursor-pointer" rel="noopener">Keras Overview</a></p>
+<p data-start="3256" data-end="3288"><a data-start="3256" data-end="3288" class="cursor-pointer" rel="noopener" href="Keras Overview">Keras Overview</a></p>
 </li>
 <li data-start="3289" data-end="3333">
-<p data-start="3291" data-end="3333"><a data-start="3291" data-end="3333" class="cursor-pointer" rel="noopener">TensorFlow Overview</a></p>
+<p data-start="3291" data-end="3333"><a data-start="3291" data-end="3333" class="cursor-pointer" rel="noopener" href="TensorFlow Overview">TensorFlow Overview</a></p>
 </li>
 <li data-start="3334" data-end="3372">
-<p data-start="3336" data-end="3372"><a data-start="3336" data-end="3372" class="cursor-pointer" rel="noopener">PyTorch Overview</a></p>
+<p data-start="3336" data-end="3372"><a data-start="3336" data-end="3372" class="cursor-pointer" rel="noopener" href="PyTorch Overview">PyTorch Overview</a></p>
 </li>
 <li data-start="3373" data-end="3413">
-<p data-start="3375" data-end="3413"><a data-start="3375" data-end="3413" class="cursor-pointer" rel="noopener">OpenCV for Vision</a></p>
+<p data-start="3375" data-end="3413"><a data-start="3375" data-end="3413" class="cursor-pointer" rel="noopener" href="OpenCV for Vision">OpenCV for Vision</a></p>
 </li>
 <li data-start="3414" data-end="3470">
-<p data-start="3416" data-end="3470"><a data-start="3416" data-end="3470" class="cursor-pointer" rel="noopener">Hugging Face Transformers</a></p>
+<p data-start="3416" data-end="3470"><a data-start="3416" data-end="3470" class="cursor-pointer" rel="noopener" href="Hugging Face Transformers">Hugging Face Transformers</a></p>
 </li>
 <li data-start="3471" data-end="3507">
-<p data-start="3473" data-end="3507"><a data-start="3473" data-end="3507" class="cursor-pointer" rel="noopener">FastAI Overview</a></p>
+<p data-start="3473" data-end="3507"><a data-start="3473" data-end="3507" class="cursor-pointer" rel="noopener" href="FastAI Overview">FastAI Overview</a></p>
 </li>
 </ul>
 <hr data-start="3509" data-end="3512">
