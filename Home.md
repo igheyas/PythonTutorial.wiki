@@ -231,10 +231,10 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="3546" data-end="3590"><a data-start="3546" data-end="3590" class="cursor-pointer" rel="noopener" href="Tensors &amp">Tensors &amp; Gradients</a></p>
 </li>
 <li data-start="3591" data-end="3637">
-<p data-start="3593" data-end="3637"><a data-start="3593" data-end="3637" class="cursor-pointer" rel="noopener">Activation Functions</a></p>
+<p data-start="3593" data-end="3637"><a data-start="3593" data-end="3637" class="cursor-pointer" rel="noopener" href="Activation Functions">Activation Functions</a></p>
 </li>
 <li data-start="3638" data-end="3672">
-<p data-start="3640" data-end="3672"><a data-start="3640" data-end="3672" class="cursor-pointer" rel="noopener">Loss Functions</a></p>
+<p data-start="3640" data-end="3672"><a data-start="3640" data-end="3672" class="cursor-pointer" rel="noopener" href="Loss Functions">Loss Functions</a></p>
 </li>
 <li data-start="3673" data-end="3711">
 <p data-start="3675" data-end="3711"><a data-start="3675" data-end="3711" class="" rel="noopener" href="Optimizers">Optimizers (SGD, Adam)</a></p>
@@ -246,19 +246,19 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <p data-start="3751" data-end="3795"><a data-start="3751" data-end="3795" class="" rel="noopener" href="CNNs">CNNs (Convolutional Neural Networks)</a></p>
 </li>
 <li data-start="3796" data-end="3828">
-<p data-start="3798" data-end="3828"><a data-start="3798" data-end="3828" class="cursor-pointer" rel="noopener">RNNs &amp; LSTMs</a></p>
+<p data-start="3798" data-end="3828"><a data-start="3798" data-end="3828" class="cursor-pointer" rel="noopener" href="RNNs &amp">RNNs &amp; LSTMs</a></p>
 </li>
 <li data-start="3829" data-end="3885">
-<p data-start="3831" data-end="3885"><a data-start="3831" data-end="3885" class="cursor-pointer" rel="noopener">Transformers &amp; Attention</a></p>
+<p data-start="3831" data-end="3885"><a data-start="3831" data-end="3885" class="cursor-pointer" rel="noopener" href="Transformers &amp">Transformers &amp; Attention</a></p>
 </li>
 <li data-start="3886" data-end="3936">
-<p data-start="3888" data-end="3936"><a data-start="3888" data-end="3936" class="cursor-pointer" rel="noopener">Training vs Validation</a></p>
+<p data-start="3888" data-end="3936"><a data-start="3888" data-end="3936" class="cursor-pointer" rel="noopener" href="Training vs Validation">Training vs Validation</a></p>
 </li>
 <li data-start="3937" data-end="4001">
-<p data-start="3939" data-end="4001"><a data-start="3939" data-end="4001" class="cursor-pointer" rel="noopener">Overfitting &amp; Regularization</a></p>
+<p data-start="3939" data-end="4001"><a data-start="3939" data-end="4001" class="cursor-pointer" rel="noopener" href="Regularization">Training vs Validation; Regularization</a></p>
 </li>
 <li data-start="4002" data-end="4050">
-<p data-start="4004" data-end="4050"><a data-start="4004" data-end="4050" class="cursor-pointer" rel="noopener">GPU Acceleration with CUDA</a></p>
+<p data-start="4004" data-end="4050"><a data-start="4004" data-end="4050" class="cursor-pointer" rel="noopener" href="GPU Acceleration with CUDA">GPU Acceleration with CUDA</a></p>
 </li>
 </ul>
 <hr data-start="4052" data-end="4055">
