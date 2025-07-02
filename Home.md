@@ -61,6 +61,9 @@ Click on each topic to explore its dedicated page (make sure to create those <co
 <li data-start="1294" data-end="1328">
 <p data-start="1296" data-end="1328"><a data-start="1296" data-end="1328" class="cursor-pointer" rel="noopener" href="String Methods">String Methods</a></p>
 </li>
+<li data-start="678" data-end="704">
+<p data-start="680" data-end="704"><a data-start="680" data-end="704" class="cursor-pointer" rel="noopener" href="Data Object Type Determination">Determining the Types of Data Objects</a></p>
+</li>
 <li data-start="1329" data-end="1390">
 <p data-start="1331" data-end="1390"><a data-start="1331" data-end="1390" class="cursor-pointer" rel="noopener" href="Error Handling with try/except">Error Handling with try/except</a></p>
 </li>
