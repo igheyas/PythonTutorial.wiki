@@ -96,3 +96,17 @@ copy_t = t.clone().reshape(3, 2)  # makes a copy
 <img width="1292" height="930" alt="image" src="https://github.com/user-attachments/assets/3543872e-e18d-49af-9ca6-53425959408e" />
 <img width="1514" height="952" alt="image" src="https://github.com/user-attachments/assets/edc068be-90e6-4b58-a6da-14ea978ac00d" />
 
+```python
+<img width="874" height="518" alt="image" src="https://github.com/user-attachments/assets/20a2f622-3d16-4712-8cbc-bab0598aefe1" />
+
+```
+<img width="530" height="198" alt="image" src="https://github.com/user-attachments/assets/8c603490-559f-4447-99fc-1ab277c42022" />
+
+```python
+t = torch.arange(6)
+t
+
+```
+# Output
+<img width="508" height="80" alt="image" src="https://github.com/user-attachments/assets/b516fb7c-3a2a-4ffb-a08e-3cf951b52fee" />
+
