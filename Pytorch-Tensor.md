@@ -110,3 +110,36 @@ t
 # Output
 <img width="508" height="80" alt="image" src="https://github.com/user-attachments/assets/b516fb7c-3a2a-4ffb-a08e-3cf951b52fee" />
 
+
+```python
+t = torch.arange(6).reshape(2,3)
+t
+```
+# Outut:
+<img width="444" height="116" alt="image" src="https://github.com/user-attachments/assets/3e9abe6e-286e-43a0-8059-834540a8732a" />
+
+```python
+view_t = t.view(3, 2)  # reshapes without copying
+t
+```
+<img width="396" height="100" alt="image" src="https://github.com/user-attachments/assets/0596eae7-d086-4fb8-8ecd-57550c218b6f" />
+<img width="516" height="254" alt="image" src="https://github.com/user-attachments/assets/f845b7b9-261d-4053-9205-165d074e3424" />
+
+```python
+view_t[0, 0] = 99
+print(t)   # the original tensor `t` will now also have 99 in the same memory spot
+```
+<img width="1398" height="204" alt="image" src="https://github.com/user-attachments/assets/10f39c3d-b980-4ad7-83b6-09b54230c416" />
+
+```python
+copy_t = t.clone().reshape(3, 2)  # makes a copy
+copy_t
+```
+<img width="748" height="248" alt="image" src="https://github.com/user-attachments/assets/c2e70211-1756-48b7-aab9-8a6c0c71f18d" />
+
+```python
+copy_t[0, 0] = 77
+print(t)   # original stays unchanged
+```
+<img width="652" height="332" alt="image" src="https://github.com/user-attachments/assets/e22d5df6-4b89-42c7-a707-65058e3d09d7" />
+
