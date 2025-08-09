@@ -455,3 +455,33 @@ print(m.shape)  # torch.Size([3, 1])
 <img width="1638" height="1038" alt="image" src="https://github.com/user-attachments/assets/519c05b0-7eee-4054-bd1c-18f64b417693" />
 <img width="1500" height="622" alt="image" src="https://github.com/user-attachments/assets/0306ad7e-3130-4971-968f-993a0baf3c60" />
 <img width="1146" height="726" alt="image" src="https://github.com/user-attachments/assets/679f45c3-9aec-44ed-ab1a-b89c94f73d75" />
+
+Student: z = X @ w + b---what is @ here
+
+Teacher C:
+
+<img width="1800" height="832" alt="image" src="https://github.com/user-attachments/assets/eeb62e56-0a83-4e9d-b25f-ac54934d1b63" />
+
+
+```python
+z = X @ w + b
+
+```
+
+<img width="1544" height="778" alt="image" src="https://github.com/user-attachments/assets/6c1b092b-3918-4ef0-abd7-0a9e5b42b3e1" />
+
+```python
+import torch
+
+X = torch.tensor([[1., 2.],
+                  [3., 4.],
+                  [5., 6.]])   # shape (3, 2)
+w = torch.tensor([[0.5],
+                  [1.0]])      # shape (2, 1)
+b = torch.tensor([0.1])        # shape (1,)
+
+z = X @ w + b
+print(z)
+
+```
+<img width="1242" height="756" alt="image" src="https://github.com/user-attachments/assets/a60ce689-d3fd-4566-bc41-0fa126682bdd" />
