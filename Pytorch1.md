@@ -55,10 +55,10 @@ Goals: Reproducibility, project layout, Jupyter kernels.
 Topics: venv, requirements.txt; torch.__version__; seeds (torch.manual_seed), torch.backends.cudnn.deterministic (GPU note), deterministic dataloaders; experiment folders.
 Deliverable: “00_env_and_repro.ipynb” that prints versions, seeds, and measures a 1-epoch dummy loop.
 
-Module 1 — Tensor & autograd essentials
+[Module 1 — Tensor & autograd essentials
 Goals: Think in tensors; understand gradients.
 Topics: Tensor shapes/dtypes, broadcasting, views vs copies, .requires_grad, .backward(), no_grad, gradient accumulation, clipping.
-Exercise: Linear & logistic regression from scratch → compare with nn.Linear + CrossEntropyLoss.
+Exercise: Linear & logistic regression from scratch → compare with nn.Linear + CrossEntropyLoss.](https://github.com/igheyas/PythonTutorial/wiki/Pytorch-Tensor)
 
 Module 2 — The nn module & training loop
 Goals: Build/trace a minimal loop you’ll reuse.
