@@ -95,3 +95,4 @@ copy_t = t.clone().reshape(3, 2)  # makes a copy
 <img width="1662" height="760" alt="image" src="https://github.com/user-attachments/assets/46bc341a-8027-48e1-a980-efa1ee904154" />
 <img width="1292" height="930" alt="image" src="https://github.com/user-attachments/assets/3543872e-e18d-49af-9ca6-53425959408e" />
 <img width="1514" height="952" alt="image" src="https://github.com/user-attachments/assets/edc068be-90e6-4b58-a6da-14ea978ac00d" />
+
