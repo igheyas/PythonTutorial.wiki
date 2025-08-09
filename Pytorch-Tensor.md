@@ -20,3 +20,4 @@ import torch
 b = torch.tensor(5, dtype=torch.int32)   # integer tensor
 b
 ```
+<img width="1212" height="400" alt="image" src="https://github.com/user-attachments/assets/1f8e1f3d-e9aa-479e-9fdc-86e233c70786" />
