@@ -485,3 +485,26 @@ print(z)
 
 ```
 <img width="1242" height="756" alt="image" src="https://github.com/user-attachments/assets/a60ce689-d3fd-4566-bc41-0fa126682bdd" />
+
+
+Student: loss = -torch.mean(y * torch.log(y_pred + 1e-8) + (1-y) * torch.log(1-y_pred + 1e-8))--what is 1e-8 here
+
+Teacher C:
+
+<img width="426" height="102" alt="image" src="https://github.com/user-attachments/assets/f6e8e34b-2a5b-4bfe-a47e-3e0925baf907" />
+
+```python
+loss = -torch.mean(y * torch.log(y_pred + 1e-8) + (1-y) * torch.log(1-y_pred + 1e-8))
+
+```
+<img width="1300" height="772" alt="image" src="https://github.com/user-attachments/assets/e6799be0-2043-4137-9c22-4d2a25e6fc2c" />
+<img width="1592" height="1054" alt="image" src="https://github.com/user-attachments/assets/1d6170f8-de86-4f61-a648-58c0ff91b8c7" />
+<img width="936" height="100" alt="image" src="https://github.com/user-attachments/assets/bd15d00f-46b1-4572-b6cd-641f96db9ed7" />
+
+```python
+torch.nn.BCELoss()
+# or
+torch.nn.BCEWithLogitsLoss()
+
+```
+<img width="1614" height="308" alt="image" src="https://github.com/user-attachments/assets/5dd8fa8b-2ddf-4553-8a55-7e2b517a0742" />
