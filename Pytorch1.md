@@ -8,7 +8,7 @@ python -m pip install --upgrade pip
 python -m pip install ipykernel
 python -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
 python -m ipykernel install --user --name pytorch-cpu --display-name "PyTorch (CPU)"
-
+python -m pip install --upgrade notebook
 ```
 ## Command: python -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
 ## Explanation:
@@ -32,3 +32,18 @@ python -m ipykernel install --user --name pytorch-cpu --display-name "PyTorch (C
 <img width="1642" height="778" alt="image" src="https://github.com/user-attachments/assets/ec4f5b71-a9b6-428b-ba87-cb805bcf5458" />
 <img width="1730" height="844" alt="image" src="https://github.com/user-attachments/assets/31b11fdd-95f7-4d54-86de-27a5b0c792b3" />
 <img width="1662" height="796" alt="image" src="https://github.com/user-attachments/assets/7365bf5e-182d-4e16-b4b0-44bc94111c95" />
+
+
+## Launch: 
+
+```python
+cd "C:\Users\IAGhe\OneDrive\Documents\Learning\Python"
+pytorch-cpu\Scripts\activate
+python -m notebook
+```
+# Syllabus
+
+Module 1 — Tensor & autograd essentials
+Goals: Think in tensors; understand gradients.
+Topics: Tensor shapes/dtypes, broadcasting, views vs copies, .requires_grad, .backward(), no_grad, gradient accumulation, clipping.
+Exercise: Linear & logistic regression from scratch → compare with nn.Linear + CrossEntropyLoss.
