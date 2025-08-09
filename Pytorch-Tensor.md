@@ -314,3 +314,45 @@ b = torch.randn(1, requires_grad=True)
 <img width="1910" height="932" alt="image" src="https://github.com/user-attachments/assets/17f1e33c-35b2-431b-8f90-679af813f2b4" />
 <img width="1910" height="838" alt="image" src="https://github.com/user-attachments/assets/407f6c66-bd1b-4f29-b49f-b240dbc03664" />
 <img width="1240" height="362" alt="image" src="https://github.com/user-attachments/assets/b10ec9e6-297b-4d57-ad20-feb12f122ef0" />
+
+Student: can you explain  # Zero grads
+    w.grad.zero_()
+    b.grad.zero_()---what these two lines doing
+
+<img width="1664" height="506" alt="image" src="https://github.com/user-attachments/assets/2aac981c-d652-45a5-9abc-77fa897c089a" />
+
+```python
+loss.backward()
+
+```
+<img width="1634" height="510" alt="image" src="https://github.com/user-attachments/assets/cf2e6e10-d22d-4bc0-950d-7144d443f666" />
+
+```python
+# Zero grads
+w.grad.zero_()
+b.grad.zero_()
+
+```
+<img width="1362" height="738" alt="image" src="https://github.com/user-attachments/assets/5416a7cf-6923-4d86-bec3-f409302e13f6" />
+
+```python
+w.grad.zero_()
+
+```
+<img width="1326" height="566" alt="image" src="https://github.com/user-attachments/assets/152ca472-d234-40da-85f7-fe563eaf5a15" />
+
+```text
+# Suppose gradient from batch 1 is 0.3
+# Gradient from batch 2 is 0.2
+
+First backward: w.grad = 0.3
+Second backward: w.grad = 0.5  # 0.3 + 0.2 (accumulated!)
+
+```
+<img width="1252" height="354" alt="image" src="https://github.com/user-attachments/assets/ec4548c5-380b-4223-937a-2a69baf9c5ce" />
+
+```python
+optimizer = torch.optim.SGD([w, b], lr=0.1)
+
+```
+<img width="1656" height="748" alt="image" src="https://github.com/user-attachments/assets/d9ec41a9-97b7-4c9a-81bf-5d1f356cc0da" />
