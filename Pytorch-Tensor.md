@@ -28,3 +28,8 @@ v = torch.tensor([1, 2, 3])
 
 ```
 <img width="516" height="200" alt="image" src="https://github.com/user-attachments/assets/7ec8769e-38a1-4111-8dc9-5b4319905e53" />
+
+```python
+# 2D matrix
+m = torch.tensor([[1., 2.], [3., 4.]])
+```
