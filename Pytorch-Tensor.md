@@ -226,3 +226,41 @@ Teacher C:
 <img width="1700" height="1088" alt="image" src="https://github.com/user-attachments/assets/a61e176e-423c-483e-90cb-30c7e41a2a38" />
 <img width="1638" height="600" alt="image" src="https://github.com/user-attachments/assets/2acd77a7-d036-4908-8a11-f042b29c2ca1" />
 <img width="1616" height="602" alt="image" src="https://github.com/user-attachments/assets/2f085bfc-4a72-4399-b8a5-8bab12cdccf6" />
+---
+Student: explain gradient clipping ---what is procedure to prevent exploding gradients. Explain torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)--word by word
+
+Teacher C:
+<img width="1666" height="762" alt="image" src="https://github.com/user-attachments/assets/cfb578e9-5cc7-40e9-9718-58bb3730efdb" />
+<img width="1490" height="718" alt="image" src="https://github.com/user-attachments/assets/833e7aae-b698-4a40-a563-3e51da287b5b" />
+
+```python
+torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
+
+```
+
+<img width="1762" height="950" alt="image" src="https://github.com/user-attachments/assets/9019c273-de70-440b-adf7-2bbcb9cff16b" />
+<img width="1532" height="1030" alt="image" src="https://github.com/user-attachments/assets/df524464-ab6c-4bed-a144-aa5e1d2a8dd4" />
+<img width="1118" height="306" alt="image" src="https://github.com/user-attachments/assets/addb76ff-0d2f-4e86-8a79-dd27f51a5cfa" />
+
+```python
+for batch in data_loader:
+    optimizer.zero_grad()
+    outputs = model(batch_inputs)
+    loss = criterion(outputs, batch_labels)
+    loss.backward()
+
+    # Clip gradients BEFORE the optimiser step
+    torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
+
+    optimizer.step()
+
+```
+
+<img width="1786" height="554" alt="image" src="https://github.com/user-attachments/assets/24580d7f-9dd1-44ba-86de-57efc06f8a54" />
+
+<img width="976" height="194" alt="image" src="https://github.com/user-attachments/assets/c9df685b-3cd0-49b9-a020-815244a17730" />
+
+```python
+torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
+
+```
