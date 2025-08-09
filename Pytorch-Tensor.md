@@ -82,3 +82,16 @@ print(z)
 <img width="590" height="138" alt="image" src="https://github.com/user-attachments/assets/f695d8a3-774b-4287-8dd1-91df47f136ce" />
 
 <img width="1590" height="452" alt="image" src="https://github.com/user-attachments/assets/9a229f84-04ea-49af-8854-87a1853218d2" />
+
+```python
+t = torch.arange(6).reshape(2, 3)
+view_t = t.view(3, 2)        # reshapes without copying
+copy_t = t.clone().reshape(3, 2)  # makes a copy
+
+```
+
+<img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/12eef2f0-f20a-4fbd-90b0-f3028359e313" />
+<img width="1226" height="596" alt="image" src="https://github.com/user-attachments/assets/b5279788-2786-4635-818d-ed66260842e7" />
+<img width="1662" height="760" alt="image" src="https://github.com/user-attachments/assets/46bc341a-8027-48e1-a980-efa1ee904154" />
+<img width="1292" height="930" alt="image" src="https://github.com/user-attachments/assets/3543872e-e18d-49af-9ca6-53425959408e" />
+<img width="1514" height="952" alt="image" src="https://github.com/user-attachments/assets/edc068be-90e6-4b58-a6da-14ea978ac00d" />
