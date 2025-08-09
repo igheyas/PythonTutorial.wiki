@@ -392,3 +392,12 @@ for epoch in range(200):
 print("Final loss:", loss.item())
 
 ```
+
+## Explain
+
+```python
+y = (X[:, 0] + X[:, 1] > 0).float().view(-1, 1)  # label=1 if sum>0
+
+```
+
+<img width="1658" height="598" alt="image" src="https://github.com/user-attachments/assets/0a90c414-aa74-4a00-bfc7-226f5fdbd60c" />
