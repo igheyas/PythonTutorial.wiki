@@ -33,3 +33,37 @@ v = torch.tensor([1, 2, 3])
 # 2D matrix
 m = torch.tensor([[1., 2.], [3., 4.]])
 ```
+
+<img width="728" height="238" alt="image" src="https://github.com/user-attachments/assets/2d8cc5cb-78b3-42b7-8bcf-731489dad598" />
+<img width="1614" height="574" alt="image" src="https://github.com/user-attachments/assets/eb62aa31-d921-41a8-91ba-5ca041c3fc2d" />
+
+```python
+torch.tensor([[1, 2], [3, 4]])     # dtype: torch.int64
+torch.tensor([[1., 2.], [3., 4.]]) # dtype: torch.float32
+
+```
+
+<img width="1566" height="564" alt="image" src="https://github.com/user-attachments/assets/cf9e3c6f-8499-4983-aef2-117320997eb2" />
+
+```python
+m = torch.tensor([[1., 2.], [3., 4.]])
+
+```
+
+<img width="806" height="64" alt="image" src="https://github.com/user-attachments/assets/d134a45f-6e93-4fab-a345-ab32c7a91d43" />
+
+```python
+m = torch.tensor([[1, 2], [3, 4]], dtype=torch.float32)
+
+```
+
+```python
+# Random tensors
+r = torch.rand(2, 3)                     # uniform [0,1)
+n = torch.randn(2, 3)                    # normal dist.
+
+# Shape & dtype
+print(r.shape, r.dtype)
+```
+
+<img width="966" height="652" alt="image" src="https://github.com/user-attachments/assets/13828c14-08f8-469d-8491-d852369de577" />
