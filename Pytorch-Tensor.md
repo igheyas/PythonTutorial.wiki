@@ -401,3 +401,56 @@ y = (X[:, 0] + X[:, 1] > 0).float().view(-1, 1)  # label=1 if sum>0
 ```
 
 <img width="1658" height="598" alt="image" src="https://github.com/user-attachments/assets/0a90c414-aa74-4a00-bfc7-226f5fdbd60c" />
+<img width="1426" height="932" alt="image" src="https://github.com/user-attachments/assets/fe9fcc70-ebd1-4fea-af9b-7738de3d694f" />
+<img width="1420" height="624" alt="image" src="https://github.com/user-attachments/assets/2d5b3572-01b1-4c58-aadd-3ad7e11c1813" />
+<img width="1976" height="1106" alt="image" src="https://github.com/user-attachments/assets/a04dbbfc-9be2-4442-bba0-453b701a75ee" />
+<img width="1082" height="492" alt="image" src="https://github.com/user-attachments/assets/461a4c39-57aa-48c4-b187-75977f383cbd" />
+<img width="1358" height="718" alt="image" src="https://github.com/user-attachments/assets/979146b6-8e59-4fd3-ad67-336ada9ef04f" />
+<img width="1670" height="796" alt="image" src="https://github.com/user-attachments/assets/f2c31c59-9554-4c24-8590-70a44607a049" />
+<img width="1624" height="972" alt="image" src="https://github.com/user-attachments/assets/989cb1a3-b17a-49a3-9b14-db6da7be1d13" />
+<img width="1614" height="396" alt="image" src="https://github.com/user-attachments/assets/13d236eb-a401-4bc1-a29b-90403fc920b3" />
+<img width="658" height="118" alt="image" src="https://github.com/user-attachments/assets/5735adb8-b291-4325-80fd-be936ff7db16" />
+
+```python
+import torch
+
+X = torch.tensor([
+    [ 2.0,  1.0],   # sum =  3.0 (>0) → 1.0
+    [-1.0,  0.5],   # sum = -0.5 (<=0) → 0.0
+    [-2.0, -3.0],   # sum = -5.0 (<=0) → 0.0
+    [ 0.5,  0.5]    # sum =  1.0 (>0) → 1.0
+])
+
+y = (X[:, 0] + X[:, 1] > 0).float().view(-1, 1)
+print(y)
+
+```
+<img width="672" height="422" alt="image" src="https://github.com/user-attachments/assets/ef5f9fb2-5609-41cf-b6fc-a0c8c7d9c65e" />
+
+<img width="1568" height="800" alt="image" src="https://github.com/user-attachments/assets/c189dcbe-9996-489f-a3a3-bae2d3b1f67e" />
+
+```python
+y = torch.where(X[:, 0] + X[:, 1] > 0, 1.0, -1.0).view(-1, 1)
+
+```
+
+Student: view(-1, 1) → reshapes from shape (N,) to (N, 1) but does not turn zeros into -1. is this shape (N,)--a vector and (N, 1) is this a matrix--what is the difference
+
+Teacher C:
+<img width="1600" height="740" alt="image" src="https://github.com/user-attachments/assets/0c5de4ef-a7d9-4267-8c8b-54906e36fe65" />
+
+```python
+v = torch.tensor([1., 2., 3.])
+print(v.shape)  # torch.Size([3])
+
+```
+<img width="1198" height="510" alt="image" src="https://github.com/user-attachments/assets/d1e0a762-8088-45ad-8dd3-776354c2706a" />
+
+```python
+m = torch.tensor([[1.], [2.], [3.]])
+print(m.shape)  # torch.Size([3, 1])
+
+```
+
+<img width="1638" height="1038" alt="image" src="https://github.com/user-attachments/assets/519c05b0-7eee-4054-bd1c-18f64b417693" />
+<img width="1500" height="622" alt="image" src="https://github.com/user-attachments/assets/0306ad7e-3130-4971-968f-993a0baf3c60" />
