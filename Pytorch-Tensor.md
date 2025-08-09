@@ -312,3 +312,5 @@ b = torch.randn(1, requires_grad=True)
 <img width="1232" height="652" alt="image" src="https://github.com/user-attachments/assets/6ec34bff-4f84-4ca3-a2e2-29664e530cfa" />
 <img width="1734" height="966" alt="image" src="https://github.com/user-attachments/assets/94b9ba2f-28c0-4dd6-ab54-7c958e59a277" />
 <img width="1910" height="932" alt="image" src="https://github.com/user-attachments/assets/17f1e33c-35b2-431b-8f90-679af813f2b4" />
+<img width="1910" height="838" alt="image" src="https://github.com/user-attachments/assets/407f6c66-bd1b-4f29-b49f-b240dbc03664" />
+<img width="1240" height="362" alt="image" src="https://github.com/user-attachments/assets/b10ec9e6-297b-4d57-ad20-feb12f122ef0" />
