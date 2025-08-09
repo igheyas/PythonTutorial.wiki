@@ -454,3 +454,4 @@ print(m.shape)  # torch.Size([3, 1])
 
 <img width="1638" height="1038" alt="image" src="https://github.com/user-attachments/assets/519c05b0-7eee-4054-bd1c-18f64b417693" />
 <img width="1500" height="622" alt="image" src="https://github.com/user-attachments/assets/0306ad7e-3130-4971-968f-993a0baf3c60" />
+<img width="1146" height="726" alt="image" src="https://github.com/user-attachments/assets/679f45c3-9aec-44ed-ab1a-b89c94f73d75" />
