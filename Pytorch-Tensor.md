@@ -147,3 +147,19 @@ print(t)   # original stays unchanged
 PyTorch tracks operations on tensors with requires_grad=True.
 
 .requires_grad
+
+```python
+x = torch.tensor(2.0, requires_grad=True)
+y = x**2 + 3*x + 1
+y.backward()   # dy/dx computed automatically
+print(x.grad)  # derivative at x=2 → 2*x + 3 = 7
+
+```
+
+# Output
+<img width="756" height="406" alt="image" src="https://github.com/user-attachments/assets/2152358a-f1ef-4b1b-886b-3c4cff004f8b" />
+<img width="1622" height="940" alt="image" src="https://github.com/user-attachments/assets/73b6fe23-c910-4d7e-b0b1-5277c721e810" />
+<img width="1682" height="862" alt="image" src="https://github.com/user-attachments/assets/cdf0b3fb-8b7c-4401-b2e6-ce09101e8c45" />
+<img width="1526" height="914" alt="image" src="https://github.com/user-attachments/assets/89195821-3b46-446f-b2a8-e48e38e84164" />
+<img width="1220" height="844" alt="image" src="https://github.com/user-attachments/assets/312243fe-9f23-41a3-931d-7fd6a331adc9" />
+<img width="1610" height="600" alt="image" src="https://github.com/user-attachments/assets/ad01259a-dd0f-4266-9a01-98fe523686fe" />
