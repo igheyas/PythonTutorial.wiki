@@ -80,3 +80,5 @@ print(z)
 ```
 
 <img width="590" height="138" alt="image" src="https://github.com/user-attachments/assets/f695d8a3-774b-4287-8dd1-91df47f136ce" />
+
+<img width="1590" height="452" alt="image" src="https://github.com/user-attachments/assets/9a229f84-04ea-49af-8854-87a1853218d2" />
