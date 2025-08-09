@@ -12,4 +12,4 @@
 ![image](https://github.com/user-attachments/assets/74b9750e-c631-4691-a07b-a5b256a95a5c)
 ![image](https://github.com/user-attachments/assets/03e1cb69-cc4f-405c-b73d-2b5f787763d3)
  
-Visit: Pytorch
+[Visit: Pytorch](https://github.com/igheyas/PythonTutorial/wiki/Pytorch1)
