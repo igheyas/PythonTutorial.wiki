@@ -356,3 +356,39 @@ optimizer = torch.optim.SGD([w, b], lr=0.1)
 
 ```
 <img width="1656" height="748" alt="image" src="https://github.com/user-attachments/assets/d9ec41a9-97b7-4c9a-81bf-5d1f356cc0da" />
+
+# Logistic Regression (LR)
+<img width="1236" height="382" alt="image" src="https://github.com/user-attachments/assets/106c130c-ce20-49f9-a743-e25acdddaf21" />
+
+```python
+# Dummy binary data
+X = torch.randn(100, 2)
+y = (X[:, 0] + X[:, 1] > 0).float().view(-1, 1)  # label=1 if sum>0
+
+w = torch.randn(2, 1, requires_grad=True)
+b = torch.randn(1, requires_grad=True)
+lr = 0.1
+
+def sigmoid(z):
+    return 1 / (1 + torch.exp(-z))
+
+for epoch in range(200):
+    # Forward
+    z = X @ w + b
+    y_pred = sigmoid(z)
+    loss = -torch.mean(y * torch.log(y_pred + 1e-8) + (1-y) * torch.log(1-y_pred + 1e-8))
+
+    # Backward
+    loss.backward()
+
+    # Update
+    with torch.no_grad():
+        w -= lr * w.grad
+        b -= lr * b.grad
+
+    w.grad.zero_()
+    b.grad.zero_()
+
+print("Final loss:", loss.item())
+
+```
