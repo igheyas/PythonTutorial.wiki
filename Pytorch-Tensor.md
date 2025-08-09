@@ -143,3 +143,7 @@ print(t)   # original stays unchanged
 ```
 <img width="652" height="332" alt="image" src="https://github.com/user-attachments/assets/e22d5df6-4b89-42c7-a707-65058e3d09d7" />
 
+# Part 2 — Autograd Basics
+PyTorch tracks operations on tensors with requires_grad=True.
+
+.requires_grad
