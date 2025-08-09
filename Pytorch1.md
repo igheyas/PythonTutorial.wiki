@@ -8,7 +8,7 @@ python -m pip install --upgrade pip
 python -m pip install ipykernel
 python -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
 python -m ipykernel install --user --name pytorch-cpu --display-name "PyTorch (CPU)"
-jupyter notebook
+
 ```
 ## Command: python -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
 ## Explanation:
