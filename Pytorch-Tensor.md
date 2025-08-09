@@ -67,3 +67,16 @@ print(r.shape, r.dtype)
 ```
 
 <img width="966" height="652" alt="image" src="https://github.com/user-attachments/assets/13828c14-08f8-469d-8491-d852369de577" />
+
+# Broadcasting
+<img width="1480" height="182" alt="image" src="https://github.com/user-attachments/assets/4c61aff3-08bd-4c01-ae38-5a3b3fdb503d" />
+
+```python
+x = torch.ones(3, 1)    # shape (3,1)
+y = torch.ones(1, 4)    # shape (1,4)
+z = x + y               # shape (3,4) after broadcasting
+print(z)
+
+```
+
+<img width="590" height="138" alt="image" src="https://github.com/user-attachments/assets/f695d8a3-774b-4287-8dd1-91df47f136ce" />
