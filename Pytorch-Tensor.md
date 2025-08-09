@@ -7,8 +7,16 @@ Tensors are PyTorch’s core data structure (like NumPy arrays, but with GPU & a
 import torch
 
 # Scalars
-a = torch.tensor(3.14)   
+a = torch.tensor(3.14)    # default dtype: float32
 a*a
 ```
 #### Output:
 <img width="368" height="90" alt="image" src="https://github.com/user-attachments/assets/801eb668-0416-4ba3-8f3e-edd9e1b3efac" />
+
+```python
+import torch
+
+# Scalars
+b = torch.tensor(5, dtype=torch.int32)   # integer tensor
+b
+```
