@@ -264,3 +264,51 @@ for batch in data_loader:
 torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
 
 ```
+
+<img width="1288" height="386" alt="image" src="https://github.com/user-attachments/assets/b3526d5e-b842-491e-a52f-143ae331240a" />
+
+```python
+# Data
+X = torch.rand(100, 1)
+y = 3 * X + 2 + 0.1 * torch.randn(100, 1)  # add small noise
+
+# Params (start random, require grads)
+w = torch.randn(1, requires_grad=True)
+b = torch.randn(1, requires_grad=True)
+
+lr = 0.1
+
+for epoch in range(100):
+    # Forward pass
+    y_pred = w * X + b
+    loss = torch.mean((y_pred - y)**2)
+
+    # Backward pass
+    loss.backward()
+
+    # Update
+    with torch.no_grad():
+        w -= lr * w.grad
+        b -= lr * b.grad
+
+    # Zero grads
+    w.grad.zero_()
+    b.grad.zero_()
+
+print(f"Learned w: {w.item():.3f}, b: {b.item():.3f}")
+
+```
+
+Student: b = torch.randn(1, requires_grad=True)--explain this word-by-word. b is constant --why is measuring gradient with it
+
+Teacher C:
+
+<img width="384" height="96" alt="image" src="https://github.com/user-attachments/assets/07dbedab-fffc-4425-ae23-b826c9910318" />
+
+```python
+b = torch.randn(1, requires_grad=True)
+
+```
+<img width="1232" height="652" alt="image" src="https://github.com/user-attachments/assets/6ec34bff-4f84-4ca3-a2e2-29664e530cfa" />
+<img width="1734" height="966" alt="image" src="https://github.com/user-attachments/assets/94b9ba2f-28c0-4dd6-ab54-7c958e59a277" />
+<img width="1910" height="932" alt="image" src="https://github.com/user-attachments/assets/17f1e33c-35b2-431b-8f90-679af813f2b4" />
