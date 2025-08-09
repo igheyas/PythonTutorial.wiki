@@ -1,0 +1,14 @@
+Part 1 — Thinking in Tensors
+Tensors are PyTorch’s core data structure (like NumPy arrays, but with GPU & autograd support).
+
+## Creating tensors
+
+```python
+import torch
+
+# Scalars
+a = torch.tensor(3.14)   
+a*a
+```
+#### Output:
+<img width="368" height="90" alt="image" src="https://github.com/user-attachments/assets/801eb668-0416-4ba3-8f3e-edd9e1b3efac" />
