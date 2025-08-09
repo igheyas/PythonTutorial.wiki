@@ -172,3 +172,57 @@ with torch.no_grad():
 ```
 # Output
 <img width="274" height="56" alt="image" src="https://github.com/user-attachments/assets/39408ef6-09dc-4807-8f29-508fb8d3f7ca" />
+
+
+Student: what is gradient accumulation?
+
+Teacher C:
+<img width="1666" height="814" alt="image" src="https://github.com/user-attachments/assets/07524e2e-a5c8-488f-9d0c-ae8770123227" />
+
+```python
+import torch
+
+x = torch.tensor(2.0, requires_grad=True)
+
+for _ in range(2):
+    y = x * 3
+    y.backward()
+    print("Grad after backward:", x.grad)
+
+```
+<img width="1150" height="500" alt="image" src="https://github.com/user-attachments/assets/bb4f963d-5642-4e82-acd6-1f9256b9e989" />
+
+<img width="1630" height="464" alt="image" src="https://github.com/user-attachments/assets/1e7138b4-83d5-418f-8e1d-0a5dd6ad9a11" />
+
+```python
+optimizer.zero_grad()  # Preferred when using optimizers
+# or
+x.grad.zero_()         # For manual param updates
+
+```
+
+<img width="1610" height="506" alt="image" src="https://github.com/user-attachments/assets/dd109cee-c78e-413f-aefc-72e3ed343131" />
+
+```python
+accum_steps = 4
+optimizer.zero_grad()
+
+for i, (inputs, targets) in enumerate(data_loader):
+    outputs = model(inputs)
+    loss = criterion(outputs, targets)
+    loss.backward()  # accumulate grads
+
+    if (i + 1) % accum_steps == 0:
+        optimizer.step()
+        optimizer.zero_grad()
+
+```
+<img width="1678" height="538" alt="image" src="https://github.com/user-attachments/assets/bd86f86c-d682-4150-b4e6-a64faddf64db" />
+
+Student: just to confirm gradient is percentage change in y for 1% change in X--right?
+
+Teacher C:
+
+<img width="1700" height="1088" alt="image" src="https://github.com/user-attachments/assets/a61e176e-423c-483e-90cb-30c7e41a2a38" />
+<img width="1638" height="600" alt="image" src="https://github.com/user-attachments/assets/2acd77a7-d036-4908-8a11-f042b29c2ca1" />
+<img width="1616" height="602" alt="image" src="https://github.com/user-attachments/assets/2f085bfc-4a72-4399-b8a5-8bab12cdccf6" />
