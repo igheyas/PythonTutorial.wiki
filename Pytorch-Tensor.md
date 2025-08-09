@@ -163,3 +163,12 @@ print(x.grad)  # derivative at x=2 → 2*x + 3 = 7
 <img width="1526" height="914" alt="image" src="https://github.com/user-attachments/assets/89195821-3b46-446f-b2a8-e48e38e84164" />
 <img width="1220" height="844" alt="image" src="https://github.com/user-attachments/assets/312243fe-9f23-41a3-931d-7fd6a331adc9" />
 <img width="1610" height="600" alt="image" src="https://github.com/user-attachments/assets/ad01259a-dd0f-4266-9a01-98fe523686fe" />
+
+<img width="1166" height="200" alt="image" src="https://github.com/user-attachments/assets/1a2e5949-ca06-4054-a5a6-80018a6f6353" />
+
+```python
+with torch.no_grad():
+    y = x**2  # no gradient history is recorded
+```
+# Output
+<img width="274" height="56" alt="image" src="https://github.com/user-attachments/assets/39408ef6-09dc-4807-8f29-508fb8d3f7ca" />
