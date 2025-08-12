@@ -70,3 +70,79 @@ print(t_int)
 ```
 # Output:
 <img width="648" height="132" alt="image" src="https://github.com/user-attachments/assets/baedb6e6-8c1a-4652-b746-44ba2f0fe278" />
+
+```python
+# Reshape
+t_reshaped = tf.reshape(t, (4, 1))
+print(t_reshaped)
+```
+## Output:
+<img width="642" height="194" alt="image" src="https://github.com/user-attachments/assets/d4fd0435-7cd7-460c-950f-7dd0ec38fdd2" />
+
+<img width="1302" height="342" alt="image" src="https://github.com/user-attachments/assets/84ef0898-5ddb-41a6-a2b6-2c3dc0c2a80e" />
+
+```python
+a = tf.constant([1, 2, 3], dtype=tf.float32)
+b = tf.constant([[1], [2], [3]], dtype=tf.float32)
+print(a + b)  # Broadcasting
+
+```
+## Output:
+<img width="804" height="168" alt="image" src="https://github.com/user-attachments/assets/bf609fb4-1b6c-4373-9599-5e318d123960" />
+
+# tf.math Operations in TensorFlow
+
+```python
+import tensorflow as tf
+
+# Example tensors
+x = tf.constant([1.0, 2.0, 3.0], dtype=tf.float32)
+y = tf.constant([4.0, 5.0, 6.0], dtype=tf.float32)
+
+print("x:", x.numpy())
+print("y:", y.numpy())
+```
+## Output:
+<img width="304" height="88" alt="image" src="https://github.com/user-attachments/assets/1ba46bd9-ddc7-4c32-aeaf-af832eb3642e" />
+
+```python
+# --- Basic arithmetic ---
+print("\nAddition:", tf.add(x, y).numpy())       # x + y
+print("Subtraction:", tf.subtract(x, y).numpy()) # x - y
+print("Multiplication:", tf.multiply(x, y).numpy()) # x * y
+print("Division:", tf.divide(x, y).numpy())      # x / y
+
+```
+
+## Output:
+<img width="608" height="204" alt="image" src="https://github.com/user-attachments/assets/c4f9bc33-faa8-4bf7-97fe-970c3e995979" />
+
+```python
+# --- Reductions ---
+print("\nSum of x:", tf.reduce_sum(x).numpy())     # 1.0 + 2.0 + 3.0
+print("Mean of y:", tf.reduce_mean(y).numpy())     # average of y
+```
+## Output:
+<img width="450" height="122" alt="image" src="https://github.com/user-attachments/assets/4a1756a9-c506-49d2-8551-d54e8ad38a9c" />
+
+```python
+# --- Mathematical functions ---
+print("\nExponent (e^x):", tf.math.exp(x).numpy())
+print("Natural log:", tf.math.log(y).numpy())
+print("Square root:", tf.math.sqrt(y).numpy())
+
+```
+## Output:
+<img width="854" height="172" alt="image" src="https://github.com/user-attachments/assets/30b0b6c5-9530-4207-b22a-147d57730403" />
+
+```python
+# --- Combining operations ---
+z = tf.multiply(x, y)  # elementwise product
+result = tf.reduce_mean(tf.math.sqrt(z))
+print("\nMean of sqrt(x * y):", result.numpy())
+```
+
+## Output:
+<img width="760" height="270" alt="image" src="https://github.com/user-attachments/assets/9ea1542c-7811-4e70-b819-50d597e6651f" />
+
+<img width="1584" height="452" alt="image" src="https://github.com/user-attachments/assets/24418f65-afe6-4aab-bd53-adf0dd94a81c" />
