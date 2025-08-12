@@ -20,3 +20,6 @@
 ![image](https://github.com/user-attachments/assets/14484346-45bf-4b5d-bebe-116147ac5eb1)
 ![image](https://github.com/user-attachments/assets/52f631fa-c571-48eb-aac6-e6c72c30ec96)
 ![image](https://github.com/user-attachments/assets/c4711e67-7f48-4f61-a226-f2abf3124965)
+
+# [tesnorflow_full Syllabus](https://github.com/igheyas/PythonTutorial/wiki/tensorflowSyllabus)
+#[tesorflow Learning]()
