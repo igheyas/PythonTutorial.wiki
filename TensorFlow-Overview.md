@@ -22,4 +22,4 @@
 ![image](https://github.com/user-attachments/assets/c4711e67-7f48-4f61-a226-f2abf3124965)
 
 # [tesnorflow_full Syllabus](https://github.com/igheyas/PythonTutorial/wiki/tensorflowSyllabus)
-#[tesorflow Learning]()
+# [tesorflow Learning](https://github.com/igheyas/PythonTutorial/wiki/TesorflowLearning)
