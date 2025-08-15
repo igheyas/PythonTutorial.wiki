@@ -508,3 +508,7 @@ torch.nn.BCEWithLogitsLoss()
 
 ```
 <img width="1614" height="308" alt="image" src="https://github.com/user-attachments/assets/5dd8fa8b-2ddf-4553-8a55-7e2b517a0742" />
+
+
+
+[Home](https://github.com/igheyas/PythonTutorial/wiki/Pytorch1)
