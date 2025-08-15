@@ -237,3 +237,23 @@ super().__init__()
 
 ```
 <img width="1548" height="162" alt="image" src="https://github.com/user-attachments/assets/5ab35266-8505-4075-9fa2-fdfb758af149" />
+
+# 7–14: Define the network
+
+```python
+self.net = nn.Sequential(
+    nn.Linear(in_features, hidden[0]),
+    nn.ReLU(),
+    nn.Dropout(p),
+    nn.Linear(hidden[0], hidden[1]),
+    nn.ReLU(),
+    nn.Dropout(p),
+    nn.Linear(hidden[1], num_classes)
+)
+
+```
+
+<img width="1628" height="534" alt="image" src="https://github.com/user-attachments/assets/a13473e0-027a-4faf-8226-fcdc602c5158" />
+<img width="1626" height="1104" alt="image" src="https://github.com/user-attachments/assets/9eca981e-7a5e-43df-be59-900a58b4a9f2" />
+<img width="1218" height="704" alt="image" src="https://github.com/user-attachments/assets/ac47025f-d465-44aa-9f3d-caa62e50c163" />
+<img width="1536" height="752" alt="image" src="https://github.com/user-attachments/assets/8cd91bec-3249-40be-bf80-53a4b5ad05e5" />
