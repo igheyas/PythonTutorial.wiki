@@ -60,7 +60,7 @@ Goals: Think in tensors; understand gradients.
 Topics: Tensor shapes/dtypes, broadcasting, views vs copies, .requires_grad, .backward(), no_grad, gradient accumulation, clipping.
 Exercise: Linear & logistic regression from scratch → compare with nn.Linear + CrossEntropyLoss.](https://github.com/igheyas/PythonTutorial/wiki/Pytorch-Tensor)
 
-Module 2 — The nn module & training loop
+[Module 2 — The nn module & training loop](https://github.com/igheyas/PythonTutorial/wiki/PytorchModule2)
 Goals: Build/trace a minimal loop you’ll reuse.
 Topics: nn.Module, parameters, initialisation, state_dict; optimiser step order; evaluation loop; early stopping.
 Exercise: MLP on Fashion-MNIST (28×28), 5 epochs.
