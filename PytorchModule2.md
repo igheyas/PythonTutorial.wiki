@@ -206,3 +206,19 @@ print(f"Test: loss {test_loss:.4f}, acc {test_acc*100:5.1f}%")
 ```
 
 <img width="1462" height="266" alt="image" src="https://github.com/user-attachments/assets/9e90325b-e584-45ab-bfc8-8ebf8c6a1fc9" />
+
+# Explanation
+
+```python
+import torch
+import torch.nn as nn
+```
+<img width="1652" height="224" alt="image" src="https://github.com/user-attachments/assets/06c86f38-6a73-4a8b-8bf8-edbe175538ab" />
+
+```python
+class MLP(nn.Module):
+
+```
+<img width="1320" height="332" alt="image" src="https://github.com/user-attachments/assets/9d2f87f1-7741-4fa2-89be-bcca7ca1e68d" />
+<img width="1320" height="332" alt="image" src="https://github.com/user-attachments/assets/c4b08e7c-266f-44c3-aeb0-b91f89a3f496" />
+
