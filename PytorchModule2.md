@@ -220,5 +220,20 @@ class MLP(nn.Module):
 
 ```
 <img width="1320" height="332" alt="image" src="https://github.com/user-attachments/assets/9d2f87f1-7741-4fa2-89be-bcca7ca1e68d" />
-<img width="1320" height="332" alt="image" src="https://github.com/user-attachments/assets/c4b08e7c-266f-44c3-aeb0-b91f89a3f496" />
 
+# 5: Constructor
+
+```python
+def __init__(self, in_features=28*28, hidden=(256, 128), num_classes=10, p=0.2):
+
+```
+
+<img width="1584" height="454" alt="image" src="https://github.com/user-attachments/assets/99895e69-4171-44c2-ae02-480f0096fbe5" />
+
+# 6: Call to superclass constructor
+
+```python
+super().__init__()
+
+```
+<img width="1548" height="162" alt="image" src="https://github.com/user-attachments/assets/5ab35266-8505-4075-9fa2-fdfb758af149" />
