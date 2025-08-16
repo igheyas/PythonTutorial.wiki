@@ -289,3 +289,8 @@ print(c.numel())    # 200,704 (this would be a Linear layer weight matrix)
 <img width="1616" height="714" alt="image" src="https://github.com/user-attachments/assets/496826fb-0eba-49c9-bf97-40b6e06d0878" />
 <img width="1590" height="648" alt="image" src="https://github.com/user-attachments/assets/7fbecaa5-1575-4a54-a7bc-f03bb2dc2357" />
 <img width="1198" height="434" alt="image" src="https://github.com/user-attachments/assets/2a7ed0d3-73ea-4393-a98d-b5f7481eb23b" />
+
+<img width="1510" height="812" alt="image" src="https://github.com/user-attachments/assets/546db102-2315-467f-86ba-7e7f437cb640" />
+<img width="1206" height="424" alt="image" src="https://github.com/user-attachments/assets/09f3cde4-bd7b-4bf9-ba77-a3f43d12d30b" />
+<img width="1598" height="938" alt="image" src="https://github.com/user-attachments/assets/c762ba26-6362-4b51-a0ce-80ae967bdfc8" />
+<img width="1774" height="1088" alt="image" src="https://github.com/user-attachments/assets/f686d1f2-d58f-4c3e-b6c8-838f3ca9e956" />
