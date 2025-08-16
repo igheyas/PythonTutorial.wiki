@@ -282,3 +282,7 @@ print(c.numel())    # 200,704 (this would be a Linear layer weight matrix)
 
 ```
 <img width="1804" height="1122" alt="image" src="https://github.com/user-attachments/assets/1888ca85-e137-4468-aebb-a165db66a4ed" />
+
+<img width="1588" height="518" alt="image" src="https://github.com/user-attachments/assets/0af280f7-ddd3-4dd2-9fee-b4682e0b6308" />
+
+<img width="1322" height="756" alt="image" src="https://github.com/user-attachments/assets/39394e8f-0615-4ad4-b886-b40b4a8c7082" />
