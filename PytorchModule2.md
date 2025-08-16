@@ -294,3 +294,15 @@ print(c.numel())    # 200,704 (this would be a Linear layer weight matrix)
 <img width="1206" height="424" alt="image" src="https://github.com/user-attachments/assets/09f3cde4-bd7b-4bf9-ba77-a3f43d12d30b" />
 <img width="1598" height="938" alt="image" src="https://github.com/user-attachments/assets/c762ba26-6362-4b51-a0ce-80ae967bdfc8" />
 <img width="1774" height="1088" alt="image" src="https://github.com/user-attachments/assets/f686d1f2-d58f-4c3e-b6c8-838f3ca9e956" />
+
+Student: transforms.Compose()--is transforms a built-in class and Compose is its buil-in method?
+
+TacherC: 
+<img width="1812" height="692" alt="image" src="https://github.com/user-attachments/assets/8f9669df-3a0b-4562-89c4-e9ce292d2b52" />
+<img width="1400" height="536" alt="image" src="https://github.com/user-attachments/assets/74c4c53c-1d67-49a9-a3d0-6b0b1e1f92df" />
+<img width="1554" height="696" alt="image" src="https://github.com/user-attachments/assets/060f88ab-c94e-45c6-8b84-07a40f50e76c" />
+<img width="1896" height="1206" alt="image" src="https://github.com/user-attachments/assets/92ecd2bb-edc8-467f-9243-342d55a0b308" />
+<img width="1590" height="832" alt="image" src="https://github.com/user-attachments/assets/93527cec-9822-47d5-9bba-dd38d571234f" />
+<img width="1676" height="374" alt="image" src="https://github.com/user-attachments/assets/f36e2075-9cae-4773-9119-8824f19059d6" />
+<img width="1622" height="798" alt="image" src="https://github.com/user-attachments/assets/993febb8-a5c2-42a9-9e99-bb5df550f527" />
+<img width="1188" height="530" alt="image" src="https://github.com/user-attachments/assets/a3c236a0-d8a1-48d9-b1da-96a3e3ecb6c0" />
