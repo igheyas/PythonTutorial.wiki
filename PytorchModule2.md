@@ -261,3 +261,24 @@ self.net = nn.Sequential(
 ---
 <img width="1306" height="690" alt="image" src="https://github.com/user-attachments/assets/682e7ef9-9c9e-4188-8c0e-fd28dd370585" />
 <img width="1588" height="594" alt="image" src="https://github.com/user-attachments/assets/e0877d11-515f-4113-8b45-ff7b66893c95" />
+
+# Student: what is numel()---is it a built-in function?
+
+<img width="1434" height="564" alt="image" src="https://github.com/user-attachments/assets/b2fc44ec-bd09-4cb0-9574-f7634d652072" />
+
+```python
+import torch
+
+a = torch.tensor([1, 2, 3, 4])
+print(a.shape)      # torch.Size([4])
+print(a.numel())    # 4  (four elements total)
+
+b = torch.ones(2, 3, 5)
+print(b.shape)      # torch.Size([2, 3, 5])
+print(b.numel())    # 2*3*5 = 30
+
+c = torch.randn(784, 256)
+print(c.numel())    # 200,704 (this would be a Linear layer weight matrix)
+
+```
+<img width="1804" height="1122" alt="image" src="https://github.com/user-attachments/assets/1888ca85-e137-4468-aebb-a165db66a4ed" />
