@@ -306,3 +306,35 @@ TacherC:
 <img width="1676" height="374" alt="image" src="https://github.com/user-attachments/assets/f36e2075-9cae-4773-9119-8824f19059d6" />
 <img width="1622" height="798" alt="image" src="https://github.com/user-attachments/assets/993febb8-a5c2-42a9-9e99-bb5df550f527" />
 <img width="1188" height="530" alt="image" src="https://github.com/user-attachments/assets/a3c236a0-d8a1-48d9-b1da-96a3e3ecb6c0" />
+
+# Student: transforms.Compose()--is transforms a built-in class and Compose is its buil-in method?
+
+Teacher C:
+<img width="1628" height="144" alt="image" src="https://github.com/user-attachments/assets/ecb5674e-d1ed-4a44-a0d0-ad0e341835f9" />
+
+```python
+from torchvision import transforms
+
+```
+<img width="1598" height="354" alt="image" src="https://github.com/user-attachments/assets/7277fd69-ef1b-47e7-8837-3dc6ba87f747" />
+```python
+transforms.Compose([...])
+
+```
+<img width="1508" height="336" alt="image" src="https://github.com/user-attachments/assets/6a7311a1-c968-4b60-97e2-d2512ce400aa" />
+
+```python
+transform = transforms.Compose([
+    transforms.ToTensor(),
+    transforms.Normalize((0.5,), (0.5,))
+])
+
+```
+
+<img width="1514" height="250" alt="image" src="https://github.com/user-attachments/assets/e3f251ed-73e6-4725-b654-9f133da462fe" />
+
+```python
+img, label = full_train[0]   # first sample
+print(type(img), img.shape, label)
+```
+<img width="1426" height="558" alt="image" src="https://github.com/user-attachments/assets/0350b516-bdb3-451b-aa36-25094b9d6d73" />
