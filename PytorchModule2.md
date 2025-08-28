@@ -338,3 +338,14 @@ img, label = full_train[0]   # first sample
 print(type(img), img.shape, label)
 ```
 <img width="1426" height="558" alt="image" src="https://github.com/user-attachments/assets/0350b516-bdb3-451b-aa36-25094b9d6d73" />
+
+# Fresh explanation of the code step-by-step
+<img width="1752" height="730" alt="image" src="https://github.com/user-attachments/assets/b2c641dd-41ac-4aa3-ad1a-56eb034cd145" />
+<img width="1366" height="762" alt="image" src="https://github.com/user-attachments/assets/6491df43-1089-4a71-8531-1277eecc4fe1" />
+<img width="1624" height="770" alt="image" src="https://github.com/user-attachments/assets/74811b9c-8f44-499d-b67c-a114b50e0852" />
+<img width="1378" height="930" alt="image" src="https://github.com/user-attachments/assets/66db3c5c-c65f-41a3-9064-a617bf400ea2" />
+<img width="1616" height="666" alt="image" src="https://github.com/user-attachments/assets/7a9e678f-6518-4123-93dc-4082df5bdaa2" />
+
+<img width="1566" height="712" alt="image" src="https://github.com/user-attachments/assets/2a853b1e-72eb-4b5f-9dc4-c6ead271f42d" />
+
+<img width="1628" height="762" alt="image" src="https://github.com/user-attachments/assets/050c88f0-e97b-4704-87d3-432273808010" />
