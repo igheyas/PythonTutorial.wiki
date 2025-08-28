@@ -354,3 +354,71 @@ print(type(img), img.shape, label)
 <img width="1272" height="348" alt="image" src="https://github.com/user-attachments/assets/e888f405-8f45-4140-9496-9692c2dc3653" />
 <img width="1640" height="928" alt="image" src="https://github.com/user-attachments/assets/3b27654a-56bc-4146-96c5-89ee0df815a9" />
 <img width="1820" height="952" alt="image" src="https://github.com/user-attachments/assets/37176518-e086-4baf-ae3d-6d36dbcc59b2" />
+<img width="1590" height="588" alt="image" src="https://github.com/user-attachments/assets/ef512652-d5c2-429d-b55a-ef55145e69e8" />
+<img width="1436" height="988" alt="image" src="https://github.com/user-attachments/assets/b993e943-92f9-43ca-9049-5d00756ea506" />
+<img width="1414" height="108" alt="image" src="https://github.com/user-attachments/assets/1376724b-93d9-409b-8ba5-ee27360f5e44" />
+
+```python
+    def _init_weights(self):
+        for m in self.modules():
+            if isinstance(m, nn.Linear):
+                nn.init.kaiming_uniform_(m.weight, nonlinearity="relu")
+                nn.init.constant_(m.bias, 0.)
+
+```
+self.modules() (PyTorch Module method) – iterates submodules (including self).
+
+isinstance (Python built-in function).
+
+nn.init.kaiming_uniform_ (PyTorch initialiser; in-place) – good for ReLU nets.
+
+nn.init.constant_ (PyTorch initialiser; in-place).
+
+```python
+    def forward(self, x):
+        x = x.view(x.size(0), -1)
+        return self.net(x)
+
+```
+<img width="1408" height="348" alt="image" src="https://github.com/user-attachments/assets/602780b5-2878-424a-b8f4-77679c182159" />
+<img width="1138" height="296" alt="image" src="https://github.com/user-attachments/assets/1b29454b-e0fd-4472-8d7e-2b4df52cce0c" />
+
+```python
+model = MLP().to(device)
+
+```
+<img width="1398" height="170" alt="image" src="https://github.com/user-attachments/assets/047ad02b-5227-4ba4-bd3d-a1c3d9dbd394" />
+
+```python
+criterion = nn.CrossEntropyLoss()               # expects class indices (0..9)
+
+```
+<img width="1718" height="142" alt="image" src="https://github.com/user-attachments/assets/4875aefa-7bb0-4b90-8ae4-bdf759df0f01" />
+
+```python
+optimizer = optim.Adam(model.parameters(), lr=1e-3)
+
+```
+<img width="1272" height="232" alt="image" src="https://github.com/user-attachments/assets/2f169c83-d514-412f-a343-e5aeddcb09ba" />
+
+```python
+scheduler = optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode='min', factor=0.5, patience=2, verbose=False)
+
+```
+<img width="1704" height="370" alt="image" src="https://github.com/user-attachments/assets/80d9d098-4548-4dbd-9e08-911e08fa2c14" />
+
+<img width="1222" height="90" alt="image" src="https://github.com/user-attachments/assets/dded23b6-2984-4459-97f9-35e4893b7233" />
+
+```python
+def accuracy_from_logits(logits, y_true):
+    preds = logits.argmax(dim=1)
+    return (preds == y_true).float().mean().item()
+
+```
+<img width="1238" height="400" alt="image" src="https://github.com/user-attachments/assets/eb9f7817-39e8-4383-a481-144ad001eb33" />
+
+```python
+def train_one_epoch(model, loader, optimizer, criterion, max_grad_norm=None):
+    model.train()
+
+```
