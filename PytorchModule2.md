@@ -349,3 +349,8 @@ print(type(img), img.shape, label)
 <img width="1566" height="712" alt="image" src="https://github.com/user-attachments/assets/2a853b1e-72eb-4b5f-9dc4-c6ead271f42d" />
 
 <img width="1628" height="762" alt="image" src="https://github.com/user-attachments/assets/050c88f0-e97b-4704-87d3-432273808010" />
+<img width="1628" height="796" alt="image" src="https://github.com/user-attachments/assets/6dc3b484-f273-4c83-9bc8-45d42afbac32" />
+<img width="1046" height="932" alt="image" src="https://github.com/user-attachments/assets/b32bb477-f69a-4ac7-8a99-54e1e8c96453" />
+<img width="1272" height="348" alt="image" src="https://github.com/user-attachments/assets/e888f405-8f45-4140-9496-9692c2dc3653" />
+<img width="1640" height="928" alt="image" src="https://github.com/user-attachments/assets/3b27654a-56bc-4146-96c5-89ee0df815a9" />
+<img width="1820" height="952" alt="image" src="https://github.com/user-attachments/assets/37176518-e086-4baf-ae3d-6d36dbcc59b2" />
