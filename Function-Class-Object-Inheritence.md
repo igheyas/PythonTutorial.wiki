@@ -1,0 +1,50 @@
+<img width="1472" height="726" alt="image" src="https://github.com/user-attachments/assets/1d482f10-83c7-4b3a-b28d-45d212bc8209" />
+
+```python
+
+# 1. Defining the function
+def calculate_voltage(current, resistance):
+    voltage = current * resistance
+    return voltage
+
+# 2. Calling the function
+result = calculate_voltage(0.02, 220) # 20mA through a 220 ohm resistor
+print(f"The voltage is {result}V")
+```
+
+<img width="1670" height="928" alt="image" src="https://github.com/user-attachments/assets/ed37bef1-3352-4c6f-8cea-217c0c0002ab" />
+
+<img width="1744" height="704" alt="image" src="https://github.com/user-attachments/assets/27908a52-4878-4796-b334-844af235f180" />
+
+
+# define the function
+
+```python
+def calculator(number1, number2, operator):
+    if operator == "+":
+        return number1 + number2
+    elif operator == "-":
+        return number1 - number2
+    elif operator == "*":
+        return number1 * number2
+    elif operator == "/":
+        # We should check if number2 is zero to avoid a crash!
+        if number2 != 0:
+            return number1 / number2
+        else:
+            return "Error: Division by zero"
+    else:
+        return "Invalid Operator"
+
+```
+
+# Call the function
+
+```python
+# Now we call it:
+result = calculator(10, 5, "/")
+print(f"The result is: {result}")
+
+```
+
+<img width="1602" height="880" alt="image" src="https://github.com/user-attachments/assets/4b8b67b3-cf08-482d-b9f9-021f8e2160ee" />
