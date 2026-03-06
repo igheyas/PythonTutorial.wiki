@@ -48,3 +48,9 @@ print(f"The result is: {result}")
 ```
 
 <img width="1602" height="880" alt="image" src="https://github.com/user-attachments/assets/4b8b67b3-cf08-482d-b9f9-021f8e2160ee" />
+
+
+# Function without return:
+
+<img width="666" height="246" alt="image" src="https://github.com/user-attachments/assets/7b4123f2-f54c-4e20-bb53-0361dc3b662e" />
+
