@@ -82,3 +82,5 @@ pressure_sensor = Sensor("PRES_99", 50)
 # We call the method
 temp_sensor.display_config()
 ```
+<img width="1504" height="868" alt="image" src="https://github.com/user-attachments/assets/8d994c4b-f21e-4061-bd8e-72f2226a2905" />
+<img width="1504" height="142" alt="image" src="https://github.com/user-attachments/assets/94dd0142-fcc5-4e08-8c26-0bd80208ba94" />
