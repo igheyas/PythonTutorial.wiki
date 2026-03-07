@@ -55,3 +55,30 @@ print(f"The result is: {result}")
 
 <img width="666" height="246" alt="image" src="https://github.com/user-attachments/assets/7b4123f2-f54c-4e20-bb53-0361dc3b662e" />
 
+
+# CLASS
+<img width="1602" height="670" alt="image" src="https://github.com/user-attachments/assets/8e089512-050b-4ad6-9a6f-52f1f24a9eaf" />
+
+<img width="1560" height="676" alt="image" src="https://github.com/user-attachments/assets/3e1355a5-9286-47aa-947f-e3d375416dda" />
+
+```python
+class Sensor:
+    # 1. The Setup (Constructor)
+    def __init__(self, sensor_id, sampling_rate):
+        self.sensor_id = sensor_id        # Attaching data to the object
+        self.sampling_rate = sampling_rate # Attaching data to the object
+
+    # 2. A Method (Function inside a class)
+    def display_config(self):
+        print(f"Sensor ID: {self.sensor_id}")
+        print(f"Sampling at: {self.sampling_rate} Hz")
+
+# --- Using the Class ---
+
+# We create two distinct "Instances" (Objects)
+temp_sensor = Sensor("TEMP_01", 10)
+pressure_sensor = Sensor("PRES_99", 50)
+
+# We call the method
+temp_sensor.display_config()
+```
