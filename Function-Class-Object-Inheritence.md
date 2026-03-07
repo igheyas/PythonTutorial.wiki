@@ -105,3 +105,8 @@ my_stepper = Motor("Stepper", 1200)
 my_stepper.status() 
 print(f"Math test: {my_stepper.addition(5, 10)}")
 ```
+<img width="1082" height="520" alt="image" src="https://github.com/user-attachments/assets/4eb1ffc0-29e7-4b8d-9d31-4ac1aed9248f" />
+<img width="1612" height="982" alt="image" src="https://github.com/user-attachments/assets/4ef68c25-f7ef-4aa3-8618-e23be18c1ce9" />
+<img width="1450" height="670" alt="image" src="https://github.com/user-attachments/assets/71467966-1b53-45de-97fc-8f05ceabecb8" />
+
+<img width="1726" height="682" alt="image" src="https://github.com/user-attachments/assets/e489788e-a78b-48f5-9bfc-f8d8c688a42e" />
