@@ -84,3 +84,24 @@ temp_sensor.display_config()
 ```
 <img width="1504" height="868" alt="image" src="https://github.com/user-attachments/assets/8d994c4b-f21e-4061-bd8e-72f2226a2905" />
 <img width="1504" height="142" alt="image" src="https://github.com/user-attachments/assets/94dd0142-fcc5-4e08-8c26-0bd80208ba94" />
+
+
+```python
+class Motor:
+    def __init__(self, motor_type, max_speed):
+        self.motor_type = motor_type
+        self.max_speed = max_speed
+        
+    def status(self):
+        # We add 'self.' so Python knows to look at the object's data
+        print(f"This {self.motor_type} runs at {self.max_speed} RPM.")
+
+    def addition(self, num1, num2): # Added 'self' here too!
+        x = num1 + num2
+        return x
+
+# Testing again:
+my_stepper = Motor("Stepper", 1200)
+my_stepper.status() 
+print(f"Math test: {my_stepper.addition(5, 10)}")
+```
