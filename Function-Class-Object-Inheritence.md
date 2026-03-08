@@ -289,3 +289,129 @@ my_fan.spin()
 ```
 
 <img width="1504" height="764" alt="image" src="https://github.com/user-attachments/assets/49545524-e616-44c9-a021-a624ee23fd19" />
+
+
+```python
+class Motor:
+    def __init__(self, voltage):
+        self.voltage = voltage
+
+class Stepper(Motor):
+    def __init__(self, voltage, step_angle):
+        # 'super()' goes to the Parent (Motor) and runs its __init__
+        super().__init__(voltage) 
+        
+        # Then we add the new stuff specific to the Stepper
+        self.step_angle = step_angle
+
+# Now this object has BOTH attributes
+my_stepper = Stepper(12, 1.8)
+print(f"Voltage: {my_stepper.voltage}V, Angle: {my_stepper.step_angle}°")
+```
+
+<img width="1570" height="466" alt="image" src="https://github.com/user-attachments/assets/f5284faa-4fd7-40a2-a3b3-e20fc4ab1929" />
+
+<img width="1564" height="688" alt="image" src="https://github.com/user-attachments/assets/753d3123-0a05-41ca-8e29-906ec5c2d39f" />
+<img width="1526" height="620" alt="image" src="https://github.com/user-attachments/assets/1145b54d-f260-456c-ae19-2f9d8bf05fe7" />
+<img width="872" height="226" alt="image" src="https://github.com/user-attachments/assets/2d794bb1-e374-490a-9197-7f8fee1544d7" />
+
+```python
+def spin(self):
+    if self.status == "ON":  # <--- WHERE DID STATUS COME FROM?
+        print("The fan blades are spinning!")
+```
+
+<img width="1568" height="404" alt="image" src="https://github.com/user-attachments/assets/bbb46e72-eb28-4c40-88a1-c50bd0ef467e" />
+<img width="1644" height="662" alt="image" src="https://github.com/user-attachments/assets/56adff4d-a319-4da7-a565-cfd265017ca8" />
+<img width="1668" height="706" alt="image" src="https://github.com/user-attachments/assets/d521c806-398f-412e-a3f1-a9fc9db28f0f" />
+
+```python
+my_fan = Fan("Dyson")  # Status is "OFF" because it used the Parent's __init__
+my_fan.power_on()      # <--- CALLING THE PARENT'S METHOD HERE
+my_fan.spin()          # Now this works because status is "ON"
+```
+
+<img width="1544" height="508" alt="image" src="https://github.com/user-attachments/assets/cf70619c-dbb2-4ca0-bac5-14262aef45e1" />
+
+```python
+class Fan(Device):
+    def spin(self):
+        # We call the Parent's method right here!
+        self.power_on() 
+        print("The fan is now spinning automatically.")
+
+# Now, the user doesn't have to call power_on manually
+my_fan = Fan("Dyson")
+my_fan.spin() # This one line turns it on AND spins it.
+```
+
+<img width="1586" height="834" alt="image" src="https://github.com/user-attachments/assets/c9b259bb-76e2-4f14-adb2-652b3ce26518" />
+
+<img width="1476" height="202" alt="image" src="https://github.com/user-attachments/assets/cb4dcfde-824b-4e89-a2fa-0ac1b48f466c" />
+<img width="1506" height="840" alt="image" src="https://github.com/user-attachments/assets/d917c246-d69f-46aa-aa6d-dcb4ddf94840" />
+
+```python
+class Device:
+    def __init__(self, brand):
+        self.brand = brand
+        self.status = "OFF"
+
+    def power_on(self):
+        self.status = "ON"
+        print(f"System: {self.brand} is now drawing power.")
+
+class Fan(Device):
+    def spin(self):
+        # Instead of checking 'if', we just call the Parent's logic
+        self.power_on() 
+        print("The fan blades are spinning!")
+
+# Testing the "Auto-Power"
+my_fan = Fan("Dyson")
+my_fan.spin()
+
+```
+
+<img width="1430" height="938" alt="image" src="https://github.com/user-attachments/assets/2bc3e934-9a38-4519-9f10-064ba430593a" />
+
+```python
+class Fan(Device):
+    def spin(self):
+        super().power_on() # Specifically tells Python: "Go to the Parent and run power_on"
+        print("The fan blades are spinning!")
+```
+<img width="1536" height="402" alt="image" src="https://github.com/user-attachments/assets/93f458bb-01bf-40cd-ac2d-d3b8bc777412" />
+
+
+# Source: https://www.w3schools.com/python/python_inheritance.asp
+
+<img width="1808" height="470" alt="image" src="https://github.com/user-attachments/assets/26303cfc-d3f2-484a-8fe5-ca087be8d0c0" />
+
+```python
+class Person:
+  def __init__(self, fname, lname):
+    self.firstname = fname
+    self.lastname = lname
+
+  def printname(self):
+    print(self.firstname, self.lastname)
+
+#Use the Person class to create an object, and then execute the printname method:
+
+x = Person("John", "Doe")
+x.printname()
+```
+
+<img width="1908" height="522" alt="image" src="https://github.com/user-attachments/assets/98cda7f3-5259-4f5e-b208-c951b24de87e" />
+
+```python
+class Student(Person):
+  pass
+```
+
+<img width="1786" height="540" alt="image" src="https://github.com/user-attachments/assets/27bbbb93-636a-4cbd-88ba-9cf70574c809" />
+
+```python
+x = Student("Mike", "Olsen")
+x.printname()
+```
