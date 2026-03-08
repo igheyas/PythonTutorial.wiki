@@ -15,3 +15,18 @@
 ![image](https://github.com/user-attachments/assets/367fb642-70d1-4113-9cff-71a8ff65363c)
 ![image](https://github.com/user-attachments/assets/5ce53abb-11a3-485c-b441-a8e08b168a7e)
 ![image](https://github.com/user-attachments/assets/6a2e6836-c1b8-47e0-8143-9862cb7d8a7d)
+
+
+# source: https://www.w3schools.com/python/python_dictionaries.asp
+
+```python
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+```
+
+<img width="1656" height="564" alt="image" src="https://github.com/user-attachments/assets/3c3f88b0-c664-4473-b3f4-2836393ed9f8" />
+
+
