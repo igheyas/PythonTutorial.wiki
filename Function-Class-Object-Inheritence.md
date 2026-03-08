@@ -255,3 +255,37 @@ my_stepper.move_steps(50)
 # Python finds 'motor_type' attached to that same 'my_stepper' object.
 ```
 <img width="1574" height="520" alt="image" src="https://github.com/user-attachments/assets/97fdb896-446b-44f1-b1fc-e32c1b185be5" />
+ddddddddddddddddddddddddddddddd
+<img width="1468" height="700" alt="image" src="https://github.com/user-attachments/assets/7dafde08-d7b0-424a-ba71-54dd474dcf12" />
+
+```python
+
+# --- THE PARENT (The General Template) ---
+class Device:
+    def __init__(self, brand):
+        self.brand = brand
+        self.status = "OFF"
+
+    def power_on(self):
+        self.status = "ON"
+        print(f"{self.brand} device is now powered ON.")
+
+# --- THE CHILD (The Specific Version) ---
+# Notice (Device) in the brackets below
+class Fan(Device):
+    def spin(self):
+        if self.status == "ON":
+            print("The fan blades are spinning!")
+        else:
+            print("Cannot spin. Power is OFF.")
+
+# --- TESTING IT ---
+my_fan = Fan("Dyson")
+
+# Even though 'Fan' doesn't have 'power_on' written inside it,
+# it STOLE (inherited) it from 'Device'.
+my_fan.power_on() 
+my_fan.spin()
+```
+
+<img width="1504" height="764" alt="image" src="https://github.com/user-attachments/assets/49545524-e616-44c9-a021-a624ee23fd19" />
