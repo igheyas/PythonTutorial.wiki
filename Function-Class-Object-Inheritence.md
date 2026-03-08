@@ -234,3 +234,24 @@ my_stepper.status()      # Inherited from Parent!
 my_stepper.move_steps(50) # Unique to Child!
 ```
 <img width="1602" height="540" alt="image" src="https://github.com/user-attachments/assets/5bb0f91b-5895-4fee-aafa-d0e7de99eb73" />
+
+<img width="1918" height="924" alt="image" src="https://github.com/user-attachments/assets/a2a83b02-0c82-4cdc-9d08-c1244379619a" />
+
+<img width="1528" height="428" alt="image" src="https://github.com/user-attachments/assets/023f3d27-210f-4476-8aba-21fbae65ec3d" />
+
+```python
+# 1. We create the object
+my_stepper = StepperMotor("NEMA17", 200)
+
+# 2. Behind the scenes:
+# - It calls the __init__ from 'Motor' (because StepperMotor doesn't have its own yet).
+# - It sets self.motor_type = "NEMA17"
+
+# 3. When you call:
+my_stepper.move_steps(50)
+
+# 4. Inside move_steps(self, steps):
+# 'self' refers to 'my_stepper'. 
+# Python finds 'motor_type' attached to that same 'my_stepper' object.
+```
+<img width="1574" height="520" alt="image" src="https://github.com/user-attachments/assets/97fdb896-446b-44f1-b1fc-e32c1b185be5" />
