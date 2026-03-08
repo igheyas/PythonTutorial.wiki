@@ -416,4 +416,4 @@ x = Student("Mike", "Olsen")
 x.printname()
 ```
 
-# [Practice]()
+# [Practice](https://github.com/igheyas/PythonTutorial/wiki/class_practice)
