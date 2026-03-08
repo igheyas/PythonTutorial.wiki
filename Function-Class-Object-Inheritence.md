@@ -134,3 +134,103 @@ print(f"Motor B speed: {motor_b.max_speed}") # 500 (Still the same!)
 
 <img width="1710" height="938" alt="image" src="https://github.com/user-attachments/assets/57e48e42-ec47-4db5-8c36-369361bc1fe4" />
 
+<img width="1714" height="924" alt="image" src="https://github.com/user-attachments/assets/0220912a-f05a-402b-947f-e4f767bc3cf3" />
+
+```python
+# Our existing object
+motor_a = Motor("Servo", 3000)
+
+# Define a new function (notice it doesn't HAVE to have 'self' here)
+def flash_led():
+    print("LED is flashing on this specific motor unit!")
+
+# Attach it to the OBJECT, not the class
+motor_a.alarm = flash_led
+
+# Call it
+motor_a.alarm() # Output: LED is flashing on this specific motor unit!
+```
+
+<img width="1552" height="330" alt="image" src="https://github.com/user-attachments/assets/e05aa084-44a5-4bd7-a53c-9c49943427e8" />
+
+```python
+import types
+
+def boost_speed(self):
+    self.max_speed += 500
+    print(f"Speed boosted to {self.max_speed}!")
+
+# Bind the function to the specific instance
+motor_a.boost = types.MethodType(boost_speed, motor_a)
+
+motor_a.boost() # This now works and can access self.max_speed!
+```
+
+<img width="1448" height="678" alt="image" src="https://github.com/user-attachments/assets/fd9a0f59-fe27-433c-a75b-069d3e813426" />
+<img width="1578" height="970" alt="image" src="https://github.com/user-attachments/assets/98f59b39-6399-4421-a839-fa4c97326501" />
+
+<img width="1504" height="236" alt="image" src="https://github.com/user-attachments/assets/77577d8c-11d7-4686-80cf-dbfec86c519a" />
+
+```python
+# motor_a is an instance of Motor
+motor_a = Motor("Servo", 3000)
+
+# Python allows this! It creates the 'alarm' variable inside motor_a right now.
+motor_a.alarm = flash_led
+```
+
+<img width="888" height="202" alt="image" src="https://github.com/user-attachments/assets/9ca93db5-e42e-4217-8ed6-af315a12115e" />
+
+```python
+motor_b = Motor("Stepper", 500)
+motor_b.alarm() # CRASH!
+```
+
+<img width="1434" height="532" alt="image" src="https://github.com/user-attachments/assets/fc50eff6-f4d0-4817-8adb-61d4b71eeb11" />
+
+```python
+# The Parent (General)
+class Motor:
+    def __init__(self, motor_type, max_speed):
+        self.motor_type = motor_type
+        self.max_speed = max_speed
+
+# The Child (Specific) - It "Inherits" from Motor
+class SmartMotor(Motor):
+    def alarm(self):
+        print(f"ALARM: {self.motor_type} overheating!")
+
+# Usage:
+super_motor = SmartMotor("Brushless", 5000)
+
+super_motor.status() # Works! (Inherited from Motor)
+super_motor.alarm()  # Works! (Specific to SmartMotor)
+```
+
+<img width="1504" height="236" alt="image" src="https://github.com/user-attachments/assets/0156da34-1be3-4a84-8c55-8a6f073dbc1d" />
+
+<img width="1806" height="906" alt="image" src="https://github.com/user-attachments/assets/8118e70d-fdbb-44ee-a37a-773d8852298e" />
+<img width="1504" height="850" alt="image" src="https://github.com/user-attachments/assets/30e1875f-8442-46b0-83e3-994170aec1d1" />
+
+```python
+# Parent Class
+class Motor:
+    def __init__(self, motor_type, max_speed):
+        self.motor_type = motor_type
+        self.max_speed = max_speed
+    
+    def status(self):
+        print(f"This {self.motor_type} runs at {self.max_speed} RPM.")
+
+# Child Class (Inherits everything from Motor)
+class StepperMotor(Motor):
+    def move_steps(self, steps):
+        print(f"Moving {steps} steps on the {self.motor_type}.")
+
+# Creating an instance of the Child
+my_stepper = StepperMotor("NEMA17", 200)
+
+my_stepper.status()      # Inherited from Parent!
+my_stepper.move_steps(50) # Unique to Child!
+```
+<img width="1602" height="540" alt="image" src="https://github.com/user-attachments/assets/5bb0f91b-5895-4fee-aafa-d0e7de99eb73" />
