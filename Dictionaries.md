@@ -16,8 +16,9 @@
 ![image](https://github.com/user-attachments/assets/5ce53abb-11a3-485c-b441-a8e08b168a7e)
 ![image](https://github.com/user-attachments/assets/6a2e6836-c1b8-47e0-8143-9862cb7d8a7d)
 
+Source:https://www.w3schools.com/python/python_dictionaries.asp
 
-# source: https://www.w3schools.com/python/python_dictionaries.asp
+# Create a dictionary
 
 ```python
 thisdict = {
@@ -27,11 +28,9 @@ thisdict = {
 }
 ```
 
-<img width="1656" height="564" alt="image" src="https://github.com/user-attachments/assets/3c3f88b0-c664-4473-b3f4-2836393ed9f8" />
-
+<img width="1912" height="888" alt="image" src="https://github.com/user-attachments/assets/b5de303b-c2d2-46e4-9ad4-fc1c90195449" />
 
 ```python
-
 thisdict = {
   "brand": "Ford",
   "model": "Mustang",
@@ -39,18 +38,15 @@ thisdict = {
 }
 print(thisdict)
 ```
-
-<img width="886" height="86" alt="image" src="https://github.com/user-attachments/assets/17bedfbe-03fa-4f2d-8427-fb4f2b73d27d" />
-<img width="456" height="82" alt="image" src="https://github.com/user-attachments/assets/4db80548-5ce6-4ddd-b518-87ee87b2af7e" />
-<img width="1932" height="874" alt="image" src="https://github.com/user-attachments/assets/6c7455e9-5cc8-48d6-9f8c-8294332f5eda" />
-<img width="1132" height="490" alt="image" src="https://github.com/user-attachments/assets/ae3cafd2-4ea9-4e97-bedc-e4e0ea78ff85" />
+<img width="1530" height="504" alt="image" src="https://github.com/user-attachments/assets/971eebde-ae74-4b67-865f-fa4c930eaac6" />
 
 ```python
 thisdict = {
   "brand": "Ford",
   "model": "Mustang",
-  "year": 1964,
-  "year": 2020
+  "year": 1964
 }
-print(thisdict)
+print(thisdict["brand"])
 ```
+
+<img width="842" height="68" alt="image" src="https://github.com/user-attachments/assets/e4b45fc8-e856-4c37-972c-46b07f1769a8" />
