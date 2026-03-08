@@ -110,3 +110,27 @@ print(f"Math test: {my_stepper.addition(5, 10)}")
 <img width="1450" height="670" alt="image" src="https://github.com/user-attachments/assets/71467966-1b53-45de-97fc-8f05ceabecb8" />
 
 <img width="1726" height="682" alt="image" src="https://github.com/user-attachments/assets/e489788e-a78b-48f5-9bfc-f8d8c688a42e" />
+
+cccccccccccccccccccccccccccccccccc
+
+# Create Object
+<img width="1552" height="516" alt="image" src="https://github.com/user-attachments/assets/07554e35-b7ef-4d0b-b4ed-937eb1f5afa4" />
+
+```python
+# We use the SAME class (blueprint) to create two DIFFERENT objects
+motor_a = Motor("Servo", 3000)
+motor_b = Motor("Stepper", 500)
+
+# They live in different spots in memory
+motor_a.status()  # Output: This Servo runs at 3000 RPM.
+motor_b.status()  # Output: This Stepper runs at 500 RPM.
+
+# Changing one does NOT change the other
+motor_a.max_speed = 4000 
+
+print(f"Motor A speed: {motor_a.max_speed}") # 4000
+print(f"Motor B speed: {motor_b.max_speed}") # 500 (Still the same!)
+```
+
+<img width="1710" height="938" alt="image" src="https://github.com/user-attachments/assets/57e48e42-ec47-4db5-8c36-369361bc1fe4" />
+
