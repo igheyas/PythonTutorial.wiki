@@ -50,3 +50,33 @@ print(thisdict["brand"])
 ```
 
 <img width="842" height="68" alt="image" src="https://github.com/user-attachments/assets/e4b45fc8-e856-4c37-972c-46b07f1769a8" />
+
+<img width="1432" height="548" alt="image" src="https://github.com/user-attachments/assets/7cff520a-5ac1-48d4-b2b8-5107d23fd309" />
+
+```python
+print(len(thisdict))
+```
+<img width="498" height="138" alt="image" src="https://github.com/user-attachments/assets/66067dba-7d73-44af-9581-d50515d6b944" />
+
+<img width="1116" height="500" alt="image" src="https://github.com/user-attachments/assets/2954351c-a0ee-4626-bff1-8e78bf91e5ab" />
+
+```python
+thisdict = {
+  "brand": "Ford",
+  "electric": False,
+  "year": 1964,
+  "colors": ["red", "white", "blue"]
+}
+```
+
+<img width="1376" height="584" alt="image" src="https://github.com/user-attachments/assets/c0394f83-a8d7-4ee2-a9d8-0560f4acc573" />
+
+```python
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+print(type(thisdict))
+```
+<img width="476" height="306" alt="image" src="https://github.com/user-attachments/assets/6501cde5-e214-4832-90c3-e4113cd95ece" />
