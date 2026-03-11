@@ -66,3 +66,19 @@ df = pd.read_json("https://api.example.com/data.json")
 df.to_csv("diabetes_out.csv", index=False)
 
 ```
+
+<img width="1142" height="190" alt="image" src="https://github.com/user-attachments/assets/d5e51392-cc3e-40be-ae7e-54ec402d09d1" />
+
+```python
+df.to_json("diabetes_out.json")
+```
+<img width="1298" height="396" alt="image" src="https://github.com/user-attachments/assets/efa516e8-06cd-472d-93aa-8456b88682ba" />
+
+```python
+df.to_csv('diabetes_out.txt', header=df.columns, index=None, sep=' ')
+```
+<img width="1254" height="214" alt="image" src="https://github.com/user-attachments/assets/706a41de-7741-4ea8-8590-cb0edf034f3a" />
+
+```python
+df.to_excel("diabetes_out.xlsx", index=False)
+```
