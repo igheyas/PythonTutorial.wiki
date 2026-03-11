@@ -61,3 +61,8 @@ df = pd.read_json("https://api.example.com/data.json")
 ```
 
 <img width="1282" height="144" alt="image" src="https://github.com/user-attachments/assets/cc357067-5d3b-4da2-bd6d-bec72a417df5" />
+
+```python
+df.to_csv("diabetes_out.csv", index=False)
+
+```
