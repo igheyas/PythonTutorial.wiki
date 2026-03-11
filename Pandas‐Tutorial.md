@@ -53,3 +53,11 @@ conn = sqlite3.connect("my_database.db")
 # Read data from a table
 df = pd.read_sql("SELECT * FROM my_table", conn)
 ```
+
+<img width="1322" height="286" alt="image" src="https://github.com/user-attachments/assets/af96da47-db0c-47b7-9efa-86c0e8b6cc10" />
+
+```python
+df = pd.read_json("https://api.example.com/data.json")
+```
+
+<img width="1282" height="144" alt="image" src="https://github.com/user-attachments/assets/cc357067-5d3b-4da2-bd6d-bec72a417df5" />
