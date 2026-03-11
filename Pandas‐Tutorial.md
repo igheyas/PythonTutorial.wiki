@@ -23,3 +23,33 @@ df = pd.read_csv("diabetes.csv")
 ```python
 df = pd.read_csv("diabetes.txt", sep="\s")
 ```
+
+<img width="1334" height="242" alt="image" src="https://github.com/user-attachments/assets/208eca9b-7e4e-4d6b-929a-cefb0aff93a8" />
+
+```python
+df = pd.read_excel('diabetes.xlsx')
+```
+<img width="1416" height="806" alt="image" src="https://github.com/user-attachments/assets/de6cb5e0-c1f0-4a0b-8cae-000df269cf24" />
+
+```python
+# Extracting the second sheet since Python uses 0-indexing
+df = pd.read_excel('diabetes_multi.xlsx', sheet_name=1)
+```
+
+<img width="1402" height="288" alt="image" src="https://github.com/user-attachments/assets/d595ccb7-6522-4f1c-b47c-b66201c4b1e0" />
+
+```python
+df = pd.read_json("diabetes.json")
+```
+
+<img width="1332" height="318" alt="image" src="https://github.com/user-attachments/assets/f7131d8e-2290-441b-8347-c52f1a7c1bc0" />
+
+```python
+import sqlite3
+
+# Establish a connection to an SQLite database
+conn = sqlite3.connect("my_database.db")
+
+# Read data from a table
+df = pd.read_sql("SELECT * FROM my_table", conn)
+```
