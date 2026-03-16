@@ -82,3 +82,31 @@ df.to_csv('diabetes_out.txt', header=df.columns, index=None, sep=' ')
 ```python
 df.to_excel("diabetes_out.xlsx", index=False)
 ```
+
+<img width="1554" height="664" alt="image" src="https://github.com/user-attachments/assets/f8553171-7d16-4544-bc3e-01bd03cb5631" />
+
+```python
+df.head()
+```
+
+<img width="1450" height="482" alt="image" src="https://github.com/user-attachments/assets/32ae4147-72c3-40e3-b09e-4ab02055e659" />
+
+```python
+df.tail(n = 10)
+```
+
+<img width="1402" height="616" alt="image" src="https://github.com/user-attachments/assets/bafa4697-9daf-488f-ab4e-176d397701ee" />
+
+<img width="1484" height="256" alt="image" src="https://github.com/user-attachments/assets/8c9b888a-5637-4e0c-b32e-29d9a36352b4" />
+
+```python
+df.describe()
+```
+
+<img width="1480" height="760" alt="image" src="https://github.com/user-attachments/assets/ae40f4a3-e9cc-4acd-954a-c234e5056f94" />
+
+```python
+df.describe(percentiles=[0.3, 0.5, 0.7])
+```
+
+<img width="1538" height="530" alt="image" src="https://github.com/user-attachments/assets/a43398ac-a1c4-4512-8e40-c27144b19d76" />
