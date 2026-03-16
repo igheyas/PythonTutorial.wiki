@@ -417,3 +417,110 @@ x.printname()
 ```
 
 # [Practice](https://github.com/igheyas/PythonTutorial/wiki/class_practice)
+
+
+
+<img width="1728" height="956" alt="image" src="https://github.com/user-attachments/assets/7de71c74-dfa0-4880-bb9b-11c08cdde2ee" />
+<img width="1554" height="564" alt="image" src="https://github.com/user-attachments/assets/2a122a61-3e1d-455b-8975-04d61b1f6feb" />
+
+```python
+class Parent:
+    def __init__(self, txt):
+        self.message = txt
+
+class Child(Parent):
+    pass # No __init__ here!
+
+x = Child("Hello!") # This works perfectly because it defaults to Parent's __init__
+
+```
+
+<img width="1640" height="354" alt="image" src="https://github.com/user-attachments/assets/ca2d85ca-a605-4901-9c32-71d0a26c873b" />
+
+```python
+class Component:
+    def __init__(self, part_number):
+        self.part_number = part_number
+
+class Resistor(Component):
+    def __init__(self, part_number, resistance_value):
+        # 1. Let the Parent handle the part number
+        super().__init__(part_number) 
+        
+        # 2. Let the Child handle the specific resistance
+        self.resistance_value = resistance_value
+
+r1 = Resistor("RES-101", 1000)
+print(r1.part_number)      # Works because of super()
+print(r1.resistance_value) # Works because of Child's __init__
+```
+
+<img width="1542" height="794" alt="image" src="https://github.com/user-attachments/assets/740ab40d-6fac-4959-91e1-54ae65e77106" />
+<img width="1448" height="216" alt="image" src="https://github.com/user-attachments/assets/ea8d18dc-4e23-4b09-bb93-0d46c404e9a3" />
+<img width="1812" height="852" alt="image" src="https://github.com/user-attachments/assets/857e049e-a14b-47f4-b9a8-99f19386faf1" />
+<img width="1490" height="328" alt="image" src="https://github.com/user-attachments/assets/11249bcf-6f0e-4616-9e9a-12ca2ee8c75c" />
+
+```python
+# --- THE PARENT (Handles the connection basics) ---
+class SerialDevice:
+    def __init__(self, port, baud_rate):
+        self.port = port
+        self.baud_rate = baud_rate
+        self.is_open = False
+
+    def connect(self):
+        self.is_open = True
+        print(f"Connected to {self.port} at {self.baud_rate} bps.")
+
+# --- CHILD 1: A GPS Module ---
+# It doesn't need a new __init__ because port/baud are enough.
+class GPSModule(SerialDevice):
+    def get_coordinates(self):
+        if self.is_open:
+            return "51.5074° N, 0.1278° W"
+        return "Error: Port not open"
+
+# --- CHILD 2: A Power Meter ---
+# It also uses the Parent's __init__ but has different logic.
+class PowerMeter(SerialDevice):
+    def read_voltage(self):
+        if self.is_open:
+            return 230.5
+        return 0.0
+
+# --- TESTING ---
+# Notice we still pass (port, baud) because it uses the Parent's __init__
+my_gps = GPSModule("/dev/ttyUSB0", 9600)
+my_meter = PowerMeter("COM3", 115200)
+
+my_gps.connect()
+print(f"GPS Location: {my_gps.get_coordinates()}")
+
+my_meter.connect()
+print(f"Voltage: {my_meter.read_voltage()}V")
+```
+
+<img width="1542" height="454" alt="image" src="https://github.com/user-attachments/assets/ff13f0c8-b468-489d-bce1-88b4c81ba82d" />
+
+<img width="1318" height="226" alt="image" src="https://github.com/user-attachments/assets/b3fb8b57-634e-4d7d-b32a-73193e9d293a" />
+
+```python
+class Parent:
+  def __init__(self, txt):
+    self.message = txt
+
+  def printmessage(self):
+    print(self.message)
+
+class Child(Parent):
+  def __init__(self, txt):
+    super().__init__(txt)
+
+x = Child("Hello, and welcome!")
+
+x.printmessage()
+
+```
+
+<img width="1636" height="828" alt="image" src="https://github.com/user-attachments/assets/8219c386-6c26-4cad-92ca-b150fea53ceb" />
+
