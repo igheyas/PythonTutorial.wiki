@@ -80,3 +80,11 @@ thisdict = {
 print(type(thisdict))
 ```
 <img width="476" height="306" alt="image" src="https://github.com/user-attachments/assets/6501cde5-e214-4832-90c3-e4113cd95ece" />
+
+<img width="1288" height="258" alt="image" src="https://github.com/user-attachments/assets/4482661f-eefa-49a8-8453-bf0554b257bf" />
+
+
+```python
+thisdict = dict(name = "John", age = 36, country = "Norway")
+print(thisdict)
+```
