@@ -54,4 +54,41 @@ print(arr)
 
 <img width="566" height="254" alt="image" src="https://github.com/user-attachments/assets/9deefc77-399f-48a9-9f10-b4fa90bfeef0" />
 
+<img width="1482" height="562" alt="image" src="https://github.com/user-attachments/assets/0352a656-c7bc-465c-ae6a-f142ca8c0962" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5])
+
+print(arr)
+
+```
+<img width="1350" height="756" alt="image" src="https://github.com/user-attachments/assets/b0d61bbc-8e50-497d-b000-8cca30de1e68" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3], [4, 5, 6]])
+
+print(arr)
+```
+
+<img width="708" height="304" alt="image" src="https://github.com/user-attachments/assets/15ebfcd0-bc8a-4342-8380-85bfb50e8f34" />
+
+<img width="1704" height="598" alt="image" src="https://github.com/user-attachments/assets/96026cd4-ac03-4723-b790-d45f22e36960" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[1, 2, 3], [4, 5, 6]]])
+
+print(arr)
+```
+<img width="456" height="436" alt="image" src="https://github.com/user-attachments/assets/8c50f37e-956b-4352-9777-71ce72676c81" />
+
+
+<img width="2124" height="618" alt="image" src="https://github.com/user-attachments/assets/063ea613-2b92-4f84-9eca-484672a4ed1e" />
+
+
 Source: https://www.w3schools.com/python/numpy/numpy_getting_started.asp
