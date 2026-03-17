@@ -52,7 +52,7 @@ arr = np.array(42)
 print(arr)
 ```
 
-<img width="566" height="254" alt="image" src="https://github.com/user-attachments/assets/9deefc77-399f-48a9-9f10-b4fa90bfeef0" />
+<img width="566" height="254" alt="image" src="https://www.w3schools.com/python/numpy/numpy_creating_arrays.asp" />
 
 <img width="1482" height="562" alt="image" src="https://github.com/user-attachments/assets/0352a656-c7bc-465c-ae6a-f142ca8c0962" />
 
