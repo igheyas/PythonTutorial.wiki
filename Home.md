@@ -2,6 +2,8 @@
 
 [Pandas](https://github.com/igheyas/PythonTutorial/wiki/Pandas%E2%80%90Tutorial)
 
+[Numpy]()
+
 <html>
 <body>
 <!--StartFragment--><h1 data-start="289" data-end="345">🧭 Python Learning Roadmap (Beginner to Deep Learning)</h1>
