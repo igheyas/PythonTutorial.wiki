@@ -1,0 +1,57 @@
+Source: https://www.w3schools.com/python/numpy/numpy_intro.asp
+<img width="2014" height="1198" alt="image" src="https://github.com/user-attachments/assets/1789be02-2c29-41c4-a36d-55dd5ab5a3fd" />
+<img width="1998" height="1186" alt="image" src="https://github.com/user-attachments/assets/ee2c27b2-a6d1-4f57-908d-6cb17826a229" />
+<img width="1968" height="940" alt="image" src="https://github.com/user-attachments/assets/0340b145-4c33-462a-9a10-2e0ca8dde2cf" />
+<img width="1712" height="260" alt="image" src="https://github.com/user-attachments/assets/6ddcbeea-e683-4cc6-8596-cf8e3cae5eab" />
+
+```python
+import numpy
+```
+
+<img width="926" height="266" alt="image" src="https://github.com/user-attachments/assets/c528c2dc-5ed7-4ef2-89ee-376af57a378d" />
+
+```python
+import numpy
+
+arr = numpy.array([1, 2, 3, 4, 5])
+
+print(arr)
+```
+
+<img width="618" height="180" alt="image" src="https://github.com/user-attachments/assets/9a761274-c366-4cc2-8577-ef8daf56463c" />
+
+<img width="1444" height="598" alt="image" src="https://github.com/user-attachments/assets/4c6cee1d-82df-4911-97ca-5084e30bad83" />
+
+```python
+import numpy as np
+```
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5])
+
+print(arr)
+```
+
+<img width="1072" height="384" alt="image" src="https://github.com/user-attachments/assets/d7adcef6-b563-48c6-845a-4db752a09212" />
+
+```import
+import numpy as np
+
+print(np.__version__)
+```
+
+<img width="1874" height="1140" alt="image" src="https://github.com/user-attachments/assets/559f78dd-05bb-4720-b94f-9fc24a206afc" />
+
+```python
+import numpy as np
+
+arr = np.array(42)
+
+print(arr)
+```
+
+<img width="566" height="254" alt="image" src="https://github.com/user-attachments/assets/9deefc77-399f-48a9-9f10-b4fa90bfeef0" />
+
+Source: https://www.w3schools.com/python/numpy/numpy_getting_started.asp
