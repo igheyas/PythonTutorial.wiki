@@ -2,7 +2,7 @@
 
 [Pandas](https://github.com/igheyas/PythonTutorial/wiki/Pandas%E2%80%90Tutorial)
 
-[Numpy]()
+[Numpy](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
 
 <html>
 <body>
