@@ -10,6 +10,18 @@ for item in a:
 
 <img width="1592" height="720" alt="image" src="https://github.com/user-attachments/assets/424cba61-3561-4739-8a4a-ad2488d4d925" />
 
+```python
+a = [2, 3, 4]
+
+# This creates a brand new list and saves it back into 'a'
+a = [x + 2 for x in a]
+
+print(a) # Output: [4, 5, 6]
+```
+
+<img width="1818" height="914" alt="image" src="https://github.com/user-attachments/assets/e5c737a3-c19b-49b6-b03c-b4c7ca7a758c" />
+
+<img width="1854" height="848" alt="image" src="https://github.com/user-attachments/assets/cf90b160-4653-422d-a832-16cd9deab3f4" />
 
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
