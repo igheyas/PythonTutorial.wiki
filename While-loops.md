@@ -1,3 +1,14 @@
+```python
+a=[2,3,5]
+i=0
+while i<3:
+    a[i]=a[i]+3
+    i=i+1
+print(a)
+```
+<img width="426" height="360" alt="image" src="https://github.com/user-attachments/assets/a567976c-98cb-402c-971a-787b68e8f4cf" />
+
+aaaaaaaaaaaaaaaaaaaaa
 ![image](https://github.com/user-attachments/assets/b5b6d0ae-32d0-4453-8873-11d69f61339a)
 ![image](https://github.com/user-attachments/assets/391e29e3-503e-4a3a-bb47-cf51b8da27a8)
 ![image](https://github.com/user-attachments/assets/bc3efbd6-e5f4-41f7-81db-482347d1ed7d)
