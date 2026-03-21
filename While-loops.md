@@ -8,17 +8,7 @@ print(a)
 ```
 <img width="426" height="360" alt="image" src="https://github.com/user-attachments/assets/a567976c-98cb-402c-971a-787b68e8f4cf" />
 
-Source: https://www.w3schools.com/python/python_for_loops.asp
 
-<img width="2002" height="656" alt="image" src="https://github.com/user-attachments/assets/65b97e56-4a7c-4930-9217-d0eb061bcee6" />
-
-```python
-fruits = ["apple", "banana", "cherry"]
-for x in fruits:
-  print(x)
-
-```
-<img width="734" height="266" alt="image" src="https://github.com/user-attachments/assets/740fad0e-ef7c-4c6e-b62d-9a4c0426ecfc" />
 
 aaaaaaaaaaaaaaaaaaaaa
 ![image](https://github.com/user-attachments/assets/b5b6d0ae-32d0-4453-8873-11d69f61339a)
