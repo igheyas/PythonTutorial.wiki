@@ -1,3 +1,13 @@
+```python
+a = [2, 3, 4]
+
+for item in a:
+    print(item + 2)
+```
+<img width="908" height="294" alt="image" src="https://github.com/user-attachments/assets/97930c78-fd5c-40e2-b381-d322e1e1f9a9" />
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
 ![image](https://github.com/user-attachments/assets/7a32b23c-901f-424c-bf4b-eb816f610bc1)
 ![image](https://github.com/user-attachments/assets/3c0a3e92-083b-4f39-8241-4be0f59b3843)
 ![image](https://github.com/user-attachments/assets/5f90884a-4bc5-4ebb-b31e-693ab32ea3ba)
