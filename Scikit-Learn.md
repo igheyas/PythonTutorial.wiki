@@ -8,3 +8,23 @@ Source: https://www.tutorialspoint.com/scikit_learn/index.htm
 <img width="1284" height="998" alt="image" src="https://github.com/user-attachments/assets/9a91fb0f-9f85-4de4-8c3c-8342ddc7fa3a" />
 
 Source: https://www.tutorialspoint.com/scikit_learn/scikit_learn_modelling_process.htm
+
+<img width="1230" height="952" alt="image" src="https://github.com/user-attachments/assets/e1a45c72-b4c9-43b9-919c-2438efdadebd" />
+<img width="1306" height="686" alt="image" src="https://github.com/user-attachments/assets/bd1ef0cf-5a49-40fc-92ef-f15586128bcd" />
+
+```python
+from sklearn.datasets import load_iris
+iris = load_iris()
+X = iris.data
+y = iris.target
+feature_names = iris.feature_names
+target_names = iris.target_names
+print("Feature names:", feature_names)
+print("Target names:", target_names)
+print("\nFirst 10 rows of X:\n", X[:10])
+
+```
+<img width="1570" height="926" alt="image" src="https://github.com/user-attachments/assets/9f4c9b73-5843-46d4-b34f-6aefd1deeccb" />
+
+<img width="1622" height="1006" alt="image" src="https://github.com/user-attachments/assets/901a2a67-5f2d-4772-9a38-d2734b17296c" />
+
