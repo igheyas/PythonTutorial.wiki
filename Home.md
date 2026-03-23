@@ -4,7 +4,7 @@
 
 [Numpy](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
 
-[Scikit Learn]()
+[Scikit Learn](https://github.com/igheyas/PythonTutorial/wiki/Scikit-Learn)
 
 <html>
 <body>
