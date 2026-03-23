@@ -4,6 +4,8 @@
 
 [Numpy](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
 
+[Scikit Learn]()
+
 <html>
 <body>
 <!--StartFragment--><h1 data-start="289" data-end="345">🧭 Python Learning Roadmap (Beginner to Deep Learning)</h1>
