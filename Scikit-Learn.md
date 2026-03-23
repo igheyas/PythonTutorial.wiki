@@ -27,4 +27,14 @@ print("\nFirst 10 rows of X:\n", X[:10])
 <img width="1570" height="926" alt="image" src="https://github.com/user-attachments/assets/9f4c9b73-5843-46d4-b34f-6aefd1deeccb" />
 
 <img width="1622" height="1006" alt="image" src="https://github.com/user-attachments/assets/901a2a67-5f2d-4772-9a38-d2734b17296c" />
+<img width="1402" height="504" alt="image" src="https://github.com/user-attachments/assets/ecc7ddf6-28a7-4d7b-b939-37c1baea551e" />
+<img width="1506" height="822" alt="image" src="https://github.com/user-attachments/assets/2b44470a-efb7-4460-8059-7fc463d523dc" />
 
+<img width="1444" height="820" alt="image" src="https://github.com/user-attachments/assets/8dfff26c-a766-442b-a434-42128a5a2a3a" />
+<img width="1372" height="244" alt="image" src="https://github.com/user-attachments/assets/ce7338fc-6a78-4f3c-88fd-37d9e1c08ffd" />
+
+```python
+print("Feature names:", feature_names)
+print("Target names:", target_names)
+print("\nFirst 10 rows of X:\n", X[:10])
+```
