@@ -38,3 +38,5 @@ print("Feature names:", feature_names)
 print("Target names:", target_names)
 print("\nFirst 10 rows of X:\n", X[:10])
 ```
+
+Source: https://www.tutorialspoint.com/scikit_learn/scikit_learn_modelling_process.htm
