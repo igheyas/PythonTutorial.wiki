@@ -52,6 +52,9 @@ arr = np.array(42)
 print(arr)
 ```
 
+<img width="1280" height="356" alt="image" src="https://github.com/user-attachments/assets/02d98f55-4bce-4025-9c98-616a8038e9a5" />
+
+
 <img width="566" height="254" alt="image" src="https://www.w3schools.com/python/numpy/numpy_creating_arrays.asp" />
 
 <img width="1482" height="562" alt="image" src="https://github.com/user-attachments/assets/0352a656-c7bc-465c-ae6a-f142ca8c0962" />
