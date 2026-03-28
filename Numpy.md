@@ -167,4 +167,4 @@ print(arr[2] + arr[3])
 ```
 
 <img width="932" height="322" alt="image" src="https://github.com/user-attachments/assets/d465eb3b-83d8-4e05-af57-3dc66c5253d0" />
-<img width="1786" height="1102" alt="image" src="https://github.com/user-attachments/assets/1a81f906-15f8-4f5b-9baf-572e388e6a11" />
+
