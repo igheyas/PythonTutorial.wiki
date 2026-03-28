@@ -111,3 +111,15 @@ print(d.ndim)
 ```
 
 <img width="1154" height="634" alt="image" src="https://github.com/user-attachments/assets/e98bf1eb-7450-44b2-bd10-bbfba6eebab2" />
+
+<img width="1572" height="598" alt="image" src="https://github.com/user-attachments/assets/6db3afe7-356b-4bf6-8312-5a2f5325cd23" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4], ndmin=5)
+
+print(arr)
+print('number of dimensions :', arr.ndim)
+```
+<img width="652" height="204" alt="image" src="https://github.com/user-attachments/assets/71fd7d0d-db13-4b64-8c00-781d2858b707" />
