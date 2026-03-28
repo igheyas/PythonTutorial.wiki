@@ -95,3 +95,19 @@ print(arr)
 
 
 Source: https://www.w3schools.com/python/numpy/numpy_getting_started.asp
+
+```python
+import numpy as np
+
+a = np.array(42)
+b = np.array([1, 2, 3, 4, 5])
+c = np.array([[1, 2, 3], [4, 5, 6]])
+d = np.array([[[1, 2, 3], [4, 5, 6]], [[1, 2, 3], [4, 5, 6]]])
+
+print(a.ndim)
+print(b.ndim)
+print(c.ndim)
+print(d.ndim)
+```
+
+<img width="1154" height="634" alt="image" src="https://github.com/user-attachments/assets/e98bf1eb-7450-44b2-bd10-bbfba6eebab2" />
