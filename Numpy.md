@@ -123,3 +123,5 @@ print(arr)
 print('number of dimensions :', arr.ndim)
 ```
 <img width="652" height="204" alt="image" src="https://github.com/user-attachments/assets/71fd7d0d-db13-4b64-8c00-781d2858b707" />
+
+<img width="1728" height="794" alt="image" src="https://github.com/user-attachments/assets/ca412d64-9855-4c36-a7b2-f638198c4e85" />
