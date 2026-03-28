@@ -134,3 +134,36 @@ print('number of dimensions :', arr.ndim)
 <img width="1382" height="1162" alt="image" src="https://github.com/user-attachments/assets/1b76d2a6-b6cf-4910-8194-5e29fcf2cf02" />
 <img width="876" height="522" alt="image" src="https://github.com/user-attachments/assets/8ea1ebeb-f320-4eaa-b42d-0d62955b0d94" />
 <img width="1374" height="566" alt="image" src="https://github.com/user-attachments/assets/9c45ca68-2dba-4a06-ac15-4c3b4666b430" />
+<img width="1734" height="888" alt="image" src="https://github.com/user-attachments/assets/1c4f4435-0334-4564-ac01-df280e6df5d3" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4])
+
+print(arr[0])
+```
+
+<img width="740" height="326" alt="image" src="https://github.com/user-attachments/assets/456ced37-ddd7-4423-8569-16af44a6a585" />
+<img width="874" height="250" alt="image" src="https://github.com/user-attachments/assets/b85badb0-891a-4f56-84a6-b909bcc715f6" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4])
+
+print(arr[1])
+```
+
+<img width="884" height="314" alt="image" src="https://github.com/user-attachments/assets/d16fd7ae-b008-437d-aa0f-5c1abb1d65ca" />
+<img width="1112" height="228" alt="image" src="https://github.com/user-attachments/assets/10cc0b69-2ade-4b1d-821b-f8cd32ca1a3d" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4])
+
+print(arr[2] + arr[3])
+```
+
+<img width="932" height="322" alt="image" src="https://github.com/user-attachments/assets/d465eb3b-83d8-4e05-af57-3dc66c5253d0" />
