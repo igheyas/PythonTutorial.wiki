@@ -131,3 +131,6 @@ print('number of dimensions :', arr.ndim)
 <img width="1192" height="804" alt="image" src="https://github.com/user-attachments/assets/ab883d13-a7e6-45a2-9097-b76e03dd49be" />
 <img width="1310" height="862" alt="image" src="https://github.com/user-attachments/assets/c998ce97-d9d7-4dc8-a9dc-dbf33e70af1d" />
 <img width="1214" height="986" alt="image" src="https://github.com/user-attachments/assets/402953db-0e5a-42f2-9e6e-4166dc958fff" />
+<img width="1382" height="1162" alt="image" src="https://github.com/user-attachments/assets/1b76d2a6-b6cf-4910-8194-5e29fcf2cf02" />
+<img width="876" height="522" alt="image" src="https://github.com/user-attachments/assets/8ea1ebeb-f320-4eaa-b42d-0d62955b0d94" />
+<img width="1374" height="566" alt="image" src="https://github.com/user-attachments/assets/9c45ca68-2dba-4a06-ac15-4c3b4666b430" />
