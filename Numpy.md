@@ -168,3 +168,23 @@ print(arr[2] + arr[3])
 
 <img width="932" height="322" alt="image" src="https://github.com/user-attachments/assets/d465eb3b-83d8-4e05-af57-3dc66c5253d0" />
 
+<img width="1918" height="648" alt="image" src="https://github.com/user-attachments/assets/b2575aa4-d6a2-4843-9fe1-a7af9df5bf97" />
+
+```python
+import numpy as np
+
+arr = np.array([[1,2,3,4,5], [6,7,8,9,10]])
+
+print('2nd element on 1st row: ', arr[0, 1])
+```
+
+<img width="916" height="288" alt="image" src="https://github.com/user-attachments/assets/8da83253-6553-435a-a875-1176f3adba0d" />
+<img width="924" height="240" alt="image" src="https://github.com/user-attachments/assets/e7ed0a58-dc29-4606-a7e2-5a70610d1dd3" />
+
+```python
+import numpy as np
+
+arr = np.array([[1,2,3,4,5], [6,7,8,9,10]])
+
+print('5th element on 2nd row: ', arr[1, 4])
+```
