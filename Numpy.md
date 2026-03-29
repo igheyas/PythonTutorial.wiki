@@ -188,3 +188,20 @@ arr = np.array([[1,2,3,4,5], [6,7,8,9,10]])
 
 print('5th element on 2nd row: ', arr[1, 4])
 ```
+
+<img width="918" height="306" alt="image" src="https://github.com/user-attachments/assets/ce2d2ed7-ea48-4c98-b38e-f1c6c44653d4" />
+
+<img width="1974" height="538" alt="image" src="https://github.com/user-attachments/assets/725869e4-6223-482f-a733-5f3a0460e2cd" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]]])
+
+print(arr[0, 1, 2])
+
+```
+
+<img width="1352" height="310" alt="image" src="https://github.com/user-attachments/assets/f6519a66-a625-4355-980a-e73161ba4e31" />
+<img width="1436" height="952" alt="image" src="https://github.com/user-attachments/assets/f70f2a8c-83b6-4722-90e7-b855f46ba2a2" />
+<img width="1532" height="852" alt="image" src="https://github.com/user-attachments/assets/140b13d9-9afc-4d43-be34-c1dec64f78d1" />
