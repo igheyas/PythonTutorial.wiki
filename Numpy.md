@@ -205,3 +205,13 @@ print(arr[0, 1, 2])
 <img width="1352" height="310" alt="image" src="https://github.com/user-attachments/assets/f6519a66-a625-4355-980a-e73161ba4e31" />
 <img width="1436" height="952" alt="image" src="https://github.com/user-attachments/assets/f70f2a8c-83b6-4722-90e7-b855f46ba2a2" />
 <img width="1532" height="852" alt="image" src="https://github.com/user-attachments/assets/140b13d9-9afc-4d43-be34-c1dec64f78d1" />
+
+```python
+import numpy as np
+
+arr = np.array([[1,2,3,4,5], [6,7,8,9,10]])
+
+print('Last element from 2nd dim: ', arr[1, -1])
+```
+
+<img width="872" height="294" alt="image" src="https://github.com/user-attachments/assets/b1be6f93-6230-4444-af77-0b41619e594d" />
