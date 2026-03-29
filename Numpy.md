@@ -215,3 +215,5 @@ print('Last element from 2nd dim: ', arr[1, -1])
 ```
 
 <img width="872" height="294" alt="image" src="https://github.com/user-attachments/assets/b1be6f93-6230-4444-af77-0b41619e594d" />
+
+Source: https://www.w3schools.com/python/numpy/numpy_array_slicing.asp
