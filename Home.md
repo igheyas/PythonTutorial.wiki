@@ -1,4 +1,6 @@
-[Python Data]()
+[Python Data]
+
+1. [Python Tuple](https://github.com/igheyas/PythonTutorial/wiki/Tuples)
 
 [Class, Object, Inheritence, Function](https://github.com/igheyas/PythonTutorial/wiki/Function-Class-Object-Inheritence)
 
