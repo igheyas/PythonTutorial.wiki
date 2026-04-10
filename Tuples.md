@@ -10,3 +10,19 @@ mytuple = ("apple", "banana", "cherry")
 ```
 
 <img width="2082" height="796" alt="image" src="https://github.com/user-attachments/assets/4e3fb41e-23c9-4392-a97a-0cc66d398713" />
+
+```python
+thistuple = ("apple", "banana", "cherry")
+print(thistuple)
+```
+
+
+<img width="1876" height="956" alt="image" src="https://github.com/user-attachments/assets/afa2e8c4-7f56-4581-b349-55901e9392f2" />
+
+<img width="1226" height="460" alt="image" src="https://github.com/user-attachments/assets/36eb8188-b339-4b38-8b6e-cf678e6f4af1" />
+
+
+```python
+thistuple = ("apple", "banana", "cherry", "apple", "cherry")
+print(thistuple)
+```
