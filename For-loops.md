@@ -55,4 +55,23 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
 <img width="492" height="448" alt="image" src="https://github.com/user-attachments/assets/7270e538-709a-4d7a-ba58-51962c6525f8" />
 
+cccccccccccccccccccccccccccccccccccccccccccccccccccc
+<img width="1700" height="492" alt="image" src="https://github.com/user-attachments/assets/c8427e2d-9ad9-4dcc-858a-e44cbb7e9634" />
+
+```python
+a = [2, 3, 4, 5]
+
+for i in range(len(a)):
+    a[i] = a[i] * a[i]   # or a[i] ** 2
+
+print(a)
+```
+
+<img width="1326" height="584" alt="image" src="https://github.com/user-attachments/assets/fa85c7a4-b5df-47c8-9ed6-772e2498df58" />
+<img width="1340" height="844" alt="image" src="https://github.com/user-attachments/assets/67376eb3-6097-49c8-ba17-ce3c580abdcf" />
+<img width="1932" height="758" alt="image" src="https://github.com/user-attachments/assets/c4b0f607-d4d0-455d-9301-b5b50bfdca88" />
+<img width="1310" height="618" alt="image" src="https://github.com/user-attachments/assets/ebf71e77-ffa3-44b0-ab87-c0cb707912a4" />
+<img width="1184" height="408" alt="image" src="https://github.com/user-attachments/assets/7eba326c-a1a7-411f-9833-10f83be30637" />
+<img width="1496" height="424" alt="image" src="https://github.com/user-attachments/assets/bfb02776-c4f1-4abf-abfb-275ebeb6c41c" />
+<img width="1540" height="830" alt="image" src="https://github.com/user-attachments/assets/4c2bc356-4721-494f-a760-895224f710da" />
 
