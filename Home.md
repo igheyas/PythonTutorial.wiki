@@ -10,7 +10,8 @@
 
 [Numpy](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
 
-[Python Math]()
+[Python Math](https://github.com/igheyas/PythonTutorial/wiki/Python-Math)
+
 [Scikit Learn](https://github.com/igheyas/PythonTutorial/wiki/Scikit-Learn)
 
 [Streamlit]()
