@@ -2,7 +2,7 @@
 
 1. [Python Tuple](https://github.com/igheyas/PythonTutorial/wiki/Tuples)
 
-[Python For Loop]()
+[Python For Loop](https://github.com/igheyas/PythonTutorial/wiki/For%20loops)
 
 [Class, Object, Inheritence, Function](https://github.com/igheyas/PythonTutorial/wiki/Function-Class-Object-Inheritence)
 
@@ -10,6 +10,7 @@
 
 [Numpy](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
 
+[Python Math]()
 [Scikit Learn](https://github.com/igheyas/PythonTutorial/wiki/Scikit-Learn)
 
 [Streamlit]()
