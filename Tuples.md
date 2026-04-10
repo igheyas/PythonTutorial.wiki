@@ -26,3 +26,6 @@ print(thistuple)
 thistuple = ("apple", "banana", "cherry", "apple", "cherry")
 print(thistuple)
 ```
+
+
+<img width="610" height="318" alt="image" src="https://github.com/user-attachments/assets/4adc76d7-79d3-40b3-973d-91ba125856d8" />
