@@ -4,6 +4,8 @@
 
 [Python For Loop](https://github.com/igheyas/PythonTutorial/wiki/For%20loops)
 
+[While Loop](https://github.com/igheyas/PythonTutorial/wiki/While-Loop)
+
 [Class, Object, Inheritence, Function](https://github.com/igheyas/PythonTutorial/wiki/Function-Class-Object-Inheritence)
 
 [Pandas](https://github.com/igheyas/PythonTutorial/wiki/Pandas%E2%80%90Tutorial)
