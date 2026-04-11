@@ -37,3 +37,6 @@ print(x)
 ```
 
 <img width="594" height="282" alt="image" src="https://github.com/user-attachments/assets/18b34912-9af5-403a-b719-bbe54bbbf38e" />
+
+
+<img width="642" height="324" alt="image" src="https://github.com/user-attachments/assets/bbf37f41-afd5-4226-ae65-0fcbeef47996" />
