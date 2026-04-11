@@ -12,6 +12,8 @@
 
 [Python Math](https://github.com/igheyas/PythonTutorial/wiki/Python-Math)
 
+[Python Statistics]()
+
 [Scikit Learn](https://github.com/igheyas/PythonTutorial/wiki/Scikit-Learn)
 
 [Streamlit]()
