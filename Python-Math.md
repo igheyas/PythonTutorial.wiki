@@ -1,1 +1,22 @@
 source: https://www.w3schools.com/python/python_math.asp
+
+<img width="2014" height="762" alt="image" src="https://github.com/user-attachments/assets/5f02b682-7fdf-4144-9b78-c6957ba20651" />
+<img width="896" height="180" alt="image" src="https://github.com/user-attachments/assets/43cd73d0-6f13-49b1-b9c5-67dee2aa8f04" />
+
+```python
+x = min(5, 10, 25)
+y = max(5, 10, 25)
+
+print(x)
+print(y)
+```
+<img width="748" height="394" alt="image" src="https://github.com/user-attachments/assets/dfaba275-8ad8-4363-b107-a6802c0c05d3" />
+
+# Example: Tuple
+<img width="564" height="434" alt="image" src="https://github.com/user-attachments/assets/59539d7a-9f10-4772-9d65-28d8e6864cfd" />
+
+# Example List
+<img width="466" height="446" alt="image" src="https://github.com/user-attachments/assets/974732b6-855d-4165-9857-26122969c8a4" />
+
+
+
