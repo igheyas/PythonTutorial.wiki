@@ -27,3 +27,13 @@ x = abs(-7.25)
 print(x)
 ```
 <img width="720" height="268" alt="image" src="https://github.com/user-attachments/assets/092188e7-1422-4434-9bee-f6fc4fa67a08" />
+
+<img width="1094" height="378" alt="image" src="https://github.com/user-attachments/assets/7936dd1d-0f7e-4ee1-8d33-744811af315c" />
+
+```python
+x = pow(4, 3)
+
+print(x)
+```
+
+<img width="594" height="282" alt="image" src="https://github.com/user-attachments/assets/18b34912-9af5-403a-b719-bbe54bbbf38e" />
