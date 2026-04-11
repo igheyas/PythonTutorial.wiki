@@ -19,4 +19,11 @@ print(y)
 <img width="466" height="446" alt="image" src="https://github.com/user-attachments/assets/974732b6-855d-4165-9857-26122969c8a4" />
 
 
+<img width="1260" height="154" alt="image" src="https://github.com/user-attachments/assets/59dd1b1c-4288-414a-92c6-1184ff60e03d" />
 
+```python
+x = abs(-7.25)
+
+print(x)
+```
+<img width="720" height="268" alt="image" src="https://github.com/user-attachments/assets/092188e7-1422-4434-9bee-f6fc4fa67a08" />
