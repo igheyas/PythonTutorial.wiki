@@ -425,3 +425,5 @@ arr = np.array([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]])
 print(arr[0:2, 1:4])
 ```
 <img width="1120" height="368" alt="image" src="https://github.com/user-attachments/assets/fdc724ee-fd1c-477e-8d63-a36f5ebddb2c" />
+
+Source:https://www.w3schools.com/python/numpy/numpy_data_types.asp
