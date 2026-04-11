@@ -324,3 +324,29 @@ print('Last element from 2nd dim: ', arr[1, -1])
 <img width="878" height="298" alt="image" src="https://github.com/user-attachments/assets/36a178cf-0b34-430b-87f0-7f5edebdad76" />
 
 Source: https://www.w3schools.com/python/numpy/numpy_array_slicing.asp
+
+<img width="1422" height="1218" alt="image" src="https://github.com/user-attachments/assets/1e8e4f7f-e82a-4668-81b7-d3e1078f636c" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+print(arr[1:5])
+```
+
+
+<img width="780" height="324" alt="image" src="https://github.com/user-attachments/assets/af0e0f0c-7e54-42d4-b0d8-543cc839f911" />
+
+<img width="1150" height="434" alt="image" src="https://github.com/user-attachments/assets/88b733b4-9a1f-4970-b55e-5a5e93234a35" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+print(arr[4:])
+```
+
+<img width="806" height="312" alt="image" src="https://github.com/user-attachments/assets/b88e2aa7-02de-47f0-873a-86c7711982ec" />
+
