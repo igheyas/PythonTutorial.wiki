@@ -350,3 +350,78 @@ print(arr[4:])
 
 <img width="806" height="312" alt="image" src="https://github.com/user-attachments/assets/b88e2aa7-02de-47f0-873a-86c7711982ec" />
 
+<img width="984" height="254" alt="image" src="https://github.com/user-attachments/assets/156d8abe-bd36-402c-a219-bba0b8e18e13" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+print(arr[:4])
+```
+<img width="866" height="316" alt="image" src="https://github.com/user-attachments/assets/12e98d55-e5db-4204-9635-c83ca0ccf556" />
+<img width="1092" height="464" alt="image" src="https://github.com/user-attachments/assets/11f8e033-f45b-474f-bde7-0cd98379818e" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+print(arr[-3:-1])
+```
+<img width="750" height="316" alt="image" src="https://github.com/user-attachments/assets/66eda1c4-1770-4834-a561-2aa864dc59a1" />
+<img width="1072" height="520" alt="image" src="https://github.com/user-attachments/assets/11dd9b04-17aa-4c00-91d8-f5e1b13b3221" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+print(arr[1:5:2])
+```
+<img width="784" height="312" alt="image" src="https://github.com/user-attachments/assets/c827b23a-6fb4-4380-8546-89e99d6ae44e" />
+<img width="1172" height="230" alt="image" src="https://github.com/user-attachments/assets/fe593bc2-9f9d-431c-b093-b75f883bda2d" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+print(arr[::2])
+```
+
+<img width="776" height="294" alt="image" src="https://github.com/user-attachments/assets/de86b7b0-c34b-4f7b-ba95-ced80ffdab94" />
+
+<img width="1330" height="376" alt="image" src="https://github.com/user-attachments/assets/ea6f99c1-b90a-485f-82dd-d990b0b5299b" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]])
+
+print(arr[1, 1:4])
+
+```
+<img width="958" height="326" alt="image" src="https://github.com/user-attachments/assets/54308e81-08b9-4e52-b576-f922ad591ae5" />
+
+<img width="1080" height="462" alt="image" src="https://github.com/user-attachments/assets/a1f02270-8b31-42fc-b062-158b10a62d33" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]])
+
+print(arr[0:2, 2])
+```
+<img width="922" height="304" alt="image" src="https://github.com/user-attachments/assets/7e3e0613-a830-4cee-a4cd-27e3bffbb7d8" />
+
+<img width="1420" height="226" alt="image" src="https://github.com/user-attachments/assets/c5f3e181-bb67-4e43-9c77-2f85a37d3c9a" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]])
+
+print(arr[0:2, 1:4])
+```
+<img width="1120" height="368" alt="image" src="https://github.com/user-attachments/assets/fdc724ee-fd1c-477e-8d63-a36f5ebddb2c" />
