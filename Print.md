@@ -14,3 +14,6 @@ print("Hello \tWorld")
 print("Hello \nWorld")
 ```
 <img width="624" height="230" alt="image" src="https://github.com/user-attachments/assets/16827c6c-7f76-4cb9-8c65-7a2ba645be29" />
+
+# To print variables:
+<img width="642" height="468" alt="image" src="https://github.com/user-attachments/assets/9d773c42-9502-4fad-bca3-39689291b15d" />
