@@ -224,7 +224,21 @@ print('Last element from 2nd dim: ', arr[1, -1])
 
 Source: https://www.w3schools.com/python/numpy/numpy_array_slicing.asp
 
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Source: https://www.w3schools.com/python/numpy/numpy_array_indexing.asp
 
+<img width="1826" height="990" alt="image" src="https://github.com/user-attachments/assets/dd09d6ef-cde7-42f8-afb8-29056d7fda8f" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4])
+
+print(arr[0])
+```
+<img width="752" height="330" alt="image" src="https://github.com/user-attachments/assets/a842d8b6-09c5-4c8e-a138-77d7256110f0" />
+
+<img width="912" height="216" alt="image" src="https://github.com/user-attachments/assets/a1eb3e57-1679-4a38-b221-29f9397638f4" />
 
 
 ####################### Mean Estimation ################################
@@ -243,3 +257,70 @@ print(mean_value)
 
 <img width="748" height="354" alt="image" src="https://github.com/user-attachments/assets/aa903469-7a17-416d-9784-d88af23be078" />
 <img width="586" height="348" alt="image" src="https://github.com/user-attachments/assets/6a4859e2-f717-4e48-a447-f4bc31cc6a44" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4])
+
+print(arr[1])
+```
+<img width="1458" height="276" alt="image" src="https://github.com/user-attachments/assets/4a4f848a-b2a4-4a18-aa7a-1639cf2a26e0" />
+
+<img width="1350" height="224" alt="image" src="https://github.com/user-attachments/assets/1d4778f8-dca8-4168-b911-7515e31e0298" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4])
+
+print(arr[2] + arr[3])
+```
+<img width="1766" height="516" alt="image" src="https://github.com/user-attachments/assets/ecb638d9-2f3e-4948-8a56-9b91da01f0ad" />
+
+<img width="1936" height="652" alt="image" src="https://github.com/user-attachments/assets/6cbcc9e0-483c-4bc3-933e-0b0dd7af2ea3" />
+
+```python
+import numpy as np
+
+arr = np.array([[1,2,3,4,5], [6,7,8,9,10]])
+
+print('2nd element on 1st row: ', arr[0, 1])
+```
+<img width="838" height="342" alt="image" src="https://github.com/user-attachments/assets/fa935007-18f2-411b-a48a-fabf9f7e95a1" />
+
+<img width="1042" height="234" alt="image" src="https://github.com/user-attachments/assets/f5d06cad-5023-43a2-889e-dc897c774b56" />
+
+```python
+import numpy as np
+
+arr = np.array([[1,2,3,4,5], [6,7,8,9,10]])
+
+print('5th element on 2nd row: ', arr[1, 4])
+```
+<img width="864" height="308" alt="image" src="https://github.com/user-attachments/assets/796312ff-e571-48fc-88d1-e73385900e54" />
+
+<img width="1882" height="506" alt="image" src="https://github.com/user-attachments/assets/d908730b-4105-4439-8062-2c8e0098341e" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]]])
+
+print(arr[0, 1, 2])
+```
+
+<img width="1190" height="320" alt="image" src="https://github.com/user-attachments/assets/5576bbf7-5cfd-4b5c-99af-9ef250b5ac87" />
+<img width="1500" height="944" alt="image" src="https://github.com/user-attachments/assets/b8439941-26e7-4288-8ba8-eb30b20f6bc1" />
+<img width="1596" height="832" alt="image" src="https://github.com/user-attachments/assets/c4605847-39bb-4195-bc85-df102f318483" />
+
+```python
+import numpy as np
+
+arr = np.array([[1,2,3,4,5], [6,7,8,9,10]])
+
+print('Last element from 2nd dim: ', arr[1, -1])
+```
+<img width="878" height="298" alt="image" src="https://github.com/user-attachments/assets/36a178cf-0b34-430b-87f0-7f5edebdad76" />
+
+Source: https://www.w3schools.com/python/numpy/numpy_array_slicing.asp
