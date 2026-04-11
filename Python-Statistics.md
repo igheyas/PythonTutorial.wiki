@@ -20,6 +20,9 @@ print(mean_value)
 <img width="718" height="380" alt="image" src="https://github.com/user-attachments/assets/1b3ff9f2-8c44-416e-ba73-229afa633cf9" />
 
 # Median
+source:https://www.geeksforgeeks.org/python/statistics-with-python/
+<img width="1696" height="898" alt="image" src="https://github.com/user-attachments/assets/119e0c0a-dbfc-4e48-b378-e6bd3f957595" />
+
 
 ```python
 from statistics import median
@@ -45,4 +48,12 @@ print(x)
 <img width="1406" height="900" alt="image" src="https://github.com/user-attachments/assets/f0a5ccb1-0059-45b7-afa0-83029e859b57" />
 <img width="1322" height="782" alt="image" src="https://github.com/user-attachments/assets/975c1858-620b-4d47-afb4-9a3e852ef586" />
 <img width="1582" height="856" alt="image" src="https://github.com/user-attachments/assets/a69b1493-b8e4-4749-ada0-aa037e4aca02" />
+
+```python
+import statistics 
+a=[5,7,8,9,10,5]
+x=median(a)
+print(x)
+
+```
 
