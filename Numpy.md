@@ -217,3 +217,23 @@ print('Last element from 2nd dim: ', arr[1, -1])
 <img width="872" height="294" alt="image" src="https://github.com/user-attachments/assets/b1be6f93-6230-4444-af77-0b41619e594d" />
 
 Source: https://www.w3schools.com/python/numpy/numpy_array_slicing.asp
+
+
+
+
+####################### Mean Estimation ################################
+
+<img width="1196" height="160" alt="image" src="https://github.com/user-attachments/assets/88801c01-5071-4f7c-adcc-ccab92d380c6" />
+
+```python
+import numpy as np
+
+a = [2, 3, 4, 5]
+mean_value = np.mean(a)
+
+print(mean_value)
+
+```
+
+<img width="748" height="354" alt="image" src="https://github.com/user-attachments/assets/aa903469-7a17-416d-9784-d88af23be078" />
+<img width="586" height="348" alt="image" src="https://github.com/user-attachments/assets/6a4859e2-f717-4e48-a447-f4bc31cc6a44" />
