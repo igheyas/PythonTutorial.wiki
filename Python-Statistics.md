@@ -56,4 +56,6 @@ x=median(a)
 print(x)
 
 ```
+<img width="584" height="306" alt="image" src="https://github.com/user-attachments/assets/b090677b-1354-4801-ac89-7e7148ed4f14" />
+
 
