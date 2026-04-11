@@ -36,3 +36,8 @@ print(x / y)
 <img width="1580" height="868" alt="image" src="https://github.com/user-attachments/assets/3b589fa0-0bb9-46d4-be8e-636325f34cda" />
 <img width="832" height="980" alt="image" src="https://github.com/user-attachments/assets/644bd202-776d-4c9b-8f28-4897e4bf6d20" />
 <img width="972" height="982" alt="image" src="https://github.com/user-attachments/assets/0fc3ed87-3aad-4bea-a46c-a2912abd69d5" />
+<img width="1184" height="1204" alt="image" src="https://github.com/user-attachments/assets/ac054142-0bc1-4842-b25b-96d80199987d" />
+<img width="1596" height="882" alt="image" src="https://github.com/user-attachments/assets/532c7fbc-901d-4dc0-ab30-3f494360da40" />
+<img width="1462" height="718" alt="image" src="https://github.com/user-attachments/assets/a381f3d3-635e-42dc-acee-b11b0c794d4d" />
+<img width="1070" height="862" alt="image" src="https://github.com/user-attachments/assets/5f8beaba-da06-4f87-975a-90703be3de10" />
+<img width="1504" height="1056" alt="image" src="https://github.com/user-attachments/assets/dbfe8235-1736-4690-9c5c-703bbe9b509d" />
