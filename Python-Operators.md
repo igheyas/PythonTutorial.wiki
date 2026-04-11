@@ -35,3 +35,4 @@ print(x / y)
 <img width="1620" height="1154" alt="image" src="https://github.com/user-attachments/assets/33b5f6aa-b7c7-4e72-b149-ff281c75384e" />
 <img width="1580" height="868" alt="image" src="https://github.com/user-attachments/assets/3b589fa0-0bb9-46d4-be8e-636325f34cda" />
 <img width="832" height="980" alt="image" src="https://github.com/user-attachments/assets/644bd202-776d-4c9b-8f28-4897e4bf6d20" />
+<img width="972" height="982" alt="image" src="https://github.com/user-attachments/assets/0fc3ed87-3aad-4bea-a46c-a2912abd69d5" />
