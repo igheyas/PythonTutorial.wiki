@@ -93,6 +93,12 @@ print(arr)
 
 <img width="2124" height="618" alt="image" src="https://github.com/user-attachments/assets/063ea613-2b92-4f84-9eca-484672a4ed1e" />
 
+<img width="1854" height="1026" alt="image" src="https://github.com/user-attachments/assets/f08ad3c3-ab8b-4af9-a152-62b8119a1fcc" />
+<img width="1534" height="544" alt="image" src="https://github.com/user-attachments/assets/f28ad721-a89a-4895-a386-6b5b94c9db70" />
+<img width="1820" height="954" alt="image" src="https://github.com/user-attachments/assets/148f848f-d146-4553-a887-aaec3e10365e" />
+<img width="1932" height="502" alt="image" src="https://github.com/user-attachments/assets/2319d938-4e66-47ff-a272-1cdadaa9b351" />
+<img width="1990" height="224" alt="image" src="https://github.com/user-attachments/assets/1874e3c0-e543-4fb3-aa1e-87a4885b9a40" />
+
 
 Source: https://www.w3schools.com/python/numpy/numpy_getting_started.asp
 
