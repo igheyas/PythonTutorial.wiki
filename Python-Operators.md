@@ -22,3 +22,16 @@ print(x / y)
 
 <img width="852" height="298" alt="image" src="https://github.com/user-attachments/assets/f4282ad4-fa6a-4a18-a959-240f477a004f" />
 <img width="502" height="314" alt="image" src="https://github.com/user-attachments/assets/80bece66-c8a2-451e-aea0-70cec4fefe01" />
+
+# Assignment Operators
+<img width="1454" height="276" alt="image" src="https://github.com/user-attachments/assets/a5147f3d-51ac-4285-9b64-e11f59b7d77a" />
+<img width="1350" height="340" alt="image" src="https://github.com/user-attachments/assets/4cb4d1e3-1e9e-4728-aba5-7272cb22ea25" />
+<img width="1536" height="304" alt="image" src="https://github.com/user-attachments/assets/bf18e968-c4ee-4bbd-a994-4f4f9396969d" />
+<img width="2020" height="296" alt="image" src="https://github.com/user-attachments/assets/6a5e4492-9b9f-4c7c-b684-50d94f10f802" />
+<img width="1812" height="368" alt="image" src="https://github.com/user-attachments/assets/1de15bc6-ba8c-48e4-a6ab-0dd956cd4ccd" />
+<img width="1394" height="262" alt="image" src="https://github.com/user-attachments/assets/264dc341-6281-4d08-8f19-978c59e398b6" />
+<img width="1742" height="214" alt="image" src="https://github.com/user-attachments/assets/687f454f-1aaf-49c9-86b0-4463a79e2d62" />
+<img width="1560" height="430" alt="image" src="https://github.com/user-attachments/assets/dc1ce1cf-dfc0-473b-8462-2c6048b8e269" />
+<img width="1620" height="1154" alt="image" src="https://github.com/user-attachments/assets/33b5f6aa-b7c7-4e72-b149-ff281c75384e" />
+<img width="1580" height="868" alt="image" src="https://github.com/user-attachments/assets/3b589fa0-0bb9-46d4-be8e-636325f34cda" />
+<img width="832" height="980" alt="image" src="https://github.com/user-attachments/assets/644bd202-776d-4c9b-8f28-4897e4bf6d20" />
