@@ -10,9 +10,12 @@
 
 [Numpy](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
 
+
 [Print](https://github.com/igheyas/PythonTutorial/wiki/Print)
 
 [Python Math](https://github.com/igheyas/PythonTutorial/wiki/Python-Math)
+
+[Python Operators](https://github.com/igheyas/PythonTutorial/wiki/Python-Operators)
 
 [Python Statistics](https://github.com/igheyas/PythonTutorial/wiki/Python-Statistics)
 
