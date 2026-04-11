@@ -10,6 +10,8 @@
 
 [Numpy](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
 
+[Print](https://github.com/igheyas/PythonTutorial/wiki/Print)
+
 [Python Math](https://github.com/igheyas/PythonTutorial/wiki/Python-Math)
 
 [Python Statistics](https://github.com/igheyas/PythonTutorial/wiki/Python-Statistics)
