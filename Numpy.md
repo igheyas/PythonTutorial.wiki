@@ -452,3 +452,27 @@ arr = np.array(['apple', 'banana', 'cherry'])
 print(arr.dtype)
 ```
 <img width="956" height="322" alt="image" src="https://github.com/user-attachments/assets/3a329ae4-11af-4e40-9884-dbe6e9d915f0" />
+
+<img width="1944" height="858" alt="image" src="https://github.com/user-attachments/assets/4eb3988e-d775-40a2-be65-c0bde456bb60" />
+<img width="1370" height="588" alt="image" src="https://github.com/user-attachments/assets/7ea41e4f-7e67-413d-88be-4e5f426ba583" />
+<img width="1112" height="1074" alt="image" src="https://github.com/user-attachments/assets/213e3cc3-9a7d-47e3-a710-2f30082c2feb" />
+
+<img width="792" height="1052" alt="image" src="https://github.com/user-attachments/assets/db614348-ddb9-4ee6-822c-f50c6bd89e41" />
+<img width="1318" height="1034" alt="image" src="https://github.com/user-attachments/assets/576e7218-09e0-4ae1-a2a8-5587609027d6" />
+<img width="926" height="1094" alt="image" src="https://github.com/user-attachments/assets/030d9856-d39f-48ef-8933-54d9f7fe9048" />
+<img width="968" height="1108" alt="image" src="https://github.com/user-attachments/assets/72a7f0ca-c297-4e11-9da2-4b7339cb2c86" />
+<img width="1122" height="790" alt="image" src="https://github.com/user-attachments/assets/f24e8485-93f4-4651-b193-ec74cae851bd" />
+<img width="852" height="502" alt="image" src="https://github.com/user-attachments/assets/df73f586-b806-4d94-89b2-1e374d177dc9" />
+<img width="1308" height="1064" alt="image" src="https://github.com/user-attachments/assets/63d5091f-1953-4306-b03e-60f9102f6b57" />
+<img width="1792" height="718" alt="image" src="https://github.com/user-attachments/assets/52b7fd7f-7102-4678-be96-82739bfc55c9" />
+<img width="1468" height="1112" alt="image" src="https://github.com/user-attachments/assets/ffe620a8-e2bf-4657-be7c-61d0f29073db" />
+<img width="1300" height="926" alt="image" src="https://github.com/user-attachments/assets/ca8cf6ca-4fcd-4f40-8db2-b0c5ad0393d8" />
+<img width="724" height="456" alt="image" src="https://github.com/user-attachments/assets/eb9cae29-a678-486e-9636-04b3af744355" />
+<img width="1002" height="1160" alt="image" src="https://github.com/user-attachments/assets/d2c402ac-68a6-4f92-ada3-b6978f46ad6c" />
+<img width="1490" height="1156" alt="image" src="https://github.com/user-attachments/assets/01972beb-b9c9-4b3c-9044-c35c201a55d9" />
+<img width="1614" height="1002" alt="image" src="https://github.com/user-attachments/assets/4df71ee3-6b86-45af-971b-231a248249cb" />
+<img width="1044" height="1104" alt="image" src="https://github.com/user-attachments/assets/7eec4714-39b1-472d-b4a4-b6fe9a1bccfb" />
+<img width="1114" height="902" alt="image" src="https://github.com/user-attachments/assets/6834ba37-4473-4b28-93ae-0a1264ca6e36" />
+<img width="1058" height="954" alt="image" src="https://github.com/user-attachments/assets/a6de5e2e-b4e3-494e-bd39-4304a29a3271" />
+<img width="988" height="790" alt="image" src="https://github.com/user-attachments/assets/3a9ad42d-dc2e-4b10-ba8a-fa6212a3ea6e" />
+<img width="1112" height="742" alt="image" src="https://github.com/user-attachments/assets/b1b88964-156c-459d-bef3-6e61cec6ad68" />
