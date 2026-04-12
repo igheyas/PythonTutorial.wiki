@@ -239,6 +239,8 @@ print(arr[0])
 <img width="752" height="330" alt="image" src="https://github.com/user-attachments/assets/a842d8b6-09c5-4c8e-a138-77d7256110f0" />
 
 <img width="912" height="216" alt="image" src="https://github.com/user-attachments/assets/a1eb3e57-1679-4a38-b221-29f9397638f4" />
+##### Test: three dimensional array:
+<img width="1226" height="402" alt="image" src="https://github.com/user-attachments/assets/0a4f773e-1acb-41b8-afa8-6ba6e5394e71" />
 
 
 ####################### Mean Estimation ################################
