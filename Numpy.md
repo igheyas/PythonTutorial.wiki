@@ -429,3 +429,26 @@ print(arr[0:2, 1:4])
 <img width="1120" height="368" alt="image" src="https://github.com/user-attachments/assets/fdc724ee-fd1c-477e-8d63-a36f5ebddb2c" />
 
 Source:https://www.w3schools.com/python/numpy/numpy_data_types.asp
+<img width="1574" height="816" alt="image" src="https://github.com/user-attachments/assets/d8c5540d-16c2-498b-a061-6a27c8501dd9" />
+<img width="1842" height="996" alt="image" src="https://github.com/user-attachments/assets/b4e88de8-05cb-414d-977e-26c8d46df7da" />
+<img width="1452" height="482" alt="image" src="https://github.com/user-attachments/assets/a68fec4f-1024-471b-b589-2d9ed0b2316e" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4])
+
+print(arr.dtype)
+```
+
+<img width="890" height="318" alt="image" src="https://github.com/user-attachments/assets/ca740703-782a-4604-a95d-bf21eb378200" />
+<img width="1168" height="252" alt="image" src="https://github.com/user-attachments/assets/63da9ccb-8ac5-4f2f-b552-93b9f7c567d0" />
+
+```python
+import numpy as np
+
+arr = np.array(['apple', 'banana', 'cherry'])
+
+print(arr.dtype)
+```
+<img width="956" height="322" alt="image" src="https://github.com/user-attachments/assets/3a329ae4-11af-4e40-9884-dbe6e9d915f0" />
