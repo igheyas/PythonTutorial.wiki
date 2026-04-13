@@ -710,3 +710,54 @@ print(newarr.dtype)
 
 ######################Copy & View
 Source: https://www.w3schools.com/python/numpy/numpy_copy_vs_view.asp
+
+<img width="1994" height="1210" alt="image" src="https://github.com/user-attachments/assets/6bdc8a28-5505-43ca-9303-23daaa51d5db" />
+<img width="1054" height="232" alt="image" src="https://github.com/user-attachments/assets/8202a8df-6a7b-4139-a133-6b1daa5a9cc3" />
+<img width="1054" height="232" alt="image" src="https://github.com/user-attachments/assets/22445ead-90c1-4a24-8964-7bef6c713d12" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5])
+x = arr.copy()
+arr[0] = 42
+
+print(arr)
+print(x)
+```
+
+<img width="764" height="448" alt="image" src="https://github.com/user-attachments/assets/9fd0e15d-f4a4-49d2-80b6-766f1ce79f36" />
+
+<img width="1612" height="600" alt="image" src="https://github.com/user-attachments/assets/3e1e6ef3-fa2f-49a6-aab7-a1e5485f23fd" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5])
+x = arr.view()
+arr[0] = 42
+
+print(arr)
+print(x)
+```
+<img width="992" height="534" alt="image" src="https://github.com/user-attachments/assets/4ff1fc60-d729-42c3-a79c-e4a6d629dbf6" />
+<img width="1404" height="590" alt="image" src="https://github.com/user-attachments/assets/d277eb48-d76f-4210-ba99-3f3c25d44e8b" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5])
+x = arr.view()
+x[0] = 31
+
+print(arr)
+print(x)
+```
+<img width="688" height="478" alt="image" src="https://github.com/user-attachments/assets/cda88ecd-ea86-44d7-b6e4-6036bb8bff25" />
+<img width="1726" height="1352" alt="image" src="https://github.com/user-attachments/assets/48e91134-0e43-4a57-a411-06f90e66c377" />
+<img width="1808" height="462" alt="image" src="https://github.com/user-attachments/assets/6ad1041a-a015-40cd-8b97-e13a9a5ff50f" />
+<img width="1822" height="956" alt="image" src="https://github.com/user-attachments/assets/522d01d8-829a-4b84-9ea0-99994c81e67d" />
+<img width="1042" height="616" alt="image" src="https://github.com/user-attachments/assets/dabfac51-192e-4adf-97f1-54eaa4c63c8b" />
+<img width="786" height="1240" alt="image" src="https://github.com/user-attachments/assets/b2c5ee5d-eb38-4aa5-acd8-b1f5a6d62fc8" />
+<img width="1100" height="876" alt="image" src="https://github.com/user-attachments/assets/d764ee78-4052-47fe-9d72-ea4f1098b180" />
+<img width="1040" height="1174" alt="image" src="https://github.com/user-attachments/assets/f6e3084b-0238-44f6-aaa7-b588a989da72" />
