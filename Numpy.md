@@ -585,5 +585,114 @@ so first dimension index -1 means in above 4th dimensional array:
 4th dimension index is 0, so what we get from the 3rd index is 3
 
 
+# checking datatype in array:
+<img width="1402" height="452" alt="image" src="https://github.com/user-attachments/assets/b8246d4f-019e-4eb8-a0ab-c90b84d4578f" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4])
+
+print(arr.dtype)
+```
+<img width="830" height="324" alt="image" src="https://github.com/user-attachments/assets/0c5b5132-f932-4104-bea9-e798dc885dc9" />
+<img width="1090" height="276" alt="image" src="https://github.com/user-attachments/assets/042dcfb7-6bf8-4e6b-b7e7-55da3aad5a1f" />
 
 
+```python
+import numpy as np
+
+arr = np.array(['apple', 'banana', 'cherry'])
+
+print(arr.dtype)
+```
+<img width="866" height="312" alt="image" src="https://github.com/user-attachments/assets/1e57a611-0c2d-47f4-a920-ff0fe5f0054b" />
+
+```python
+import numpy as np
+
+arr = np.array(['ae', 'ban', 'che'])
+
+print(arr.dtype)
+```
+
+<img width="772" height="290" alt="image" src="https://github.com/user-attachments/assets/4cdb7fb9-7869-4aec-b9ec-91cb7694b96b" />
+<img width="1904" height="482" alt="image" src="https://github.com/user-attachments/assets/2d8d4a3b-744d-4524-9595-87cb2b3025d4" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4], dtype='S')
+
+print(arr)
+print(arr.dtype)
+```
+<img width="838" height="308" alt="image" src="https://github.com/user-attachments/assets/c26a92df-5495-42a1-85f6-4581798d22cb" />
+
+<img width="904" height="320" alt="image" src="https://github.com/user-attachments/assets/f8276dc3-cdc7-47a1-a747-0dc7ec6e39b4" />
+
+<img width="844" height="364" alt="image" src="https://github.com/user-attachments/assets/85259641-13f4-4c26-970f-f1ff5e13381d" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4], dtype='i4')
+
+print(arr)
+print(arr.dtype)
+```
+
+<img width="830" height="374" alt="image" src="https://github.com/user-attachments/assets/a05a8b2a-5893-439a-8caf-404e0824dc21" />
+
+<img width="1810" height="760" alt="image" src="https://github.com/user-attachments/assets/66d88aef-c9f0-455b-a943-ef0257263bfb" />
+
+```python
+import numpy as np
+
+arr = np.array(['a', '2', '3'], dtype='i')
+```
+
+<img width="1330" height="510" alt="image" src="https://github.com/user-attachments/assets/34c4151c-47ce-4a5c-9f13-fa3707fd0bb9" />
+
+```python
+import numpy as np
+
+arr = np.array([1.1, 2.1, 3.1])
+
+newarr = arr.astype('i')
+
+print(newarr)
+print(newarr.dtype)
+
+```
+
+<img width="682" height="536" alt="image" src="https://github.com/user-attachments/assets/d4d605aa-4303-4605-8331-eef849f3c168" />
+<img width="1226" height="224" alt="image" src="https://github.com/user-attachments/assets/d3c8b121-bc5e-4ed1-b422-b9f110cb2505" />
+
+```python
+import numpy as np
+
+arr = np.array([1.1, 2.1, 3.1])
+
+newarr = arr.astype(int)
+
+print(newarr)
+print(newarr.dtype)
+
+```
+<img width="816" height="498" alt="image" src="https://github.com/user-attachments/assets/4c5d40a7-4411-47f0-beb7-1262dbcc316b" />
+
+<img width="902" height="230" alt="image" src="https://github.com/user-attachments/assets/f3bec41e-2d4c-4918-b6a6-32d9bc2dc287" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 0, 3])
+
+newarr = arr.astype(bool)
+
+print(newarr)
+print(newarr.dtype)
+```
+<img width="804" height="494" alt="image" src="https://github.com/user-attachments/assets/26615be9-ab30-4ce6-907f-e34d9ac020d2" />
+<img width="872" height="274" alt="image" src="https://github.com/user-attachments/assets/ec0f4753-237f-4d61-8fd2-50c9839d546a" />
