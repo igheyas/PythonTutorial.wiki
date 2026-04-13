@@ -696,3 +696,6 @@ print(newarr.dtype)
 ```
 <img width="804" height="494" alt="image" src="https://github.com/user-attachments/assets/26615be9-ab30-4ce6-907f-e34d9ac020d2" />
 <img width="872" height="274" alt="image" src="https://github.com/user-attachments/assets/ec0f4753-237f-4d61-8fd2-50c9839d546a" />
+
+######################Copy & View
+Source: https://www.w3schools.com/python/numpy/numpy_copy_vs_view.asp
