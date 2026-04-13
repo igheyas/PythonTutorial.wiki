@@ -696,6 +696,17 @@ print(newarr.dtype)
 ```
 <img width="804" height="494" alt="image" src="https://github.com/user-attachments/assets/26615be9-ab30-4ce6-907f-e34d9ac020d2" />
 <img width="872" height="274" alt="image" src="https://github.com/user-attachments/assets/ec0f4753-237f-4d61-8fd2-50c9839d546a" />
+##################int vs i
+<img width="1782" height="1066" alt="image" src="https://github.com/user-attachments/assets/b2259a30-dff5-427e-b58d-6320e8580d29" />
+<img width="1222" height="1068" alt="image" src="https://github.com/user-attachments/assets/a3d83104-c86c-4008-a651-440f571049b4" />
+<img width="1724" height="614" alt="image" src="https://github.com/user-attachments/assets/b78ee8a4-f468-43f7-9f8e-34329043582f" />
+
+<img width="1128" height="710" alt="image" src="https://github.com/user-attachments/assets/b6e10f30-cdcc-4215-9c2a-1ba2cf00e1fb" />
+
+
+<img width="890" height="1234" alt="image" src="https://github.com/user-attachments/assets/4df62655-69f1-4e0d-8475-eb7f8180f1b4" />
+
+<img width="1228" height="514" alt="image" src="https://github.com/user-attachments/assets/b47a59d3-a90c-4026-a3f7-573fe86511cb" />
 
 ######################Copy & View
 Source: https://www.w3schools.com/python/numpy/numpy_copy_vs_view.asp
