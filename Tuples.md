@@ -2,6 +2,14 @@
 ![image](https://github.com/user-attachments/assets/17ab2296-620e-4896-be24-b1cc5aa2cf06)
 ![image](https://github.com/user-attachments/assets/d9529fef-b6bb-4135-986a-812a3a7aafea)
 
+```python
+coordinates=(30,20,40)
+print(type(coordinates))
+```
+
+<img width="644" height="174" alt="image" src="https://github.com/user-attachments/assets/24b8fa8a-953d-4905-b337-c964e8ae4f0c" />
+
+
 Source:https://www.w3schools.com/python/python_tuples.asp
 
 ```python
