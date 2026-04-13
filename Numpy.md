@@ -271,7 +271,7 @@ mean_value = np.mean(a)
 print(mean_value)
 
 ```
-
+########################## Numpy Indexing ###################
 <img width="748" height="354" alt="image" src="https://github.com/user-attachments/assets/aa903469-7a17-416d-9784-d88af23be078" />
 <img width="586" height="348" alt="image" src="https://github.com/user-attachments/assets/6a4859e2-f717-4e48-a447-f4bc31cc6a44" />
 
@@ -491,3 +491,28 @@ print(arr.dtype)
 <img width="1058" height="954" alt="image" src="https://github.com/user-attachments/assets/a6de5e2e-b4e3-494e-bd39-4304a29a3271" />
 <img width="988" height="790" alt="image" src="https://github.com/user-attachments/assets/3a9ad42d-dc2e-4b10-ba8a-fa6212a3ea6e" />
 <img width="1112" height="742" alt="image" src="https://github.com/user-attachments/assets/b1b88964-156c-459d-bef3-6e61cec6ad68" />
+
+
+# ##############Numpy Index###################
+
+```python
+import numpy as np
+
+arr = np.array([[[[2,3],[3,4]],[[1,2],[2,2]]],[[[3,3],[2,2]],[[1,1],[4,4]]]])
+
+print(arr)
+```
+<img width="1432" height="706" alt="image" src="https://github.com/user-attachments/assets/d3f4d58f-5d58-4e20-a24b-d4119476cf81" />
+
+```python
+b=arr[1,0,1,1]
+print(b)
+```
+
+Note: first dimension 1 means
+<img width="206" height="202" alt="image" src="https://github.com/user-attachments/assets/7084639b-ab98-4148-bf6b-38886ced8f89" />
+
+2nd dimension 0 means what we get in first dimension, from there it will be: 
+<img width="144" height="98" alt="image" src="https://github.com/user-attachments/assets/262ce1b2-128f-49bb-9f40-5598e4b91268" />
+
+Third dimension 1 means what we get from 2nd dimensions:
