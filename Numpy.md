@@ -242,6 +242,21 @@ print(arr[0])
 ##### Test: three dimensional array:
 <img width="1226" height="402" alt="image" src="https://github.com/user-attachments/assets/0a4f773e-1acb-41b8-afa8-6ba6e5394e71" />
 
+###########################4th dimensional array
+```python
+import numpy as np
+
+arr = np.array([[[[2,3],[3,4]],[[1,2],[2,2]]],[[[3,3],[2,2]],[[1,1],[4,4]]]])
+
+print(arr)
+```
+<img width="1392" height="714" alt="image" src="https://github.com/user-attachments/assets/2244a2dd-5b7d-42e4-b0a1-7180e1afaf6e" />
+<img width="1830" height="534" alt="image" src="https://github.com/user-attachments/assets/c51a4de7-b944-41ac-9412-a0ccb226af95" />
+<img width="1192" height="746" alt="image" src="https://github.com/user-attachments/assets/610e6970-bec2-42c7-887f-b8c8c253e4e0" />
+<img width="1172" height="684" alt="image" src="https://github.com/user-attachments/assets/d0ca9f53-07ba-4d93-8260-dc85be0cb3d4" />
+<img width="1082" height="474" alt="image" src="https://github.com/user-attachments/assets/f4bbe5fc-ef9f-4561-960e-66b4098fd85f" />
+<img width="924" height="740" alt="image" src="https://github.com/user-attachments/assets/5fb65e8c-b860-452e-b1ac-36ced27b2ec3" />
+<img width="1194" height="768" alt="image" src="https://github.com/user-attachments/assets/a0878ae1-9a2d-4997-a43f-2f846132bf20" />
 
 ####################### Mean Estimation ################################
 
