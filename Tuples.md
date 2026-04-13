@@ -116,3 +116,25 @@ print(thistuple)
 ```
 <img width="1006" height="362" alt="image" src="https://github.com/user-attachments/assets/a1b7ac2f-6781-4764-aec3-74c94f7b5637" />
 <img width="1840" height="224" alt="image" src="https://github.com/user-attachments/assets/21886bd7-6d39-4b6f-bf0d-6df679fc7b07" />
+
+#####################Remove########################
+<img width="1958" height="672" alt="image" src="https://github.com/user-attachments/assets/62b4194d-1386-458e-97b9-d1459fc63a47" />
+
+```python
+thistuple = ("apple", "banana", "cherry")
+y = list(thistuple)
+y.remove("apple")
+thistuple = tuple(y)
+```
+<img width="904" height="358" alt="image" src="https://github.com/user-attachments/assets/eb22c66a-5039-4c4a-8949-8b2c4f115dbc" />
+<img width="966" height="326" alt="image" src="https://github.com/user-attachments/assets/8176b901-f270-4423-8b16-7f058aae49ba" />
+
+```python
+thistuple = ("apple", "banana", "cherry")
+del thistuple
+print(thistuple) #this will raise an error because the tuple no longer exists
+```
+
+<img width="2372" height="540" alt="image" src="https://github.com/user-attachments/assets/8f21a7c5-e7df-4db8-87e4-9acbe2e9d24d" />
+
+Source: https://www.w3schools.com/python/python_tuples_unpack.asp
