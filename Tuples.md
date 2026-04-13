@@ -56,3 +56,21 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaa
 <img width="1128" height="964" alt="image" src="https://github.com/user-attachments/assets/030ddd6f-9679-4bc6-bcc8-21b62fca639d" />
 <img width="930" height="810" alt="image" src="https://github.com/user-attachments/assets/6f73dbb2-4d35-4fb3-b5f2-1fa2e8dfafc2" />
 <img width="1156" height="400" alt="image" src="https://github.com/user-attachments/assets/343ee6f9-2e92-4c0f-a834-35e9c0d89290" />
+
+bbbbbbbbbbbbbbbbbbbbbb
+<img width="1060" height="448" alt="image" src="https://github.com/user-attachments/assets/0200d200-3700-4e96-9db0-a52967c5b4bd" />
+<img width="1948" height="402" alt="image" src="https://github.com/user-attachments/assets/4763acc7-a1ef-45d6-8834-b62e3256975e" />
+<img width="1568" height="764" alt="image" src="https://github.com/user-attachments/assets/ef22a3a5-d6f5-41f5-b4a5-44f4c15a7ff3" />
+<img width="1704" height="356" alt="image" src="https://github.com/user-attachments/assets/568bcd62-5eb9-4c64-8e1e-073ac907e018" />
+<img width="1624" height="762" alt="image" src="https://github.com/user-attachments/assets/d66960c1-d5c4-4a97-b8bc-661ce959e27f" />
+
+###############Access Tuples
+Source: https://www.w3schools.com/python/python_tuples_access.asp
+<img width="1292" height="974" alt="image" src="https://github.com/user-attachments/assets/a3105704-c983-4cae-abe5-dbd48581786a" />
+<img width="1706" height="238" alt="image" src="https://github.com/user-attachments/assets/199938fe-76d1-4e00-8d74-bb8720e09408" />
+<img width="1314" height="794" alt="image" src="https://github.com/user-attachments/assets/97e383c8-f323-4e20-84ba-aa427bd594f8" />
+<img width="1476" height="212" alt="image" src="https://github.com/user-attachments/assets/f9bc5f19-9fd4-4eb3-bc54-5469b16a6f6a" />
+<img width="1796" height="1064" alt="image" src="https://github.com/user-attachments/assets/d3f9e52e-ece6-476f-b185-477ae36752a7" />
+<img width="1824" height="536" alt="image" src="https://github.com/user-attachments/assets/472bb7f8-80fc-4961-a527-d0336be1750e" />
+<img width="1748" height="978" alt="image" src="https://github.com/user-attachments/assets/77e49dab-c851-4002-bc37-0e865b2be812" />
+<img width="1976" height="376" alt="image" src="https://github.com/user-attachments/assets/46a03486-182b-4603-bfc8-1778a95f5f32" />
