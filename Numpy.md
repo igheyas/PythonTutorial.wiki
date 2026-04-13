@@ -517,3 +517,51 @@ Note: first dimension 1 means
 
 Third dimension 1 means what we get from 2nd dimensions: [2,2]
 4th dimension index is meaning what we get from 3rd dimension (the last/2nd element) is 2.
+```python
+import numpy as np
+
+arr = np.array([[[[2,3],[3,4],[3,3]],[[1,2],[2,2],[3,3]]],[[[3,3],[2,2],[3,3]],[[1,1],[4,4],[3,3]]]])
+
+print(arr)
+```
+<img width="1776" height="814" alt="image" src="https://github.com/user-attachments/assets/64ea532b-bd0b-4c33-8314-3f075f76701e" />
+
+<img width="1960" height="696" alt="image" src="https://github.com/user-attachments/assets/61c5dc98-c764-42a9-aa1f-b4459c624872" />
+<img width="1076" height="200" alt="image" src="https://github.com/user-attachments/assets/e354202f-190c-4289-8483-907764905fd2" />
+<img width="1586" height="718" alt="image" src="https://github.com/user-attachments/assets/c173095d-b5f6-48c6-a76d-9851eb75bf60" />
+
+```python
+import numpy as np
+
+a = np.array([
+    [[1, 2], [3, 4]],
+    [[5, 6], [7, 8]]
+])
+
+print(a)
+print(a.shape)
+```
+<img width="936" height="198" alt="image" src="https://github.com/user-attachments/assets/fb5ff067-3e4e-42ac-b996-2748426b2a38" />
+
+```python
+import numpy as np
+
+a = np.array([
+    [[1, 2], [3, 4], [5, 6]],
+    [[7, 8], [9, 10]]
+])
+```
+<img width="1400" height="456" alt="image" src="https://github.com/user-attachments/assets/e3610d05-306b-4976-8dc8-a0f52d6af92e" />
+
+```python
+import numpy as np
+
+a = np.array([
+    [[1, 2], [3, 4], [5, 6]],
+    [[7, 8], [9, 10]]
+], dtype=object)
+
+print(a)
+```
+
+<img width="1506" height="532" alt="image" src="https://github.com/user-attachments/assets/09b6f633-9a9e-4dce-831c-aec79aaa26b2" />
