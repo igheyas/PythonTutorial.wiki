@@ -82,3 +82,37 @@ Source: https://www.w3schools.com/python/python_tuples_access.asp
 <img width="2032" height="432" alt="image" src="https://github.com/user-attachments/assets/fce8ae50-e49f-4ff0-9e40-3993a92a9779" />
 
 Source: https://www.w3schools.com/python/python_tuples_update.asp
+
+<img width="1592" height="962" alt="image" src="https://github.com/user-attachments/assets/83595685-ca09-41b6-a349-8d9db89910fa" />
+
+```python
+x = ("apple", "banana", "cherry")
+y = list(x)
+y[1] = "kiwi"
+x = tuple(y)
+
+print(x)
+```
+<img width="734" height="350" alt="image" src="https://github.com/user-attachments/assets/5fc21db1-cd74-4a1c-9bd4-571d1465221b" />
+<img width="1382" height="698" alt="image" src="https://github.com/user-attachments/assets/1e21c818-fb19-42bd-bb58-940ba6c9b0e8" />
+<img width="2028" height="530" alt="image" src="https://github.com/user-attachments/assets/51fea985-6286-4cce-8374-6325d9ab2aac" />
+
+```python
+thistuple = ("apple", "banana", "cherry")
+y = list(thistuple)
+y.append("orange")
+thistuple = tuple(y)
+```
+<img width="948" height="312" alt="image" src="https://github.com/user-attachments/assets/7eec08ff-c2c5-4dfc-ac7b-c94780382f9e" />
+<img width="1986" height="374" alt="image" src="https://github.com/user-attachments/assets/19d22ad9-17d2-4a9e-99ba-4e906f38462d" />
+
+```python
+thistuple = ("apple", "banana", "cherry")
+y = ("orange",)
+thistuple += y
+
+print(thistuple)
+
+```
+<img width="1006" height="362" alt="image" src="https://github.com/user-attachments/assets/a1b7ac2f-6781-4764-aec3-74c94f7b5637" />
+<img width="1840" height="224" alt="image" src="https://github.com/user-attachments/assets/21886bd7-6d39-4b6f-bf0d-6df679fc7b07" />
