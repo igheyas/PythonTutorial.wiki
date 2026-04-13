@@ -763,3 +763,5 @@ print(x)
 <img width="1040" height="1174" alt="image" src="https://github.com/user-attachments/assets/f6e3084b-0238-44f6-aaa7-b588a989da72" />
 <img width="1588" height="916" alt="image" src="https://github.com/user-attachments/assets/8f87e7b5-b4f0-4a50-953b-771c5a4957f9" />
 <img width="1502" height="534" alt="image" src="https://github.com/user-attachments/assets/81fcd730-ff70-4c99-bcf4-fd612bd947b6" />
+
+Source: https://www.w3schools.com/python/python_tuples_unpack.asp
