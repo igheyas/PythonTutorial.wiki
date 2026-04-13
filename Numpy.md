@@ -580,7 +580,7 @@ so first dimension index -1 means in above 4th dimensional array:
 
 3rd element 0 meand what we get in 2nd dimension
 <img width="154" height="60" alt="image" src="https://github.com/user-attachments/assets/b00ab07d-dd24-40f8-8319-1b1c75ceb3c1" />
-<img width="154" height="60" alt="image" src="https://github.com/user-attachments/assets/b00ab07d-dd24-40f8-8319-1b1c75ceb3c1" />
+
 
 4th dimension index is 0, so what we get from the 3rd index is 3
 
