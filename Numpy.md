@@ -515,4 +515,5 @@ Note: first dimension 1 means
 2nd dimension 0 means what we get in first dimension, from there it will be: 
 <img width="144" height="98" alt="image" src="https://github.com/user-attachments/assets/262ce1b2-128f-49bb-9f40-5598e4b91268" />
 
-Third dimension 1 means what we get from 2nd dimensions:
+Third dimension 1 means what we get from 2nd dimensions: [2,2]
+4th dimension index is meaning what we get from 3rd dimension (the last/2nd element) is 2.
