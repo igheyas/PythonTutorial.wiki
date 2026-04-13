@@ -565,3 +565,25 @@ print(a)
 ```
 
 <img width="1506" height="532" alt="image" src="https://github.com/user-attachments/assets/09b6f633-9a9e-4dce-831c-aec79aaa26b2" />
+
+# -1 index
+<img width="1830" height="1044" alt="image" src="https://github.com/user-attachments/assets/ffb69f1a-89ce-4530-a641-482f094758e0" />
+-1 index means the last block, vector or element.
+
+so first dimension index -1 means in above 4th dimensional array:
+<img width="382" height="312" alt="image" src="https://github.com/user-attachments/assets/65c1275c-f3b6-4449-a61b-5c729fc3a266" />
+<img width="382" height="312" alt="image" src="https://github.com/user-attachments/assets/65c1275c-f3b6-4449-a61b-5c729fc3a266" />
+
+2nd dimension index 0 means from what we get in first index:
+<img width="330" height="170" alt="image" src="https://github.com/user-attachments/assets/b2fd6df2-f78b-4fb3-a54b-18d78723abb0" />
+<img width="330" height="170" alt="image" src="https://github.com/user-attachments/assets/b2fd6df2-f78b-4fb3-a54b-18d78723abb0" />
+
+3rd element 0 meand what we get in 2nd dimension
+<img width="154" height="60" alt="image" src="https://github.com/user-attachments/assets/b00ab07d-dd24-40f8-8319-1b1c75ceb3c1" />
+<img width="154" height="60" alt="image" src="https://github.com/user-attachments/assets/b00ab07d-dd24-40f8-8319-1b1c75ceb3c1" />
+
+4th dimension index is 0, so what we get from the 3rd index is 3
+
+
+
+
