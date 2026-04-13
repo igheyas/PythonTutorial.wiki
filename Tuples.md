@@ -47,3 +47,12 @@ print(thistuple)
 <img width="1548" height="328" alt="image" src="https://github.com/user-attachments/assets/b4c31bee-44e3-427f-a095-9578c29fe518" />
 <img width="1292" height="808" alt="image" src="https://github.com/user-attachments/assets/730b2f23-f3d5-4acb-b8fd-d91146e46f22" />
 <img width="1812" height="496" alt="image" src="https://github.com/user-attachments/assets/03893c2c-a783-4b40-bc3f-c18bb4734c52" />
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaa
+<img width="1364" height="914" alt="image" src="https://github.com/user-attachments/assets/0311038e-205c-4fae-ac7d-40c3e9f24f23" />
+
+<img width="1094" height="926" alt="image" src="https://github.com/user-attachments/assets/27b23064-3451-48a3-9680-99aa2a175aec" />
+<img width="1020" height="1082" alt="image" src="https://github.com/user-attachments/assets/eb001d60-a5d8-4ef1-a873-0c796a0e04a9" />
+<img width="1128" height="964" alt="image" src="https://github.com/user-attachments/assets/030ddd6f-9679-4bc6-bcc8-21b62fca639d" />
+<img width="930" height="810" alt="image" src="https://github.com/user-attachments/assets/6f73dbb2-4d35-4fb3-b5f2-1fa2e8dfafc2" />
+<img width="1156" height="400" alt="image" src="https://github.com/user-attachments/assets/343ee6f9-2e92-4c0f-a834-35e9c0d89290" />
