@@ -888,3 +888,70 @@ print(newarr)
 # Iterating
 
 Source: https://www.w3schools.com/python/numpy/numpy_array_iterating.asp
+
+<img width="1538" height="942" alt="image" src="https://github.com/user-attachments/assets/01326e5e-74d7-4a20-a0ec-e43a46b17128" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3])
+
+for x in arr:
+  print(x)
+```
+<img width="660" height="436" alt="image" src="https://github.com/user-attachments/assets/4efc967b-2ff8-4fb4-85b1-5d6c7a69765a" />
+<img width="1022" height="488" alt="image" src="https://github.com/user-attachments/assets/5adfe088-e023-4a6c-861e-11408fcd4c80" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3], [4, 5, 6]])
+
+for x in arr:
+  print(x)
+```
+<img width="974" height="388" alt="image" src="https://github.com/user-attachments/assets/34bbb126-ab93-4dc2-a3e5-604786afa949" />
+
+<img width="1524" height="584" alt="image" src="https://github.com/user-attachments/assets/d884e107-efce-4d5e-89af-c1e6c5776a78" />
+
+```python
+
+import numpy as np
+
+arr = np.array([[1, 2, 3], [4, 5, 6]])
+
+for x in arr:
+  for y in x:
+    print(y)
+```
+<img width="942" height="572" alt="image" src="https://github.com/user-attachments/assets/31d8c800-aa57-47c9-9e7e-b6477abca9ea" />
+
+My Note: when you iterate, each loop will print one dimension from outermost side: so if the first diimension contains two blocks--it will print each block, next loop will print arrays and the next loop will show the individual elements:
+
+<img width="1186" height="474" alt="image" src="https://github.com/user-attachments/assets/5d60c9d0-116c-4914-a1e2-2b2f5c4e6715" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]]])
+
+for x in arr:
+  print(x)
+```
+<img width="1384" height="486" alt="image" src="https://github.com/user-attachments/assets/01b0516c-7e4c-48d5-b05f-b5d3afcb26ca" />
+
+<img width="1482" height="386" alt="image" src="https://github.com/user-attachments/assets/3f29a476-e50b-47b5-8025-c94a21f98e26" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]]])
+
+for x in arr:
+  for y in x:
+    for z in y:
+      print(z)
+```
+
+<img width="1302" height="798" alt="image" src="https://github.com/user-attachments/assets/d596acee-769e-47b3-9d07-a102042ffa41" />
+
