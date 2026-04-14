@@ -765,3 +765,33 @@ print(x)
 <img width="1502" height="534" alt="image" src="https://github.com/user-attachments/assets/81fcd730-ff70-4c99-bcf4-fd612bd947b6" />
 
 Source:https://www.w3schools.com/python/numpy/numpy_array_shape.asp
+
+<img width="2022" height="1088" alt="image" src="https://github.com/user-attachments/assets/6d6e0701-fce0-47ef-ae0e-72e9445ecbd8" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3, 4], [5, 6, 7, 8]])
+
+print(arr.shape)
+```
+<img width="1108" height="328" alt="image" src="https://github.com/user-attachments/assets/26cd0040-b306-4fa7-affb-7a02c82e5fe9" />
+
+The shape is saying: there are two vectors and each vector has 4 elements
+
+<img width="1952" height="414" alt="image" src="https://github.com/user-attachments/assets/81cf0dab-969d-4497-bdb7-d9aab9d89de3" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4], ndmin=5)
+
+print(arr)
+print('shape of array :', arr.shape)
+```
+
+<img width="852" height="372" alt="image" src="https://github.com/user-attachments/assets/7ea0d8c0-1502-46c4-b95c-1b141344df55" />
+
+<img width="1800" height="386" alt="image" src="https://github.com/user-attachments/assets/3188bf3b-1889-4bc4-a401-2029c6e52ed2" />
+
+Source: https://www.w3schools.com/python/numpy/numpy_array_reshape.asp
