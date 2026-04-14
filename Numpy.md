@@ -978,3 +978,25 @@ for x in np.nditer(arr, flags=['buffered'], op_dtypes=['S']):
   print(x)
 ```
 <img width="1212" height="414" alt="image" src="https://github.com/user-attachments/assets/10c1860a-46fb-4d69-9a55-e478f9261cc2" />
+<img width="1438" height="530" alt="image" src="https://github.com/user-attachments/assets/526c3807-cd25-43ce-8296-1f7ca88bb7b4" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3, 4], [5, 6, 7, 8]])
+
+for x in np.nditer(arr[:, ::2]):
+  print(x)
+```
+
+<img width="862" height="440" alt="image" src="https://github.com/user-attachments/assets/5fe19832-0b32-4c12-b598-d0bce5633991" />
+<img width="1546" height="516" alt="image" src="https://github.com/user-attachments/assets/80bb1ba8-0184-4a40-8640-cab2af676811" />
+<img width="974" height="1004" alt="image" src="https://github.com/user-attachments/assets/30703aca-09f1-4894-a09f-ef6153a1eaed" />
+<img width="1004" height="564" alt="image" src="https://github.com/user-attachments/assets/66951b9f-4ab1-4302-aef0-9054964f4d51" />
+<img width="936" height="534" alt="image" src="https://github.com/user-attachments/assets/696647a7-1411-4be8-b60c-7a92afbd946f" />
+<img width="906" height="562" alt="image" src="https://github.com/user-attachments/assets/2625bcde-7708-47eb-a05a-3dc418edac5f" />
+<img width="936" height="474" alt="image" src="https://github.com/user-attachments/assets/3ee43cd0-0040-4c02-9c03-b18e3ef80017" />
+<img width="800" height="642" alt="image" src="https://github.com/user-attachments/assets/b830f5a0-d44c-4102-b4b0-34a9fc3db59f" />
+<img width="800" height="764" alt="image" src="https://github.com/user-attachments/assets/b4957b23-77a0-438e-bf32-97a8417ce506" />
+<img width="1298" height="844" alt="image" src="https://github.com/user-attachments/assets/444bdbc2-2d09-40ff-9e92-8f1708449e59" />
+<img width="1032" height="540" alt="image" src="https://github.com/user-attachments/assets/d933f15b-c62d-4cc4-85e0-abfe0c9923c0" />
