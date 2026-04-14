@@ -2,7 +2,7 @@
 
 1. [Python Tuple](https://github.com/igheyas/PythonTutorial/wiki/Tuples)
 
-2. [python List]()
+2. [python List](https://github.com/igheyas/PythonTutorial/wiki/python-List)
 
 [Python For Loop](https://github.com/igheyas/PythonTutorial/wiki/For%20loops)
 
