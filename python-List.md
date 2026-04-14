@@ -54,4 +54,61 @@ source:
 
 <img width="1288" height="604" alt="image" src="https://github.com/user-attachments/assets/4e3ade9b-87d2-4769-ab77-6b8c1043f894" />
 
+```python
+thislist = ["apple", "banana", "cherry"]
+print(thislist[1])
+```
+<img width="1574" height="232" alt="image" src="https://github.com/user-attachments/assets/df0c2187-c41a-4450-a4c9-4717a63549ee" />
+<img width="884" height="606" alt="image" src="https://github.com/user-attachments/assets/c331705b-002d-4e97-a20e-1e9640595e99" />
 
+```python
+thislist = ["apple", "banana", "cherry"]
+print(thislist[-1])
+```
+<img width="1500" height="258" alt="image" src="https://github.com/user-attachments/assets/fd995a4b-aca1-41b3-818f-7ad7bc89ef3d" />
+
+<img width="1142" height="412" alt="image" src="https://github.com/user-attachments/assets/50ab8de6-70b6-4af0-b582-784a272d05c5" />
+
+```python
+thislist = ["apple", "banana", "cherry", "orange", "kiwi", "melon", "mango"]
+print(thislist[2:5])
+```
+<img width="1778" height="464" alt="image" src="https://github.com/user-attachments/assets/6cde4a77-ed9c-453c-beb9-b640a826a3ad" />
+
+```python
+thislist = ["apple", "banana", "cherry", "orange", "kiwi", "melon", "mango"]
+print(thislist[:4])
+```
+<img width="1918" height="284" alt="image" src="https://github.com/user-attachments/assets/607d60e3-f1aa-4f56-bcf6-5da9bafcb23a" />
+
+<img width="1330" height="280" alt="image" src="https://github.com/user-attachments/assets/d66a1327-3f4b-4b55-8a4f-6940a9139eee" />
+
+```python
+thislist = ["apple", "banana", "cherry", "orange", "kiwi", "melon", "mango"]
+print(thislist[2:])
+```
+<img width="1958" height="358" alt="image" src="https://github.com/user-attachments/assets/cea4f6ce-a5b8-4024-89b5-9fc9cd4a9480" />
+
+<img width="1082" height="354" alt="image" src="https://github.com/user-attachments/assets/a57a5e1e-5b3b-44f6-b9d6-33e5ceaf900f" />
+
+
+```python
+thislist = ["apple", "banana", "cherry", "orange", "kiwi", "melon", "mango"]
+print(thislist[-4:-1])
+
+```
+<img width="1678" height="284" alt="image" src="https://github.com/user-attachments/assets/9eb3451f-d56b-4f49-af84-77f31f1b5298" />
+
+<img width="988" height="388" alt="image" src="https://github.com/user-attachments/assets/2df5c01a-4fc9-4559-b57a-9e9c5c3a9bea" />
+
+```python
+thislist = ["apple", "banana", "cherry"]
+if "apple" in thislist:
+  print("Yes, 'apple' is in the fruits list")
+```
+
+<img width="1770" height="274" alt="image" src="https://github.com/user-attachments/assets/5ba6031a-b857-4197-b581-446b671d8dc3" />
+<img width="1284" height="658" alt="image" src="https://github.com/user-attachments/assets/94b750bb-cfb3-41a3-9567-0e29ead6e03c" />
+<img width="1174" height="476" alt="image" src="https://github.com/user-attachments/assets/02bac41a-1ee0-4bea-84e1-a76710ef0f22" />
+
+Source: https://www.w3schools.com/python/python_lists_change.asp
