@@ -2,6 +2,8 @@
 
 1. [Python Tuple](https://github.com/igheyas/PythonTutorial/wiki/Tuples)
 
+2. [python List]()
+
 [Python For Loop](https://github.com/igheyas/PythonTutorial/wiki/For%20loops)
 
 [While Loop](https://github.com/igheyas/PythonTutorial/wiki/While-Loop)
