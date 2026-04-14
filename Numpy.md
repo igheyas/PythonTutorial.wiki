@@ -835,3 +835,21 @@ print(newarr)
 ```
 
 <img width="1384" height="744" alt="image" src="https://github.com/user-attachments/assets/6964bd5a-01ea-4642-8867-c6c11bb3cc7b" />
+
+<img width="890" height="394" alt="image" src="https://github.com/user-attachments/assets/dd54912d-be40-48b7-a611-86353ff8b607" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7, 8])
+
+print(arr.reshape(2, 4).base)
+```
+<img width="1006" height="324" alt="image" src="https://github.com/user-attachments/assets/0416b769-289e-4012-b0e4-8d57d315aaff" />
+ It returns the original array--not the reshaped version. 
+
+<img width="1518" height="304" alt="image" src="https://github.com/user-attachments/assets/d3fadfdc-8abc-4da9-97ca-f5d6f7903fac" />
+
+<img width="976" height="168" alt="image" src="https://github.com/user-attachments/assets/9eb77192-2c19-4df3-8665-985125cedac7" />
+<img width="876" height="482" alt="image" src="https://github.com/user-attachments/assets/0fd63122-ca70-44d7-86e1-e2761614fb87" />
+
