@@ -171,3 +171,4 @@ print(thislist)
 ```
 <img width="2026" height="480" alt="image" src="https://github.com/user-attachments/assets/5e3516e6-0959-4280-b5f3-853162f167bb" />
 
+Source: https://www.w3schools.com/python/python_lists_add.asp
