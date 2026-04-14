@@ -48,3 +48,6 @@ thislist = list(("apple", "banana", "cherry")) # note the double round-brackets
 print(thislist)
 ```
 <img width="1660" height="220" alt="image" src="https://github.com/user-attachments/assets/fbb00c21-2f19-4f9c-ae8d-c945eef8ec9d" />
+
+source: 
+<img width="1660" height="220" alt="image" src="https://github.com/user-attachments/assets/82715e9b-9e10-4be3-8b16-e8dd5d2b05e9" />
