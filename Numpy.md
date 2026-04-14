@@ -1021,3 +1021,52 @@ for x in np.nditer(arr[:, ::2]):
 <img width="914" height="458" alt="image" src="https://github.com/user-attachments/assets/10427980-75d4-4c55-ae13-804a03ce320f" />
 
 Source: https://www.w3schools.com/python/numpy/numpy_array_join.asp
+<img width="1938" height="700" alt="image" src="https://github.com/user-attachments/assets/267d1d05-bdba-41bf-bb20-f13a47db0b7e" />
+<img width="1938" height="700" alt="image" src="https://github.com/user-attachments/assets/267d1d05-bdba-41bf-bb20-f13a47db0b7e" />
+
+```python
+import numpy as np
+
+arr1 = np.array([1, 2, 3])
+
+arr2 = np.array([4, 5, 6])
+
+arr = np.concatenate((arr1, arr2))
+
+print(arr)
+```
+<img width="802" height="440" alt="image" src="https://github.com/user-attachments/assets/8cd545ba-54d2-463f-a5a6-f0d6f04350f9" />
+
+<img width="846" height="232" alt="image" src="https://github.com/user-attachments/assets/034f0ee6-46ab-44af-a0bb-794632ad41fc" />
+
+```python
+import numpy as np
+
+arr1 = np.array([[1, 2], [3, 4]])
+
+arr2 = np.array([[5, 6], [7, 8]])
+
+arr = np.concatenate((arr1, arr2), axis=1)
+
+print(arr)
+```
+<img width="944" height="670" alt="image" src="https://github.com/user-attachments/assets/bd3ba7af-2b98-4dc0-beb6-2461f58b325b" />
+<img width="944" height="670" alt="image" src="https://github.com/user-attachments/assets/bd3ba7af-2b98-4dc0-beb6-2461f58b325b" />
+<img width="928" height="784" alt="image" src="https://github.com/user-attachments/assets/14d6b03a-9965-4f65-9504-0f3e3a607e05" />
+<img width="928" height="784" alt="image" src="https://github.com/user-attachments/assets/14d6b03a-9965-4f65-9504-0f3e3a607e05" />
+<img width="1916" height="706" alt="image" src="https://github.com/user-attachments/assets/28e3b3d2-b884-4a45-8c6f-ad80af4802f1" />
+<img width="1916" height="706" alt="image" src="https://github.com/user-attachments/assets/28e3b3d2-b884-4a45-8c6f-ad80af4802f1" />
+
+```python
+import numpy as np
+
+arr1 = np.array([1, 2, 3])
+
+arr2 = np.array([4, 5, 6])
+
+arr = np.stack((arr1, arr2), axis=1)
+
+print(arr)
+```
+<img width="1136" height="542" alt="image" src="https://github.com/user-attachments/assets/8fb081c3-cda4-4930-8c69-48ac32733204" />
+<img width="1136" height="542" alt="image" src="https://github.com/user-attachments/assets/8fb081c3-cda4-4930-8c69-48ac32733204" />
