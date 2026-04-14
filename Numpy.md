@@ -884,3 +884,7 @@ print(newarr)
 
 
 <img width="860" height="304" alt="image" src="https://github.com/user-attachments/assets/3a99f06d-349f-4eab-8e88-1a4d0aa789b0" />
+
+# Iterating
+
+Source: https://www.w3schools.com/python/numpy/numpy_array_iterating.asp
