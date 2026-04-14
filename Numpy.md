@@ -1070,3 +1070,55 @@ print(arr)
 ```
 <img width="1136" height="542" alt="image" src="https://github.com/user-attachments/assets/8fb081c3-cda4-4930-8c69-48ac32733204" />
 <img width="1136" height="542" alt="image" src="https://github.com/user-attachments/assets/8fb081c3-cda4-4930-8c69-48ac32733204" />
+<img width="1026" height="612" alt="image" src="https://github.com/user-attachments/assets/5e662825-61cd-4178-aa9e-7c3180721095" />
+<img width="1026" height="612" alt="image" src="https://github.com/user-attachments/assets/5e662825-61cd-4178-aa9e-7c3180721095" />
+
+<img width="1238" height="384" alt="image" src="https://github.com/user-attachments/assets/62f666f4-21bb-47e0-9086-096d5e4dc0e5" />
+<img width="1238" height="384" alt="image" src="https://github.com/user-attachments/assets/62f666f4-21bb-47e0-9086-096d5e4dc0e5" />
+
+```python
+import numpy as np
+
+arr1 = np.array([1, 2, 3])
+
+arr2 = np.array([4, 5, 6])
+
+arr = np.hstack((arr1, arr2))
+
+print(arr)
+```
+
+<img width="768" height="458" alt="image" src="https://github.com/user-attachments/assets/e58e254c-abbe-4ca4-a855-e8627f5d9559" />
+
+<img width="1222" height="398" alt="image" src="https://github.com/user-attachments/assets/f529b101-1950-43cc-aa39-dd6300f77f32" />
+
+```python
+import numpy as np
+
+arr1 = np.array([1, 2, 3])
+
+arr2 = np.array([4, 5, 6])
+
+arr = np.vstack((arr1, arr2))
+
+print(arr)
+```
+<img width="818" height="484" alt="image" src="https://github.com/user-attachments/assets/e7f50173-dc58-4db8-aa7e-e382aafd8486" />
+
+<img width="1052" height="544" alt="image" src="https://github.com/user-attachments/assets/586af508-eeeb-4989-a705-9ef1ffbf53f3" />
+
+<img width="1592" height="404" alt="image" src="https://github.com/user-attachments/assets/337fd311-345b-4e5f-add2-21d43716cd14" />
+
+```python
+import numpy as np
+
+arr1 = np.array([1, 2, 3])
+
+arr2 = np.array([4, 5, 6])
+
+arr = np.dstack((arr1, arr2))
+
+print(arr)
+```
+<img width="732" height="536" alt="image" src="https://github.com/user-attachments/assets/ecc54f58-d6ca-4745-a129-2686361da251" />
+
