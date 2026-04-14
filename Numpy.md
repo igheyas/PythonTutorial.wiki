@@ -822,3 +822,16 @@ newarr = arr.reshape(2, 3, 2)
 print(newarr)
 ```
 <img width="1022" height="596" alt="image" src="https://github.com/user-attachments/assets/b35398d6-ee63-4252-8c60-e8ef89bd3460" />
+<img width="1928" height="606" alt="image" src="https://github.com/user-attachments/assets/ea78d725-0f4d-4b92-8b71-a0e95a121368" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7, 8])
+
+newarr = arr.reshape(3, 3)
+
+print(newarr)
+```
+
+<img width="1384" height="744" alt="image" src="https://github.com/user-attachments/assets/6964bd5a-01ea-4642-8867-c6c11bb3cc7b" />
