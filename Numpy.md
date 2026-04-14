@@ -1122,7 +1122,7 @@ print(arr)
 ```
 <img width="732" height="536" alt="image" src="https://github.com/user-attachments/assets/ecc54f58-d6ca-4745-a129-2686361da251" />
 
-Source: https://www.w3schools.com/python/numpy/numpy_array_split.asp
+
 <img width="1752" height="888" alt="image" src="https://github.com/user-attachments/assets/2d0b108a-af7e-437e-b8af-1527308c5f9b" />
 
 ```python
@@ -1155,3 +1155,17 @@ print(a.T)
 <img width="568" height="404" alt="image" src="https://github.com/user-attachments/assets/280fcd1b-f7f6-4e24-827e-a156d57ee92c" />
 <img width="1752" height="430" alt="image" src="https://github.com/user-attachments/assets/c38a69fa-4d5a-4a8d-bcee-ac6510c53caf" />
 <img width="1458" height="954" alt="image" src="https://github.com/user-attachments/assets/20e5412e-5018-43bb-9af0-f34d2b81ee0c" />
+<img width="698" height="452" alt="image" src="https://github.com/user-attachments/assets/622b29ce-ae09-4f9d-9410-2c21760d8562" />
+<img width="1446" height="1064" alt="image" src="https://github.com/user-attachments/assets/7016e0e0-de73-4b3e-a1c0-e6e3f1bdb963" />
+<img width="1146" height="464" alt="image" src="https://github.com/user-attachments/assets/e3e40acc-53f8-41f3-b622-8fc87d4db346" />
+
+<img width="828" height="552" alt="image" src="https://github.com/user-attachments/assets/d1810a09-b116-4597-a918-03e05215abc9" />
+<img width="1440" height="790" alt="image" src="https://github.com/user-attachments/assets/36ef97ba-ba44-41d2-be68-c8c1d4b9f1cb" />
+<img width="708" height="1002" alt="image" src="https://github.com/user-attachments/assets/ed723068-3b2d-4dbc-8991-9918e45458a2" />
+<img width="1282" height="1078" alt="image" src="https://github.com/user-attachments/assets/c2dad1bc-3d99-43bf-8d78-acc6a6254a4d" />
+<img width="1090" height="644" alt="image" src="https://github.com/user-attachments/assets/229f0e46-d336-49e1-bbf7-2c1aa42470e4" />
+<img width="1506" height="528" alt="image" src="https://github.com/user-attachments/assets/8bcb1cac-e06a-4e4f-ac5f-36b117da4581" />
+<img width="1052" height="940" alt="image" src="https://github.com/user-attachments/assets/0e8a015c-0d7c-4f5a-88a6-900a1e1523bf" />
+<img width="754" height="420" alt="image" src="https://github.com/user-attachments/assets/a5e5469c-42cc-458b-ab9b-87d79a1475e1" />
+
+# Source: https://www.w3schools.com/python/numpy/numpy_array_split.asp
