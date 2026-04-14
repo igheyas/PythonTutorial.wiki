@@ -1122,3 +1122,4 @@ print(arr)
 ```
 <img width="732" height="536" alt="image" src="https://github.com/user-attachments/assets/ecc54f58-d6ca-4745-a129-2686361da251" />
 
+Source: https://www.w3schools.com/python/numpy/numpy_array_split.asp
