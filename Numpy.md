@@ -795,3 +795,30 @@ print('shape of array :', arr.shape)
 <img width="1800" height="386" alt="image" src="https://github.com/user-attachments/assets/3188bf3b-1889-4bc4-a401-2029c6e52ed2" />
 
 Source: https://www.w3schools.com/python/numpy/numpy_array_reshape.asp
+
+<img width="1604" height="870" alt="image" src="https://github.com/user-attachments/assets/ce606841-baaa-440d-84f1-90287140b0ad" />
+<img width="1110" height="288" alt="image" src="https://github.com/user-attachments/assets/6e1d7745-c229-42e7-b5fd-7f3fd237241d" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
+
+newarr = arr.reshape(4, 3)
+
+print(newarr)
+```
+
+<img width="1124" height="486" alt="image" src="https://github.com/user-attachments/assets/817fbe8c-f9fa-49c2-aa18-74662877deb4" />
+<img width="1700" height="470" alt="image" src="https://github.com/user-attachments/assets/bce9e632-76ed-48ef-8738-85ead2c06baf" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
+
+newarr = arr.reshape(2, 3, 2)
+
+print(newarr)
+```
+<img width="1022" height="596" alt="image" src="https://github.com/user-attachments/assets/b35398d6-ee63-4252-8c60-e8ef89bd3460" />
