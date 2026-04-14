@@ -1167,5 +1167,35 @@ print(a.T)
 <img width="1506" height="528" alt="image" src="https://github.com/user-attachments/assets/8bcb1cac-e06a-4e4f-ac5f-36b117da4581" />
 <img width="1052" height="940" alt="image" src="https://github.com/user-attachments/assets/0e8a015c-0d7c-4f5a-88a6-900a1e1523bf" />
 <img width="754" height="420" alt="image" src="https://github.com/user-attachments/assets/a5e5469c-42cc-458b-ab9b-87d79a1475e1" />
+# Uneven Array with object type
+
+```python
+import numpy as np
+
+a = np.array([[[1,2,4],[5,7,8]],[[6,9]]],dtype='O')
+print(a)
+```
+<img width="956" height="282" alt="image" src="https://github.com/user-attachments/assets/42ed4d04-2911-4959-bca9-3cb01ee45e58" />
+<img width="1516" height="676" alt="image" src="https://github.com/user-attachments/assets/3f6becad-9659-4c4b-a62a-5ec81590f8fa" />
+<img width="1322" height="944" alt="image" src="https://github.com/user-attachments/assets/f624fcf9-e610-4277-8810-93420127fc6a" />
+<img width="1022" height="1004" alt="image" src="https://github.com/user-attachments/assets/66fa5e5f-048d-433e-aa0a-f4a013a51706" />
+<img width="1218" height="1046" alt="image" src="https://github.com/user-attachments/assets/0c853795-ec8f-4a49-a9f9-4b8caada252a" />
+<img width="948" height="782" alt="image" src="https://github.com/user-attachments/assets/8a9cc5a0-7243-45c9-b31f-f2ac846aea3b" />
+<img width="1138" height="836" alt="image" src="https://github.com/user-attachments/assets/e4c69610-a48a-49af-8e1b-2fb018db5178" />
+<img width="1744" height="1082" alt="image" src="https://github.com/user-attachments/assets/852c0654-29da-4bf8-b151-b33fecd1647d" />
+<img width="1238" height="596" alt="image" src="https://github.com/user-attachments/assets/4156686f-1039-4178-ad4c-5af513f31bdb" />
+<img width="1046" height="1078" alt="image" src="https://github.com/user-attachments/assets/dd5df4d1-b484-4995-8d50-bd778881fbde" />
+<img width="910" height="810" alt="image" src="https://github.com/user-attachments/assets/3612112c-d3f6-437c-a853-4a0025a1b720" />
+<img width="1006" height="762" alt="image" src="https://github.com/user-attachments/assets/8fbf2bd5-5d56-45b4-922a-cee6f88f8542" />
+<img width="986" height="910" alt="image" src="https://github.com/user-attachments/assets/64d2b16e-9b8e-49cd-b2c7-5917f54cedcb" />
+<img width="1084" height="702" alt="image" src="https://github.com/user-attachments/assets/75b0a15c-3aa5-483f-9824-911ce831dafc" />
+<img width="1494" height="1096" alt="image" src="https://github.com/user-attachments/assets/108e698e-34e0-4a45-86e1-d9ddd3895a1b" />
+<img width="1078" height="914" alt="image" src="https://github.com/user-attachments/assets/43ccd45c-3355-4db9-85c8-99c098c213e1" />
+<img width="842" height="608" alt="image" src="https://github.com/user-attachments/assets/8e5d9732-474b-450b-bb5f-c91bd0f21530" />
+<img width="874" height="608" alt="image" src="https://github.com/user-attachments/assets/8f02baee-e0a2-4af3-8320-8752d9de8a1c" />
+<img width="1064" height="802" alt="image" src="https://github.com/user-attachments/assets/a76f0e3f-8339-4eff-9386-d1a089829db5" />
+<img width="1252" height="1164" alt="image" src="https://github.com/user-attachments/assets/e0fd2721-a45d-420c-8d2d-da27dd1016a9" />
+<img width="812" height="296" alt="image" src="https://github.com/user-attachments/assets/c1ef937f-7540-4f84-8b40-f1418eab32a2" />
+
 
 # Source: https://www.w3schools.com/python/numpy/numpy_array_split.asp
