@@ -955,3 +955,26 @@ for x in arr:
 
 <img width="1302" height="798" alt="image" src="https://github.com/user-attachments/assets/d596acee-769e-47b3-9d07-a102042ffa41" />
 
+<img width="1960" height="784" alt="image" src="https://github.com/user-attachments/assets/7892841a-e483-443a-818d-94b5778665d4" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2], [3, 4]], [[5, 6], [7, 8]]])
+
+for x in np.nditer(arr):
+  print(x)
+```
+<img width="978" height="586" alt="image" src="https://github.com/user-attachments/assets/9b5f9f33-f060-47f4-a3ba-735971c9102e" />
+
+<img width="1960" height="632" alt="image" src="https://github.com/user-attachments/assets/525b8b9a-d955-4525-8d9e-2d771aed9998" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3])
+
+for x in np.nditer(arr, flags=['buffered'], op_dtypes=['S']):
+  print(x)
+```
+<img width="1212" height="414" alt="image" src="https://github.com/user-attachments/assets/10c1860a-46fb-4d69-9a55-e478f9261cc2" />
