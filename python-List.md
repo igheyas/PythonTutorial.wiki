@@ -112,3 +112,52 @@ if "apple" in thislist:
 <img width="1174" height="476" alt="image" src="https://github.com/user-attachments/assets/02bac41a-1ee0-4bea-84e1-a76710ef0f22" />
 
 Source: https://www.w3schools.com/python/python_lists_change.asp
+
+<img width="994" height="600" alt="image" src="https://github.com/user-attachments/assets/bb6edd95-6eeb-495f-b6c7-773d2aa65a5b" />
+
+```python
+thislist = ["apple", "banana", "cherry"]
+thislist[1] = "blackcurrant"
+print(thislist)
+```
+<img width="1814" height="348" alt="image" src="https://github.com/user-attachments/assets/2240b412-3851-4796-9fb4-f9fdb3fe10f0" />
+<img width="1878" height="432" alt="image" src="https://github.com/user-attachments/assets/ef4b6ece-ad60-488e-97c3-5b595ac12c2b" />
+
+```python
+thislist = ["apple", "banana", "cherry", "orange", "kiwi", "mango"]
+thislist[1:3] = ["blackcurrant", "watermelon"]
+print(thislist)
+```
+<img width="2242" height="254" alt="image" src="https://github.com/user-attachments/assets/9c48935b-e432-4ced-9d10-406ef6c5a1fd" />
+<img width="1678" height="320" alt="image" src="https://github.com/user-attachments/assets/87a8360c-b4fb-4e67-bfb2-c599f116421c" />
+
+```python
+thislist = ["apple", "banana", "cherry"]
+thislist[1:2] = ["blackcurrant", "watermelon"]
+print(thislist)
+```
+<img width="2028" height="368" alt="image" src="https://github.com/user-attachments/assets/53d76be2-b4a1-4f78-9fe0-37ed194db35e" />
+<img width="1814" height="452" alt="image" src="https://github.com/user-attachments/assets/5d987cf1-b24a-4b02-b62a-4a4bf7c5f8f9" />
+
+```python
+thislist = ["apple", "banana", "cherry"]
+thislist[1:3] = ["watermelon"]
+print(thislist)
+```
+<img width="1828" height="388" alt="image" src="https://github.com/user-attachments/assets/1f6947ee-eca5-47eb-88ee-c8bbb84e6e4a" />
+<img width="1748" height="674" alt="image" src="https://github.com/user-attachments/assets/d46bd2e1-4db9-4d36-a682-9df984fcc66e" />
+<img width="600" height="206" alt="image" src="https://github.com/user-attachments/assets/c53f4608-b3d6-495c-9b34-4fbaa72413e6" />
+
+```python
+thislist = ["apple", "banana", "cherry"]
+
+thislist[1:3] = ["watermelon"]
+
+print(thislist)
+```
+<img width="1180" height="1040" alt="image" src="https://github.com/user-attachments/assets/a38b7e15-b268-4f57-abcb-e4c1eb2f55dd" />
+<img width="1022" height="872" alt="image" src="https://github.com/user-attachments/assets/0ef62c8d-f2e7-485a-991a-6bf0894461cd" />
+<img width="1178" height="888" alt="image" src="https://github.com/user-attachments/assets/1a03d3f7-04bd-4e45-91f5-718c8ad49a87" />
+<img width="1220" height="874" alt="image" src="https://github.com/user-attachments/assets/1bda1510-bc7f-486a-81f2-b0ae52d342b2" />
+<img width="1310" height="524" alt="image" src="https://github.com/user-attachments/assets/1ab5b893-4025-47a2-ab4a-07247a85aba8" />
+<img width="1250" height="1006" alt="image" src="https://github.com/user-attachments/assets/5a5e934c-2e0a-470a-9ca6-42194e0ea5ef" />
