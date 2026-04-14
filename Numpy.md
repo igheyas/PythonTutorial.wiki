@@ -853,3 +853,34 @@ print(arr.reshape(2, 4).base)
 <img width="976" height="168" alt="image" src="https://github.com/user-attachments/assets/9eb77192-2c19-4df3-8665-985125cedac7" />
 <img width="876" height="482" alt="image" src="https://github.com/user-attachments/assets/0fd63122-ca70-44d7-86e1-e2761614fb87" />
 
+<img width="1714" height="664" alt="image" src="https://github.com/user-attachments/assets/1bd71678-4645-430d-8d4e-b4dab6381141" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7, 8])
+
+newarr = arr.reshape(2, 2, -1)
+
+print(newarr)
+```
+<img width="1118" height="540" alt="image" src="https://github.com/user-attachments/assets/08651370-0bff-4b9a-b299-5ccb338d61c9" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3], [4, 5, 6]])
+
+newarr = arr.reshape(-1)
+
+print(newarr)
+```
+
+<img width="846" height="390" alt="image" src="https://github.com/user-attachments/assets/5b368f5d-87e9-4738-92b8-61ae59fabfde" />
+<img width="1976" height="282" alt="image" src="https://github.com/user-attachments/assets/61f1d820-7d55-4433-9d08-b84c5c98de89" />
+
+# Exercise
+<img width="1696" height="946" alt="image" src="https://github.com/user-attachments/assets/e827dd1d-1c31-4b14-8db0-b28479e5a6a1" />
+
+
+<img width="860" height="304" alt="image" src="https://github.com/user-attachments/assets/3a99f06d-349f-4eab-8e88-1a4d0aa789b0" />
