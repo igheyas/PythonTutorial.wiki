@@ -161,3 +161,13 @@ print(thislist)
 <img width="1220" height="874" alt="image" src="https://github.com/user-attachments/assets/1bda1510-bc7f-486a-81f2-b0ae52d342b2" />
 <img width="1310" height="524" alt="image" src="https://github.com/user-attachments/assets/1ab5b893-4025-47a2-ab4a-07247a85aba8" />
 <img width="1250" height="1006" alt="image" src="https://github.com/user-attachments/assets/5a5e934c-2e0a-470a-9ca6-42194e0ea5ef" />
+
+<img width="1664" height="456" alt="image" src="https://github.com/user-attachments/assets/2b003b33-6828-4aa2-a9af-c55617d6b0e8" />
+
+```python
+thislist = ["apple", "banana", "cherry"]
+thislist.insert(2, "watermelon")
+print(thislist)
+```
+<img width="2026" height="480" alt="image" src="https://github.com/user-attachments/assets/5e3516e6-0959-4280-b5f3-853162f167bb" />
+
