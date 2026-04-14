@@ -1197,5 +1197,21 @@ print(a)
 <img width="1252" height="1164" alt="image" src="https://github.com/user-attachments/assets/e0fd2721-a45d-420c-8d2d-da27dd1016a9" />
 <img width="812" height="296" alt="image" src="https://github.com/user-attachments/assets/c1ef937f-7540-4f84-8b40-f1418eab32a2" />
 
+```python
+import numpy as np
+
+a = np.array([[[1,2,4],[5,7,8]],[[6,9]]],dtype='O')
+print(a)
+g1=a[1]
+g2=np.array(g1)
+print(g2)
+ng=g2.shape
+print(ng)
+g3=g2[0,0]
+print(g3)
+
+```
+<img width="1392" height="684" alt="image" src="https://github.com/user-attachments/assets/532f139d-b7c5-49d1-b994-bfd7731af253" />
+
 
 # Source: https://www.w3schools.com/python/numpy/numpy_array_split.asp
