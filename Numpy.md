@@ -1123,3 +1123,35 @@ print(arr)
 <img width="732" height="536" alt="image" src="https://github.com/user-attachments/assets/ecc54f58-d6ca-4745-a129-2686361da251" />
 
 Source: https://www.w3schools.com/python/numpy/numpy_array_split.asp
+<img width="1752" height="888" alt="image" src="https://github.com/user-attachments/assets/2d0b108a-af7e-437e-b8af-1527308c5f9b" />
+
+```python
+import numpy as np
+
+a = np.array([[1, 2],
+              [3, 4]])
+
+b = np.array([[5, 6],
+              [7, 8]])
+
+c = np.dstack((a, b))
+
+print(c)
+print(c.shape)
+```
+
+<img width="710" height="748" alt="image" src="https://github.com/user-attachments/assets/8d67c831-db92-4bbb-9aee-b7cb318b9051" />
+<img width="1118" height="702" alt="image" src="https://github.com/user-attachments/assets/10a84986-820a-4d2c-b9e6-33d036f73fd3" />
+<img width="1024" height="662" alt="image" src="https://github.com/user-attachments/assets/be9ce887-b379-4a07-8d93-c623348a92ee" />
+<img width="1058" height="590" alt="image" src="https://github.com/user-attachments/assets/82b697d0-025d-4446-9814-18a3d5acb0d9" />
+<img width="378" height="146" alt="image" src="https://github.com/user-attachments/assets/8b16fbef-8479-4063-a0e5-0fa2998ac3d4" />
+
+```python
+a = np.array([[1, 2],
+              [3, 4]])
+
+print(a.T)
+```
+<img width="568" height="404" alt="image" src="https://github.com/user-attachments/assets/280fcd1b-f7f6-4e24-827e-a156d57ee92c" />
+<img width="1752" height="430" alt="image" src="https://github.com/user-attachments/assets/c38a69fa-4d5a-4a8d-bcee-ac6510c53caf" />
+<img width="1458" height="954" alt="image" src="https://github.com/user-attachments/assets/20e5412e-5018-43bb-9af0-f34d2b81ee0c" />
