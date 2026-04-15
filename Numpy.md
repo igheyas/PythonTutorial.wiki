@@ -1321,3 +1321,64 @@ print(newarr)
 ```
 
 <img width="1464" height="818" alt="image" src="https://github.com/user-attachments/assets/fe15a519-0af9-4991-bf99-a56721ce398f" />
+
+<img width="1150" height="358" alt="image" src="https://github.com/user-attachments/assets/6022c191-612b-41e5-9acb-a33d63425561" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12], [13, 14, 15], [16, 17, 18]])
+
+newarr = np.array_split(arr, 3)
+
+print(newarr)
+
+```
+<img width="1602" height="490" alt="image" src="https://github.com/user-attachments/assets/9427f9ae-e31b-4fa6-ac98-492639e5db78" />
+
+<img width="1646" height="422" alt="image" src="https://github.com/user-attachments/assets/d3510328-a3ed-4ce9-8216-a99fad650a79" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12], [13, 14, 15], [16, 17, 18]])
+
+newarr = np.array_split(arr, 3, axis=1)
+
+print(newarr)
+```
+<img width="1704" height="906" alt="image" src="https://github.com/user-attachments/assets/8d2e226c-4854-4928-adf2-fbfc1523c245" />
+<img width="1204" height="286" alt="image" src="https://github.com/user-attachments/assets/60fb4acf-2ddd-4f94-8961-ec4b8836fe6a" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12], [13, 14, 15], [16, 17, 18]])
+
+newarr = np.hsplit(arr, 3)
+
+print(newarr)
+```
+<img width="1588" height="900" alt="image" src="https://github.com/user-attachments/assets/2528440f-e02d-4d29-92b8-0e7f9b993995" />
+<img width="1374" height="226" alt="image" src="https://github.com/user-attachments/assets/60a8bfb0-416f-4bcf-91e6-cd39b003519f" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12], [13, 14, 15], [16, 17, 18]])
+
+newarr = np.vsplit(arr, 3)
+
+print(newarr)
+```
+<img width="1644" height="480" alt="image" src="https://github.com/user-attachments/assets/fad5366b-877f-4b4f-b102-cacf546fadc7" />
+
+<img width="1678" height="634" alt="image" src="https://github.com/user-attachments/assets/9f37ba00-a845-4113-940a-282414079b78" />
+<img width="946" height="1200" alt="image" src="https://github.com/user-attachments/assets/60d6997d-e97e-495c-90e6-ef2dcb806b47" />
+<img width="912" height="714" alt="image" src="https://github.com/user-attachments/assets/3738dd67-c804-4069-ae59-75c641694b17" />
+<img width="1090" height="584" alt="image" src="https://github.com/user-attachments/assets/d213860e-ea58-4f5e-81df-5881705ddf57" />
+<img width="602" height="804" alt="image" src="https://github.com/user-attachments/assets/525d6807-7afd-4a4b-b944-9ebcda983c7b" />
+<img width="1286" height="1034" alt="image" src="https://github.com/user-attachments/assets/a4e2ccab-e437-4a44-b131-faadcb689815" />
+<img width="798" height="300" alt="image" src="https://github.com/user-attachments/assets/023f45a2-3939-49cd-8eb4-1f2e3a2b0da5" />
+
+# Source: https://www.w3schools.com/python/numpy/numpy_array_search.asp
