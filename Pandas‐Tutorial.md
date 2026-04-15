@@ -74,7 +74,55 @@ Then select upload:
 <img width="1136" height="618" alt="image" src="https://github.com/user-attachments/assets/aa34071b-d7ae-497a-994f-1fab9fb312f8" />
 <img width="1042" height="302" alt="image" src="https://github.com/user-attachments/assets/b5849d45-d7f2-4757-a4a3-a1168e87e74a" />
 
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+# Pandas: Introduction
+<img width="1796" height="1160" alt="image" src="https://github.com/user-attachments/assets/38540682-b0e9-46a4-9ef3-d08a344fe2bf" />
+<img width="1846" height="828" alt="image" src="https://github.com/user-attachments/assets/2d9c4e8c-457d-4a9d-b716-a5c5e8c5c102" />
+
+<img width="1722" height="782" alt="image" src="https://github.com/user-attachments/assets/b4ed0193-2b42-4e75-8fe9-a4d8b1b9a1f3" />
+<img width="1472" height="546" alt="image" src="https://github.com/user-attachments/assets/ca621adf-4006-48c3-85ca-fa08808d2530" />
+
+```python
+import pandas
+
+mydataset = {
+  'cars': ["BMW", "Volvo", "Ford"],
+  'passings': [3, 7, 2]
+}
+
+myvar = pandas.DataFrame(mydataset)
+
+print(myvar)
+```
+<img width="812" height="582" alt="image" src="https://github.com/user-attachments/assets/e2b02d02-a63f-4cb2-be77-8fb35d701b72" />
+<img width="1248" height="830" alt="image" src="https://github.com/user-attachments/assets/ee17adf8-15dc-48d0-a9ce-2a17e33b0827" />
+
+```python
+import pandas as pd
+
+mydataset = {
+  'cars': ["BMW", "Volvo", "Ford"],
+  'passings': [3, 7, 2]
+}
+
+myvar = pd.DataFrame(mydataset)
+
+print(myvar)
+```
+
+<img width="972" height="588" alt="image" src="https://github.com/user-attachments/assets/b08df669-cfd5-4d78-b40a-23c755e0b8aa" />
+<img width="890" height="314" alt="image" src="https://github.com/user-attachments/assets/a37fed71-d881-46b4-b2a5-a8c3c0bfbef3" />
+
+```python
+import pandas as pd
+
+print(pd.__version__)
+```
+
+<img width="1556" height="292" alt="image" src="https://github.com/user-attachments/assets/1e33398f-d7c3-4bb2-852a-56c041fe7423" />
+
+Source: https://www.w3schools.com/python/pandas/pandas_series.asp
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 # Source: https://www.datacamp.com/tutorial/pandas
 
 
