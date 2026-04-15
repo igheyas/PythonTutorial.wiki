@@ -1254,3 +1254,17 @@ print(newarr)
 ```
 
 <img width="798" height="372" alt="image" src="https://github.com/user-attachments/assets/5f6da43e-b316-4477-9650-126cee611dba" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6])
+
+newarr = np.array_split(arr, 2)
+
+a1=newarr[1]
+print(a1)
+b=type(a1)
+print(b)
+```
+<img width="1192" height="554" alt="image" src="https://github.com/user-attachments/assets/6f42ef2e-4b29-4e28-9444-2c1b26784cf7" />
