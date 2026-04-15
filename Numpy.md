@@ -1278,3 +1278,21 @@ print(b)
 <img width="1138" height="662" alt="image" src="https://github.com/user-attachments/assets/a5e0e0c3-7fd9-4084-a80c-a4363c578da3" />
 <img width="1098" height="812" alt="image" src="https://github.com/user-attachments/assets/2db88c18-7b09-4eca-9912-f8ff3352f2c5" />
 <img width="872" height="364" alt="image" src="https://github.com/user-attachments/assets/2f580dc0-730d-410a-8633-3db15d8d296d" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6])
+
+newarr = np.array_split(arr, 2)
+print(arr.ndim)
+
+newarr1=np.array(newarr)
+print(type(newarr1))
+ad=newarr1.ndim
+print(ad)
+print(newarr)
+print(newarr1)
+```
+<img width="904" height="784" alt="image" src="https://github.com/user-attachments/assets/99855ad1-49cc-41b6-9c8a-271639aae2fe" />
+
