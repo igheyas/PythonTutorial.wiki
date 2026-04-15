@@ -1296,3 +1296,28 @@ print(newarr1)
 ```
 <img width="904" height="784" alt="image" src="https://github.com/user-attachments/assets/99855ad1-49cc-41b6-9c8a-271639aae2fe" />
 
+<img width="1348" height="472" alt="image" src="https://github.com/user-attachments/assets/212ae904-7454-4620-b656-82d77ebb1111" />
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2], [3, 4], [5, 6], [7, 8], [9, 10], [11, 12]])
+
+newarr = np.array_split(arr, 3)
+
+print(newarr)
+```
+
+```python
+import numpy as np
+
+arr = np.array([[1, 2], [3, 4], [5, 6], [7, 8], [9, 10], [11, 12]])
+print(arr.ndim)
+
+newarr = np.array_split(arr, 3)
+print(arr)
+
+print(newarr)
+```
+
+<img width="1464" height="818" alt="image" src="https://github.com/user-attachments/assets/fe15a519-0af9-4991-bf99-a56721ce398f" />
