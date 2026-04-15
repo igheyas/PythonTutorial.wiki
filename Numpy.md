@@ -1226,3 +1226,31 @@ print(g3)
 
 
 # Source: https://www.w3schools.com/python/numpy/numpy_array_split.asp
+
+<img width="1476" height="782" alt="image" src="https://github.com/user-attachments/assets/7ff2e45c-dddd-470e-b436-0451d8f0b6ea" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6])
+
+newarr = np.array_split(arr, 3)
+
+print(newarr)
+```
+<img width="818" height="378" alt="image" src="https://github.com/user-attachments/assets/99a09869-2f4e-43fb-92ff-855a1488296a" />
+
+here 3 in split_array(arr,3)--means create 3 array from 1.
+<img width="1014" height="404" alt="image" src="https://github.com/user-attachments/assets/f65b5f89-beb2-47f0-abf7-7ad5506dea1a" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6])
+
+newarr = np.array_split(arr, 2)
+
+print(newarr)
+```
+
+<img width="798" height="372" alt="image" src="https://github.com/user-attachments/assets/5f6da43e-b316-4477-9650-126cee611dba" />
