@@ -66,6 +66,14 @@ Then select upload:
 <img width="1026" height="828" alt="image" src="https://github.com/user-attachments/assets/8a591bee-51a1-498c-9897-7288ad6ada68" />
 <img width="1100" height="456" alt="image" src="https://github.com/user-attachments/assets/f69d81c1-b703-45c7-9284-1f36685dbfae" />
 
+<img width="1610" height="1024" alt="image" src="https://github.com/user-attachments/assets/43d3be02-5564-43a5-8def-923ada77587e" />
+<img width="1106" height="676" alt="image" src="https://github.com/user-attachments/assets/e3c66d5a-c556-4f27-9ed6-a8aa7a6270a4" />
+<img width="1116" height="682" alt="image" src="https://github.com/user-attachments/assets/2f23e3e0-e843-4464-93d3-021d7af1f56b" />
+<img width="1118" height="842" alt="image" src="https://github.com/user-attachments/assets/4d5a8909-1d9a-4514-85e6-c77893ea06d8" />
+<img width="800" height="1092" alt="image" src="https://github.com/user-attachments/assets/90da1db1-86fc-4903-b7c2-57baef3622a4" />
+<img width="1136" height="618" alt="image" src="https://github.com/user-attachments/assets/aa34071b-d7ae-497a-994f-1fab9fb312f8" />
+<img width="1042" height="302" alt="image" src="https://github.com/user-attachments/assets/b5849d45-d7f2-4757-a4a3-a1168e87e74a" />
+
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 # Source: https://www.datacamp.com/tutorial/pandas
 
