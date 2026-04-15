@@ -1381,4 +1381,15 @@ print(newarr)
 <img width="1286" height="1034" alt="image" src="https://github.com/user-attachments/assets/a4e2ccab-e437-4a44-b131-faadcb689815" />
 <img width="798" height="300" alt="image" src="https://github.com/user-attachments/assets/023f45a2-3939-49cd-8eb4-1f2e3a2b0da5" />
 
+<img width="1494" height="620" alt="image" src="https://github.com/user-attachments/assets/37ea41d3-6e83-480f-85da-f7122d9eb344" />
+<img width="922" height="1078" alt="image" src="https://github.com/user-attachments/assets/3fcdcf86-35d7-49fe-8f45-bdcdaf170f99" />
+<img width="934" height="990" alt="image" src="https://github.com/user-attachments/assets/da953116-a933-4930-8923-7c2a3abd8212" />
+<img width="968" height="592" alt="image" src="https://github.com/user-attachments/assets/f6dfc92b-ab2f-4f8e-8108-5eec6d8d3c5f" />
+<img width="820" height="1128" alt="image" src="https://github.com/user-attachments/assets/83a66bd0-dcc2-4e06-9bab-e6a9bc882041" />
+<img width="664" height="452" alt="image" src="https://github.com/user-attachments/assets/9a91c97e-78d1-474b-b591-cf841373a581" />
+
+<img width="1460" height="682" alt="image" src="https://github.com/user-attachments/assets/1aa75d9e-67ca-457d-987a-1bb0db4bc122" />
+<img width="898" height="592" alt="image" src="https://github.com/user-attachments/assets/4383b803-caef-42c7-a638-788b46c51fd8" />
+<img width="868" height="614" alt="image" src="https://github.com/user-attachments/assets/546dcd5f-c474-48ca-b548-63c330d5c887" />
+
 # Source: https://www.w3schools.com/python/numpy/numpy_array_search.asp
