@@ -3,7 +3,70 @@
 <img width="1668" height="748" alt="image" src="https://github.com/user-attachments/assets/8967bb5e-4b86-4f76-a6bd-f7637ecfb87b" />
 <img width="1320" height="404" alt="image" src="https://github.com/user-attachments/assets/488cf609-c17c-479c-acd2-6fb9e60bd811" />
 
+```python
+import pandas as pd
 
+df = pd.read_csv('data.csv')
+
+print(df.to_string()) 
+```
+
+<img width="2278" height="876" alt="image" src="https://github.com/user-attachments/assets/412f1aba-a4e8-4820-b5f7-a5b640912e7c" />
+<img width="1552" height="646" alt="image" src="https://github.com/user-attachments/assets/1038e21f-dc36-4f78-ab63-a0a8a721c663" />
+
+<img width="1168" height="320" alt="image" src="https://github.com/user-attachments/assets/ff997051-3357-46f4-b0a3-4cd75118c863" />
+<img width="1016" height="834" alt="image" src="https://github.com/user-attachments/assets/20567e9e-5c46-433b-9500-cd1f52ed72ba" />
+<img width="842" height="708" alt="image" src="https://github.com/user-attachments/assets/d25fe83f-6094-4e45-a709-9da4daa5df1b" />
+<img width="1032" height="658" alt="image" src="https://github.com/user-attachments/assets/f9fc69e7-e98c-4eee-bbf4-fe0f2b26c34a" />
+<img width="1270" height="408" alt="image" src="https://github.com/user-attachments/assets/0a38bea1-e1bf-4197-aa89-be6a496b5957" />
+<img width="814" height="718" alt="image" src="https://github.com/user-attachments/assets/550e66a1-f6cc-4400-8d5a-55e0b74e227c" />
+<img width="1158" height="798" alt="image" src="https://github.com/user-attachments/assets/8853b906-3829-460a-bdbe-84f552480cc7" />
+
+# Excel file reading
+
+<img width="1438" height="496" alt="image" src="https://github.com/user-attachments/assets/34243237-ecef-4c96-812b-ac03641d4b28" />
+
+```python
+import pandas as pd
+
+df = pd.read_excel(r"C:\Users\IAGhe\OneDrive\Desktop\Documents\data\d1.xlsx")
+
+print(df)
+```
+<img width="1176" height="446" alt="image" src="https://github.com/user-attachments/assets/78347639-8e83-4750-95c1-dcc65be9133b" />
+<img width="1128" height="594" alt="image" src="https://github.com/user-attachments/assets/90af850a-13f4-4e20-90fb-c8a94e4d66a6" />
+
+
+```python
+import pandas as pd
+
+df = pd.read_excel("C:\\Users\\IAGhe\\OneDrive\\Desktop\\Documents\\data\\d1.xlsx")
+
+print(df)
+```
+<img width="1708" height="480" alt="image" src="https://github.com/user-attachments/assets/7d9dc8a2-c051-4a35-8789-a8fe412a8951" />
+<img width="608" height="118" alt="image" src="https://github.com/user-attachments/assets/ae654bd3-f3fa-4540-99ab-7d788692d71d" />
+
+```python
+import pandas as pd
+
+df = pd.read_excel("C:/Users/IAGhe/OneDrive/Desktop/Documents/data/d1.xlsx")
+
+
+print(df)
+
+```
+
+<img width="1274" height="478" alt="image" src="https://github.com/user-attachments/assets/aa1a8bc5-5888-4f88-98cc-d8542c1e40d1" />
+<img width="1288" height="920" alt="image" src="https://github.com/user-attachments/assets/6f6a31b6-6cfb-4cf3-b5e5-ffe5e8372743" />
+
+To run in google colub, first click to file in google colub:
+<img width="1630" height="1008" alt="image" src="https://github.com/user-attachments/assets/22fb3f2a-2961-4dd6-abe6-7d70a4ec4bf4" />
+Then select upload:
+<img width="1026" height="828" alt="image" src="https://github.com/user-attachments/assets/8a591bee-51a1-498c-9897-7288ad6ada68" />
+<img width="1100" height="456" alt="image" src="https://github.com/user-attachments/assets/f69d81c1-b703-45c7-9284-1f36685dbfae" />
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 # Source: https://www.datacamp.com/tutorial/pandas
 
 
