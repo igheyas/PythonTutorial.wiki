@@ -128,6 +128,17 @@ arr = np.array([1, 2, 3, 4], ndmin=5)
 print(arr)
 print('number of dimensions :', arr.ndim)
 ```
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+<img width="1944" height="734" alt="image" src="https://github.com/user-attachments/assets/febba3ae-2241-4250-ae82-d5c19b83c060" />
+<img width="1144" height="486" alt="image" src="https://github.com/user-attachments/assets/b94d6410-1c48-49ca-b8a8-5b5926edf86c" />
+<img width="974" height="554" alt="image" src="https://github.com/user-attachments/assets/9bb9398b-b51c-4915-9608-65a5411b74cc" />
+<img width="952" height="810" alt="image" src="https://github.com/user-attachments/assets/ebb80d11-a143-46fe-8fa3-ec25d5522232" />
+<img width="954" height="808" alt="image" src="https://github.com/user-attachments/assets/1d407fcd-b12a-43c4-867e-48ef6a17792f" />
+<img width="1572" height="732" alt="image" src="https://github.com/user-attachments/assets/c2835cb5-b11c-4cde-a3cf-50c36b640d60" />
+<img width="1180" height="1172" alt="image" src="https://github.com/user-attachments/assets/70563dd3-e61f-4472-b03d-e5749f9a862c" />
+<img width="962" height="408" alt="image" src="https://github.com/user-attachments/assets/e5b9b4df-55cd-417f-87e1-64b195dbc87a" />
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 <img width="652" height="204" alt="image" src="https://github.com/user-attachments/assets/71fd7d0d-db13-4b64-8c00-781d2858b707" />
 
 <img width="1728" height="794" alt="image" src="https://github.com/user-attachments/assets/ca412d64-9855-4c36-a7b2-f638198c4e85" />
