@@ -122,6 +122,52 @@ print(pd.__version__)
 
 Source: https://www.w3schools.com/python/pandas/pandas_series.asp
 
+# Pandas Series
+
+<img width="1028" height="676" alt="image" src="https://github.com/user-attachments/assets/a20a7d18-7c17-41dd-a447-ad9c257a1587" />
+
+```python
+import pandas as pd
+
+a = [1, 7, 2]
+
+myvar = pd.Series(a)
+
+print(myvar)
+```
+<img width="1600" height="468" alt="image" src="https://github.com/user-attachments/assets/4b86136c-908f-46e7-84dd-1d6575823188" />
+<img width="636" height="376" alt="image" src="https://github.com/user-attachments/assets/36042c72-1990-46f9-a0bb-a579b3dea9bd" />
+
+<img width="1580" height="452" alt="image" src="https://github.com/user-attachments/assets/c5127b1e-ba97-4841-ae6c-825d00e9b2c5" />
+
+```python
+print(myvar[0])
+```
+<img width="1656" height="404" alt="image" src="https://github.com/user-attachments/assets/601b6c21-d21d-481c-9362-692f9e8050d4" />
+
+<img width="922" height="582" alt="image" src="https://github.com/user-attachments/assets/387d6b72-903d-4cdf-b7d5-1461207ee010" />
+
+<img width="832" height="376" alt="image" src="https://github.com/user-attachments/assets/12ff7a89-fbe4-4537-b621-3117f5800758" />
+
+```python
+import pandas as pd
+
+a = [1, 7, 2]
+
+myvar = pd.Series(a, index = ["x", "y", "z"])
+
+print(myvar)
+```
+<img width="1452" height="442" alt="image" src="https://github.com/user-attachments/assets/a56516af-e12a-4b93-87f4-d1e1bcbf4172" />
+<img width="932" height="372" alt="image" src="https://github.com/user-attachments/assets/018cb1bc-2cf3-4605-a1e9-3c59aef6f48c" />
+
+<img width="1220" height="286" alt="image" src="https://github.com/user-attachments/assets/ac7f6f15-42be-4edb-8949-87cf0d5bc061" />
+
+```python
+print(myvar["y"])
+```
+<img width="1832" height="462" alt="image" src="https://github.com/user-attachments/assets/922265cb-67a7-4855-8d7f-03619ce5f285" />
+
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 # Source: https://www.datacamp.com/tutorial/pandas
 
