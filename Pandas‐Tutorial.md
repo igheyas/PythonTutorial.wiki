@@ -197,6 +197,23 @@ print(myvar)
 ```
 <img width="1798" height="432" alt="image" src="https://github.com/user-attachments/assets/220d9c63-c10e-4aa5-af4e-166581b56f04" />
 
+# DataFrames
+<img width="1156" height="454" alt="image" src="https://github.com/user-attachments/assets/a4e81ccc-97e9-44c1-9332-6d0823250355" />
+
+```python
+import pandas as pd
+
+data = {
+  "calories": [420, 380, 390],
+  "duration": [50, 40, 45]
+}
+
+myvar = pd.DataFrame(data)
+
+print(myvar)
+```
+<img width="1670" height="404" alt="image" src="https://github.com/user-attachments/assets/17d472dc-b6c6-4cfa-a63f-710c82b33dd2" />
+
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 # Source: https://www.datacamp.com/tutorial/pandas
 
