@@ -168,6 +168,35 @@ print(myvar["y"])
 ```
 <img width="1832" height="462" alt="image" src="https://github.com/user-attachments/assets/922265cb-67a7-4855-8d7f-03619ce5f285" />
 
+# Key/Velue objects as Series
+<img width="1140" height="402" alt="image" src="https://github.com/user-attachments/assets/e34ef1e1-95e7-47d6-b632-becc13a2ec3e" />
+
+
+
+```python
+
+import pandas as pd
+
+calories = {"day1": 420, "day2": 380, "day3": 390}
+
+myvar = pd.Series(calories)
+
+print(myvar)
+```
+<img width="1472" height="312" alt="image" src="https://github.com/user-attachments/assets/5fa7e69a-f914-4d9e-bb6a-bd701a166b0c" />
+<img width="1814" height="420" alt="image" src="https://github.com/user-attachments/assets/f9ec6824-dfae-467c-8fa1-3649d355bbbb" />
+
+```python
+import pandas as pd
+
+calories = {"day1": 420, "day2": 380, "day3": 390}
+
+myvar = pd.Series(calories, index = ["day1", "day2"])
+
+print(myvar)
+```
+<img width="1798" height="432" alt="image" src="https://github.com/user-attachments/assets/220d9c63-c10e-4aa5-af4e-166581b56f04" />
+
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 # Source: https://www.datacamp.com/tutorial/pandas
 
