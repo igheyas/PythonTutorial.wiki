@@ -214,6 +214,8 @@ print(myvar)
 ```
 <img width="1670" height="404" alt="image" src="https://github.com/user-attachments/assets/17d472dc-b6c6-4cfa-a63f-710c82b33dd2" />
 
+Source: https://www.w3schools.com/python/pandas/pandas_dataframes.asp
+
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 # Source: https://www.datacamp.com/tutorial/pandas
 
