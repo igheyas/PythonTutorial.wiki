@@ -1281,6 +1281,15 @@ print(x)
 ```
 <img width="818" height="564" alt="image" src="https://github.com/user-attachments/assets/74928f2b-0122-471b-943f-0e024ae6db4e" />
 
+```python
+import numpy as np
+arr1=np.array([[2,4,5],[6,8,9],[7,6,2]])
+
+arr2=np.array([[7,8,6],[3,1,5],[2,4,8]])
+x=np.stack((arr1,arr2), axis=1)
+print(x)
+```
+<img width="922" height="606" alt="image" src="https://github.com/user-attachments/assets/9d54316b-6a5a-4728-9c7c-5e6d36bba62b" />
 
 # Source: https://www.w3schools.com/python/numpy/numpy_array_split.asp
 
