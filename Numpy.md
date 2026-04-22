@@ -1225,6 +1225,63 @@ print(g3)
 <img width="1392" height="684" alt="image" src="https://github.com/user-attachments/assets/532f139d-b7c5-49d1-b994-bfd7731af253" />
 
 
+# Some Numpy rules
+<img width="1790" height="1208" alt="image" src="https://github.com/user-attachments/assets/cf90d366-018d-4255-b563-d0f383658527" />
+<img width="1610" height="916" alt="image" src="https://github.com/user-attachments/assets/faf9e9e9-4670-4b70-8f46-9ba02108ae54" />
+<img width="1654" height="894" alt="image" src="https://github.com/user-attachments/assets/45d0581f-1d0a-43f3-94b3-8e2af7645839" />
+<img width="1702" height="612" alt="image" src="https://github.com/user-attachments/assets/5fca4750-d1c1-413e-bdc6-6fd1530844cf" />
+
+```python
+import numpy as np
+arr1=np.array([2,4,5])
+
+arr2=np.array([7,8,6])
+x=np.stack((arr1,arr2), axis=0)
+print(x)
+```
+<img width="804" height="370" alt="image" src="https://github.com/user-attachments/assets/5b680f30-34a4-4573-8ec9-6cd76967176b" />
+
+```python
+import numpy as np
+arr1=np.array([2,4,5])
+
+arr2=np.array([7,8,6])
+x=np.stack((arr1,arr2), axis=1)
+print(x)
+```
+<img width="768" height="448" alt="image" src="https://github.com/user-attachments/assets/6c1905dd-c2d8-49d7-b9a3-c7c783641beb" />
+
+```python
+import numpy as np
+arr1=np.array([[2,4,5],[6,8,9]])
+
+arr2=np.array([[7,8,6],[3,1,5]])
+x=np.stack((arr1,arr2), axis=0)
+print(x)
+```
+<img width="1164" height="552" alt="image" src="https://github.com/user-attachments/assets/9d4ea30b-ee4d-4035-9bdf-5d51f7d6f745" />
+
+```python
+import numpy as np
+arr1=np.array([[2,4,5],[6,8,9]])
+
+arr2=np.array([[7,8,6],[3,1,5]])
+x=np.stack((arr1,arr2), axis=1)
+print(x)
+```
+<img width="800" height="484" alt="image" src="https://github.com/user-attachments/assets/a2ac6080-87d2-4a1f-b519-42aee5712b1b" />
+
+```python
+import numpy as np
+arr1=np.array([[2,4,5],[6,8,9]])
+
+arr2=np.array([[7,8,6],[3,1,5]])
+x=np.stack((arr1,arr2), axis=2)
+print(x)
+```
+<img width="818" height="564" alt="image" src="https://github.com/user-attachments/assets/74928f2b-0122-471b-943f-0e024ae6db4e" />
+
+
 # Source: https://www.w3schools.com/python/numpy/numpy_array_split.asp
 
 <img width="1476" height="782" alt="image" src="https://github.com/user-attachments/assets/7ff2e45c-dddd-470e-b436-0451d8f0b6ea" />
