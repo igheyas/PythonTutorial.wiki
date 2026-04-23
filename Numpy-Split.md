@@ -5,7 +5,7 @@ Rule 2: vsplit splits the list of arrays into blocks of arrays, each block consi
 Rule 3: dsplit is like height and only works in 3D Arrays or in higher order. dsplit creates specified number of  column arrays. each column array consists of corresponding elements from consecutive 
 
 
-<img width="1664" height="766" alt="image" src="https://github.com/user-attachments/assets/c40194a1-757b-4d85-9562-a0d68c0efb98" />
+
 <img width="1454" height="276" alt="image" src="https://github.com/user-attachments/assets/ffa655c4-b62e-4465-baa0-65217e5e3fde" />
 <img width="1800" height="788" alt="image" src="https://github.com/user-attachments/assets/0ef4a388-3a0f-431d-92aa-2a60cfd221c7" />
 <img width="1586" height="1068" alt="image" src="https://github.com/user-attachments/assets/f0be256d-8468-4b16-9954-77e9930e0d73" />
