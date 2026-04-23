@@ -66,4 +66,42 @@ print(newarr)
 <img width="1344" height="570" alt="image" src="https://github.com/user-attachments/assets/ab7adc5e-3f78-4850-bbce-43f7ed6d428d" />
 <img width="1618" height="898" alt="image" src="https://github.com/user-attachments/assets/943e4adf-943d-44ee-a020-4e2f58efb120" />
 
+```python
+import numpy as np
 
+arr = np.array([[[2,3,1],[4,6,3]],[[3,5,2],[7,8,9]]])
+
+newarr = np.dsplit(arr, 3)
+
+print(newarr)
+```
+
+<img width="1590" height="804" alt="image" src="https://github.com/user-attachments/assets/380a1ef7-4cb0-4253-9c74-8736da29b566" />
+
+```python
+import numpy as np
+
+arr = np.array([[[2,3,1],[4,6,3]],[[3,5,2],[7,8,9]]])
+
+newarr = np.dsplit(arr,1)
+print(arr)
+
+print(newarr)
+```
+<img width="1510" height="728" alt="image" src="https://github.com/user-attachments/assets/db9e05a5-4540-4c29-8973-8f806c5a61d0" />
+
+```python
+import numpy as np
+
+arr = np.array([[[2,3,1],[4,6,3]],[[3,5,2],[7,8,9]]])
+
+newarr = np.dsplit(arr,2)
+print(arr)
+
+print(newarr)
+```
+<img width="1600" height="714" alt="image" src="https://github.com/user-attachments/assets/5c90ec5a-f5c5-4a26-bcee-d5986c06587e" />
+
+<img width="1732" height="758" alt="image" src="https://github.com/user-attachments/assets/17351c09-52a9-48dc-a51d-ebbbbebf5286" />
+<img width="1546" height="590" alt="image" src="https://github.com/user-attachments/assets/d1191512-2579-4bbb-a3d5-a6a083817d57" />
+<img width="1622" height="820" alt="image" src="https://github.com/user-attachments/assets/f5701e60-60aa-4374-bde1-d5fff76a59ea" />
