@@ -69,3 +69,9 @@ print(filter_arr)
 print(newarr)
 ```
 <img width="1832" height="784" alt="image" src="https://github.com/user-attachments/assets/c22d9c74-64e2-4a4d-9ae5-1a156560bfbf" />
+
+```python
+
+
+
+```
