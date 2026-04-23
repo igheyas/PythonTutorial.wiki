@@ -12,6 +12,14 @@ Rule 3: dsplit is like height and only works in 3D Arrays or in higher order. ds
 <img width="1716" height="992" alt="image" src="https://github.com/user-attachments/assets/2f61cee8-9221-4564-9374-96d2280e0fc6" />
 <img width="1730" height="1064" alt="image" src="https://github.com/user-attachments/assets/45dfc7e1-b249-40ec-9048-ad45c45453c3" />
 <img width="1558" height="906" alt="image" src="https://github.com/user-attachments/assets/13633bf1-26a3-4d02-a03e-062257ceea53" />
+<img width="1786" height="700" alt="image" src="https://github.com/user-attachments/assets/e7fc915f-2b45-42ee-aa48-789a533114f2" />
+<img width="1478" height="806" alt="image" src="https://github.com/user-attachments/assets/0f6292b5-4fc7-446a-b895-77a30e4dad8a" />
+<img width="1432" height="972" alt="image" src="https://github.com/user-attachments/assets/e87ab538-b5f6-4256-9408-30a4fa7819ca" />
+<img width="1736" height="162" alt="image" src="https://github.com/user-attachments/assets/1079f546-022b-4658-b028-57e5c8aa2b27" />
+<img width="1796" height="888" alt="image" src="https://github.com/user-attachments/assets/06dde2c3-7405-4916-a7bd-65636224b8e7" />
+<img width="1688" height="898" alt="image" src="https://github.com/user-attachments/assets/2b1a24cb-8806-4c70-a8f9-f4f26764496a" />
+<img width="1738" height="702" alt="image" src="https://github.com/user-attachments/assets/4b0aac52-9e91-4846-b6d2-53f0a93b75f1" />
+
 
 
 ```python
@@ -47,3 +55,7 @@ newarr = np.dsplit(arr, 3)
 print(newarr)
 ```
 <img width="1514" height="830" alt="image" src="https://github.com/user-attachments/assets/84e24e87-a007-41ac-9d94-6fc94d37fb64" />
+<img width="1772" height="1096" alt="image" src="https://github.com/user-attachments/assets/22527a40-a335-4397-8841-8ad6d6237cb5" />
+<img width="1006" height="820" alt="image" src="https://github.com/user-attachments/assets/43335cd7-e4d7-407f-9efc-c3ac236ea673" />
+<img width="1524" height="384" alt="image" src="https://github.com/user-attachments/assets/8c0be156-4c20-46db-ba00-bae9cc1064e4" />
+
