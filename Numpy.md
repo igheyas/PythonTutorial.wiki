@@ -1,3 +1,5 @@
+[Numpy Array](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Array-Concept)
+
 [Stacking](https://github.com/igheyas/PythonTutorial/wiki/Numpy-stacking)
 
 [Concatenate](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Concatenate)
