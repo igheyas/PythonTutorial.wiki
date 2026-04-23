@@ -70,8 +70,36 @@ print(newarr)
 ```
 <img width="1832" height="784" alt="image" src="https://github.com/user-attachments/assets/c22d9c74-64e2-4a4d-9ae5-1a156560bfbf" />
 
+<img width="1534" height="468" alt="image" src="https://github.com/user-attachments/assets/559e401d-58cd-43e3-befc-b9c322babb19" />
+
+
 ```python
+import numpy as np
 
+arr = np.array([41, 42, 43, 44])
 
+filter_arr = arr > 42
 
+newarr = arr[filter_arr]
+
+print(filter_arr)
+print(newarr)
 ```
+
+<img width="766" height="488" alt="image" src="https://github.com/user-attachments/assets/adf7fae0-3c0e-4e07-83cb-e4dc2bbcb626" />
+
+<img width="1056" height="190" alt="image" src="https://github.com/user-attachments/assets/1bf74007-4ec9-437c-8404-ed65ca562f58" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+filter_arr = arr % 2 == 0
+
+newarr = arr[filter_arr]
+
+print(filter_arr)
+print(newarr)
+```
+<img width="976" height="474" alt="image" src="https://github.com/user-attachments/assets/b5101b97-6510-4fa1-b613-3c9de2e62cce" />
