@@ -132,3 +132,135 @@ print(newarr)
 <img width="1348" height="994" alt="image" src="https://github.com/user-attachments/assets/f3be32a4-5c6a-4f17-af8d-abbd7e2b6e78" />
 <img width="1742" height="608" alt="image" src="https://github.com/user-attachments/assets/0ef2294a-98ca-4f04-8caa-d61db0f9e6e9" />
 
+# Split according to axis
+Rule1: In 3d array, blocks are axis 0, rows in each block is axis 1, and element of each array is axis =2
+
+below we have an array with three blocks--we want to split in one piece and in axis 0 or blocks--that means return the original array
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]]])
+
+newarr = np.array_split(arr, 1, axis=0)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(k)
+```
+<img width="1714" height="752" alt="image" src="https://github.com/user-attachments/assets/aec2fc40-b250-4b8a-a857-a655843e86fa" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]]])
+
+newarr = np.array_split(arr, 2, axis=0)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(k)
+
+```
+axis 0 and we want a list of two arrays
+<img width="1690" height="678" alt="image" src="https://github.com/user-attachments/assets/b9dc358f-a70f-4579-b874-ea39e437b7c1" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]]])
+
+newarr = np.array_split(arr, 3, axis=0)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(k)
+```
+Now we have three 2D arrays
+<img width="1612" height="580" alt="image" src="https://github.com/user-attachments/assets/d3b92ed4-2a58-4b1d-b2a2-2a8a2eeb5f6a" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]]])
+print(arr.shape)
+
+newarr = np.array_split(arr, 3, axis=0)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(k)
+```
+<img width="1950" height="672" alt="image" src="https://github.com/user-attachments/assets/66842bbe-185a-44f9-a891-c0a44508fa4b" />
+
+see shape--first axis=0 has 3, so we have to split the array with number that will be either 3 or smaller than 3 but with which 3 will be completely divisible.
+Other split arrays will have other dimensions same (that is number of rows and number of columns in 3D original array)--that is the number of rows and columns in split arrays will be same of the original array
+
+Since original arrays shape is (3,2,3) if we want to split it in axis 1( number of rows), we have to either use 1 or for split in axis 1:
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]]])
+print(arr.shape)
+
+newarr = np.array_split(arr, 1, axis=1)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(k)
+```
+<img width="1832" height="802" alt="image" src="https://github.com/user-attachments/assets/bc8aa0f8-6edc-48fb-825b-8c30a0638ca1" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]]])
+print(arr.shape)
+
+newarr = np.array_split(arr, 2, axis=1)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(k)
+```
+<img width="1814" height="838" alt="image" src="https://github.com/user-attachments/assets/d1b36ae1-9322-4493-923c-803cd36e77ff" />
+
+In axis 2, we have 3 in shape of the original array (3,2,3)
+so column with splitting can be done by either 1 or 3 in axis=2
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]]])
+print(arr.shape)
+
+newarr = np.array_split(arr, 1, axis=2)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(k)
+```
+<img width="1678" height="810" alt="image" src="https://github.com/user-attachments/assets/77198dd2-08fd-4d8e-8482-09932e2a898d" />
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]]])
+print(arr.shape)
+
+newarr = np.array_split(arr, 3, axis=2)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(k)
+```
+<img width="1800" height="1160" alt="image" src="https://github.com/user-attachments/assets/bdec9287-0681-4b9a-ac59-2ce646be110c" />
+
+Now when we work with axis 2, then axis 0 and 1 in the original array will be same in the list of split arrays.  
+ the original arrays is shape is (3,2,3) meaning 3 blocks--in each blocks 2 rows and three columns. If we split it into axis 2 by 3--then we should have 3 arrays in the array list, based on shapes 3 blocks in each array, in each blocks we will have 2 arrays ( rows) and one column (i.e., each row with one element)--that we have. each array is a column array consists of one column. Here each corresponding column will consists or corresponding elements from each rows in the same block.
+
+# Note: if we do not mention axis, the default axis is 0
+
+<img width="1610" height="598" alt="image" src="https://github.com/user-attachments/assets/d7f854ed-dbdf-41b1-b25b-e7c47b8a5100" />
+<img width="1464" height="600" alt="image" src="https://github.com/user-attachments/assets/2e03f5bc-3f7e-42cc-867b-332077e9f626" />
