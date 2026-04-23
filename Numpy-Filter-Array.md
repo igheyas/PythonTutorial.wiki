@@ -15,3 +15,5 @@ newarr = arr[x]
 print(newarr)
 ```
 
+<img width="730" height="420" alt="image" src="https://github.com/user-attachments/assets/d94489d9-ee45-4b1d-99cc-c49bee75b7e5" />
+<img width="1624" height="242" alt="image" src="https://github.com/user-attachments/assets/836a00a2-506a-44e1-870f-a796d562b905" />
