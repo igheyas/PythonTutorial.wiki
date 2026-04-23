@@ -7,6 +7,7 @@ Rule 3: dsplit is like height and only works in 3D Arrays or in higher order. ds
 
 
 <img width="1454" height="276" alt="image" src="https://github.com/user-attachments/assets/ffa655c4-b62e-4465-baa0-65217e5e3fde" />
+aaaaaaaaaaaaaaaaaaaaaaa
 <img width="1800" height="788" alt="image" src="https://github.com/user-attachments/assets/0ef4a388-3a0f-431d-92aa-2a60cfd221c7" />
 <img width="1586" height="1068" alt="image" src="https://github.com/user-attachments/assets/f0be256d-8468-4b16-9954-77e9930e0d73" />
 <img width="1802" height="944" alt="image" src="https://github.com/user-attachments/assets/81206ef4-d3f1-4b4f-be71-b4b801f4842d" />
