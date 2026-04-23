@@ -2,8 +2,13 @@ Rule1: hsplit creates required number of column arrays using the corresponding e
 
 Rule 2: vsplit splits the list of arrays into blocks of arrays, each block consists of consecutive arrays in way so that required number of blocks are created.
 
-Rule 3: dsplit is like height and only works in 3D Arrays or in higher order. dsplit creates specified number of  column arrays. each column array consists of corresponding elements from consecutive 
-
+Rule 3: dsplit is like height and only works in 3D Arrays or in higher order. If in the orginal array, each row contains 3 elements, then we can determine the number of dsplits possible in the array:
+Step1: check how many elements each row of the array has? Say it is 3. Now find all the number equal to or lower than 3 by which 3 is divisible. There are two numbers: 1 and 3. so we can split it by or 3. 
+a) If we split the orginal array by 1,then it will create a list of array where each block will be split into a separate array in the list.
+b) if we split the original array by 3, then it will return list of column arrays. 
+ # In the list, the total number of column arrays will be equal to the specified maximum number of split (3) 
+#In each column array, number of columns will be equal to the number of blocks.
+# Each column will consists of the corresponding elements of row arraows in the same block. For example, First column in the first column array will have the first elements of all rows in the first block. Similarly, second column in the first column array will contain the first elements of all rows in the second block. Similarly the second column in first array will have first elements of all rows in the second block. In the same way second column in the second array will contain the second elements from the rows in the second block/
 
 
 <img width="1800" height="788" alt="image" src="https://github.com/user-attachments/assets/0ef4a388-3a0f-431d-92aa-2a60cfd221c7" />
