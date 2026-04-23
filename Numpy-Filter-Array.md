@@ -17,3 +17,55 @@ print(newarr)
 
 <img width="730" height="420" alt="image" src="https://github.com/user-attachments/assets/d94489d9-ee45-4b1d-99cc-c49bee75b7e5" />
 <img width="1624" height="242" alt="image" src="https://github.com/user-attachments/assets/836a00a2-506a-44e1-870f-a796d562b905" />
+<img width="1690" height="402" alt="image" src="https://github.com/user-attachments/assets/2cc878df-bc87-4ad4-8e89-d80514e9fdcd" />
+
+```python
+import numpy as np
+
+arr = np.array([41, 42, 43, 44])
+
+# Create an empty list
+filter_arr = []
+
+# go through each element in arr
+for element in arr:
+  # if the element is higher than 42, set the value to True, otherwise False:
+  if element > 42:
+    filter_arr.append(True)
+  else:
+    filter_arr.append(False)
+
+newarr = arr[filter_arr]
+
+print(filter_arr)
+print(newarr)
+```
+<img width="1326" height="772" alt="image" src="https://github.com/user-attachments/assets/f60743d4-ed84-4e3a-bfc6-9e16c83d13a6" />
+<img width="1568" height="798" alt="image" src="https://github.com/user-attachments/assets/5ab83454-d19c-473b-b894-9b0fc4441388" />
+<img width="1614" height="940" alt="image" src="https://github.com/user-attachments/assets/9a925e02-1b80-4074-a507-0aa6a5ae2af1" />
+<img width="1518" height="600" alt="image" src="https://github.com/user-attachments/assets/f5090e2a-1a18-48fc-b006-6eac751bd4f7" />
+<img width="1566" height="1040" alt="image" src="https://github.com/user-attachments/assets/23ba629f-a969-48ea-83d9-f0bc74e86c9f" />
+<img width="992" height="214" alt="image" src="https://github.com/user-attachments/assets/5acc8205-4705-4862-9dd5-c2d407137220" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3, 4, 5, 6, 7])
+
+# Create an empty list
+filter_arr = []
+
+# go through each element in arr
+for element in arr:
+  # if the element is completely divisble by 2, set the value to True, otherwise False
+  if element % 2 == 0:
+    filter_arr.append(True)
+  else:
+    filter_arr.append(False)
+
+newarr = arr[filter_arr]
+
+print(filter_arr)
+print(newarr)
+```
+<img width="1832" height="784" alt="image" src="https://github.com/user-attachments/assets/c22d9c74-64e2-4a4d-9ae5-1a156560bfbf" />
