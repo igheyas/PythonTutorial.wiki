@@ -9,3 +9,49 @@ Rule 3: after axis 1 conversion, if you need axis 2 conversion, then in each blo
 
 <img width="898" height="452" alt="image" src="https://github.com/user-attachments/assets/23d11957-2028-4be6-861b-b073d3bf2b89" />
 <img width="1022" height="516" alt="image" src="https://github.com/user-attachments/assets/b33333f5-9079-422c-adf4-10c66f573b9a" />
+
+Rule: hstack: it converts each blocks to an array where each blocks corresponding arrays are concatenated into one. That is first block consists of first array from each, second block's array after stacking consists of second arrays from each block--so on.
+
+```python
+import numpy as np
+arr1=np.array([[1,2,4],[3,6,9]])
+arr2=np.array([[5,3,4],[8,7,11]])
+arr3=np.hstack((arr1,arr2))
+print(arr3)
+```
+
+<img width="1120" height="376" alt="image" src="https://github.com/user-attachments/assets/8144fb30-fe5c-481a-8cfa-215b32b67701" />
+
+# vstack will merge all blocks into one where all arrays will appear one after another
+
+<img width="1772" height="918" alt="image" src="https://github.com/user-attachments/assets/f1603e5a-a07c-45d7-98cc-d4873c77123c" />
+<img width="1772" height="918" alt="image" src="https://github.com/user-attachments/assets/715194f2-3412-40c4-b5e1-1efb99e01f3c" />
+<img width="1504" height="334" alt="image" src="https://github.com/user-attachments/assets/a3aa244b-ba40-491f-b9cf-fb132c5160b1" />
+
+```python
+import numpy as np
+arr1=np.array([[1,2,4],[3,6,9]])
+arr2=np.array([[5,3,4],[8,7,11]])
+arr3=np.vstack((arr1,arr2))
+print(arr3)
+```
+<img width="974" height="426" alt="image" src="https://github.com/user-attachments/assets/2036b5aa-9e67-4cab-bbbb-16f4f5e6a0c6" />
+
+# dstack rule: it will work in two steps:
+
+step1: Each block will consists of corresponding arrays from each block. That is first block will consists of first arrays from each block, second block will consists of second arrays of each block and so on
+
+Step2: In each block from step1, each corresponding elements from all arrays in the block will create an array. So first array in the block will contains of first elements from all arrays in the block, similarly second array will consists of second elements from all rows in the block
+
+<img width="1426" height="776" alt="image" src="https://github.com/user-attachments/assets/a74d0fef-a497-4916-a730-8610efcd0e25" />
+
+<img width="1528" height="642" alt="image" src="https://github.com/user-attachments/assets/9c031ef0-603c-44af-86dc-eec6397adc4a" />
+
+```python
+import numpy as np
+arr1=np.array([[1,2,4],[3,6,9]])
+arr2=np.array([[5,3,4],[8,7,11]])
+arr3=np.dstack((arr1,arr2))
+print(arr3)
+```
+<img width="924" height="500" alt="image" src="https://github.com/user-attachments/assets/0e4ebd82-3ceb-4900-81bf-41220e2d33b1" />
