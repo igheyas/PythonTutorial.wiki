@@ -1,0 +1,20 @@
+<img width="1724" height="1134" alt="image" src="https://github.com/user-attachments/assets/c158d457-9dfe-4903-9ea5-d47e9426242e" />
+
+```python
+from numpy import random
+
+x = random.randint(100)
+
+print(x)
+```
+
+<img width="784" height="286" alt="image" src="https://github.com/user-attachments/assets/c8c6e1ea-3316-451c-83ec-1b5581115b23" />
+<img width="1768" height="750" alt="image" src="https://github.com/user-attachments/assets/013542dc-aa0f-4539-865b-c4cf970d46ee" />
+<img width="1686" height="700" alt="image" src="https://github.com/user-attachments/assets/6d05c248-91be-400c-a1fc-7b6deae9148c" />
+<img width="1142" height="380" alt="image" src="https://github.com/user-attachments/assets/7211604f-7335-487b-b38a-275f8fb18aa2" />
+<img width="1548" height="818" alt="image" src="https://github.com/user-attachments/assets/8ab57072-6b3c-4015-bf07-3d44ca09cbd9" />
+<img width="1850" height="854" alt="image" src="https://github.com/user-attachments/assets/eb7b1841-dbfd-471f-a5ed-c4ac9a1bbe44" />
+<img width="1990" height="968" alt="image" src="https://github.com/user-attachments/assets/a359d296-179d-4e99-866b-267d9b5b7218" />
+<img width="1532" height="680" alt="image" src="https://github.com/user-attachments/assets/12132ad0-d90c-47f0-b617-ec2d1b6c737e" />
+<img width="1734" height="846" alt="image" src="https://github.com/user-attachments/assets/76a8a3fe-7682-4c10-a1fd-2834ea581484" />
+<img width="858" height="128" alt="image" src="https://github.com/user-attachments/assets/9bf71280-d209-4815-915b-49bbf6893c55" />
