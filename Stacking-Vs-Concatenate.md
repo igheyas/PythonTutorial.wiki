@@ -171,37 +171,3 @@ print(arr3)
 <img width="1130" height="780" alt="image" src="https://github.com/user-attachments/assets/bb2deb20-3fd5-44b0-b111-b395c0124651" />
 
 aaaaaaaaaaaaaaaaaaa
-<img width="1076" height="182" alt="image" src="https://github.com/user-attachments/assets/3683890e-713c-48ab-ae55-887cbeb5d296" />
-
-```python
-from numpy import random
-
-x = random.randint(100, size=(3, 5))
-
-print(x)
-
-```
-
-<img width="786" height="336" alt="image" src="https://github.com/user-attachments/assets/995a811b-fb89-4032-92ef-6dc814b6684c" />
-<img width="890" height="368" alt="image" src="https://github.com/user-attachments/assets/561c8d0a-d319-4fe4-af18-2f33605f4af6" />
-
-```python
-
-from numpy import random
-
-x = random.rand(5)
-
-print(x)
-```
-<img width="994" height="284" alt="image" src="https://github.com/user-attachments/assets/49c49f12-9700-429a-8a34-1ae4a2d7c1ee" />
-<img width="882" height="164" alt="image" src="https://github.com/user-attachments/assets/1a72c365-2a13-454c-813d-106dcfc77439" />
-
-```python
-from numpy import random
-
-x = random.rand(3, 5)
-
-print(x)
-
-```
-<img width="1040" height="336" alt="image" src="https://github.com/user-attachments/assets/a9a57a13-d505-4c8d-9c89-2a1527587604" />
