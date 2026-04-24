@@ -56,4 +56,14 @@ print(arr3)
 ```
 <img width="924" height="500" alt="image" src="https://github.com/user-attachments/assets/0e4ebd82-3ceb-4900-81bf-41220e2d33b1" />
 
+###############################
+# 0d array: after stacking will be 1d array--will be an array
 
+```python
+import numpy as np
+a1=np.array(42)
+a2=np.array(32)
+a3=np.stack((a1,a2))
+print(a3)
+```
+<img width="600" height="260" alt="image" src="https://github.com/user-attachments/assets/8d97ac73-9294-48a9-9d4a-f220141798bc" />
