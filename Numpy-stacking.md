@@ -67,3 +67,26 @@ a3=np.stack((a1,a2))
 print(a3)
 ```
 <img width="600" height="260" alt="image" src="https://github.com/user-attachments/assets/8d97ac73-9294-48a9-9d4a-f220141798bc" />
+
+```python
+import numpy as np
+a1=np.array([42,43,44])
+a2=np.array([32,33,34])
+a3=np.stack((a1,a2), axis=0)
+print(a3)
+```
+<img width="876" height="350" alt="image" src="https://github.com/user-attachments/assets/781254f2-f6b1-443f-b386-fba8f58fb724" />
+
+Rule1: two 1D array stacking in axis=0 will create a matrix array or more precisely a 2D array.
+Rule 2: If two 1D array is stacked in axis=1, then create ith row of a matrix by the ith element from each 1D array
+
+```python
+import numpy as np
+a1=np.array([42,43,44])
+a2=np.array([32,33,34])
+a3=np.stack((a1,a2), axis=1)
+print(a3)
+```
+<img width="700" height="354" alt="image" src="https://github.com/user-attachments/assets/c1db4aa9-0770-4fe7-b63d-8c9e884f7b98" />
+
+
