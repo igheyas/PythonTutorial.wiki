@@ -32,3 +32,14 @@ print(x)
 ```
 <img width="702" height="274" alt="image" src="https://github.com/user-attachments/assets/21932c1e-956a-409f-9f4d-743702c393c2" />
 
+<img width="1472" height="556" alt="image" src="https://github.com/user-attachments/assets/bc8a7fa5-32cd-4b96-92c4-9c46e2c91f8c" />
+
+```python
+from numpy import random
+
+x=random.randint(100, size=(5))
+
+print(x)
+```
+<img width="888" height="284" alt="image" src="https://github.com/user-attachments/assets/d0d81952-9289-4fbc-9ce3-f77ae4939933" />
+
