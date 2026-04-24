@@ -90,3 +90,36 @@ print(a3)
 <img width="700" height="354" alt="image" src="https://github.com/user-attachments/assets/c1db4aa9-0770-4fe7-b63d-8c9e884f7b98" />
 
 
+# stackin two 2D arrays (or matrix)
+Rule 1: In axis 0, each matrix will be block in new stacked matrix, no swapping.
+Rule 2: In axis 1: ith block will consists of ith rows from each individual block to be stacked
+Rule 3: In axis 2, ith block will consists of arrays with the elements of ith rows in each block. within ith rows of all blocks --each jth elements will form the jth row.
+
+```python
+import numpy as np
+a1=np.array([[42,43,44],[52,53,56]])
+a2=np.array(([32,33,34],[62,63,67]))
+a3=np.stack((a1,a2), axis=0)
+print(a3)
+
+```
+<img width="482" height="198" alt="image" src="https://github.com/user-attachments/assets/1d07873d-e80e-48f1-bea8-f7102d617441" />
+
+```python
+import numpy as np
+a1=np.array([[42,43,44],[52,53,56]])
+a2=np.array(([32,33,34],[62,63,67]))
+a3=np.stack((a1,a2), axis=1)
+print(a3)
+```
+<img width="782" height="406" alt="image" src="https://github.com/user-attachments/assets/4738f1af-9eac-4547-b84c-db617dca59c9" />
+
+```python
+import numpy as np
+a1=np.array([[42,43,44],[52,53,56]])
+a2=np.array(([32,33,34],[62,63,67]))
+a3=np.stack((a1,a2), axis=2)
+print(a3)
+
+```
+<img width="812" height="470" alt="image" src="https://github.com/user-attachments/assets/1f7778c0-1bd3-4e09-be82-41b3bac7e064" />
