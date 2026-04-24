@@ -1,3 +1,5 @@
+Source: https://www.w3schools.com/python/numpy/numpy_random.asp
+
 <img width="1724" height="1134" alt="image" src="https://github.com/user-attachments/assets/c158d457-9dfe-4903-9ea5-d47e9426242e" />
 
 ```python
@@ -18,3 +20,15 @@ print(x)
 <img width="1532" height="680" alt="image" src="https://github.com/user-attachments/assets/12132ad0-d90c-47f0-b617-ec2d1b6c737e" />
 <img width="1734" height="846" alt="image" src="https://github.com/user-attachments/assets/76a8a3fe-7682-4c10-a1fd-2834ea581484" />
 <img width="858" height="128" alt="image" src="https://github.com/user-attachments/assets/9bf71280-d209-4815-915b-49bbf6893c55" />
+
+<img width="1240" height="350" alt="image" src="https://github.com/user-attachments/assets/bb45b1b6-d7e0-40c6-a4aa-0443ed5432fe" />
+
+```python
+from numpy import random
+
+x = random.rand()
+
+print(x)
+```
+<img width="702" height="274" alt="image" src="https://github.com/user-attachments/assets/21932c1e-956a-409f-9f4d-743702c393c2" />
+
