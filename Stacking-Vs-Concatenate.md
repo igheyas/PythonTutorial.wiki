@@ -55,3 +55,13 @@ arr3=np.stack((arr1,arr2),axis=0)
 print(arr3)
 ```
 <img width="1410" height="696" alt="image" src="https://github.com/user-attachments/assets/e50235a3-d38d-4b43-9fd8-8c0188f21102" />
+
+<img width="1958" height="720" alt="image" src="https://github.com/user-attachments/assets/8db889a3-04e6-42c3-9908-20967d292b74" />
+
+<img width="1108" height="486" alt="image" src="https://github.com/user-attachments/assets/9b321ce7-a25e-415a-a688-0549443e1fad" />
+<img width="1264" height="484" alt="image" src="https://github.com/user-attachments/assets/f93be39d-66c5-4503-9998-91f10fd35131" />
+<img width="1630" height="654" alt="image" src="https://github.com/user-attachments/assets/5867923a-a64a-4383-94eb-8c896cd9cd8f" />
+<img width="1676" height="352" alt="image" src="https://github.com/user-attachments/assets/6c9e1909-4e23-4960-8981-db1c63a2afa2" />
+<img width="1624" height="954" alt="image" src="https://github.com/user-attachments/assets/bdfc2edd-ce8b-4877-891f-1bc80eeca08d" />
+<img width="1478" height="542" alt="image" src="https://github.com/user-attachments/assets/365bb122-253d-4c2d-9347-a15f2b136ebb" />
+<img width="1448" height="424" alt="image" src="https://github.com/user-attachments/assets/310f5743-cc76-49f9-8333-d131e947ef3c" />
