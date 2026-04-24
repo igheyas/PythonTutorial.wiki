@@ -143,3 +143,14 @@ arr3=np.stack((arr1,arr2),axis=1)
 print(arr3)
 ```
 <img width="1218" height="630" alt="image" src="https://github.com/user-attachments/assets/5ea0a399-998b-4475-b051-f06fafaa8efc" />
+
+# Now two 3D indivial arrays to be stacked in axis 2
+
+```python
+import numpy as np
+arr1=np.array([[[1,2,3],[11,12,13]],[[7,8,9],[17,18,19]]])
+arr2=np.array([[[4,5,7],[44,55,77]],[[100,101,104],[201,206,211]]])
+arr3=np.stack((arr1,arr2),axis=2)
+print(arr3)
+```
+<img width="1210" height="634" alt="image" src="https://github.com/user-attachments/assets/6e9bf5bb-d1b5-42ca-a091-a89aec424058" />
