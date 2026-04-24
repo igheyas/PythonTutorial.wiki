@@ -79,3 +79,25 @@ print(x)
 <img width="1040" height="336" alt="image" src="https://github.com/user-attachments/assets/a9a57a13-d505-4c8d-9c89-2a1527587604" />
 
 
+<img width="1288" height="454" alt="image" src="https://github.com/user-attachments/assets/0fd19210-ad90-46be-b064-1f2e3ebfae3e" />
+
+```python
+from numpy import random
+
+x = random.choice([3, 5, 7, 9])
+
+print(x)
+```
+<img width="710" height="288" alt="image" src="https://github.com/user-attachments/assets/46cac044-c4f3-4b38-a745-9612e29c6d5c" />
+
+<img width="1108" height="344" alt="image" src="https://github.com/user-attachments/assets/70b512d6-aee8-4933-b63d-a5b2dfcdc7d1" />
+
+```python
+from numpy import random
+
+x = random.choice([3, 5, 7, 9], size=(3, 5))
+
+print(x)
+```
+
+<img width="996" height="336" alt="image" src="https://github.com/user-attachments/assets/9fba1e69-6807-4142-a1b1-1dbdcee5b45c" />
