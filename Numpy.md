@@ -4,6 +4,8 @@
 
 [Concatenate](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Concatenate)
 
+[Concatenate vs Stacking](https://github.com/igheyas/PythonTutorial/wiki/Stacking-Vs-Concatenate)
+
 [Split](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Split)
 
 [Numpy Searches](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Searches)
