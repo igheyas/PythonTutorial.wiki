@@ -45,9 +45,9 @@ arr3=np.concatenate((arr1,arr2),axis=0)
 print(arr3)
 ```
 <img width="1642" height="666" alt="image" src="https://github.com/user-attachments/assets/f1d1faad-82ef-41a5-a4b0-ec2fde3a1ef6" />
+
 ```python
 import numpy as np
-
 arr1=np.array([[[2,5,7],[11,14,17]],[[22,25,26],[19,20,13]]])
 
 arr2=np.array([[[32,35,37],[41,44,47]],[[52,55,56],[69,60,63]]])
