@@ -165,6 +165,46 @@ print(arr1)
 #Note: for dsplit array must be 3d (or higher)
 <img width="1136" height="564" alt="image" src="https://github.com/user-attachments/assets/1a6e76ad-0856-41cd-a531-6c5769ec18b7" />
 
+# hsplit
+
+## 3d array
+```python
+import numpy as np
+arr=np.array([[[22,23],[11,13]],[[44,45],[55,56]]])
+print(arr.ndim)
+print(arr.shape)
+arr1=np.hsplit(arr,2)
+
+print(arr1)
+```
+<img width="1090" height="442" alt="image" src="https://github.com/user-attachments/assets/78cc7bde-c87b-4ca9-98e8-2ad6f2449e3f" />
+
+## 2D array
+
+```python
+import numpy as np
+arr=np.array([[2,3],[11,12],[44,45],[55,56]])
+print(arr.ndim)
+print(arr.shape)
+arr1=np.hsplit(arr,2)
+
+print(arr1)
+```
+<img width="1118" height="512" alt="image" src="https://github.com/user-attachments/assets/3f34b630-2f79-40d4-bf87-d98a54070c5a" />
+
+## 1D Array
+
+```python
+import numpy as np
+arr=np.array([1,4,5,6,7,9])
+print(arr.ndim)
+print(arr.shape)
+arr1=np.hsplit(arr,2)
+
+print(arr1)
+```
+<img width="816" height="354" alt="image" src="https://github.com/user-attachments/assets/592b7361-12bf-46ef-b137-f65fb25f0dbd" />
+
 # Split according to axis
 Rule1: In 3d array, blocks are axis 0, rows in each block is axis 1, and element of each array is axis =2
 
