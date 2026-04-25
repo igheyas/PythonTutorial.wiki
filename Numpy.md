@@ -1,5 +1,7 @@
 [Numpy Array](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Array-Concept)
 
+[Numpu shape, dimensions, datatype](https://github.com/igheyas/PythonTutorial/wiki/shape-dimension)
+
 [Stacking](https://github.com/igheyas/PythonTutorial/wiki/Numpy-stacking)
 
 [Concatenate](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Concatenate)
@@ -17,6 +19,8 @@
 [Numpy Indexing](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Indexing)
 
 [Numpy Slicing](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Slicing)
+
+
 
 [Random Numbers in Numpy](https://github.com/igheyas/PythonTutorial/wiki/Random-Numbers-in-NumPy)
 
