@@ -16,6 +16,8 @@
 
 [Numpy Indexing](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Indexing)
 
+[Numpy Slicing](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Slicing)
+
 [Random Numbers in Numpy](https://github.com/igheyas/PythonTutorial/wiki/Random-Numbers-in-NumPy)
 
 [Random Data Distribution](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Random-Data-Distribution)
