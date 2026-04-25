@@ -64,6 +64,24 @@ print(arr3)
 <img width="1532" height="522" alt="image" src="https://github.com/user-attachments/assets/956c5601-7226-49ae-8256-c1526fabb128" />
 <img width="1656" height="938" alt="image" src="https://github.com/user-attachments/assets/2d7ae3db-5f64-41fd-a581-98127b0c5b4d" />
 
+```python
+import numpy as np
+a1=np.array([[[42,43,44],[52,53,56]],[[55,56,57],[61,62,63]]])
+a2=np.array(([[[32,33,34],[62,63,67]],[[71,72,73],[77,78,79]]]))
+a3=np.hstack((a1,a2))
+print(a3)
+
+```
+<img width="1290" height="530" alt="image" src="https://github.com/user-attachments/assets/ae41ce92-f61f-4914-8c1e-e915616fae29" />
+
+```python
+import numpy as np
+a1=np.array([[[42,43,44],[52,53,56]],[[55,56,57],[61,62,63]]])
+a2=np.array(([[[32,33,34],[62,63,67]],[[71,72,73],[77,78,79]]]))
+a3=np.vstack((a1,a2))
+print(a3)
+```
+<img width="1142" height="582" alt="image" src="https://github.com/user-attachments/assets/dc67dc11-49b8-41c3-9e2b-b7fd0438cd58" />
 
 ###############################
 # 0d array: after stacking will be 1d array--will be an array
