@@ -16,6 +16,7 @@ Index 6 is 70
 So slicing 2:5 means exclude index 
 
 so the output is [30, 40, 50] 
+<img width="1588" height="358" alt="image" src="https://github.com/user-attachments/assets/a400aa4d-c4a9-49b1-8b38-be06b760d75e" />
 
 # Test2: Question 2 — Negative slicing:
 
@@ -37,6 +38,9 @@ so the answer is: [50, 60,70]
 Here when instead of specifying last index, : is specified then consider it including -1
 
 so the answer is: [50, 60,70]
+
+<img width="1698" height="374" alt="image" src="https://github.com/user-attachments/assets/fa15e135-02b9-4f21-8390-d2b7c871b844" />
+
 
 # Test 3
 <img width="562" height="144" alt="image" src="https://github.com/user-attachments/assets/7526bc38-403b-450b-9d0e-9eecbe326207" />
@@ -66,6 +70,9 @@ Index 5
 Note: index 6 should be excluded anyway since end index in not included and also step 2 does not permit it as well.
 
 So the answer is  [20, 40, 60]
+
+<img width="1696" height="358" alt="image" src="https://github.com/user-attachments/assets/edaf081b-cb91-4261-8ee4-81ce099d1a1d" />
+
 
 # Test 4
 <img width="652" height="126" alt="image" src="https://github.com/user-attachments/assets/8b71a1c3-13b3-4cd9-a04c-b38b86f6a8f5" />
@@ -102,6 +109,8 @@ index 2 is [[3],[7]]
 Index 3 is [[4],[6]]
 Index 3 should be excluded since the last index is not included so the result should be
 [[2,3],[6,7]]
+<img width="1740" height="412" alt="image" src="https://github.com/user-attachments/assets/3dd963e0-5c07-4f74-bc6d-5e5908c6a878" />
+<img width="1522" height="548" alt="image" src="https://github.com/user-attachments/assets/4ba46800-59c2-48c2-844c-d53e94b125a4" />
 
 # Test 5
 <img width="684" height="188" alt="image" src="https://github.com/user-attachments/assets/8cd208f7-4fb8-43da-81ef-95c4b0b1b4f4" />
