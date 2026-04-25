@@ -83,6 +83,33 @@ print(a3)
 ```
 <img width="1142" height="582" alt="image" src="https://github.com/user-attachments/assets/dc67dc11-49b8-41c3-9e2b-b7fd0438cd58" />
 
+#in dstack dimension increases if individual rrays are 2D, otherwise does not change dimension.
+
+<img width="1904" height="780" alt="image" src="https://github.com/user-attachments/assets/192ade8e-0481-4d4d-811e-3b6208d22b48" />
+
+<img width="1478" height="906" alt="image" src="https://github.com/user-attachments/assets/31a3ee78-3bed-440f-8a3f-acfece62b739" />
+<img width="1576" height="754" alt="image" src="https://github.com/user-attachments/assets/ed251b0e-d9c6-42d1-bcc0-e08556184946" />
+<img width="1452" height="626" alt="image" src="https://github.com/user-attachments/assets/9952d73d-20e8-4a8b-ae67-e2ce300e522b" />
+<img width="1408" height="636" alt="image" src="https://github.com/user-attachments/assets/240229cf-9955-4fbc-879d-60b7a5024005" />
+
+```python
+import numpy as np
+a1=np.array([[[42,43,44],[52,53,56]],[[55,56,57],[61,62,63]]])
+a2=np.array(([[[32,33,34],[62,63,67]],[[71,72,73],[77,78,79]]]))
+a3=np.dstack((a1,a2))
+print(a3)
+```
+<img width="1170" height="386" alt="image" src="https://github.com/user-attachments/assets/6e759a71-d5a6-40ab-8811-df9cd3db5458" />
+
+```python
+import numpy as np
+arr1=np.array([[1,2,4],[3,6,9]])
+arr2=np.array([[5,3,4],[8,7,11]])
+arr3=np.dstack((arr1,arr2))
+print(arr3)
+```
+<img width="984" height="456" alt="image" src="https://github.com/user-attachments/assets/27598f99-b217-4e68-b8f0-15c91449fc7d" />
+
 ###############################
 # 0d array: after stacking will be 1d array--will be an array
 
