@@ -143,6 +143,28 @@ print(newarr)
 <img width="1348" height="994" alt="image" src="https://github.com/user-attachments/assets/f3be32a4-5c6a-4f17-af8d-abbd7e2b6e78" />
 <img width="1742" height="608" alt="image" src="https://github.com/user-attachments/assets/0ef2294a-98ca-4f04-8caa-d61db0f9e6e9" />
 
+```python
+import numpy as np
+arr=np.array([[1,2],[3,4],[4,7]])
+print(arr.ndim)
+arr1=np.dsplit(arr,2)
+
+print(arr1)
+```
+<img width="1454" height="774" alt="image" src="https://github.com/user-attachments/assets/c4f06f7a-3183-4568-b33c-792123326386" />
+
+```python
+import numpy as np
+arr=np.array([[[22,23],[11,13]],[[44,45],[55,56]]])
+print(arr.ndim)
+print(arr.shape)
+arr1=np.dsplit(arr,2)
+
+print(arr1)
+```
+#Note: for dsplit array must be 3d (or higher)
+<img width="1136" height="564" alt="image" src="https://github.com/user-attachments/assets/1a6e76ad-0856-41cd-a531-6c5769ec18b7" />
+
 # Split according to axis
 Rule1: In 3d array, blocks are axis 0, rows in each block is axis 1, and element of each array is axis =2
 
