@@ -47,6 +47,17 @@ print(newarr)
 ```python
 import numpy as np
 
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9], [10, 11, 12], [13, 14, 15], [16, 17, 18]])
+
+newarr = np.vsplit(arr,6)
+
+print(newarr)
+```
+<img width="1634" height="286" alt="image" src="https://github.com/user-attachments/assets/7e0406ba-c40a-46cf-9fb6-c66970147c31" />
+
+```python
+import numpy as np
+
 arr = np.array([[[2,3,1],[4,6,3]],[[3,5,2],[7,8,9]]])
 
 newarr = np.dsplit(arr, 3)
