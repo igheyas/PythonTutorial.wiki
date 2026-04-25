@@ -56,6 +56,15 @@ print(arr3)
 ```
 <img width="924" height="500" alt="image" src="https://github.com/user-attachments/assets/0e4ebd82-3ceb-4900-81bf-41220e2d33b1" />
 
+<img width="1652" height="840" alt="image" src="https://github.com/user-attachments/assets/b060e34e-d2e7-4729-bd21-b8edba9b8de6" />
+<img width="1450" height="824" alt="image" src="https://github.com/user-attachments/assets/436dfd91-52c9-4e64-a591-0a6279604384" />
+<img width="1532" height="970" alt="image" src="https://github.com/user-attachments/assets/2dd95678-eb75-4b2f-a4f2-cf84824c6ba3" />
+<img width="1544" height="278" alt="image" src="https://github.com/user-attachments/assets/b9c9be16-08e2-41fd-8b57-a8293104feed" />
+<img width="1738" height="716" alt="image" src="https://github.com/user-attachments/assets/cfa239dc-53d6-48c1-82df-06a6c940cdbb" />
+<img width="1532" height="522" alt="image" src="https://github.com/user-attachments/assets/956c5601-7226-49ae-8256-c1526fabb128" />
+<img width="1656" height="938" alt="image" src="https://github.com/user-attachments/assets/2d7ae3db-5f64-41fd-a581-98127b0c5b4d" />
+
+
 ###############################
 # 0d array: after stacking will be 1d array--will be an array
 
