@@ -545,3 +545,8 @@ Rule: since it is working in axis 2: only the shape element of axis 2 can be cha
 axis:0--number of blocks(or matrix) in the array should be the same.
 axis:1--number of rows will be the same of the original array
 axis:2--number of columns can be changed to keep the number of elements in the rows. However since they are individual arrays: it is possible that arrays may vary in the number of elements in the rows. even some arrays can be completely empty. 
+
+<img width="1790" height="864" alt="image" src="https://github.com/user-attachments/assets/73c77747-6cc6-46d9-8a9f-41c42937fa51" />
+<img width="1794" height="486" alt="image" src="https://github.com/user-attachments/assets/bd72aadd-45ca-44ec-8e81-ca992e4e2252" />
+<img width="1630" height="968" alt="image" src="https://github.com/user-attachments/assets/e274e70d-d810-4c03-a0be-8e362714dbdb" />
+<img width="1786" height="458" alt="image" src="https://github.com/user-attachments/assets/b118a21b-160f-4a4b-97c2-c2212f45d7dd" />
