@@ -205,6 +205,110 @@ print(arr1)
 ```
 <img width="816" height="354" alt="image" src="https://github.com/user-attachments/assets/592b7361-12bf-46ef-b137-f65fb25f0dbd" />
 
+# vsplit
+
+## ID Array
+### Example:1
+```python
+import numpy as np
+arr=np.array([2,3,4,5,6,7,8,10,15,16])
+
+arr1=np.vsplit(arr)
+
+print(arr1)
+```
+<img width="1324" height="590" alt="image" src="https://github.com/user-attachments/assets/a945cc66-f14c-4bc9-9110-ecac4eb6400b" />
+<img width="1748" height="936" alt="image" src="https://github.com/user-attachments/assets/15afceda-5610-497d-88be-f28be2aa70cd" />
+<img width="1872" height="848" alt="image" src="https://github.com/user-attachments/assets/25b4f813-5ff8-4298-8bcc-af7afb1ff182" />
+<img width="1546" height="824" alt="image" src="https://github.com/user-attachments/assets/13a442d7-f0bd-4988-803b-0b0a1a89b191" />
+
+### Example 2
+
+```python
+import numpy as np
+arr=np.array(([2,3,4,5,6,7,8,10,15,16]))
+
+arr1=np.vsplit(arr,2)
+
+print(arr1)
+```
+<img width="1518" height="720" alt="image" src="https://github.com/user-attachments/assets/fd79f6e5-0ffc-4ed5-ac46-d7a8d128901c" />
+Rule: vsplit possible in 2D or higher dimensional arrays
+
+# vsplit in 2D array
+
+## Example:
+```python
+import numpy as np
+arr=np.array(([[2,3,4,5],[6,7,8,10],[15,16,17,18],[20,21,24,25]]))
+
+arr1=np.vsplit(arr,2)
+
+print(arr1)
+```
+<img width="984" height="310" alt="image" src="https://github.com/user-attachments/assets/35b0105c-92fc-4c53-b988-1734119c33f2" />
+
+### Example 2
+
+```python
+import numpy as np
+arr=np.array(([[2,3,4,5],[6,7,8,10],[15,16,17,18],[20,21,24,25]]))
+
+arr1=np.vsplit(arr,4)
+
+print(arr1)
+```
+<img width="1438" height="280" alt="image" src="https://github.com/user-attachments/assets/b436d2f8-76aa-44af-8fe2-54985303bd45" />
+
+## Example 3: Above I gave redundantly two round brackets: here I have corrected this
+
+```python
+import numpy as np
+arr=np.array([[2,3,4,5],[6,7,8,10],[15,16,17,18],[20,21,24,25]])
+
+arr1=np.vsplit(arr,4)
+
+print(arr1)
+```
+<img width="1402" height="288" alt="image" src="https://github.com/user-attachments/assets/09d821ed-5ac2-4788-9a6b-112b8a74e992" />
+
+# vsplit in 3D array
+### Example 1
+
+```python
+import numpy as np
+arr=np.array([[[4,5,6,7],[11,12,13,14]],[[22,24,26,29],[31,34,37,38]]])
+
+arr1=np.vsplit(arr,2)
+
+print(arr1)
+```
+<img width="1162" height="316" alt="image" src="https://github.com/user-attachments/assets/28aa36d3-7871-45f8-bfc4-5f9fec1c7cd9" />
+
+### Example 2
+
+```python
+import numpy as np
+arr=np.array([[[4,5,6,7],[11,12,13,14]],[[22,24,26,29],[31,34,37,38]]])
+
+arr1=np.vsplit(arr,4)
+
+print(arr1)
+```
+<img width="1496" height="716" alt="image" src="https://github.com/user-attachments/assets/66680ac2-101a-4961-a8bb-5f286383eac0" />
+
+### Example 3
+
+```python
+import numpy as np
+arr=np.array([[[4,5,6,7],[11,12,13,14]],[[22,24,26,29],[31,34,37,38]]])
+
+arr1=np.vsplit(arr,1)
+
+print(arr1)
+```
+<img width="980" height="352" alt="image" src="https://github.com/user-attachments/assets/8b1ad072-eaec-4fa5-af36-039ee03d4449" />
+
 # Split according to axis
 Rule1: In 3d array, blocks are axis 0, rows in each block is axis 1, and element of each array is axis =2
 
