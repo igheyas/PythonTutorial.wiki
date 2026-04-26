@@ -499,3 +499,23 @@ Now when we work with axis 2, then axis 0 and 1 in the original array will be sa
 
 <img width="1610" height="598" alt="image" src="https://github.com/user-attachments/assets/d7f854ed-dbdf-41b1-b25b-e7c47b8a5100" />
 <img width="1464" height="600" alt="image" src="https://github.com/user-attachments/assets/2e03f5bc-3f7e-42cc-867b-332077e9f626" />
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Rule1: array=3D, axis=2, array_split--function, we want array number 3.
+See shape if it is (6,2,3)--then each array should contain 6 array and 2 arrays--if the arrays contain one element make sure they are column vectors. the last element is number of elements in the list. How may arrays we have already selected which is 3. The number of elements in each array will be decided by number of specifiec. splits. For example in (6,2,3)--each array has (6X2x3) or 36 elements. Now if want two split or array, then each array will have 6 blocksX2 rows=12. So the number of elements in each row 36/24>1. So one block minimum number elements in each row is 1. Then total element gone:6*2*1=12. The remaining elements: 36-12=24. So remaining 24 elements in the first block. so total number of rows in one block=6*2=12. Each row has the number of elements equal to 24/12=2. So in first block each element will have 6 blocks with two rows and 2 elements in each row. 
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]],[[20,21,23],[24,25,26]],[[27,28,29],[30,31,31]],[[32,33,34],[35,36,37]]])
+print(arr.shape)
+
+newarr = np.array_split(arr,6, axis=2)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(newarr[0].shape)
+print(k)
+```
+<img width="2286" height="1186" alt="image" src="https://github.com/user-attachments/assets/67148f8b-f82d-4c6d-bd16-974da51f9eba" />
+since 3 columns/elements in each row of the first array 
