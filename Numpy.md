@@ -20,7 +20,7 @@
 
 [Numpy Slicing](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Slicing)
 
-
+[Numpy Reshape](https://github.com/igheyas/PythonTutorial/wiki/Array-Reshape)
 
 [Random Numbers in Numpy](https://github.com/igheyas/PythonTutorial/wiki/Random-Numbers-in-NumPy)
 
