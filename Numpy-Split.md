@@ -523,3 +523,25 @@ print(k)
 <img width="1580" height="922" alt="image" src="https://github.com/user-attachments/assets/7d520687-792d-4dd5-a479-cf29c4527b39" />
 <img width="1528" height="722" alt="image" src="https://github.com/user-attachments/assets/cdca0ece-bf1e-4057-a29a-d34b04bc882b" />
 <img width="1570" height="436" alt="image" src="https://github.com/user-attachments/assets/de7326a1-f3dc-4184-8357-1080b8e5c499" />
+
+Example:
+
+```python
+import numpy as np
+
+arr = np.array([[[1, 2, 3], [4, 5, 6]], [[7, 8, 9], [10, 11, 12]], [[13, 14, 15], [16, 17, 18]],[[20,21,23],[24,25,26]],[[27,28,29],[30,31,31]],[[32,33,34],[35,36,37]]])
+print(arr.shape)
+
+newarr = np.array_split(arr,2, axis=2)
+#print(f"arr:{arr}")
+k=arr[1,1]
+print(newarr)
+print(newarr[0].shape)
+print(k)
+```
+<img width="846" height="1286" alt="image" src="https://github.com/user-attachments/assets/8ab8d7d9-5326-48af-b76e-3f4151420077" />
+
+Rule: since it is working in axis 2: only the shape element of axis 2 can be changed from orginal array.
+axis:0--number of blocks(or matrix) in the array should be the same.
+axis:1--number of rows will be the same of the original array
+axis:2--number of columns can be changed to keep the number of elements in the rows. However since they are individual arrays: it is possible that arrays may vary in the number of elements in the rows. even some arrays can be completely empty. 
