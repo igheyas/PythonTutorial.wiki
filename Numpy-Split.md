@@ -325,6 +325,47 @@ print(arr1)
 
 <img width="950" height="544" alt="image" src="https://github.com/user-attachments/assets/e696d19a-0b9c-479c-8d36-36510e12286a" />
 
+### Example
+Note: list of Numpy arrays does not have any shape: shape is only for single arrays
+
+```python
+import numpy as np
+
+arr = np.array([[[2,3,1],[4,6,3]],[[3,5,2],[7,8,9]]])
+
+newarr = np.dsplit(arr, 3)
+
+print(newarr)
+print(newarr.shape)
+```
+<img width="1242" height="854" alt="image" src="https://github.com/user-attachments/assets/24a5ce22-3c7a-474d-a201-e67636931a31" />
+
+### Example:
+```python
+import numpy as np
+
+arr = np.array([[[2,3,1],[4,6,3]],[[3,5,2],[7,8,9]]])
+
+newarr = np.dsplit(arr, 3)
+
+print(newarr)
+print(newarr[0].shape)
+```
+<img width="1308" height="956" alt="image" src="https://github.com/user-attachments/assets/72ca7e99-9744-474a-a99d-0c7c2b433b08" />
+
+### Example
+
+```python
+import numpy as np
+
+arr = np.array([[[2,3],[4,6]],[[3,5],[7,8]]])
+
+newarr = np.dsplit(arr, 2)
+
+print(newarr)
+print(newarr[0].shape)
+```
+<img width="1184" height="790" alt="image" src="https://github.com/user-attachments/assets/5352526d-c925-4680-8671-1730d06951ea" />
 
 # Split according to axis
 Rule1: In 3d array, blocks are axis 0, rows in each block is axis 1, and element of each array is axis =2
