@@ -517,5 +517,9 @@ print(newarr)
 print(newarr[0].shape)
 print(k)
 ```
-<img width="2286" height="1186" alt="image" src="https://github.com/user-attachments/assets/67148f8b-f82d-4c6d-bd16-974da51f9eba" />
-since 3 columns/elements in each row of the first array 
+<img width="2086" height="1236" alt="image" src="https://github.com/user-attachments/assets/fa8dc367-eaaa-43f3-9c68-8c9f8e402972" />
+<img width="1654" height="860" alt="image" src="https://github.com/user-attachments/assets/df1626c5-aac7-44c1-8d8c-43e518e59ba3" />
+<img width="1652" height="208" alt="image" src="https://github.com/user-attachments/assets/4e83c5c5-09a2-4d18-9add-4aee5cc218f1" />
+<img width="1580" height="922" alt="image" src="https://github.com/user-attachments/assets/7d520687-792d-4dd5-a479-cf29c4527b39" />
+<img width="1528" height="722" alt="image" src="https://github.com/user-attachments/assets/cdca0ece-bf1e-4057-a29a-d34b04bc882b" />
+<img width="1570" height="436" alt="image" src="https://github.com/user-attachments/assets/de7326a1-f3dc-4184-8357-1080b8e5c499" />
