@@ -46,6 +46,10 @@
 
 [Numpy Chi square distribution](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Chi-square-Distribution)
 
+[Numpy Unfunc Intro]()
+
+[Create your own ufunc]()
+
 Source: https://www.w3schools.com/python/numpy/numpy_intro.asp
 <img width="2014" height="1198" alt="image" src="https://github.com/user-attachments/assets/1789be02-2c29-41c4-a36d-55dd5ab5a3fd" />
 <img width="1998" height="1186" alt="image" src="https://github.com/user-attachments/assets/ee2c27b2-a6d1-4f57-908d-6cb17826a229" />
