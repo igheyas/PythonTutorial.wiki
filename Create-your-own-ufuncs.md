@@ -40,3 +40,30 @@ print(myadd([1, 2, 3, 4], [5, 6, 7, 8]))
 print(type(myadd))
 ```
 <img width="686" height="374" alt="image" src="https://github.com/user-attachments/assets/1e50cef5-56c3-405d-a3fd-15f586f24c5f" />
+<img width="1420" height="266" alt="image" src="https://github.com/user-attachments/assets/97a81a1f-db9b-488f-9899-9d0d16ad12c5" />
+
+```python
+import numpy as np
+
+print(type(np.concatenate))
+```
+<img width="912" height="264" alt="image" src="https://github.com/user-attachments/assets/56e9f5ca-8b19-4386-bb23-a8265ab136c1" />
+<img width="1176" height="274" alt="image" src="https://github.com/user-attachments/assets/be8a90e1-2535-4fdc-926d-37b3d380de08" />
+
+```python
+import numpy as np
+
+print(type(np.blahblah))
+```
+<img width="1552" height="876" alt="image" src="https://github.com/user-attachments/assets/e4b191c2-7742-460e-81cf-d7a990d0ec40" />
+<img width="1636" height="264" alt="image" src="https://github.com/user-attachments/assets/15b34efe-aa6a-4c4d-bf27-096ba8e70ca8" />
+
+```python
+import numpy as np
+
+if type(np.add) == np.ufunc:
+  print('add is ufunc')
+else:
+  print('add is not ufunc')
+```
+<img width="804" height="384" alt="image" src="https://github.com/user-attachments/assets/928e3717-a6f3-451b-9ebb-7af62de1f721" />
