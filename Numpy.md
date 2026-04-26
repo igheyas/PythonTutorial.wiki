@@ -46,7 +46,7 @@
 
 [Numpy Chi square distribution](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Chi-square-Distribution)
 
-[Numpy Unfunc Intro]()
+[Numpy Unfunc Intro](https://github.com/igheyas/PythonTutorial/wiki/ufunc-intro)
 
 [Create your own ufunc]()
 
