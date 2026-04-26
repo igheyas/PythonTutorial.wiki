@@ -304,10 +304,27 @@ import numpy as np
 arr=np.array([[[4,5,6,7],[11,12,13,14]],[[22,24,26,29],[31,34,37,38]]])
 
 arr1=np.vsplit(arr,1)
-
+3
 print(arr1)
 ```
 <img width="980" height="352" alt="image" src="https://github.com/user-attachments/assets/8b1ad072-eaec-4fa5-af36-039ee03d4449" />
+
+# dsplit
+
+## 3d array
+
+```python
+import numpy as np
+arr=np.array([[[22,23],[11,13]],[[44,45],[55,56]]])
+print(arr.ndim)
+print(arr.shape)
+arr1=np.dsplit(arr,2)
+
+print(arr1)
+```
+
+<img width="950" height="544" alt="image" src="https://github.com/user-attachments/assets/e696d19a-0b9c-479c-8d36-36510e12286a" />
+
 
 # Split according to axis
 Rule1: In 3d array, blocks are axis 0, rows in each block is axis 1, and element of each array is axis =2
