@@ -45,3 +45,18 @@ print(newarr)
 <img width="1092" height="902" alt="image" src="https://github.com/user-attachments/assets/6c22100c-cefe-4e9b-bccb-975559557187" />
 <img width="1562" height="864" alt="image" src="https://github.com/user-attachments/assets/a67d709b-c99a-4088-85fd-665340382649" />
 <img width="1470" height="462" alt="image" src="https://github.com/user-attachments/assets/65a35488-614d-4883-8922-29dbe3aa6e8d" />
+
+<img width="1356" height="520" alt="image" src="https://github.com/user-attachments/assets/dfac097e-b091-40db-945f-ab5df24f520a" />
+
+```python
+import numpy as np
+
+arr = np.array([1, 2, 3])
+
+newarr = np.cumsum(arr)
+
+print(newarr)
+```
+
+<img width="714" height="384" alt="image" src="https://github.com/user-attachments/assets/e38d3a5f-7270-43e8-95ae-73f4f39ceb97" />
+<img width="510" height="202" alt="image" src="https://github.com/user-attachments/assets/3a24d1ba-38a3-40ac-ace0-a8cda6f7a37c" />
