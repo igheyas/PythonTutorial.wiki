@@ -103,3 +103,43 @@ print(filter_arr)
 print(newarr)
 ```
 <img width="976" height="474" alt="image" src="https://github.com/user-attachments/assets/b5101b97-6510-4fa1-b613-3c9de2e62cce" />
+
+# Removing items from 1D array
+
+```python
+import numpy as np
+arr1=np.array([2,4,5])
+
+mask=[True,False,True]
+newarr=arr1[mask]
+print(newarr)
+```
+<img width="760" height="710" alt="image" src="https://github.com/user-attachments/assets/83224e4c-69c9-4502-a1c1-f189f866d03f" />
+
+# Removing an array in 2D array
+
+```python
+import numpy as np
+arr1=np.array([[2,4,5],[6,8,9]])
+mask=[False,True]
+newarr=arr1[mask]
+print(newarr)
+
+```
+<img width="1086" height="364" alt="image" src="https://github.com/user-attachments/assets/41101913-4b7c-491f-bc12-5967a764c9a7" />
+
+# remove an entire block
+
+```python
+import numpy as np
+arr1=np.array([[[2,3,4],[5,6,7]],[[8,9,10],[11,12,13]]])
+mask=[True,False]
+newarr=arr1[mask]
+print(newarr)
+```
+<img width="1092" height="344" alt="image" src="https://github.com/user-attachments/assets/afae9d8b-9610-488c-8b34-4cfc88ef017f" />
+<img width="1728" height="910" alt="image" src="https://github.com/user-attachments/assets/fb82acb4-3108-46b8-931f-185ca55caf6c" />
+
+<img width="1092" height="554" alt="image" src="https://github.com/user-attachments/assets/bd75166e-b3e7-49d1-aeda-93ddb00dec57" />
+<img width="1244" height="544" alt="image" src="https://github.com/user-attachments/assets/19dfdefd-935c-495b-aedb-6a2b61086a91" />
+<img width="1732" height="1000" alt="image" src="https://github.com/user-attachments/assets/12548ae2-7d2a-49b2-b078-17090836ffd4" />
