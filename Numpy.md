@@ -48,6 +48,8 @@
 
 [Numpy Rayleigh Distribution](https://github.com/igheyas/PythonTutorial/wiki/Rayleigh-Distribution)
 
+[Numpy Pareto Distribution](https://github.com/igheyas/PythonTutorial/wiki/Pareto-distribution)
+
 [Numpy Unfunc Intro](https://github.com/igheyas/PythonTutorial/wiki/ufunc-intro)
 
 [Create your own ufunc](https://github.com/igheyas/PythonTutorial/wiki/Create-your-own-ufuncs)
