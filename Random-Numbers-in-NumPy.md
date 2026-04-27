@@ -77,6 +77,8 @@ print(x)
 
 ```
 <img width="1040" height="336" alt="image" src="https://github.com/user-attachments/assets/a9a57a13-d505-4c8d-9c89-2a1527587604" />
+
+in rand values always between 0 and 1--so no need to specify maximum value and like randint, you don't need to specify size like size-(3,5). You will just say: random.rand(3,5)
 aaaaaaaaaaaaaaaaaaaa
 
 
