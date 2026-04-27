@@ -50,6 +50,8 @@
 
 [Numpy Pareto Distribution](https://github.com/igheyas/PythonTutorial/wiki/Pareto-distribution)
 
+[Numpy Zipf Distribution](https://github.com/igheyas/PythonTutorial/wiki/zipf-distribution)
+
 [Numpy Unfunc Intro](https://github.com/igheyas/PythonTutorial/wiki/ufunc-intro)
 
 [Create your own ufunc](https://github.com/igheyas/PythonTutorial/wiki/Create-your-own-ufuncs)
