@@ -45,3 +45,13 @@ arr = np.ceil([-3.1666, 3.6667])
 print(arr)
 ```
 <img width="960" height="314" alt="image" src="https://github.com/user-attachments/assets/0a234c77-6234-4503-b91d-fbf0b60fc4b5" />
+<img width="984" height="452" alt="image" src="https://github.com/user-attachments/assets/95f01004-dc9a-49b4-aca7-322dc6e32014" />
+
+```python
+import numpy as np
+
+arr = np.floor([-3.1666, 3.6667])
+
+print(arr)
+```
+<img width="896" height="306" alt="image" src="https://github.com/user-attachments/assets/27f3223f-8c4d-4e7c-9e7b-adf44a75a83f" />
