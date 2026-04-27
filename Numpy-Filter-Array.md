@@ -143,3 +143,9 @@ print(newarr)
 <img width="1092" height="554" alt="image" src="https://github.com/user-attachments/assets/bd75166e-b3e7-49d1-aeda-93ddb00dec57" />
 <img width="1244" height="544" alt="image" src="https://github.com/user-attachments/assets/19dfdefd-935c-495b-aedb-6a2b61086a91" />
 <img width="1732" height="1000" alt="image" src="https://github.com/user-attachments/assets/12548ae2-7d2a-49b2-b078-17090836ffd4" />
+<img width="982" height="558" alt="image" src="https://github.com/user-attachments/assets/ee6e74c2-deae-4bc5-a678-1065d90c8dcd" />
+<img width="1458" height="592" alt="image" src="https://github.com/user-attachments/assets/6880b3fb-d0d6-4609-adcb-66da95b76469" />
+<img width="1470" height="400" alt="image" src="https://github.com/user-attachments/assets/d238c93c-af12-4a8b-953a-99e74ab62930" />
+<img width="1010" height="902" alt="image" src="https://github.com/user-attachments/assets/1226601d-c9a9-485a-afc4-eea45fb04bb2" />
+<img width="1546" height="552" alt="image" src="https://github.com/user-attachments/assets/8763ac2a-095b-45f8-a0e0-9b60a8d7c4f4" />
+<img width="1584" height="790" alt="image" src="https://github.com/user-attachments/assets/8e7cd2a5-d2fa-4a6a-a844-0945c65bf546" />
