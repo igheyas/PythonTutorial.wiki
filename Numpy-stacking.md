@@ -83,6 +83,26 @@ print(a3)
 ```
 <img width="1142" height="582" alt="image" src="https://github.com/user-attachments/assets/dc67dc11-49b8-41c3-9e2b-b7fd0438cd58" />
 
+```python
+import numpy as np
+arr1=np.array([[2,4,5],[6,8,9],[11,12,13],[14,15,16]])
+
+arr2=np.array([[7,8,6],[3,1,5],[17,18,19],[20,21,22]])
+x=np.hstack((arr1,arr2))
+print(x)
+```
+<img width="1146" height="480" alt="image" src="https://github.com/user-attachments/assets/565eda21-d27e-4b34-8778-9d01cd6485f4" />
+
+```python
+import numpy as np
+arr1=np.array([[[2,4,5],[6,8,9],[11,12,13],[14,15,16]],[[21,22,23],[24,25,26],[27,28,29],[30,31,32]]])
+
+arr2=np.array([[[7,8,6],[3,1,5],[17,18,19],[20,21,22]],[[41,42,43],[44,45,46],[47,48,49],[50,51,52]]])
+x=np.hstack((arr1,arr2))
+print(x)
+```
+<img width="1736" height="922" alt="image" src="https://github.com/user-attachments/assets/7b608777-abc1-4185-9253-c9eb3eb18c0f" />
+
 #in dstack dimension increases if individual rrays are 2D, otherwise does not change dimension.
 
 <img width="1904" height="780" alt="image" src="https://github.com/user-attachments/assets/192ade8e-0481-4d4d-811e-3b6208d22b48" />
