@@ -2,7 +2,7 @@
 
 [pandas Getting Started](https://github.com/igheyas/PythonTutorial/wiki/Pandas-Getting-Started)
 
-[Pandas Series]()
+[Pandas Series](https://github.com/igheyas/PythonTutorial/wiki/Pandas-Series)
 
 <img width="1650" height="956" alt="image" src="https://github.com/user-attachments/assets/ac5e7029-b80f-4575-b633-7890a4689cb3" />
 
