@@ -58,6 +58,20 @@ print(newarr)
 ```python
 import numpy as np
 
+arr = np.array([[1, 2, 3,111,122,133], [4, 5, 6,444,555,666], [7, 8, 9, 777, 888, 999], [10, 11, 12, 109,117,119], [13, 14, 15, 133, 144, 155], [16, 17, 18, 166, 177, 188]])
+
+newarr = np.hsplit(arr,3)
+
+print(newarr)
+
+```
+
+<img width="1984" height="980" alt="image" src="https://github.com/user-attachments/assets/12ab422c-2980-4442-a1ae-04047d4f9ccc" />
+
+
+```python
+import numpy as np
+
 arr = np.array([[[2,3,1],[4,6,3]],[[3,5,2],[7,8,9]]])
 
 newarr = np.dsplit(arr, 3)
