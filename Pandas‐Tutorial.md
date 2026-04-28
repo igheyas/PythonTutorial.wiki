@@ -4,7 +4,7 @@
 
 [Pandas Series](https://github.com/igheyas/PythonTutorial/wiki/Pandas-Series)
 
-[Pandas DataFrame](https://github.com/igheyas/PythonTutorial/wiki/Pandas-DataFrame)
+[Pandas DataFrame](https://github.com/igheyas/PythonTutorial/wiki/Pandas-DataFrame-new)
 
 <img width="1650" height="956" alt="image" src="https://github.com/user-attachments/assets/ac5e7029-b80f-4575-b633-7890a4689cb3" />
 
