@@ -32,3 +32,37 @@ print(df.loc[[0, 1]])
 ```
 <img width="542" height="264" alt="image" src="https://github.com/user-attachments/assets/cc1a11ed-ecce-4419-87ed-178d0b5a186e" />
 <img width="1474" height="882" alt="image" src="https://github.com/user-attachments/assets/51d15a99-d321-4a43-9b38-8dd10e50860e" />
+<img width="1294" height="532" alt="image" src="https://github.com/user-attachments/assets/df4025da-4426-4273-adbc-34c106162996" />
+
+```python
+import pandas as pd
+
+data = {
+  "calories": [420, 380, 390],
+  "duration": [50, 40, 45]
+}
+
+df = pd.DataFrame(data, index = ["day1", "day2", "day3"])
+
+print(df) 
+```
+<img width="1150" height="682" alt="image" src="https://github.com/user-attachments/assets/a567f6fa-5567-4fa7-9581-6a91797469b6" />
+<img width="1596" height="502" alt="image" src="https://github.com/user-attachments/assets/e64687ae-9632-419f-8a1a-49d8d8a6049c" />
+<img width="1432" height="530" alt="image" src="https://github.com/user-attachments/assets/57abedae-2960-4946-bf81-39d628de3ea1" />
+
+```python
+#refer to the named index:
+print(df.loc["day2"])
+```
+<img width="754" height="260" alt="image" src="https://github.com/user-attachments/assets/2106fe95-e51c-4032-b81e-b70eb4d9a8d1" />
+<img width="838" height="398" alt="image" src="https://github.com/user-attachments/assets/64d80776-e4ae-4c4d-8322-94b296174053" />
+<img width="1446" height="514" alt="image" src="https://github.com/user-attachments/assets/f53c7e37-4208-4089-9fca-e5e028715db9" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df) 
+```
+<img width="1232" height="308" alt="image" src="https://github.com/user-attachments/assets/c3cf9d7c-9635-470f-9505-d2553572dcc4" />
