@@ -26,3 +26,16 @@ print(newarr)
 
 <img width="778" height="384" alt="image" src="https://github.com/user-attachments/assets/af973b7e-131d-40a0-8fa2-e8c4297a55b3" />
 <img width="1120" height="166" alt="image" src="https://github.com/user-attachments/assets/bfbc758e-1df9-4461-aa83-6d63d9b6661c" />
+
+# More example
+
+```python
+import numpy as np
+
+arr = np.array([[5,16,19],[14,17,88]])
+newarr = np.diff(arr)
+
+print(newarr)
+
+```
+<img width="916" height="462" alt="image" src="https://github.com/user-attachments/assets/3398e445-3212-4457-aec1-c3be41cb6583" />
