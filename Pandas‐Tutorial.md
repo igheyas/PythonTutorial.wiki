@@ -8,6 +8,7 @@
 
 [Pandas csv-file reading](https://github.com/igheyas/PythonTutorial/wiki/CSV-file-reading-new)
 
+[JSON file reading](https://github.com/igheyas/PythonTutorial/wiki/Pandas-Read-JSON)
 
 <img width="1650" height="956" alt="image" src="https://github.com/user-attachments/assets/ac5e7029-b80f-4575-b633-7890a4689cb3" />
 
