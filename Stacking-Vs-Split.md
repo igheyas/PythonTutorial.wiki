@@ -152,5 +152,3 @@ c=np.array([[[2,4,6,8],[12,14,16,18],[22,24,26,28],[31,33,36,38]],[[41,42,43,44]
 print(c)
 ```
 
-<img width="2026" height="454" alt="image" src="https://github.com/user-attachments/assets/7e21b964-2367-418b-8263-7717ae2219bb" />
-
