@@ -93,11 +93,12 @@ print(ax4)
 
 # Creation of a 3D array
 
-````python
+```python
 import numpy as np
 b=np.array([[[4,5,8],[14,15,18],[24,25,28]],[[34,35,38],[44,45,48],[55,57,58]]])
 print(b)
 ```
+
 <img width="1510" height="426" alt="image" src="https://github.com/user-attachments/assets/554f1182-3a43-4e9f-994b-8585c6920cbb" />
 
 ```python
