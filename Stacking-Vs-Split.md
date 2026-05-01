@@ -154,18 +154,3 @@ print(c)
 
 <img width="2026" height="454" alt="image" src="https://github.com/user-attachments/assets/7e21b964-2367-418b-8263-7717ae2219bb" />
 
-```python
-print(c)
-cpp=np.array_split(c,2,axis=2)
-print(cpp)
-```
-<img width="1188" height="978" alt="image" src="https://github.com/user-attachments/assets/5754ab9e-361f-4814-a96a-3a8b7f76e29d" />
-
-```python
-print(c)
-cp=np.dsplit(c,2)
-print(cp)
-```
-
-<img width="1178" height="1006" alt="image" src="https://github.com/user-attachments/assets/dbda909d-e37a-4e8e-b84e-0d29bc689bf6" />
-
