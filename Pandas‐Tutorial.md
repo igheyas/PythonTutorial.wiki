@@ -10,6 +10,8 @@
 
 [JSON file reading](https://github.com/igheyas/PythonTutorial/wiki/Pandas-Read-JSON)
 
+[pandas analysing DataFrames](https://github.com/igheyas/PythonTutorial/wiki/Pandas-Analysing-DataFrames)
+
 <img width="1650" height="956" alt="image" src="https://github.com/user-attachments/assets/ac5e7029-b80f-4575-b633-7890a4689cb3" />
 
 <img width="1668" height="748" alt="image" src="https://github.com/user-attachments/assets/8967bb5e-4b86-4f76-a6bd-f7637ecfb87b" />
