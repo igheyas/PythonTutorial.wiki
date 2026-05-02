@@ -123,3 +123,28 @@ bzh=np.hstack((bz))
 print(bzh)
 ```
 <img width="1168" height="884" alt="image" src="https://github.com/user-attachments/assets/c187986d-b25b-453a-9a14-b1be696346e8" />
+
+
+```python
+print(b)
+vz=np.vsplit(b,2)
+print(vz)
+```
+<img width="1202" height="564" alt="image" src="https://github.com/user-attachments/assets/29bd8e7e-3bb8-4b00-9d37-e20f4d97b0a1" />
+
+```python
+print(b)
+vz=np.vsplit(b,3)
+print(vz)
+```
+<img width="1924" height="936" alt="image" src="https://github.com/user-attachments/assets/d5548d54-9698-419f-8315-273a2584aee0" />
+
+```python
+print("b:", b)
+print("vz:",vz)
+ae=np.vstack(vz)
+print(ae)
+
+```
+<img width="1136" height="850" alt="image" src="https://github.com/user-attachments/assets/469bb2f5-406c-4623-97d7-a45afa5ef23c" />
+
