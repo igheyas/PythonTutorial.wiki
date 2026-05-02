@@ -148,3 +148,26 @@ print(ae)
 ```
 <img width="1136" height="850" alt="image" src="https://github.com/user-attachments/assets/469bb2f5-406c-4623-97d7-a45afa5ef23c" />
 
+
+```python
+print(b)
+dzz=np.array_split(b,3,axis=2)
+print(dzz)
+```
+<img width="1032" height="998" alt="image" src="https://github.com/user-attachments/assets/6860a3f5-5950-48ff-803c-d8e04453c358" />
+
+```python
+print(b)
+dz=np.dsplit(b,3)
+print(dz)
+```
+<img width="920" height="1006" alt="image" src="https://github.com/user-attachments/assets/385e2b2c-3e29-45a9-82ce-0e65eeb66042" />
+
+```python
+print("b:",b)
+print("dz:",dz)
+sdz=np.dstack(dz)
+print(sdz)
+```
+<img width="990" height="1102" alt="image" src="https://github.com/user-attachments/assets/378e81e1-f889-4006-99b3-5fc306369503" />
+
