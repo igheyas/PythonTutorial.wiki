@@ -171,3 +171,26 @@ print(sdz)
 ```
 <img width="990" height="1102" alt="image" src="https://github.com/user-attachments/assets/378e81e1-f889-4006-99b3-5fc306369503" />
 
+```python
+print(c)
+cpp=np.array_split(c,2,axis=2)
+print(cpp)
+```
+<img width="1304" height="1132" alt="image" src="https://github.com/user-attachments/assets/5c1caadf-7bd8-4807-bca4-8abb243b5d86" />
+
+```python
+print(c)
+cp=np.dsplit(c,2)
+print(cp)
+```
+<img width="1220" height="1084" alt="image" src="https://github.com/user-attachments/assets/60e9b1e4-e82b-4dc0-aafe-f06fcc027515" />
+
+```python
+print(c)
+cpp=np.array_split(c,4, axis=2)
+print(c)
+print(cpp)
+
+```
+<img width="694" height="1202" alt="image" src="https://github.com/user-attachments/assets/ef7ec122-2e54-4940-98f0-769450ff8315" />
+
