@@ -18,3 +18,10 @@ print(df.to_string())
 <img width="1472" height="758" alt="image" src="https://github.com/user-attachments/assets/6c1d0521-c211-4210-911d-f6117d5aadb4" />
 <img width="1626" height="788" alt="image" src="https://github.com/user-attachments/assets/4d712d94-9278-427d-b72b-9a2157003af5" />
 <img width="1410" height="276" alt="image" src="https://github.com/user-attachments/assets/c7bff505-84db-43c9-aba0-30292083bca6" />
+<img width="1750" height="180" alt="image" src="https://github.com/user-attachments/assets/54d78f17-96b1-4d9a-ba39-9a2895763488" />
+<img width="1832" height="406" alt="image" src="https://github.com/user-attachments/assets/3e1a8764-0c97-4106-8481-b02b07fd6120" />
+
+```python
+df.dropna(subset=['Date'], inplace = True)
+```
+<img width="2390" height="1282" alt="image" src="https://github.com/user-attachments/assets/345fb102-aedf-44d8-b5c7-0dcc4a84d7af" />
