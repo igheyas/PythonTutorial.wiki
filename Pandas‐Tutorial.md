@@ -16,7 +16,7 @@
 
 [Pandas cleaning empty cells](https://github.com/igheyas/PythonTutorial/wiki/Pandas-cleaning-Empty-Cells)
 
-[Pandas: cleaning data format](https://www.w3schools.com/python/pandas/pandas_cleaning_wrong_format.asp)
+[Pandas: cleaning data format](https://github.com/igheyas/PythonTutorial/wiki/pandas-cleaning-data-of-wrong-format)
 
 <img width="1650" height="956" alt="image" src="https://github.com/user-attachments/assets/ac5e7029-b80f-4575-b633-7890a4689cb3" />
 
