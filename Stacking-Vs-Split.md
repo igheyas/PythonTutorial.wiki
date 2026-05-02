@@ -115,3 +115,11 @@ print(bz)
 ```
 <img width="1138" height="612" alt="image" src="https://github.com/user-attachments/assets/0c1bc502-004c-4b1a-96c6-85b3143438e4" />
 
+
+```python
+print("b:", b)
+print("bz",bz)
+bzh=np.hstack((bz))
+print(bzh)
+```
+<img width="1168" height="884" alt="image" src="https://github.com/user-attachments/assets/c187986d-b25b-453a-9a14-b1be696346e8" />
