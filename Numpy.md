@@ -10,6 +10,8 @@
 
 [Split](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Split)
 
+[Stacking vs Split](https://github.com/igheyas/PythonTutorial/wiki/Stacking-Vs-Split)
+
 [Numpy Searches](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Searches)
 
 [Numpy Sort](https://github.com/igheyas/PythonTutorial/wiki/Numpy-Sort)
