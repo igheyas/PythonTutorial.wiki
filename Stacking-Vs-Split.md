@@ -100,3 +100,18 @@ print(b)
 ```
 
 <img width="1278" height="424" alt="image" src="https://github.com/user-attachments/assets/c1f84e1a-3b30-4d29-8814-6812bcd4fdeb" />
+
+```python
+print(b)
+bzz=np.array_split(b,3,axis=1)
+print(bzz)
+```
+<img width="1092" height="622" alt="image" src="https://github.com/user-attachments/assets/cdfe9693-e8a0-49d5-9b36-c4da906bbe57" />
+
+```python
+print(b)
+bz=np.hsplit(b,3)
+print(bz)
+```
+<img width="1138" height="612" alt="image" src="https://github.com/user-attachments/assets/0c1bc502-004c-4b1a-96c6-85b3143438e4" />
+
