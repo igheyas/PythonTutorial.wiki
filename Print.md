@@ -27,3 +27,10 @@ print(f"My name is {name} and my age is {age}")
 ```
 
 <img width="1142" height="274" alt="image" src="https://github.com/user-attachments/assets/73865c0b-fc48-4ec7-ac5e-73cac59ea50f" />
+
+
+<img width="1648" height="868" alt="image" src="https://github.com/user-attachments/assets/cbddec59-d2ee-4618-8115-fb4f53335b7f" />
+
+<img width="1372" height="988" alt="image" src="https://github.com/user-attachments/assets/2db2f4f7-1ebb-4146-a264-3f07cc8f8bb8" />
+<img width="1374" height="720" alt="image" src="https://github.com/user-attachments/assets/de23156b-a411-48c7-aa8f-4db879d4cccb" />
+<img width="1494" height="558" alt="image" src="https://github.com/user-attachments/assets/a27cd7fe-4640-4ad9-81f4-0bd94b3d7595" />
