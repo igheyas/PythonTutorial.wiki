@@ -1,3 +1,5 @@
+https://www.w3schools.com/python/python_file_handling.asp
+
 [Python Data]
 
 1. [Python Tuple](https://github.com/igheyas/PythonTutorial/wiki/Tuples)
