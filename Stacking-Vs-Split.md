@@ -251,3 +251,18 @@ print(c)
 print(cp)
 ```
 <img width="1058" height="670" alt="image" src="https://github.com/user-attachments/assets/e8c5895d-722e-4b1f-9e0b-49ac5158bc39" />
+
+```python
+cp=np.vsplit(c,2)
+print(c)
+print(cp)
+```
+<img width="1162" height="712" alt="image" src="https://github.com/user-attachments/assets/3ae8b6bc-131d-4c93-87cc-19328c514b39" />
+
+```python
+cr=np.array_split(c,2,axis=0)
+print(c)
+print(cr)
+```
+<img width="1092" height="676" alt="image" src="https://github.com/user-attachments/assets/379c0562-8e82-4043-96e5-dd096d358990" />
+
