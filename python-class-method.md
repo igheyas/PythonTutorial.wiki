@@ -46,3 +46,32 @@ print(p1.get_info())
 ```
 <img width="834" height="368" alt="image" src="https://github.com/user-attachments/assets/ad603918-de07-4eb8-8b25-cee25398527d" />
 <img width="800" height="372" alt="image" src="https://github.com/user-attachments/assets/179bbc01-c837-4067-b0d9-1c61381f5c7b" />
+
+```python
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+  def celebrate_birthday(self):
+    self.age += 1
+    print(f"Happy birthday! You are now {self.age}")
+
+p1 = Person("Linus", 25)
+p1.celebrate_birthday()
+p1.celebrate_birthday()
+```
+<img width="872" height="498" alt="image" src="https://github.com/user-attachments/assets/e5709c8a-7e84-43e2-8e16-227d4adabba2" />
+
+<img width="1242" height="352" alt="image" src="https://github.com/user-attachments/assets/c2da982e-02a6-4263-8c77-cc01882d1dc0" />
+
+```python
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+p1 = Person("Emil", 36)
+print(p1)
+```
+<img width="1904" height="336" alt="image" src="https://github.com/user-attachments/assets/cba4396d-ed6a-4e51-b0ba-e50d7f7f6b58" />
