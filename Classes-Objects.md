@@ -36,3 +36,12 @@ print(p3.x)
 <img width="1696" height="458" alt="image" src="https://github.com/user-attachments/assets/bf471cc7-dd2c-4b0c-ab6e-aea0fb85a4c0" />
 
 <img width="1076" height="200" alt="image" src="https://github.com/user-attachments/assets/5c5c321c-2c46-445c-a947-4ee9285c9634" />
+
+<img width="1808" height="312" alt="image" src="https://github.com/user-attachments/assets/0637a85f-35a2-48e4-99de-d7e7cb24dede" />
+
+```python
+class Person:
+  pass
+```
+<img width="1924" height="350" alt="image" src="https://github.com/user-attachments/assets/1e0e3751-0abf-483b-9b31-5968cf491773" />
+
