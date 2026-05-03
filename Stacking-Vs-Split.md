@@ -194,3 +194,60 @@ print(cpp)
 ```
 <img width="694" height="1202" alt="image" src="https://github.com/user-attachments/assets/ef7ec122-2e54-4940-98f0-769450ff8315" />
 
+```python
+print(c)
+cpp=np.array_split(c,2,axis=2)
+print(cpp)
+```
+<img width="1244" height="882" alt="image" src="https://github.com/user-attachments/assets/49667d8a-98ac-4dfa-bc86-bc241b899582" />
+
+```python
+print(c)
+cp=np.dsplit(c,2)
+print(cp)
+```
+<img width="1176" height="874" alt="image" src="https://github.com/user-attachments/assets/d1f364ec-071c-4807-9df4-18305c1b658a" />
+
+```python
+print(c)
+cpp=np.array_split(c,4, axis=2)
+print(c)
+print(cpp)
+```
+<img width="848" height="686" alt="image" src="https://github.com/user-attachments/assets/d926bb32-1d85-46aa-81bb-e8adc60e819b" />
+<img width="690" height="944" alt="image" src="https://github.com/user-attachments/assets/7d80c102-d5ae-4e20-89d8-743ec7ff3215" />
+
+```python
+print(c)
+cp=np.dsplit(c,4)
+print(cp)
+```
+<img width="1152" height="1206" alt="image" src="https://github.com/user-attachments/assets/c42880c3-850d-47bd-a66d-3c5a54947761" />
+
+```python
+print(c)
+cp=np.hsplit(c,2)
+print(cp)
+```
+<img width="1270" height="746" alt="image" src="https://github.com/user-attachments/assets/1b67da62-eb99-4c5c-b6d3-f0c87297703c" />
+
+```python
+cq=np.array_split(c,2,axis=1)
+print(c)
+print(cq)
+```
+<img width="1224" height="744" alt="image" src="https://github.com/user-attachments/assets/5bd99c58-25d8-494b-9caa-8fb430ee7cdd" />
+
+```python
+print(c)
+cp=np.hsplit(c,4)
+print(cp)
+```
+<img width="1178" height="742" alt="image" src="https://github.com/user-attachments/assets/c03c91a8-278c-40bf-a907-021174aaec7e" />
+
+```python
+cqq=np.array_split(c,4,axis=1)
+print(c)
+print(cp)
+```
+<img width="1058" height="670" alt="image" src="https://github.com/user-attachments/assets/e8c5895d-722e-4b1f-9e0b-49ac5158bc39" />
