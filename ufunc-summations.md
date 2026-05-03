@@ -46,6 +46,20 @@ print(newarr)
 <img width="1562" height="864" alt="image" src="https://github.com/user-attachments/assets/a67d709b-c99a-4088-85fd-665340382649" />
 <img width="1470" height="462" alt="image" src="https://github.com/user-attachments/assets/65a35488-614d-4883-8922-29dbe3aa6e8d" />
 
+```python
+import numpy as np
+
+arr1 = np.array([1, 2, 3])
+arr2 = np.array([1, 2, 3])
+
+newarr = np.sum([arr1, arr2], axis=0)
+
+print(newarr)
+
+```
+<img width="680" height="388" alt="image" src="https://github.com/user-attachments/assets/841d93a3-ab3c-434f-b658-92a190f4a8a8" />
+
+
 <img width="1356" height="520" alt="image" src="https://github.com/user-attachments/assets/dfac097e-b091-40db-945f-ab5df24f520a" />
 
 ```python
