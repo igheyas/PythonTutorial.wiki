@@ -67,3 +67,17 @@ else:
   print('add is not ufunc')
 ```
 <img width="804" height="384" alt="image" src="https://github.com/user-attachments/assets/928e3717-a6f3-451b-9ebb-7af62de1f721" />
+
+# More Examples
+```python
+import numpy as np
+
+def my_cal(x,y,z):
+  c=x*y*z
+  return c
+
+my_cal=np.frompyfunc(my_cal,3,1)
+print(my_cal([1,2,3,4],[5,6,7,8],[9,10,11,12]))
+```
+<img width="1188" height="350" alt="image" src="https://github.com/user-attachments/assets/c682b554-0630-40b7-b991-2eb51b931652" />
+
