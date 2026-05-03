@@ -75,3 +75,69 @@ p1 = Person("Emil", 36)
 print(p1)
 ```
 <img width="1904" height="336" alt="image" src="https://github.com/user-attachments/assets/cba4396d-ed6a-4e51-b0ba-e50d7f7f6b58" />
+<img width="714" height="156" alt="image" src="https://github.com/user-attachments/assets/998fa62a-7d89-4ed9-8b0a-1dcf68849d90" />
+
+```python
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+  def __str__(self):
+    return f"{self.name} ({self.age})"
+
+p1 = Person("Tobias", 36)
+print(p1)
+```
+<img width="756" height="394" alt="image" src="https://github.com/user-attachments/assets/2a28b26f-4d6b-4eb7-ae55-895375771aa2" />
+<img width="1648" height="948" alt="image" src="https://github.com/user-attachments/assets/6427402b-08b9-4e0b-a149-ebc7b31aa387" />
+<img width="1442" height="690" alt="image" src="https://github.com/user-attachments/assets/8d51b48c-286f-4a9d-9d07-c91c22e8aa22" />
+<img width="1132" height="634" alt="image" src="https://github.com/user-attachments/assets/2adc7c6a-22df-4838-aa6b-1531bc38209e" />
+<img width="1448" height="432" alt="image" src="https://github.com/user-attachments/assets/19898fb3-5450-45aa-9c08-467fc4bc84be" />
+<img width="1728" height="754" alt="image" src="https://github.com/user-attachments/assets/95a2bfc8-ee16-4431-b50e-cad01043afd7" />
+<img width="1290" height="334" alt="image" src="https://github.com/user-attachments/assets/91f2762f-ca01-4245-8fb7-ff0206b10fae" />
+<img width="710" height="376" alt="image" src="https://github.com/user-attachments/assets/aec12efc-f014-4058-91f1-9c3510e010bf" />
+
+```python
+class Playlist:
+  def __init__(self, name):
+    self.name = name
+    self.songs = []
+
+  def add_song(self, song):
+    self.songs.append(song)
+    print(f"Added: {song}")
+
+  def remove_song(self, song):
+    if song in self.songs:
+      self.songs.remove(song)
+      print(f"Removed: {song}")
+
+  def show_songs(self):
+    print(f"Playlist '{self.name}':")
+    for song in self.songs:
+      print(f"- {song}")
+
+my_playlist = Playlist("Favorites")
+my_playlist.add_song("Bohemian Rhapsody")
+my_playlist.add_song("Stairway to Heaven")
+my_playlist.show_songs()
+```
+<img width="878" height="902" alt="image" src="https://github.com/user-attachments/assets/92a99bef-163d-43ff-952a-976c01340328" />
+<img width="836" height="396" alt="image" src="https://github.com/user-attachments/assets/90092bf8-ca36-48e6-80f5-75699dd41722" />
+
+```python
+class Person:
+  def __init__(self, name):
+    self.name = name
+
+  def greet(self):
+    print("Hello!")
+
+p1 = Person("Emil")
+
+del Person.greet
+
+p1.greet() # This will cause an error
+```
+<img width="1216" height="686" alt="image" src="https://github.com/user-attachments/assets/487d689e-bcf0-4652-904b-382ec550d3f7" />
