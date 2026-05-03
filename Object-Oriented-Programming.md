@@ -1,0 +1,3 @@
+Source: https://www.w3schools.com/python/python_oop.asp
+<img width="1688" height="848" alt="image" src="https://github.com/user-attachments/assets/c1865383-ecfa-4736-bae6-25f297e34b0e" />
+<img width="1410" height="886" alt="image" src="https://github.com/user-attachments/assets/0d8ed7c2-8c2c-4b12-a089-661784933554" />
