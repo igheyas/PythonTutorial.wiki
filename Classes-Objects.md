@@ -21,3 +21,18 @@ print(p1.x)
 del p1
 ```
 <img width="1926" height="506" alt="image" src="https://github.com/user-attachments/assets/7f2d8719-daa6-4742-8412-3a5f63e6d80f" />
+
+<img width="922" height="364" alt="image" src="https://github.com/user-attachments/assets/f2cdf616-2e65-4883-811e-7d1dd51bf717" />
+
+```python
+p1 = MyClass()
+p2 = MyClass()
+p3 = MyClass()
+
+print(p1.x)
+print(p2.x)
+print(p3.x)
+```
+<img width="1696" height="458" alt="image" src="https://github.com/user-attachments/assets/bf471cc7-dd2c-4b0c-ab6e-aea0fb85a4c0" />
+
+<img width="1076" height="200" alt="image" src="https://github.com/user-attachments/assets/5c5c321c-2c46-445c-a947-4ee9285c9634" />
