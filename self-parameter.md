@@ -75,3 +75,21 @@ car1 = Car("Toyota", "Corolla", 2020)
 car1.display_info()
 ```
 <img width="900" height="430" alt="image" src="https://github.com/user-attachments/assets/867a586e-98f4-4289-a398-5a23d5839d70" />
+<img width="746" height="380" alt="image" src="https://github.com/user-attachments/assets/c41f3ba3-ef2e-44ce-b9a9-d7cf2147ae86" />
+
+```python
+class Person:
+  def __init__(self, name):
+    self.name = name
+
+  def greet(self):
+    return "Hello, " + self.name
+
+  def welcome(self):
+    message = self.greet()
+    print(message + "! Welcome to our website.")
+
+p1 = Person("Tobias")
+p1.welcome()
+```
+<img width="812" height="498" alt="image" src="https://github.com/user-attachments/assets/1f0be487-f12e-4c9e-8c38-21c5902c3baa" />
