@@ -59,3 +59,60 @@ print(p1.name) # This works
 # print(p1.age) # This would cause an error
 ```
 <img width="2124" height="654" alt="image" src="https://github.com/user-attachments/assets/76da20ff-09dd-465c-ba79-0a896a5a0304" />
+
+<img width="1396" height="428" alt="image" src="https://github.com/user-attachments/assets/a16450a5-71cc-48f9-93db-03aafb0f99a3" />
+
+```python
+class Person:
+  species = "Human" # Class property
+
+  def __init__(self, name):
+    self.name = name # Instance property
+
+p1 = Person("Emil")
+p2 = Person("Tobias")
+
+print(p1.name)
+print(p2.name)
+print(p1.species)
+print(p2.species)
+```
+<img width="1748" height="628" alt="image" src="https://github.com/user-attachments/assets/13fa580c-d3bb-4276-997c-0238cdc46c53" />
+<img width="930" height="366" alt="image" src="https://github.com/user-attachments/assets/8ed25bbf-44d9-4b5c-a9ec-fba1a79a7cf9" />
+
+```python
+class Person:
+  lastname = ""
+
+  def __init__(self, name):
+    self.name = name
+
+p1 = Person("Linus")
+p2 = Person("Emil")
+
+Person.lastname = "Refsnes"
+
+print(p1.lastname)
+print(p2.lastname)
+```
+<img width="1718" height="758" alt="image" src="https://github.com/user-attachments/assets/6f22d8d1-e968-4bcf-b1c1-84ac7f98cdf8" />
+<img width="686" height="362" alt="image" src="https://github.com/user-attachments/assets/cc8d9045-46c7-4ee9-b5ca-212744c43c2f" />
+
+```python
+class Person:
+  def __init__(self, name):
+    self.name = name
+
+p1 = Person("Tobias")
+
+p1.age = 25
+p1.city = "Oslo"
+
+print(p1.name)
+print(p1.age)
+print(p1.city)
+
+```
+<img width="1568" height="664" alt="image" src="https://github.com/user-attachments/assets/7cd51a7e-00e0-4269-875f-d6f7f9390541" />
+
+<img width="1724" height="244" alt="image" src="https://github.com/user-attachments/assets/e1320630-1de9-4a77-a214-fc781232d2fd" />
