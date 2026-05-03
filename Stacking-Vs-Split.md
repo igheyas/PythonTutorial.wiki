@@ -266,3 +266,14 @@ print(cr)
 ```
 <img width="1092" height="676" alt="image" src="https://github.com/user-attachments/assets/379c0562-8e82-4043-96e5-dd096d358990" />
 
+```python
+import numpy as np
+arr1=np.array([[[2,4,5],[6,8,9],[11,12,13],[14,15,16]],[[21,22,23],[24,25,26],[27,28,29],[30,31,32]]])
+
+arr2=np.array([[[7,8,6],[3,1,5],[17,18,19],[20,21,22]],[[41,42,43],[44,45,46],[47,48,49],[50,51,52]]])
+x=np.hstack((arr1,arr2))
+print("arr1:",arr1)
+print("arr2:",arr2)
+print("x:",x)
+```
+<img width="1032" height="1026" alt="image" src="https://github.com/user-attachments/assets/6f10a1bc-a7a0-424a-96c3-cc45b27da4d4" />
