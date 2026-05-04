@@ -167,3 +167,18 @@ __validate(3.14)
 <img width="1266" height="1038" alt="image" src="https://github.com/user-attachments/assets/6659e40e-8e00-4ec2-9fb8-6c2710f9fcf4" />
 <img width="1578" height="658" alt="image" src="https://github.com/user-attachments/assets/55e0399a-ebe0-4103-a634-8d727384a84b" />
 <img width="1848" height="306" alt="image" src="https://github.com/user-attachments/assets/11bf91c2-e6ee-443d-bca5-78ccc8d327f4" />
+<img width="1822" height="638" alt="image" src="https://github.com/user-attachments/assets/4fa47394-1d77-4807-a475-44bc10e53c20" />
+
+```python
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.__age = age
+
+p1 = Person("Emil", 30)
+
+# This is how Python mangles the name:
+print(p1._Person__age) # Not recommended!
+```
+<img width="1458" height="502" alt="image" src="https://github.com/user-attachments/assets/d9f2bcd9-2400-4ed5-a424-7da38b01c4b9" />
+<img width="1834" height="272" alt="image" src="https://github.com/user-attachments/assets/91c4d80a-962b-44a5-a7b2-4430b35dd1de" />
