@@ -59,3 +59,26 @@ class Student(Person):
 ```
 <img width="1488" height="624" alt="image" src="https://github.com/user-attachments/assets/ed22d576-e0df-4986-a280-1e50f750ebce" />
 <img width="1924" height="418" alt="image" src="https://github.com/user-attachments/assets/4b28d35c-2228-4529-a841-0ae4b1ab8594" />
+
+```python
+class Student(Person):
+  def __init__(self, fname, lname, year):
+    super().__init__(fname, lname)
+    self.graduationyear = year
+
+x = Student("Mike", "Olsen", 2019)
+```
+<img width="1594" height="732" alt="image" src="https://github.com/user-attachments/assets/d14ea3ff-958a-4edd-ab80-d4706b786a2a" />
+<img width="1086" height="392" alt="image" src="https://github.com/user-attachments/assets/cf2509ab-187d-44e1-9da3-c9bddab34030" />
+
+```python
+class Student(Person):
+  def __init__(self, fname, lname, year):
+    super().__init__(fname, lname)
+    self.graduationyear = year
+
+  def welcome(self):
+    print("Welcome", self.firstname, self.lastname, "to the class of", self.graduationyear)
+```
+<img width="1980" height="822" alt="image" src="https://github.com/user-attachments/assets/eac6da53-4c22-4d7d-9da8-c9c5fa578de5" />
+<img width="1866" height="198" alt="image" src="https://github.com/user-attachments/assets/5d33aa31-1b2e-4898-a020-cac946aa6a0f" />
