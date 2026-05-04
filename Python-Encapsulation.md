@@ -87,3 +87,17 @@ print(student.get_status())
 <img width="966" height="852" alt="image" src="https://github.com/user-attachments/assets/bbe9db88-e8c8-40f4-83f4-ca8a81fde38b" />
 <img width="1634" height="1074" alt="image" src="https://github.com/user-attachments/assets/eedfcb71-a483-4cd8-afaa-9542052162e4" />
 
+```python
+class Person:
+  def __init__(self, name, salary):
+    self.name = name
+    self._salary = salary # Protected property
+
+p1 = Person("Linus", 50000)
+print(p1.name)
+print(p1._salary) # Can access, but shouldn't
+```
+<img width="794" height="364" alt="image" src="https://github.com/user-attachments/assets/c62dff77-c8d9-446f-a0ad-4fdfcc504395" />
+
+<img width="1560" height="492" alt="image" src="https://github.com/user-attachments/assets/dc08bd4b-7c89-440c-868a-7357febef487" />
+<img width="1890" height="240" alt="image" src="https://github.com/user-attachments/assets/61fde4b3-6711-4a4b-9f49-1c4dde2b0fb4" />
