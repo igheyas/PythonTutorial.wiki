@@ -109,3 +109,61 @@ print(p1._salary) # Can access, but shouldn't
 <img width="1276" height="342" alt="image" src="https://github.com/user-attachments/assets/240f5b73-e7bf-4f21-886f-7ec83bf97476" />
 <img width="1636" height="746" alt="image" src="https://github.com/user-attachments/assets/bacd3eff-4a1b-444f-a438-64ad49c645e9" />
 <img width="1494" height="322" alt="image" src="https://github.com/user-attachments/assets/987a0050-ca90-434a-aff2-18863e2e24ed" />
+<img width="1298" height="466" alt="image" src="https://github.com/user-attachments/assets/f5fe9023-cd5f-4328-bd6b-70f56def0e32" />
+
+```python
+class Calculator:
+  def __init__(self):
+    self.result = 0
+
+  def __validate(self, num):
+    if not isinstance(num, (int, float)):
+      return False
+    return True
+
+  def add(self, num):
+    if self.__validate(num):
+      self.result += num
+    else:
+      print("Invalid number")
+
+calc = Calculator()
+calc.add(10)
+calc.add(5)
+print(calc.result)
+# calc.__validate(5) # This would cause an error
+
+```
+<img width="836" height="744" alt="image" src="https://github.com/user-attachments/assets/e50866c5-57ab-4f41-8054-6859fffc5e63" />
+<img width="1658" height="904" alt="image" src="https://github.com/user-attachments/assets/baa40ace-f993-438f-a1ae-2729627fb241" />
+<img width="1886" height="666" alt="image" src="https://github.com/user-attachments/assets/c5f9a2ca-90cb-4a1a-960d-b50df8c75216" />
+<img width="1450" height="678" alt="image" src="https://github.com/user-attachments/assets/f1ea0790-bf3b-4e39-9cda-f35c0f63db35" />
+<img width="1312" height="842" alt="image" src="https://github.com/user-attachments/assets/eb705a66-0e89-416b-830d-8291fffa25f3" />
+<img width="988" height="562" alt="image" src="https://github.com/user-attachments/assets/c9a32375-c487-492f-81c5-e3f52a1a4c3a" />
+<img width="1410" height="784" alt="image" src="https://github.com/user-attachments/assets/82d8c8af-0f3f-4650-9537-d0ab25b77db5" />
+<img width="698" height="180" alt="image" src="https://github.com/user-attachments/assets/975a19da-8877-40be-b6dc-300a352ada86" />
+
+```python
+__validate(42)       
+# isinstance(42, (int,float)) = True
+# not True = False
+# condition fails → skip return False
+# → return True ✅
+
+__validate("hello")  
+# isinstance("hello", (int,float)) = False
+# not False = True
+# condition passes → return False ✅
+
+__validate(3.14)     
+# isinstance(3.14, (int,float)) = True
+# not True = False
+# condition fails → skip return False
+# → return True ✅
+```
+<img width="1316" height="846" alt="image" src="https://github.com/user-attachments/assets/b94755ee-dcdd-426b-9af0-0d5a2e9df73a" />
+<img width="1754" height="1060" alt="image" src="https://github.com/user-attachments/assets/e4fca914-3fdc-4d06-aea8-3ab0371b424d" />
+<img width="1656" height="920" alt="image" src="https://github.com/user-attachments/assets/88b18e47-7d00-4690-9fb9-bb5b326f641f" />
+<img width="1266" height="1038" alt="image" src="https://github.com/user-attachments/assets/6659e40e-8e00-4ec2-9fb8-6c2710f9fcf4" />
+<img width="1578" height="658" alt="image" src="https://github.com/user-attachments/assets/55e0399a-ebe0-4103-a634-8d727384a84b" />
+<img width="1848" height="306" alt="image" src="https://github.com/user-attachments/assets/11bf91c2-e6ee-443d-bca5-78ccc8d327f4" />
