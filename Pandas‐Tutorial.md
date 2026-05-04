@@ -1,5 +1,11 @@
 # Source: https://www.w3schools.com/python/pandas/default.asp
 
+
+## other sources
+Source1: https://www.datacamp.com/tutorial/pandas
+Source2: https://www.kaggle.com/learn/pandas
+#Source3: https://github.com/KeithGalli/complete-pandas-tutorial
+
 [pandas Getting Started](https://github.com/igheyas/PythonTutorial/wiki/Pandas-Getting-Started)
 
 [Pandas Series](https://github.com/igheyas/PythonTutorial/wiki/Pandas-Series)
