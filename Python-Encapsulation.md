@@ -101,3 +101,11 @@ print(p1._salary) # Can access, but shouldn't
 
 <img width="1560" height="492" alt="image" src="https://github.com/user-attachments/assets/dc08bd4b-7c89-440c-868a-7357febef487" />
 <img width="1890" height="240" alt="image" src="https://github.com/user-attachments/assets/61fde4b3-6711-4a4b-9f49-1c4dde2b0fb4" />
+
+<img width="1902" height="1056" alt="image" src="https://github.com/user-attachments/assets/88e2d690-8541-4185-ad49-95ec13d9f8a5" />
+<img width="1214" height="482" alt="image" src="https://github.com/user-attachments/assets/5478d74b-ceb8-4978-908f-277a79415002" />
+<img width="1720" height="734" alt="image" src="https://github.com/user-attachments/assets/0b3ca13c-1eec-4c29-83c9-9e3ea6cdb001" />
+<img width="1500" height="586" alt="image" src="https://github.com/user-attachments/assets/bad01af7-ea6e-47d2-8101-860a229cf772" />
+<img width="1276" height="342" alt="image" src="https://github.com/user-attachments/assets/240f5b73-e7bf-4f21-886f-7ec83bf97476" />
+<img width="1636" height="746" alt="image" src="https://github.com/user-attachments/assets/bacd3eff-4a1b-444f-a438-64ad49c645e9" />
+<img width="1494" height="322" alt="image" src="https://github.com/user-attachments/assets/987a0050-ca90-434a-aff2-18863e2e24ed" />
