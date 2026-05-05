@@ -58,3 +58,9 @@ print(nplog(100, 15))
 <img width="1696" height="810" alt="image" src="https://github.com/user-attachments/assets/6516756f-8bb1-4c41-ac29-9c75fcc1d49c" />
 <img width="1478" height="876" alt="image" src="https://github.com/user-attachments/assets/61b377f4-9292-4338-8b8c-4e22b8ea9341" />
 <img width="1578" height="838" alt="image" src="https://github.com/user-attachments/assets/a83dbb1d-63ff-4bda-975b-8591472156e9" />
+<img width="1812" height="1032" alt="image" src="https://github.com/user-attachments/assets/e8231246-3ce5-4347-860f-0c0efe8994be" />
+
+<img width="1486" height="998" alt="image" src="https://github.com/user-attachments/assets/44e2d811-0e83-4b63-81a2-2ad74ce2cc93" />
+
+<img width="1508" height="952" alt="image" src="https://github.com/user-attachments/assets/9551a28c-c3c1-4c8e-91a7-a7a17ae1fd9c" />
+<img width="1254" height="220" alt="image" src="https://github.com/user-attachments/assets/e4dfe519-05ec-481e-922d-2131257c5fc8" />
