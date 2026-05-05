@@ -8,6 +8,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 3. [python Dictionaries](https://github.com/igheyas/PythonTutorial/wiki/Python-Dictionaries)
 
+4. [Python Access Dictionary Items](https://github.com/igheyas/PythonTutorial/wiki/Python--Access-Dictionary-Items)
+
 [Python For Loop](https://github.com/igheyas/PythonTutorial/wiki/For%20loops)
 
 [While Loop](https://github.com/igheyas/PythonTutorial/wiki/While-Loop)
