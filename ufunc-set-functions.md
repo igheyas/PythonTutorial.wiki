@@ -77,3 +77,10 @@ print(newarr)
 ```
 <img width="1128" height="450" alt="image" src="https://github.com/user-attachments/assets/a37a4ca1-a4ff-43a0-b608-0ab4694d1c04" />
 <img width="1872" height="266" alt="image" src="https://github.com/user-attachments/assets/3172cecc-0a33-40fc-9c1d-24599d660d94" />
+
+aaaaaaaaaaaaaaaaaaa
+<img width="1740" height="860" alt="image" src="https://github.com/user-attachments/assets/feb66f1b-245c-405b-b1a1-d542378a1016" />
+<img width="1388" height="790" alt="image" src="https://github.com/user-attachments/assets/2e0bd245-f71d-4cc4-90e6-e100d843d244" />
+<img width="1452" height="912" alt="image" src="https://github.com/user-attachments/assets/98186133-8c4a-436e-89b3-63a204725d95" />
+<img width="1270" height="808" alt="image" src="https://github.com/user-attachments/assets/7992d47e-3137-4cb0-b446-45661b12b0ee" />
+<img width="1702" height="1032" alt="image" src="https://github.com/user-attachments/assets/b5f55eb0-4fe1-4125-8625-0633fd2ccd25" />
