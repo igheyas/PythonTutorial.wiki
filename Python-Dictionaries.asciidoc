@@ -1,4 +1,2 @@
 Source: https://www.w3schools.com/python/python_dictionaries.asp
 
-![image](
-<img width="1552" height="380" alt="image" src="https://github.com/user-attachments/assets/9c0d5bb7-a253-462c-b403-18c229ec6c65" />)
