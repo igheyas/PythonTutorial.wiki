@@ -6,6 +6,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 2. [python List](https://github.com/igheyas/PythonTutorial/wiki/python-List)
 
+3. [python Dictionaries](https://github.com/igheyas/PythonTutorial/wiki/Python-Dictionaries)
+
 [Python For Loop](https://github.com/igheyas/PythonTutorial/wiki/For%20loops)
 
 [While Loop](https://github.com/igheyas/PythonTutorial/wiki/While-Loop)
