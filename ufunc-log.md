@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
+
 Source: https://www.w3schools.com/python/numpy/numpy_ufunc_logs.asp
 <img width="1512" height="962" alt="image" src="https://github.com/user-attachments/assets/409e28a6-73f8-4ec5-9aac-cbee14f20047" />
 
