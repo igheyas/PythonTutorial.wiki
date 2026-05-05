@@ -1,22 +1,2 @@
 Source: https://www.w3schools.com/python/python_dictionaries.asp
-<img width="1282" height="344" alt="image" src="https://github.com/user-attachments/assets/1862bd23-5f04-4c2d-9b9f-cbab2866bfbc" />
 
-
-```python
-thisdict = {
-  "brand": "Ford",
-  "model": "Mustang",
-  "year": 1964
-}
-```
-<img width="1188" height="622" alt="image" src="https://github.com/user-attachments/assets/d923233c-3d25-4d35-a23b-6b230cbd252a" />
-<img width="1760" height="900" alt="image" src="https://github.com/user-attachments/assets/9767251f-0d3c-433c-96d6-76b60149b9e0" />
-
-```python
-thisdict = {
-  "brand": "Ford",
-  "model": "Mustang",
-  "year": 1964
-}
-print(thisdict)
-```
