@@ -1,3 +1,4 @@
 Source: https://www.w3schools.com/python/python_dictionaries.asp
 
-<img width="1302" height="746" alt="image" src="https://github.com/user-attachments/assets/81cd949a-0049-4762-9bd6-d6a6b21731bb" />
+![image](
+<img width="1552" height="380" alt="image" src="https://github.com/user-attachments/assets/9c0d5bb7-a253-462c-b403-18c229ec6c65" />)
