@@ -22,3 +22,30 @@ x = thisdict.get("model")
 ```
 
 <img width="1600" height="416" alt="image" src="https://github.com/user-attachments/assets/98499874-2ed0-46cf-9d15-0e465a9b6216" />
+
+<img width="1306" height="470" alt="image" src="https://github.com/user-attachments/assets/293a05d0-74f0-4d0b-bcc2-47bbfd170625" />
+
+```python
+x = thisdict.keys()
+```
+
+<img width="1952" height="524" alt="image" src="https://github.com/user-attachments/assets/6bcdeaaa-99ff-4ca7-9572-cfe742260c47" />
+
+<img width="1948" height="352" alt="image" src="https://github.com/user-attachments/assets/092653b4-7272-4b46-b37c-e1aea42aa574" />
+
+```python
+car = {
+"brand": "Ford",
+"model": "Mustang",
+"year": 1964
+}
+
+x = car.keys()
+
+print(x) #before the change
+
+car["color"] = "white"
+
+print(x) #after the change
+```
+<img width="2240" height="698" alt="image" src="https://github.com/user-attachments/assets/e6c674a2-4720-4ffc-b9d6-2d93541b9c16" />
