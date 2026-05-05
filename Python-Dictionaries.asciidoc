@@ -23,3 +23,16 @@ thisdict = {
 print(thisdict["brand"])
 ```
 <img width="798" height="412" alt="image" src="https://github.com/user-attachments/assets/26c73ba8-3aa2-4ca3-93b0-f12797836877" />
+<img width="1934" height="1086" alt="image" src="https://github.com/user-attachments/assets/93569315-f66e-4645-993f-b887cac51fde" />
+<img width="1008" height="210" alt="image" src="https://github.com/user-attachments/assets/5d07fcde-3235-4997-a6f4-97674c51417a" />
+
+```python
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964,
+  "year": 2020
+}
+print(thisdict)
+```
+<img width="1226" height="472" alt="image" src="https://github.com/user-attachments/assets/fdc55ec0-d099-4bca-849c-b9c2c9e45092" />
