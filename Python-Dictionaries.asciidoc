@@ -20,4 +20,3 @@ thisdict = {
 }
 print(thisdict)
 ```
-<img width="2270" height="410" alt="image" src="https://github.com/user-attachments/assets/2eeff60a-f7dd-40c2-9e84-b173b1863c29" />
