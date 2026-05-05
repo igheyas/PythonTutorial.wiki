@@ -1,6 +1,6 @@
 Source: https://www.w3schools.com/python/python_dictionaries.asp
+<img width="1282" height="344" alt="image" src="https://github.com/user-attachments/assets/1862bd23-5f04-4c2d-9b9f-cbab2866bfbc" />
 
-<img width="1182" height="372" alt="image" src="https://github.com/user-attachments/assets/ce1efd53-7ee6-4579-baf1-217e15527355" />
 
 ```python
 thisdict = {
