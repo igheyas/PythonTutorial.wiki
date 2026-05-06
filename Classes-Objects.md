@@ -30,6 +30,20 @@ print(p1.x)
 del p1
 ```
 <img width="1926" height="506" alt="image" src="https://github.com/user-attachments/assets/7f2d8719-daa6-4742-8412-3a5f63e6d80f" />
+
+```python
+class Person:
+  def __init__(self,name,age):
+    self.name = name
+    self.age = age
+
+  def greet(self):
+    print(f"Hello, my name is {self.name} and I am {self.age} years old.")
+p1=Person("Emil",20)
+p1.greet()
+```
+<img width="1322" height="468" alt="image" src="https://github.com/user-attachments/assets/0daf0473-4fc3-4cc0-ac83-bb9124ba896e" />
+
 a1111111111111111111111111111111
 <img width="922" height="364" alt="image" src="https://github.com/user-attachments/assets/f2cdf616-2e65-4883-811e-7d1dd51bf717" />
 
