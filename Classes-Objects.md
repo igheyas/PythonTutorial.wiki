@@ -7,6 +7,8 @@ class MyClass:
   x = 5
 ```
 <img width="1890" height="290" alt="image" src="https://github.com/user-attachments/assets/54a51da6-6a66-454a-8c52-9bc56103a82b" />
+
+aaaaaaaaaaaaaaa
 <img width="1042" height="324" alt="image" src="https://github.com/user-attachments/assets/827ca86c-621e-46dc-b83c-7337fb01ca3f" />
 
 ```python
