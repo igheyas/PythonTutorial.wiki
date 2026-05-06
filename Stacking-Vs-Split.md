@@ -302,6 +302,15 @@ print(c)
 ```
 <img width="1024" height="358" alt="image" src="https://github.com/user-attachments/assets/3635fe41-cf1a-4982-89af-4ecb2a5741e9" />
 
+```python
+import numpy as np
+a=np.array([[3,4,6,7],[9,10,11,12],[13,14,16,17]])
+b=np.array([[23,24,26,27],[39,40,41,42],[43,44,46,47]])
+c=np.stack((a,b), axis=1)
+print(c)
+```
+<img width="1188" height="558" alt="image" src="https://github.com/user-attachments/assets/2da0830a-f91c-4b9f-aed4-71a790fc9241" />
+
 
 ```python
 import numpy as np
@@ -316,7 +325,25 @@ print(c)
 import numpy as np
 a=np.array([[3,4,6,7],[9,10,11,12],[13,14,16,17]])
 b=np.array([[23,24,26,27],[39,40,41,42],[43,44,46,47]])
+c=np.stack((a,b),axis=2)
+print(c)
+```
+<img width="1166" height="746" alt="image" src="https://github.com/user-attachments/assets/0f99a330-e24b-408a-a105-2a0cc5c38407" />
+
+```python
+import numpy as np
+a=np.array([[3,4,6,7],[9,10,11,12],[13,14,16,17]])
+b=np.array([[23,24,26,27],[39,40,41,42],[43,44,46,47]])
 c=np.vstack((a,b))
 print(c)
 ```
 <img width="1034" height="498" alt="image" src="https://github.com/user-attachments/assets/3e424fbc-b24f-495f-b8ac-b89e51e91d46" />
+
+```python
+import numpy as np
+a=np.array([[3,4,6,7],[9,10,11,12],[13,14,16,17]])
+b=np.array([[23,24,26,27],[39,40,41,42],[43,44,46,47]])
+c=np.stack((a,b), axis=0)
+print(c)
+```
+<img width="1144" height="530" alt="image" src="https://github.com/user-attachments/assets/a65a49d1-692f-487b-9ed6-2cd28aec0926" />
