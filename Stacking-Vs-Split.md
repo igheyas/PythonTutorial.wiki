@@ -291,3 +291,13 @@ print("x:",x)
 ```
 <img width="1002" height="1088" alt="image" src="https://github.com/user-attachments/assets/33a77ff2-bc0c-41d5-b159-eae7066a3734" />
 
+# Practice 1
+
+```python
+import numpy as np
+a=np.array([[3,4,6,7],[9,10,11,12],[13,14,16,17]])
+b=np.array([[23,24,26,27],[39,40,41,42],[43,44,46,47]])
+c=np.hstack((a,b))
+print(c)
+```
+<img width="1024" height="358" alt="image" src="https://github.com/user-attachments/assets/3635fe41-cf1a-4982-89af-4ecb2a5741e9" />
