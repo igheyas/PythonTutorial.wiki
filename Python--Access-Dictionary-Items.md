@@ -95,3 +95,67 @@ print(x) #after the change
 ```
 <img width="944" height="638" alt="image" src="https://github.com/user-attachments/assets/34867fce-edc3-486f-a994-8d761e5435b3" />
 <img width="2124" height="652" alt="image" src="https://github.com/user-attachments/assets/afbfcc7d-114a-44a0-963c-1bc0fd158243" />
+<img width="1244" height="462" alt="image" src="https://github.com/user-attachments/assets/806714ab-9770-4aac-b4a2-d56ee71bb0d6" />
+
+```python
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = thisdict.items()
+
+print(x)
+```
+<img width="2304" height="544" alt="image" src="https://github.com/user-attachments/assets/ceaf9562-9f89-4121-8f74-e247ec35a478" />
+
+<img width="1916" height="406" alt="image" src="https://github.com/user-attachments/assets/6d00979e-70e1-473e-9447-fd0a3cc64680" />
+
+```python
+car = {
+"brand": "Ford",
+"model": "Mustang",
+"year": 1964
+}
+
+x = car.items()
+
+print(x) #before the change
+
+car["year"] = 2020
+
+print(x) #after the change
+```
+<img width="1486" height="636" alt="image" src="https://github.com/user-attachments/assets/75346f85-a61a-486b-806c-35d352b985da" />
+<img width="1492" height="212" alt="image" src="https://github.com/user-attachments/assets/b6e7b583-ced6-4f95-9cb2-c36fdfca6b51" />
+
+```python
+car = {
+"brand": "Ford",
+"model": "Mustang",
+"year": 1964
+}
+
+x = car.items()
+
+print(x) #before the change
+
+car["color"] = "red"
+
+print(x) #after the change
+```
+<img width="1634" height="642" alt="image" src="https://github.com/user-attachments/assets/03eac9fd-fb91-43ce-9bba-82833a1e169e" />
+<img width="1406" height="462" alt="image" src="https://github.com/user-attachments/assets/05c018a5-c674-4618-b952-4c3d44deb343" />
+
+```python
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+if "model" in thisdict:
+  print("Yes, 'model' is one of the keys in the thisdict dictionary")
+```
+
+<img width="2234" height="468" alt="image" src="https://github.com/user-attachments/assets/5656d15a-6498-457b-8e3c-38f2683bcfcf" />
