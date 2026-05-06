@@ -49,3 +49,49 @@ car["color"] = "white"
 print(x) #after the change
 ```
 <img width="2240" height="698" alt="image" src="https://github.com/user-attachments/assets/e6c674a2-4720-4ffc-b9d6-2d93541b9c16" />
+
+<img width="1242" height="438" alt="image" src="https://github.com/user-attachments/assets/ff085599-f648-4dcd-9890-dd7b307c74b0" />
+
+```python
+x = thisdict.values()
+```
+<img width="1944" height="560" alt="image" src="https://github.com/user-attachments/assets/7c6c74f4-3ac8-4994-ab44-8cad0b3e3987" />
+
+<img width="1952" height="354" alt="image" src="https://github.com/user-attachments/assets/a00f775b-0751-4870-9fcc-72cd5f14b4a5" />
+
+```python
+car = {
+"brand": "Ford",
+"model": "Mustang",
+"year": 1964
+}
+
+x = car.values()
+
+print(x) #before the change
+
+car["year"] = 2020
+
+print(x) #after the change
+```
+<img width="866" height="648" alt="image" src="https://github.com/user-attachments/assets/e54ccf23-75b4-43ff-b9b0-e4e33535aec2" />
+<img width="1986" height="666" alt="image" src="https://github.com/user-attachments/assets/b8cde3a7-1c70-4999-832c-d1475031e314" />
+<img width="1466" height="234" alt="image" src="https://github.com/user-attachments/assets/c94e3fd9-d731-4b79-b917-36491426dcf8" />
+
+```python
+car = {
+"brand": "Ford",
+"model": "Mustang",
+"year": 1964
+}
+
+x = car.values()
+
+print(x) #before the change
+
+car["color"] = "red"
+
+print(x) #after the change
+```
+<img width="944" height="638" alt="image" src="https://github.com/user-attachments/assets/34867fce-edc3-486f-a994-8d761e5435b3" />
+<img width="2124" height="652" alt="image" src="https://github.com/user-attachments/assets/afbfcc7d-114a-44a0-963c-1bc0fd158243" />
