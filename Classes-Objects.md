@@ -30,7 +30,7 @@ print(p1.x)
 del p1
 ```
 <img width="1926" height="506" alt="image" src="https://github.com/user-attachments/assets/7f2d8719-daa6-4742-8412-3a5f63e6d80f" />
-
+a1111111111111111111111111111111
 <img width="922" height="364" alt="image" src="https://github.com/user-attachments/assets/f2cdf616-2e65-4883-811e-7d1dd51bf717" />
 
 ```python
