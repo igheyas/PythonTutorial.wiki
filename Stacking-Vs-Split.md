@@ -301,3 +301,22 @@ c=np.hstack((a,b))
 print(c)
 ```
 <img width="1024" height="358" alt="image" src="https://github.com/user-attachments/assets/3635fe41-cf1a-4982-89af-4ecb2a5741e9" />
+
+
+```python
+import numpy as np
+a=np.array([[3,4,6,7],[9,10,11,12],[13,14,16,17]])
+b=np.array([[23,24,26,27],[39,40,41,42],[43,44,46,47]])
+c=np.dstack((a,b))
+print(c)
+```
+<img width="1108" height="772" alt="image" src="https://github.com/user-attachments/assets/d56ef07a-4503-49b9-bdc8-2c984301bd79" />
+
+```python
+import numpy as np
+a=np.array([[3,4,6,7],[9,10,11,12],[13,14,16,17]])
+b=np.array([[23,24,26,27],[39,40,41,42],[43,44,46,47]])
+c=np.vstack((a,b))
+print(c)
+```
+<img width="1034" height="498" alt="image" src="https://github.com/user-attachments/assets/3e424fbc-b24f-495f-b8ac-b89e51e91d46" />
