@@ -8,6 +8,13 @@ class MyClass:
 ```
 <img width="1890" height="290" alt="image" src="https://github.com/user-attachments/assets/54a51da6-6a66-454a-8c52-9bc56103a82b" />
 
+<img width="2008" height="1090" alt="image" src="https://github.com/user-attachments/assets/f6279a27-463f-4b40-b972-ae1fbe44a850" />
+<img width="1638" height="516" alt="image" src="https://github.com/user-attachments/assets/1301d2e7-a6ae-412f-bfe2-25a884e7d971" />
+
+<img width="1460" height="444" alt="image" src="https://github.com/user-attachments/assets/0edb3bea-2051-4853-9a07-55bee4447ad1" />
+<img width="1678" height="842" alt="image" src="https://github.com/user-attachments/assets/31863784-43e1-4f42-9454-ef04b73418a0" />
+<img width="1516" height="672" alt="image" src="https://github.com/user-attachments/assets/1b15099b-619f-4a4c-ad6b-063628bc995b" />
+
 aaaaaaaaaaaaaaa
 <img width="1042" height="324" alt="image" src="https://github.com/user-attachments/assets/827ca86c-621e-46dc-b83c-7337fb01ca3f" />
 
