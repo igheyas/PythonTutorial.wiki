@@ -66,3 +66,25 @@ df = pd.read_csv('data.csv')
 print(df) 
 ```
 <img width="1232" height="308" alt="image" src="https://github.com/user-attachments/assets/c3cf9d7c-9635-470f-9505-d2553572dcc4" />
+
+#TESTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+
+```python
+import pandas as pd
+data={"calories":[2000,2500,1500],
+      "Height":[5.2,5.6,6.3]}
+df=pd.DataFrame(data)
+print(df)
+a=df.loc[[0,1]]
+b=df.iloc[0,1]
+c=df.loc[0,"Height"]
+print(a)
+print("b",b)
+print("c:",c)
+```
+<img width="748" height="856" alt="image" src="https://github.com/user-attachments/assets/6171c126-b529-4cd9-95ee-eca5516e9e8f" />
+<img width="1868" height="1054" alt="image" src="https://github.com/user-attachments/assets/9cf5e1f8-86e5-45a3-8e86-1eb5682bc627" />
+
+<img width="1182" height="700" alt="image" src="https://github.com/user-attachments/assets/db7750b4-cd93-4a12-aa77-2ecd2ff7486f" />
+<img width="1688" height="1000" alt="image" src="https://github.com/user-attachments/assets/6edf8fe1-f80d-446e-824c-8deaefc74a97" />
+<img width="1540" height="644" alt="image" src="https://github.com/user-attachments/assets/a33ecdd5-92b5-4952-98ca-8014f3e9e169" />
