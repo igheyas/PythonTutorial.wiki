@@ -145,6 +145,6 @@ data = {
 #load data into a DataFrame object:
 df = pd.DataFrame(data)
 
-print(df.iloc[0:2])
+print(df.iloc[0:1,2:3])
 ```
 <img width="714" height="540" alt="image" src="https://github.com/user-attachments/assets/13cb5d56-366d-4614-803c-b31b5979995f" />
