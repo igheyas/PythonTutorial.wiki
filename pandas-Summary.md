@@ -150,3 +150,41 @@ print(df.iloc[0:2,0:3])
 ```
 <img width="858" height="594" alt="image" src="https://github.com/user-attachments/assets/2002c066-ace9-49bb-b844-805cb0644f47" />
 
+<img width="1388" height="542" alt="image" src="https://github.com/user-attachments/assets/3ae6a207-2371-4bfd-8347-0a39ae6f27c8" />
+
+```python
+import pandas as pd
+
+data = {
+  "calories": [420, 380, 390,400],
+  "duration": [50, 40, 45,79],
+  "weight": [500, 400, 455,799]
+}
+
+#load data into a DataFrame object:
+df = pd.DataFrame(data)
+
+print(df['calories'])
+```
+<img width="764" height="634" alt="image" src="https://github.com/user-attachments/assets/886cdc85-3be1-42cb-92ef-57133150ff89" />
+
+```python
+import pandas as pd
+
+data = {
+  "calories": [420, 380, 390,400],
+  "duration": [50, 40, 45,79],
+  "weight": [500, 400, 455,799]
+}
+
+#load data into a DataFrame object:
+df = pd.DataFrame(data)
+
+print(df[['calories','weight']])
+```
+<img width="704" height="666" alt="image" src="https://github.com/user-attachments/assets/aed6a56c-d0e8-4d8c-9fa1-a506c9883b67" />
+<img width="1394" height="744" alt="image" src="https://github.com/user-attachments/assets/4d035512-914b-46e6-87d8-23617ecf8f3c" />
+<img width="1316" height="804" alt="image" src="https://github.com/user-attachments/assets/85366685-9c41-4e2f-a1ff-c8562031ef2c" />
+<img width="1430" height="742" alt="image" src="https://github.com/user-attachments/assets/802574c8-44a2-4ca5-a508-f8984851fea5" />
+<img width="1708" height="950" alt="image" src="https://github.com/user-attachments/assets/23291b56-8cf7-4e99-bc5a-6515ab4cce9d" />
+<img width="1186" height="568" alt="image" src="https://github.com/user-attachments/assets/4da54a31-7502-4d96-b96e-c58036e01af6" />
