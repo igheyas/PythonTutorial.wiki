@@ -28,7 +28,20 @@ for x in fruits:
 ```
 <img width="1406" height="382" alt="image" src="https://github.com/user-attachments/assets/0389006e-2456-4eca-9398-3d11cc87eae0" />
 
-qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+<img width="1846" height="496" alt="image" src="https://github.com/user-attachments/assets/353bdfae-8f7e-41fb-9a51-e20e87f04f1b" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  if x == "banana":
+    continue
+  print(x)
+```
+<img width="1036" height="376" alt="image" src="https://github.com/user-attachments/assets/b465161a-392e-4efb-b025-cc15f58137ea" />
+
+<img width="1986" height="600" alt="image" src="https://github.com/user-attachments/assets/ea2bff45-1341-4438-9dfb-ea563edc5f34" />
+
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
 
 <img width="2002" height="656" alt="image" src="https://github.com/user-attachments/assets/65b97e56-4a7c-4930-9217-d0eb061bcee6" />
 
