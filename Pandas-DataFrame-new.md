@@ -88,3 +88,15 @@ print("c:",c)
 <img width="1182" height="700" alt="image" src="https://github.com/user-attachments/assets/db7750b4-cd93-4a12-aa77-2ecd2ff7486f" />
 <img width="1688" height="1000" alt="image" src="https://github.com/user-attachments/assets/6edf8fe1-f80d-446e-824c-8deaefc74a97" />
 <img width="1540" height="644" alt="image" src="https://github.com/user-attachments/assets/a33ecdd5-92b5-4952-98ca-8014f3e9e169" />
+
+# Data Slicing
+
+<img width="1846" height="966" alt="image" src="https://github.com/user-attachments/assets/0dc919dc-aa22-4e4d-9b44-685a99726bd0" />
+<img width="980" height="810" alt="image" src="https://github.com/user-attachments/assets/d76e1941-bae1-4ec9-b667-18432b3be58d" />
+<img width="1378" height="810" alt="image" src="https://github.com/user-attachments/assets/525261ab-a9ad-4f58-b120-aafb540ec995" />
+<img width="1196" height="758" alt="image" src="https://github.com/user-attachments/assets/211effea-f506-485c-a7e7-6a0ba8ae2d2b" />
+<img width="1438" height="872" alt="image" src="https://github.com/user-attachments/assets/def6ea3b-72b1-43cf-9969-9f3468a85fbb" />
+<img width="1516" height="604" alt="image" src="https://github.com/user-attachments/assets/7794ffc5-4e5c-4b26-8e2b-9a88e77afa32" />
+<img width="1060" height="460" alt="image" src="https://github.com/user-attachments/assets/a4072365-c64d-43d8-afb6-b4a5efda4b6e" />
+<img width="1782" height="1072" alt="image" src="https://github.com/user-attachments/assets/348097f2-ec54-4009-9657-c4c29d0521e5" />
+<img width="1558" height="996" alt="image" src="https://github.com/user-attachments/assets/9e50c225-f7d9-41e8-a863-5b1fac64bbe9" />
