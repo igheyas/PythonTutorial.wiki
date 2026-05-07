@@ -41,6 +41,71 @@ for x in fruits:
 
 <img width="1986" height="600" alt="image" src="https://github.com/user-attachments/assets/ea2bff45-1341-4438-9dfb-ea563edc5f34" />
 
+```python
+for x in range(6):
+  print(x)
+```
+<img width="884" height="406" alt="image" src="https://github.com/user-attachments/assets/62c2a7fc-1dec-4f7f-aa4c-8d0a664585f8" />
+
+<img width="1960" height="578" alt="image" src="https://github.com/user-attachments/assets/d7861fe7-4986-478e-9db6-be5f5de34370" />
+
+```python
+for x in range(2, 6):
+  print(x)
+```
+<img width="644" height="318" alt="image" src="https://github.com/user-attachments/assets/f6a137d0-4105-43bc-b275-0741a5c5f445" />
+
+<img width="1946" height="392" alt="image" src="https://github.com/user-attachments/assets/dce3d685-8970-40a0-b05f-b1dbc999aead" />
+
+```python
+for x in range(2, 30, 3):
+  print(x)
+```
+
+<img width="874" height="534" alt="image" src="https://github.com/user-attachments/assets/4d8ab8dc-9c31-4c73-bbec-22afc72c0018" />
+
+<img width="1524" height="494" alt="image" src="https://github.com/user-attachments/assets/0cf8a4a6-2e43-4ca4-bea5-e03a46dc282f" />
+
+```python
+for x in range(6):
+  print(x)
+else:
+  print("Finally finished!")
+```
+<img width="724" height="478" alt="image" src="https://github.com/user-attachments/assets/92c07085-40c9-4af2-a0cf-fb1d3b5bbc49" />
+
+<img width="1392" height="428" alt="image" src="https://github.com/user-attachments/assets/6e10ec57-1443-4551-ab6f-d9e86bd9a713" />
+
+```python
+for x in range(6):
+  if x == 3: break
+  print(x)
+else:
+  print("Finally finished!")
+```
+
+<img width="848" height="380" alt="image" src="https://github.com/user-attachments/assets/a59e3493-97cd-4f30-affc-d3b3121ceafe" />
+
+<img width="1518" height="532" alt="image" src="https://github.com/user-attachments/assets/bd1fc649-ee5a-441e-970a-b9af2a80e13f" />
+
+```python
+adj = ["red", "big", "tasty"]
+fruits = ["apple", "banana", "cherry"]
+
+for x in adj:
+  for y in fruits:
+    print(x, y)
+```
+<img width="944" height="618" alt="image" src="https://github.com/user-attachments/assets/f19476db-9898-41a3-9c87-26bbcddefe5f" />
+
+<img width="2022" height="430" alt="image" src="https://github.com/user-attachments/assets/f2b7eb7c-8831-4a29-a76e-ac7fbfc4bf62" />
+
+```python
+for x in [0, 1, 2]:
+  pass
+```
+<img width="2070" height="446" alt="image" src="https://github.com/user-attachments/assets/9af96257-40ed-4c45-8dbf-275d5b3c44d0" />
+
 qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
 
 <img width="2002" height="656" alt="image" src="https://github.com/user-attachments/assets/65b97e56-4a7c-4930-9217-d0eb061bcee6" />
