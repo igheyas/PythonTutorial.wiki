@@ -79,3 +79,11 @@ print(df)
 <img width="1172" height="952" alt="image" src="https://github.com/user-attachments/assets/10e5296a-d4b7-454a-a571-8934636f7f48" />
 <img width="1732" height="520" alt="image" src="https://github.com/user-attachments/assets/4dcbb574-31ce-4c23-81e7-eecb3f35f9df" />
 <img width="996" height="192" alt="image" src="https://github.com/user-attachments/assets/c974494c-7681-48be-b0c6-dcc58de3b2b3" />
+
+# Data Slicing
+
+<img width="1690" height="1088" alt="image" src="https://github.com/user-attachments/assets/487f9820-0592-4008-ab7a-2367c0f479e0" />
+<img width="1112" height="560" alt="image" src="https://github.com/user-attachments/assets/a01bb2b8-4a72-4138-8344-fa7b23397fab" />
+<img width="1932" height="874" alt="image" src="https://github.com/user-attachments/assets/57294421-a822-4b0f-8362-db2c308b7285" />
+
+<img width="1806" height="1372" alt="image" src="https://github.com/user-attachments/assets/7eab083c-f705-40cc-bc3c-9351db653121" />
