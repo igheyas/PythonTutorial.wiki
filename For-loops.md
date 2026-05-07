@@ -10,6 +10,13 @@ for x in fruits:
 ```
 <img width="734" height="266" alt="image" src="https://github.com/user-attachments/assets/740fad0e-ef7c-4c6e-b62d-9a4c0426ecfc" />
 
+```python
+fruits = ["apple", "banana", "cherry"]
+for fruit in fruits:
+  print(fruit)
+```
+<img width="804" height="350" alt="image" src="https://github.com/user-attachments/assets/f33e8f10-147f-4966-a608-f60529507e1b" />
+
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 ```python
