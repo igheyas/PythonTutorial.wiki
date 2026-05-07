@@ -21,7 +21,7 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 9. [Python Loop Dictionaries](https://github.com/igheyas/PythonTutorial/wiki/Python--Copy-Dictionaries)
 
-10.
+10. [Python Copy Dictionary](https://github.com/igheyas/PythonTutorial/wiki/Python--Copy-Dictionaries)
 
 11. [Python Nestted Dictionary](https://github.com/igheyas/PythonTutorial/wiki/Python-Nested-Dictionary)
 
