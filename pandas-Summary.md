@@ -87,3 +87,64 @@ print(df)
 <img width="1932" height="874" alt="image" src="https://github.com/user-attachments/assets/57294421-a822-4b0f-8362-db2c308b7285" />
 
 <img width="1806" height="1372" alt="image" src="https://github.com/user-attachments/assets/7eab083c-f705-40cc-bc3c-9351db653121" />
+<img width="1702" height="1200" alt="image" src="https://github.com/user-attachments/assets/f59bc6ac-414c-4520-aa08-4bf3c2f3de1e" />
+
+```python
+import pandas as pd
+
+data = {
+  "calories": [420, 380, 390],
+  "duration": [50, 40, 45]
+}
+
+#load data into a DataFrame object:
+df = pd.DataFrame(data)
+
+print(df.iloc[1])
+```
+<img width="872" height="554" alt="image" src="https://github.com/user-attachments/assets/2875aa07-347c-433c-bd9d-5ef761f7bc9e" />
+
+```python
+import pandas as pd
+
+data = {
+  "calories": [420, 380, 390,400],
+  "duration": [50, 40, 45,79]
+}
+
+#load data into a DataFrame object:
+df = pd.DataFrame(data)
+
+print(df.iloc[[1,2]])
+```
+<img width="912" height="546" alt="image" src="https://github.com/user-attachments/assets/dd076eac-0c6b-4ec5-9edc-4e28bf47e886" />
+
+```python
+import pandas as pd
+
+data = {
+  "calories": [420, 380, 390,400],
+  "duration": [50, 40, 45,79]
+}
+
+#load data into a DataFrame object:
+df = pd.DataFrame(data)
+
+print(df.iloc[0:1])
+```
+<img width="832" height="518" alt="image" src="https://github.com/user-attachments/assets/d6d6eaa3-2092-4db4-8cfe-03d21737ee51" />
+
+```python
+import pandas as pd
+
+data = {
+  "calories": [420, 380, 390,400],
+  "duration": [50, 40, 45,79]
+}
+
+#load data into a DataFrame object:
+df = pd.DataFrame(data)
+
+print(df.iloc[0:2])
+```
+<img width="714" height="540" alt="image" src="https://github.com/user-attachments/assets/13cb5d56-366d-4614-803c-b31b5979995f" />
