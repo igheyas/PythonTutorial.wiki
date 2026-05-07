@@ -17,6 +17,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 7. [Python Remove items](https://github.com/igheyas/PythonTutorial/wiki/Python-Remove-Dictionary-Items)
 
+8. [Python Loop Dictionary](https://github.com/igheyas/PythonTutorial/wiki/Python-Loop-Dictionaries)
+
 [Python For Loop](https://github.com/igheyas/PythonTutorial/wiki/For%20loops)
 
 [While Loop](https://github.com/igheyas/PythonTutorial/wiki/While-Loop)
