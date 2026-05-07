@@ -1,5 +1,35 @@
 Source: https://www.w3schools.com/python/python_for_loops.asp
 
+<img width="1920" height="994" alt="image" src="https://github.com/user-attachments/assets/f43ebd1d-70d9-4793-b2e8-917804822a9e" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  print(x)
+```
+<img width="1400" height="366" alt="image" src="https://github.com/user-attachments/assets/8644cb11-d30b-4d69-b034-c1e31b8cca93" />
+
+<img width="1398" height="614" alt="image" src="https://github.com/user-attachments/assets/5e578953-f834-43c2-8b66-4434b20c6f10" />
+
+```python
+for x in "banana":
+  print(x)
+```
+
+<img width="1310" height="504" alt="image" src="https://github.com/user-attachments/assets/da9ebe0a-898f-4852-96f0-92bc10bb45a1" />
+<img width="1552" height="492" alt="image" src="https://github.com/user-attachments/assets/e42c3b90-6562-4920-9841-62278eff1d8b" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  print(x)
+  if x == "banana":
+    break
+```
+<img width="1406" height="382" alt="image" src="https://github.com/user-attachments/assets/0389006e-2456-4eca-9398-3d11cc87eae0" />
+
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+
 <img width="2002" height="656" alt="image" src="https://github.com/user-attachments/assets/65b97e56-4a7c-4930-9217-d0eb061bcee6" />
 
 ```python
@@ -16,6 +46,17 @@ for fruit in fruits:
   print(fruit)
 ```
 <img width="804" height="350" alt="image" src="https://github.com/user-attachments/assets/f33e8f10-147f-4966-a608-f60529507e1b" />
+
+<img width="1432" height="234" alt="image" src="https://github.com/user-attachments/assets/d5780fe5-3c59-48c4-a4c9-2977fdc17049" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  if x == "banana":
+    break
+  print(x)
+```
+<img width="1484" height="316" alt="image" src="https://github.com/user-attachments/assets/0fbf45c6-1214-49d5-9175-c85b9c05dd34" />
 
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
