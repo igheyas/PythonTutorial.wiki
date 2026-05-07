@@ -189,3 +189,8 @@ print(df[['calories','weight']])
 <img width="1708" height="950" alt="image" src="https://github.com/user-attachments/assets/23291b56-8cf7-4e99-bc5a-6515ab4cce9d" />
 <img width="1186" height="568" alt="image" src="https://github.com/user-attachments/assets/4da54a31-7502-4d96-b96e-c58036e01af6" />
 <img width="1000" height="514" alt="image" src="https://github.com/user-attachments/assets/c349b77d-7ae8-44fb-be52-ad4cf01032d5" />
+<img width="1598" height="948" alt="image" src="https://github.com/user-attachments/assets/5a649f8a-421b-48ff-8ea2-c01c51d1db9a" />
+<img width="1366" height="1336" alt="image" src="https://github.com/user-attachments/assets/1e542e44-088a-4acd-a322-cfabde089d95" />
+<img width="1082" height="660" alt="image" src="https://github.com/user-attachments/assets/22913d11-bb3a-4092-a692-4243336aa232" />
+<img width="1662" height="806" alt="image" src="https://github.com/user-attachments/assets/7f7d341f-eeec-4227-ba9a-429c58987579" />
+<img width="1352" height="408" alt="image" src="https://github.com/user-attachments/assets/54db0646-ceb0-4bbf-a185-95ba9b2cd2e3" />
