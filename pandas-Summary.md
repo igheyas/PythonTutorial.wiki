@@ -31,3 +31,50 @@ print(myvar)
 <img width="988" height="450" alt="image" src="https://github.com/user-attachments/assets/5299fce0-c6c2-4f65-9474-e849d397200d" />
 <img width="1454" height="470" alt="image" src="https://github.com/user-attachments/assets/7fbfd457-5d91-4a48-b93e-ce095d0cf5c0" />
 <img width="1558" height="488" alt="image" src="https://github.com/user-attachments/assets/58f52d24-1542-402b-84ee-7eb3a58b8ee0" />
+<img width="1586" height="456" alt="image" src="https://github.com/user-attachments/assets/eec880d6-7bc6-412f-8809-a230780eccf9" />
+
+```python
+import pandas as pd
+
+calories = {"day1": 420, "day2": 380, "day3": 390}
+
+myvar = pd.Series(calories)
+
+print(myvar)
+```
+<img width="1002" height="450" alt="image" src="https://github.com/user-attachments/assets/59e6787e-3c23-452f-84b8-f9e516443cb4" />
+<img width="1968" height="572" alt="image" src="https://github.com/user-attachments/assets/50cbec7b-ad92-4b03-b12c-6120325bb726" />
+
+```python
+import pandas as pd
+
+calories = {"day1": 420, "day2": 380, "day3": 390}
+
+myvar = pd.Series(calories, index = ["day1", "day2"])
+
+print(myvar)
+```
+
+<img width="992" height="388" alt="image" src="https://github.com/user-attachments/assets/0dc9658b-2f72-4f4c-826b-f3aeb0e9143c" />
+<img width="1824" height="756" alt="image" src="https://github.com/user-attachments/assets/a3cd70b2-93f2-48ac-8f5d-121490f002c6" />
+
+```python
+import pandas as pd
+
+data = {
+  "calories": [420, 380, 390],
+  "duration": [50, 40, 45]
+}
+
+#load data into a DataFrame object:
+df = pd.DataFrame(data)
+
+print(df) 
+```
+<img width="674" height="584" alt="image" src="https://github.com/user-attachments/assets/e8093994-84c3-45aa-94ec-8cb830175954" />
+<img width="1482" height="1044" alt="image" src="https://github.com/user-attachments/assets/220a7f6f-f8e7-40e8-8ef8-d34308c93fbe" />
+<img width="1790" height="554" alt="image" src="https://github.com/user-attachments/assets/c0d9c7f9-4767-472f-a600-e5803386f248" />
+<img width="1782" height="704" alt="image" src="https://github.com/user-attachments/assets/a692d970-4f5f-4222-9b8e-8330541d2996" />
+<img width="1172" height="952" alt="image" src="https://github.com/user-attachments/assets/10e5296a-d4b7-454a-a571-8934636f7f48" />
+<img width="1732" height="520" alt="image" src="https://github.com/user-attachments/assets/4dcbb574-31ce-4c23-81e7-eecb3f35f9df" />
+<img width="996" height="192" alt="image" src="https://github.com/user-attachments/assets/c974494c-7681-48be-b0c6-dcc58de3b2b3" />
