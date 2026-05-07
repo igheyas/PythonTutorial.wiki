@@ -78,4 +78,3 @@ myvar = pd.DataFrame(data)
 print(myvar)
 ```
 <img width="956" height="608" alt="image" src="https://github.com/user-attachments/assets/67797b5d-7a2e-4556-987e-cacb6b880946" />
-<img width="1586" height="456" alt="image" src="https://github.com/user-attachments/assets/c1156039-fd20-4b98-a359-2226e805d55a" />
