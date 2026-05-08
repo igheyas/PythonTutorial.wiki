@@ -26,3 +26,6 @@ print("banana" in thisset)
 <img width="1396" height="922" alt="image" src="https://github.com/user-attachments/assets/7919e58e-79ba-4c46-b5dd-84891a3b73ca" />
 <img width="1032" height="474" alt="image" src="https://github.com/user-attachments/assets/ef27843c-c77d-4927-8507-e101368281ea" />
 <img width="1450" height="1044" alt="image" src="https://github.com/user-attachments/assets/017beb05-d496-472c-bfb7-6ce3d2c75da8" />
+<img width="1426" height="340" alt="image" src="https://github.com/user-attachments/assets/e96e4fbf-7593-4009-b72f-aa35e5e5aacd" />
+
+<img width="764" height="222" alt="image" src="https://github.com/user-attachments/assets/26e7059b-47fb-46f0-9e4a-b2b83f5b2376" />
