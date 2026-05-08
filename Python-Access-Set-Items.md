@@ -36,3 +36,4 @@ thisset = {"apple", "banana", "cherry"}
 print("banana" not in thisset)
 ```
 <img width="768" height="218" alt="image" src="https://github.com/user-attachments/assets/903746c5-7b74-440d-a9cf-68fa2673b33c" />
+<img width="1328" height="392" alt="image" src="https://github.com/user-attachments/assets/f4ff13e9-b558-4704-b6ec-231f72947c1c" />
