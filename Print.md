@@ -34,3 +34,9 @@ print(f"My name is {name} and my age is {age}")
 <img width="1372" height="988" alt="image" src="https://github.com/user-attachments/assets/2db2f4f7-1ebb-4146-a264-3f07cc8f8bb8" />
 <img width="1374" height="720" alt="image" src="https://github.com/user-attachments/assets/de23156b-a411-48c7-aa8f-4db879d4cccb" />
 <img width="1494" height="558" alt="image" src="https://github.com/user-attachments/assets/a27cd7fe-4640-4ad9-81f4-0bd94b3d7595" />
+
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+<img width="1768" height="952" alt="image" src="https://github.com/user-attachments/assets/feaf17ae-8976-472c-b152-ec08d6ab7fa9" />
+<img width="1680" height="852" alt="image" src="https://github.com/user-attachments/assets/e4ec6715-5c3d-4591-9c9a-413f85a61b84" />
+<img width="1434" height="694" alt="image" src="https://github.com/user-attachments/assets/f61fe03a-cbd1-4c98-b707-25b459e0056d" />
+<img width="1494" height="1132" alt="image" src="https://github.com/user-attachments/assets/de380ca7-a5b8-40f3-9149-25d1e4361efb" />
