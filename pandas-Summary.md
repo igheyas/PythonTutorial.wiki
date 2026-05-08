@@ -194,3 +194,11 @@ print(df[['calories','weight']])
 <img width="1082" height="660" alt="image" src="https://github.com/user-attachments/assets/22913d11-bb3a-4092-a692-4243336aa232" />
 <img width="1662" height="806" alt="image" src="https://github.com/user-attachments/assets/7f7d341f-eeec-4227-ba9a-429c58987579" />
 <img width="1352" height="408" alt="image" src="https://github.com/user-attachments/assets/54db0646-ceb0-4bbf-a185-95ba9b2cd2e3" />
+
+```python
+import pandas as pd
+v=pd.read_excel("data.xlsx")
+v1=pd.DataFrame(v)
+print(v1)
+```
+<img width="892" height="430" alt="image" src="https://github.com/user-attachments/assets/1bf9f9ba-7026-4b11-b911-a93ff9e5c519" />
