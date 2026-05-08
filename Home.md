@@ -9,23 +9,25 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 2. [python List](https://github.com/igheyas/PythonTutorial/wiki/python-List)
 
-3. [python Dictionaries](https://github.com/igheyas/PythonTutorial/wiki/Python-Dictionaries)
+3. [Python Set](https://github.com/igheyas/PythonTutorial/wiki/Python-Set)
 
-4. [Python Access Dictionary Items](https://github.com/igheyas/PythonTutorial/wiki/Python--Access-Dictionary-Items)
+4. [python Dictionaries](https://github.com/igheyas/PythonTutorial/wiki/Python-Dictionaries)
 
-5. [Python Change Items](https://github.com/igheyas/PythonTutorial/wiki/Dictionary-Change-Items)
+5. [Python Access Dictionary Items](https://github.com/igheyas/PythonTutorial/wiki/Python--Access-Dictionary-Items)
 
-6. [Python add dictionary items](https://github.com/igheyas/PythonTutorial/wiki/Python--Add-Dictionary-Items)
+6. [Python Change Items](https://github.com/igheyas/PythonTutorial/wiki/Dictionary-Change-Items)
 
-7. [Python Remove items](https://github.com/igheyas/PythonTutorial/wiki/Python-Remove-Dictionary-Items)
+7. [Python add dictionary items](https://github.com/igheyas/PythonTutorial/wiki/Python--Add-Dictionary-Items)
 
-8. [Python Loop Dictionary](https://github.com/igheyas/PythonTutorial/wiki/Python-Loop-Dictionaries)
+8. [Python Remove items](https://github.com/igheyas/PythonTutorial/wiki/Python-Remove-Dictionary-Items)
 
-9. [Python Loop Dictionaries](https://github.com/igheyas/PythonTutorial/wiki/Python--Copy-Dictionaries)
+9. [Python Loop Dictionary](https://github.com/igheyas/PythonTutorial/wiki/Python-Loop-Dictionaries)
 
-10. [Python Copy Dictionary](https://github.com/igheyas/PythonTutorial/wiki/Python--Copy-Dictionaries)
+10. [Python Loop Dictionaries](https://github.com/igheyas/PythonTutorial/wiki/Python--Copy-Dictionaries)
 
-11. [Python Nestted Dictionary](https://github.com/igheyas/PythonTutorial/wiki/Python-Nested-Dictionary)
+11. [Python Copy Dictionary](https://github.com/igheyas/PythonTutorial/wiki/Python--Copy-Dictionaries)
+
+12. [Python Nestted Dictionary](https://github.com/igheyas/PythonTutorial/wiki/Python-Nested-Dictionary)
 
 [Python For Loop](https://github.com/igheyas/PythonTutorial/wiki/For%20loops)
 
