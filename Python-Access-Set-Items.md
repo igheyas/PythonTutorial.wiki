@@ -29,3 +29,10 @@ print("banana" in thisset)
 <img width="1426" height="340" alt="image" src="https://github.com/user-attachments/assets/e96e4fbf-7593-4009-b72f-aa35e5e5aacd" />
 
 <img width="764" height="222" alt="image" src="https://github.com/user-attachments/assets/26e7059b-47fb-46f0-9e4a-b2b83f5b2376" />
+
+```python
+thisset = {"apple", "banana", "cherry"}
+
+print("banana" not in thisset)
+```
+<img width="768" height="218" alt="image" src="https://github.com/user-attachments/assets/903746c5-7b74-440d-a9cf-68fa2673b33c" />
