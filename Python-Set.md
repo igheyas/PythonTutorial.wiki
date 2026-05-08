@@ -31,3 +31,65 @@ print(thisset)
 <img width="1644" height="624" alt="image" src="https://github.com/user-attachments/assets/d48c6037-7f0b-4f26-99f6-ff1c43314fe5" />
 <img width="1406" height="494" alt="image" src="https://github.com/user-attachments/assets/38664feb-c0db-4a92-afcd-80cda0c306b8" />
 <img width="1334" height="810" alt="image" src="https://github.com/user-attachments/assets/ac6173d0-164c-41c2-924f-c31845c54d0b" />
+<img width="1622" height="454" alt="image" src="https://github.com/user-attachments/assets/9126378c-e690-461e-930d-6086036855f7" />
+
+```python
+
+```thisset = {"apple", "banana", "cherry", False, True, 0}
+
+print(thisset)
+```
+
+<img width="1144" height="222" alt="image" src="https://github.com/user-attachments/assets/08cf042a-8865-4dba-8818-770f1031b88d" />
+<img width="1202" height="478" alt="image" src="https://github.com/user-attachments/assets/920f326a-75a1-41be-ac3e-d771cd85b22f" />
+
+```python
+thisset = {"apple", "banana", "cherry"}
+
+print(len(thisset))
+```
+<img width="940" height="236" alt="image" src="https://github.com/user-attachments/assets/d03bd10b-6804-4ce8-8532-6c5789388882" />
+
+<img width="946" height="478" alt="image" src="https://github.com/user-attachments/assets/1e360e97-6c2d-4c14-b904-18d6715a205c" />
+
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {1, 5, 7, 9, 3}
+set3 = {True, False, False}
+
+print(set1)
+print(set2)
+print(set3)
+
+```
+
+<img width="1798" height="472" alt="image" src="https://github.com/user-attachments/assets/64b003f9-0484-435a-a496-3d98bddc44aa" />
+
+<img width="946" height="566" alt="image" src="https://github.com/user-attachments/assets/90b5b266-8bd7-4695-a757-931bdadb86ee" />
+
+```python
+set1 = {"abc", 34, True, 40, "male"}
+
+print(set1)
+
+```
+
+<img width="1776" height="378" alt="image" src="https://github.com/user-attachments/assets/f5699fc3-2c50-4f72-9ebc-99e99c3631f5" />
+<img width="1594" height="612" alt="image" src="https://github.com/user-attachments/assets/93bc6ae0-3bb5-4f35-8874-252bcda1a4af" />
+
+```python
+myset = {"apple", "banana", "cherry"}
+print(type(myset))
+```
+<img width="716" height="188" alt="image" src="https://github.com/user-attachments/assets/346d19cb-8783-48d6-8cfb-361b2d007b06" />
+
+<img width="1046" height="492" alt="image" src="https://github.com/user-attachments/assets/33850ee5-55a4-4dd5-a3e9-c1b39ce93dcb" />
+
+```priny
+thisset = set(("apple", "banana", "cherry")) # note the double round-brackets
+print(thisset)
+
+```
+<img width="1366" height="178" alt="image" src="https://github.com/user-attachments/assets/47a26267-5dab-4b9f-8112-53a3b0b51d24" />
+
+<img width="1934" height="946" alt="image" src="https://github.com/user-attachments/assets/03f29c1d-e526-4cfc-87be-5ebbaac787a3" />
