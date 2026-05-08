@@ -202,3 +202,23 @@ v1=pd.DataFrame(v)
 print(v1)
 ```
 <img width="892" height="430" alt="image" src="https://github.com/user-attachments/assets/1bf9f9ba-7026-4b11-b911-a93ff9e5c519" />
+
+
+```python
+import pandas as pd
+v=pd.read_excel("data.xlsx")
+v1=pd.DataFrame(v)
+print(v1)
+s1=v1.iloc[1,1]
+s2=v1.loc[1,"weight"]
+sx1=v1.iloc[0:2,1:3]
+sx2=v1.loc[0:2,"Height":"sex"]
+print("s1:",s1)
+print("s2:",s2)
+print("sx1:",sx1)
+print("sx2:",sx2)
+
+```
+
+<img width="868" height="1028" alt="image" src="https://github.com/user-attachments/assets/b0617f70-46de-4e17-bf1f-c47ff311cd13" />
+
