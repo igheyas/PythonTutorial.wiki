@@ -17,6 +17,21 @@ print(p1.__age) # This will cause an error
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 <img width="1274" height="266" alt="image" src="https://github.com/user-attachments/assets/6309eaaa-dce7-4e98-b44a-61aacbc8ec42" />
 
+```python
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.__age = age # Private property
+  def __str__(self):
+    return f"The age: {self.__age}"
+
+p1 = Person("Emil", 25)
+print(p1.name)
+print(p1) # This will cause an error
+```
+<img width="920" height="478" alt="image" src="https://github.com/user-attachments/assets/e67e6cff-6203-4a95-8e7a-5be91cfe98d8" />
+
+
 bbbbbbbbbbbbbbbbbbbbbbbbb
 <img width="1044" height="472" alt="image" src="https://github.com/user-attachments/assets/2b56de74-a523-4cfa-a425-944fcb1960ab" />
 
