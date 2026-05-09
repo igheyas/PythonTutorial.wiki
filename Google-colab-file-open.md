@@ -5,3 +5,6 @@
 
 <img width="2005" height="925" alt="image" src="https://github.com/user-attachments/assets/fddd2c41-379c-48a6-8723-c4ca3b7c7556" />
 
+
+<img width="2548" height="1342" alt="image" src="https://github.com/user-attachments/assets/e9df8888-84a4-4cf1-b677-a492a2a66a88" />
+Once uploaded, the data will be appeared in left panel, click next to file where three vertical dot will appear--click right and copy path, then use path to read the file
