@@ -1,0 +1,1 @@
+Source: https://www.w3schools.com/python/python_sets_remove.asp
