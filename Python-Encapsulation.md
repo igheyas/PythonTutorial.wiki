@@ -14,6 +14,7 @@ print(p1.name)
 print(p1.__age) # This will cause an error
 ```
 <img width="2308" height="520" alt="image" src="https://github.com/user-attachments/assets/fcb0e861-1927-4597-bc76-19f5c9cdf9ad" />
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 <img width="1274" height="266" alt="image" src="https://github.com/user-attachments/assets/6309eaaa-dce7-4e98-b44a-61aacbc8ec42" />
 <img width="1044" height="472" alt="image" src="https://github.com/user-attachments/assets/2b56de74-a523-4cfa-a425-944fcb1960ab" />
 
