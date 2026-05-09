@@ -35,3 +35,20 @@ v2=v1.to_numpy()
 print(v2)
 ```
 <img width="934" height="996" alt="image" src="https://github.com/user-attachments/assets/d6e338dd-ee75-4b86-b4ba-f664a1411968" />
+
+# Creating pandas dataframe with list
+
+```python
+import numpy as np
+import pandas as pd
+df = pd.DataFrame(
+    [[1, 2, 3],
+     [4, 5, 6.5],
+     [7, 8.5, 9],
+     [10, 11, 12]],
+    columns=['a', 'b', 'c']
+)
+print(df)
+
+```
+<img width="834" height="572" alt="image" src="https://github.com/user-attachments/assets/2a5f1884-71d8-4cb9-9316-6fe515ce7ede" />
