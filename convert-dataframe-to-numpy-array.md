@@ -22,3 +22,16 @@ print(type(a),a)
 <img width="1750" height="812" alt="image" src="https://github.com/user-attachments/assets/05caf0e6-9ccf-4ce2-bf06-653cadaccfb6" />
 <img width="1598" height="794" alt="image" src="https://github.com/user-attachments/assets/50fd9154-5274-46ad-8999-f55a3f7541ad" />
 
+Upload file and then put cursor next to the file in vertical panel of the google colab, click right and copy path and use the path
+
+```python
+import pandas as pd
+v=pd.read_excel("/data1.xlsx")
+print(v)
+print(type(v))
+v1=pd.DataFrame(v)
+print(v1)
+v2=v1.to_numpy()
+print(v2)
+```
+<img width="934" height="996" alt="image" src="https://github.com/user-attachments/assets/d6e338dd-ee75-4b86-b4ba-f664a1411968" />
