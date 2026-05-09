@@ -32,6 +32,8 @@ Source2: https://www.kaggle.com/learn/pandas
 
 [pandas Plotting](https://github.com/igheyas/PythonTutorial/wiki/Pandas-Plotting)
 
+[converting pandas dataframe to numpty](https://github.com/igheyas/PythonTutorial/wiki/convert-dataframe-to-numpy-array)
+
 [pandas data summary](https://github.com/igheyas/PythonTutorial/wiki/pandas-Summary)
 
 <img width="1650" height="956" alt="image" src="https://github.com/user-attachments/assets/ac5e7029-b80f-4575-b633-7890a4689cb3" />
