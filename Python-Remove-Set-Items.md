@@ -54,3 +54,4 @@ del thisset
 print(thisset)
 ```
 <img width="1318" height="552" alt="image" src="https://github.com/user-attachments/assets/2395a2b9-c0fd-4fb1-a87e-79e458d78845" />
+<img width="2296" height="376" alt="image" src="https://github.com/user-attachments/assets/30fb8837-c77f-4dff-8927-6a3ac538bd8b" />
