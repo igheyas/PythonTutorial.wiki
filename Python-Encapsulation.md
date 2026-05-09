@@ -200,3 +200,59 @@ print(p1._Person__age) # Not recommended!
 ```
 <img width="1458" height="502" alt="image" src="https://github.com/user-attachments/assets/d9f2bcd9-2400-4ed5-a424-7da38b01c4b9" />
 <img width="1834" height="272" alt="image" src="https://github.com/user-attachments/assets/91c4d80a-962b-44a5-a7b2-4430b35dd1de" />
+
+
+```python
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.__age = age
+
+  def get_age(self):
+    
+    return self.__age
+
+  def set_age(self, age):
+    if age > 0:
+      self.__age = age
+    else:
+      print("Age must be positive")
+
+p1 = Person("Tobias", 25)
+print(p1.get_age())
+
+p1.set_age(26)
+print(p1.get_age())
+```
+<img width="1016" height="834" alt="image" src="https://github.com/user-attachments/assets/b173f343-df73-49c0-a3da-6221d592c3d8" />
+
+```python
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.__age = age
+
+  def get_age(self):
+    self.__age=30
+    return self.__age
+
+  def set_age(self, age):
+    if age > 0:
+      self.__age = age
+    else:
+      print("Age must be positive")
+
+p1 = Person("Tobias",25)
+print(p1.get_age())
+
+p1.set_age(26)
+print(p1.get_age())
+```
+<img width="1088" height="830" alt="image" src="https://github.com/user-attachments/assets/dc066bee-d0a3-40b1-9834-9f013acae44f" />
+<img width="1592" height="886" alt="image" src="https://github.com/user-attachments/assets/7de4f0bd-9e16-457f-b11b-168639c1f1c0" />
+<img width="1476" height="480" alt="image" src="https://github.com/user-attachments/assets/b36e777b-10f8-4b4a-a962-31f3de66b75d" />
+<img width="1226" height="832" alt="image" src="https://github.com/user-attachments/assets/42c6fbb0-e086-4abe-8ee9-2196117ae023" />
+<img width="1576" height="804" alt="image" src="https://github.com/user-attachments/assets/0bf2009e-cfd6-4b6a-9bc7-f05b8fe9fcac" />
+<img width="1834" height="868" alt="image" src="https://github.com/user-attachments/assets/e47f84e5-395e-43f6-92ba-981e87c4be7f" />
+<img width="1600" height="708" alt="image" src="https://github.com/user-attachments/assets/d7d564c3-24bc-4aaa-85e0-1a121dcb6c74" />
+<img width="1528" height="524" alt="image" src="https://github.com/user-attachments/assets/f52c94b6-da0e-431b-9722-715a3a5b7992" />
