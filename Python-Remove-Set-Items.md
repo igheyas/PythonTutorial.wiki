@@ -22,3 +22,35 @@ print(thisset)
 
 ```
 <img width="882" height="280" alt="image" src="https://github.com/user-attachments/assets/71e3fa03-5fb1-4325-89c2-df2034d50ee4" />
+<img width="1972" height="692" alt="image" src="https://github.com/user-attachments/assets/dcd9e593-b20f-468f-a8a7-23a13ff3082b" />
+
+```python
+thisset = {"apple", "banana", "cherry"}
+
+x = thisset.pop()
+
+print(x)
+
+print(thisset)
+```
+<img width="1000" height="372" alt="image" src="https://github.com/user-attachments/assets/8d9785b3-608c-4228-8a0b-fb1dc16c60b5" />
+<img width="1712" height="444" alt="image" src="https://github.com/user-attachments/assets/9b7b35d7-8e07-4f88-bedd-4dd2f1cce977" />
+
+```python
+thisset = {"apple", "banana", "cherry"}
+
+thisset.clear()
+
+print(thisset)
+```
+<img width="798" height="274" alt="image" src="https://github.com/user-attachments/assets/df85b7df-d0b1-4be6-84f9-779e9eefafe5" />
+<img width="842" height="212" alt="image" src="https://github.com/user-attachments/assets/68e52b30-9936-4a93-9d8d-bd0f237c652c" />
+
+```python
+thisset = {"apple", "banana", "cherry"}
+
+del thisset
+
+print(thisset)
+```
+<img width="1318" height="552" alt="image" src="https://github.com/user-attachments/assets/2395a2b9-c0fd-4fb1-a87e-79e458d78845" />
