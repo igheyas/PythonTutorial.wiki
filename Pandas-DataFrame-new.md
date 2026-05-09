@@ -1,4 +1,29 @@
 Source: https://www.w3schools.com/python/pandas/pandas_dataframes.asp
+
+```python
+import pandas as pd
+df = pd.DataFrame(
+	[[1, 2, 3],
+	[4, 5, 6],
+	[7, 8, 9],
+	[10, 11, 12]],
+	columns=['a', 'b', 'c'])
+```
+<img width="782" height="538" alt="image" src="https://github.com/user-attachments/assets/77cbc791-d5fe-4fcc-838d-a3a300960c73" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame(
+    [[1, 'apple', 3.5],
+     [4, 'banana', 6],
+     [7, 'cherry', 9.1],
+     [10, 'date', 12]],
+    columns=['id', 'fruit', 'value']
+)
+```
+<img width="844" height="614" alt="image" src="https://github.com/user-attachments/assets/3189852f-ad3c-416b-b0d0-15dcfd6cccbc" />
+
 <img width="1944" height="628" alt="image" src="https://github.com/user-attachments/assets/960095db-1ada-40eb-93e5-5bdc131e8135" />
 
 ```python
