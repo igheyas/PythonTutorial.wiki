@@ -110,3 +110,37 @@ print("information:", v.info())
 <img width="1440" height="834" alt="image" src="https://github.com/user-attachments/assets/fe44f013-f99f-4acf-b6b1-31b94390f91c" />
 <img width="1362" height="570" alt="image" src="https://github.com/user-attachments/assets/02def183-60f1-4298-a9a6-541aecfa7489" />
 <img width="1210" height="626" alt="image" src="https://github.com/user-attachments/assets/d69a29b8-9c22-4857-bac4-fb77e115dc0d" />
+
+# columns
+
+```python
+import pandas as pd
+v=pd.read_excel("/data1.xlsx")
+print("describe:",v.describe())
+print("information:", v.info())
+print(v.columns)
+```
+<img width="1140" height="984" alt="image" src="https://github.com/user-attachments/assets/8585af47-3255-4717-bf98-fa238789a742" />
+
+# Missing Values
+<img width="1398" height="374" alt="image" src="https://github.com/user-attachments/assets/bf933127-2dfe-4ae9-8e44-47ccfd946075" />
+
+```python
+df2 = df.copy()
+df2.loc[2:5,'Pregnancies'] = None
+df2.head(7)
+```
+<img width="1338" height="560" alt="image" src="https://github.com/user-attachments/assets/c4082ac6-2601-40ee-a0c6-118d0d722d37" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/data1.xlsx")
+print(v)
+print("describe:",v.describe())
+print("information:", v.info())
+print(v.columns)
+v1=v.copy()
+v1.loc[0:3,"Height"]=None
+print(v1.head(5))
+```
+<img width="1116" height="1056" alt="image" src="https://github.com/user-attachments/assets/f0e4c604-fbd2-40f5-a65a-3e9392b4a29f" />
