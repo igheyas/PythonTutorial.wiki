@@ -23,7 +23,15 @@ print(type(x))
 <img width="1476" height="328" alt="image" src="https://github.com/user-attachments/assets/58ad9474-a982-4621-8c84-282ca6f601cb" />
 
 # Example 5
+<img width="1720" height="414" alt="image" src="https://github.com/user-attachments/assets/63541bbd-2e7b-4178-9c0b-a36998ed1c0a" />
+
+# Example 6
 
 <img width="1410" height="406" alt="image" src="https://github.com/user-attachments/assets/5010260b-6d41-4f00-9849-a67b0c3b7cf2" />
 
-# Example 6
+# Example 7
+<img width="1648" height="352" alt="image" src="https://github.com/user-attachments/assets/1e5b4249-07f4-4c74-9553-c19b1615e701" />
+
+# Example 8
+<img width="1646" height="328" alt="image" src="https://github.com/user-attachments/assets/1bcccde8-2ece-4c50-8183-fad61d7b0f1b" />
+
