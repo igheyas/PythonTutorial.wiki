@@ -193,3 +193,71 @@ y=df.isnull().sum().sum()
 print(y)
 ```
 <img width="2170" height="534" alt="image" src="https://github.com/user-attachments/assets/3ca5ae11-ee98-4c58-a70a-93a896845f6d" />
+
+#Sorting, Slicing and Extracting Data in pandas
+<img width="1428" height="418" alt="image" src="https://github.com/user-attachments/assets/8b997981-119c-4bbb-b93a-a484a14c8c52" />
+
+```python
+df.sort_values(by="Age", ascending=False, inplace=True)  # Sort by Age in descending 
+```
+
+```python
+import pandas as pd
+df=pd.read_excel("/dataX.xlsx")
+
+df.sort_values(by="weight",ascending=False,inplace=True)
+print(df)
+```
+<img width="1012" height="442" alt="image" src="https://github.com/user-attachments/assets/2b662048-0b97-4eab-8ef8-ec882b4adfb1" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/dataX.xlsx")
+
+df.sort_values(by="weight",ascending=True,inplace=True)
+print(df)
+```
+<img width="970" height="410" alt="image" src="https://github.com/user-attachments/assets/4bec5c7e-b828-4ff5-adad-b39c5ccf4b79" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/dataX.xlsx")
+
+df.sort_values(by=["weight","Height","sex"],ascending=True,inplace=True)
+print(df)
+```
+<img width="1090" height="426" alt="image" src="https://github.com/user-attachments/assets/50b0ec54-4f34-43d3-b78d-322ab9d3a737" />
+<img width="594" height="100" alt="image" src="https://github.com/user-attachments/assets/52216200-f8ea-4501-ba2c-361a93a51e99" />
+
+```python
+df.sort_values(by=["Age", "Glucose"], ascending=[False, True], inplace=True)
+```
+# Resetting Index
+<img width="1328" height="218" alt="image" src="https://github.com/user-attachments/assets/64e1b855-2605-4c32-82ae-82399a64163a" />
+
+```python
+df.reset_index(drop=True, inplace=True)  # Resets index and removes old index column
+```
+
+```python
+import pandas as pd
+df=pd.read_excel("/dataX.xlsx")
+
+df.sort_values(by=["weight","Height","sex"],ascending=True,inplace=True)
+print(df)
+df.reset_index(drop=True, inplace=True)  # Resets index and removes old index column
+print(df)
+```
+<img width="1196" height="682" alt="image" src="https://github.com/user-attachments/assets/c37167a6-407c-446e-b907-c0e0b3f0512c" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/dataX.xlsx")
+
+df.sort_values(by=["weight","Height","sex"],ascending=True,inplace=True)
+print(df)
+df.reset_index(drop=False, inplace=True)  # Resets index and removes old index column
+print(df)
+
+```
+<img width="1250" height="684" alt="image" src="https://github.com/user-attachments/assets/265c57ce-f2e5-4085-a3a1-da14e4ee197f" />
