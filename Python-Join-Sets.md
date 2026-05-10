@@ -111,3 +111,36 @@ set3 = set1.intersection(set2)
 print(set3)
 ```
 <img width="908" height="324" alt="image" src="https://github.com/user-attachments/assets/af9ce4a3-974c-49ca-963a-1edad9aab39a" />
+
+<img width="1674" height="362" alt="image" src="https://github.com/user-attachments/assets/b42c19c6-63f8-4d96-b61b-947d7564e32f" />
+
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+
+set3 = set1.difference(set2)
+
+print(set3)
+```
+<img width="1090" height="302" alt="image" src="https://github.com/user-attachments/assets/1639d292-dbcb-4a17-9189-76743c0d8cf3" />
+<img width="1308" height="262" alt="image" src="https://github.com/user-attachments/assets/b75d8376-b504-480e-906b-38336e1ac978" />
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+
+set3 = set1 - set2
+print(set3)
+```
+
+<img width="806" height="284" alt="image" src="https://github.com/user-attachments/assets/b6ddeb99-adea-477e-8d7a-379188e507f6" />
+<img width="1902" height="492" alt="image" src="https://github.com/user-attachments/assets/90d4b831-3f2a-4e06-9083-14ee06ebcd27" />
+
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+
+set1.difference_update(set2)
+
+print(set1)
+```
+<img width="1628" height="372" alt="image" src="https://github.com/user-attachments/assets/f5528511-07b7-45cb-a990-9e78189c82a8" />
