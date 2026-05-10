@@ -12,6 +12,8 @@ Source: https://www.w3schools.com/python/python_sets.asp
 
 [python frozen set](https://github.com/igheyas/PythonTutorial/wiki/Python-frozenset)
 
+[Set Methods](https://github.com/igheyas/PythonTutorial/wiki/Set-Methods)
+
 <img width="1984" height="1126" alt="image" src="https://github.com/user-attachments/assets/329088e3-336d-4b5f-b896-56b3af983e04" />
 <img width="898" height="336" alt="image" src="https://github.com/user-attachments/assets/f6e1cc0d-029e-47fb-bfa4-d4bafec67f38" />
 
