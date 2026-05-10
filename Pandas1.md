@@ -261,3 +261,23 @@ print(df)
 
 ```
 <img width="1250" height="684" alt="image" src="https://github.com/user-attachments/assets/265c57ce-f2e5-4085-a3a1-da14e4ee197f" />
+<img width="882" height="218" alt="image" src="https://github.com/user-attachments/assets/18f88b92-ae07-4664-875c-a20c6fc460bb" />
+
+```python
+df[df["BloodPressure"] > 100]  # Selects rows where BloodPressure is greater than 100
+```
+
+```python
+import pandas as pd
+df=pd.read_excel("/dataX.xlsx")
+print(df[df["weight"] > 60])  # Selects rows where BloodPressure is greater than 100
+```
+<img width="1176" height="276" alt="image" src="https://github.com/user-attachments/assets/2d615151-d8ca-4e6b-ad31-f665c4b0cb6a" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/dataX.xlsx")
+print(df[df["sex"] == 0])  # Selects rows where BloodPressure is greater than 100
+print(df)
+```
+<img width="1380" height="460" alt="image" src="https://github.com/user-attachments/assets/1b9237d0-9728-46c6-ac3b-6fc05d4ebeae" />
