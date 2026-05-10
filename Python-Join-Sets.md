@@ -65,3 +65,49 @@ print(set1)
 ```
 <img width="1846" height="358" alt="image" src="https://github.com/user-attachments/assets/63fa40ca-eb9d-4767-8c41-f5d9ec130116" />
 <img width="1186" height="298" alt="image" src="https://github.com/user-attachments/assets/bfeb1a54-1761-4fc1-a1ec-2807ef72a9ab" />
+
+# Data Intersection
+<img width="1798" height="542" alt="image" src="https://github.com/user-attachments/assets/c85e15a1-8301-4c57-9c99-1d8409c749d9" />
+
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+
+set3 = set1.intersection(set2)
+print(set3)
+```
+<img width="948" height="266" alt="image" src="https://github.com/user-attachments/assets/99a51160-9296-485f-b00d-c0aa0add7a2b" />
+
+<img width="1736" height="318" alt="image" src="https://github.com/user-attachments/assets/9de54b9d-8740-42e3-bf32-b0f720701620" />
+
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+
+set3 = set1 & set2
+print(set3)
+```
+<img width="776" height="288" alt="image" src="https://github.com/user-attachments/assets/69ee8a82-8c98-4111-ab57-5356b373056d" />
+<img width="1970" height="642" alt="image" src="https://github.com/user-attachments/assets/c4489394-5bba-411c-a3d5-2b36b2160557" />
+
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+
+set1.intersection_update(set2)
+
+print(set1)
+```
+<img width="846" height="302" alt="image" src="https://github.com/user-attachments/assets/3738aab8-391f-47ca-8aca-e4043cd6c7df" />
+<img width="1916" height="330" alt="image" src="https://github.com/user-attachments/assets/0d654164-6183-40b3-9935-edbbea16e9a3" />
+
+```python
+
+set1 = {"apple", 1,  "banana", 0, "cherry"}
+set2 = {False, "google", 1, "apple", 2, True}
+
+set3 = set1.intersection(set2)
+
+print(set3)
+```
+<img width="908" height="324" alt="image" src="https://github.com/user-attachments/assets/af9ce4a3-974c-49ca-963a-1edad9aab39a" />
