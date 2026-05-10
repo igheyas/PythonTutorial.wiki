@@ -95,3 +95,8 @@ df.describe().T
 <img width="1510" height="588" alt="image" src="https://github.com/user-attachments/assets/cbe40857-b59a-424a-bedc-bcd25cb51079" />
 <img width="1226" height="606" alt="image" src="https://github.com/user-attachments/assets/9e0d014a-8e04-49dd-9b15-9f73cded8e5d" />
 <img width="1116" height="854" alt="image" src="https://github.com/user-attachments/assets/9008d7d6-dd34-4914-a09d-f8a33a3bf4c4" />
+
+# Shape
+<img width="1440" height="834" alt="image" src="https://github.com/user-attachments/assets/fe44f013-f99f-4acf-b6b1-31b94390f91c" />
+<img width="1362" height="570" alt="image" src="https://github.com/user-attachments/assets/02def183-60f1-4298-a9a6-541aecfa7489" />
+<img width="1210" height="626" alt="image" src="https://github.com/user-attachments/assets/d69a29b8-9c22-4857-bac4-fb77e115dc0d" />
