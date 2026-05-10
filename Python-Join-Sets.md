@@ -144,3 +144,38 @@ set1.difference_update(set2)
 print(set1)
 ```
 <img width="1628" height="372" alt="image" src="https://github.com/user-attachments/assets/f5528511-07b7-45cb-a990-9e78189c82a8" />
+
+# Symmetric Difference
+<img width="1266" height="368" alt="image" src="https://github.com/user-attachments/assets/416e354c-6de2-4215-9a3b-e996e3aa3531" />
+
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+
+set3 = set1.symmetric_difference(set2)
+
+print(set3)
+```
+<img width="846" height="286" alt="image" src="https://github.com/user-attachments/assets/2b030fac-721a-4218-8bea-0da8c2ff0002" />
+<img width="1384" height="284" alt="image" src="https://github.com/user-attachments/assets/e940630d-2231-4709-8830-61fafa0eb8f9" />
+
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+
+set3 = set1 ^ set2
+print(set3)
+```
+<img width="690" height="240" alt="image" src="https://github.com/user-attachments/assets/6c148ff8-5efe-4f07-8f4c-3c30797c1f00" />
+<img width="1772" height="456" alt="image" src="https://github.com/user-attachments/assets/9bf1e19c-cc85-4e6f-9c28-ed6739325612" />
+
+```python
+set1 = {"apple", "banana", "cherry"}
+set2 = {"google", "microsoft", "apple"}
+
+set1.symmetric_difference_update(set2)
+
+print(set1)
+```
+<img width="986" height="282" alt="image" src="https://github.com/user-attachments/assets/619b4030-10ce-48f1-bae0-52aaf39dcb53" />
+
