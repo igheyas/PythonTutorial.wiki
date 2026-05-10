@@ -165,3 +165,15 @@ print(df)
 df.isnull().sum()
 ```
 <img width="822" height="704" alt="image" src="https://github.com/user-attachments/assets/a6f5c696-8a13-40de-9ab7-82ab05c2d94f" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/content/dataX.xlsx")
+print(df)
+x=df.isnull().sum()
+print(x)
+z=type(x)
+print(z)
+print(x[2])
+```
+<img width="2226" height="486" alt="image" src="https://github.com/user-attachments/assets/01dfce86-e5f2-41f4-a8a6-e85c5256b049" />
