@@ -144,3 +144,24 @@ v1.loc[0:3,"Height"]=None
 print(v1.head(5))
 ```
 <img width="1116" height="1056" alt="image" src="https://github.com/user-attachments/assets/f0e4c604-fbd2-40f5-a65a-3e9392b4a29f" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/content/dataX.xlsx")
+print(df)
+df.isnull().head(5)
+```
+<img width="872" height="676" alt="image" src="https://github.com/user-attachments/assets/515ad765-4867-4881-a754-1cb0a8706fe4" />
+
+<img width="1264" height="170" alt="image" src="https://github.com/user-attachments/assets/9629f6bb-d5ac-4fd3-a3f3-978870bffbe6" />
+
+```python
+df2.isnull().sum()
+```
+```python
+import pandas as pd
+df=pd.read_excel("/content/dataX.xlsx")
+print(df)
+df.isnull().sum()
+```
+<img width="822" height="704" alt="image" src="https://github.com/user-attachments/assets/a6f5c696-8a13-40de-9ab7-82ab05c2d94f" />
