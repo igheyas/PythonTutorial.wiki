@@ -56,3 +56,36 @@ df.tail(n = 10)
 ```
 <img width="1276" height="694" alt="image" src="https://github.com/user-attachments/assets/a939cff0-89ce-452e-a1b3-02cb1a60744f" />
 <img width="1322" height="682" alt="image" src="https://github.com/user-attachments/assets/a5a280fe-e638-40b0-b563-9e8f306e2366" />
+<img width="1290" height="270" alt="image" src="https://github.com/user-attachments/assets/4c21e77d-0c7d-4db5-b56a-0154ab272d00" />
+
+```python
+df.describe()
+```
+<img width="1240" height="742" alt="image" src="https://github.com/user-attachments/assets/bf089342-25bf-44e1-b1a6-8bd9edd9613c" />
+<img width="1344" height="714" alt="image" src="https://github.com/user-attachments/assets/82e1bac7-b267-4624-bfaf-680c649a8479" />
+
+```python
+df.describe(percentiles=[0.3, 0.5, 0.7])
+```
+<img width="1268" height="870" alt="image" src="https://github.com/user-attachments/assets/4410e367-9317-4d3f-acc8-280952bf53b5" />
+<img width="1362" height="674" alt="image" src="https://github.com/user-attachments/assets/8578046f-4eb5-46fa-a022-c2c5d6e352f7" />
+
+```python
+df.describe(include=[int])
+```
+<img width="1294" height="760" alt="image" src="https://github.com/user-attachments/assets/06c75d46-80f4-4343-b9ea-323ee9ba3ab6" />
+<img width="1302" height="656" alt="image" src="https://github.com/user-attachments/assets/8cf49b59-0d71-47fb-9128-72f3afe842ed" />
+
+```python
+df.describe(exclude=[int])
+```
+<img width="1378" height="944" alt="image" src="https://github.com/user-attachments/assets/fe893a37-df17-4eec-a7f5-193c25d84b7e" />
+<img width="1312" height="288" alt="image" src="https://github.com/user-attachments/assets/e33a6c52-b1a0-49c3-96f2-edfa84136902" />
+
+```python
+df.describe().T
+```
+<img width="1258" height="668" alt="image" src="https://github.com/user-attachments/assets/15b99d21-08d0-4ff9-bab4-0650915800f8" />
+<img width="1428" height="766" alt="image" src="https://github.com/user-attachments/assets/d3b1d87b-f808-455b-ba36-64b9c0537b4d" />
+<img width="1336" height="558" alt="image" src="https://github.com/user-attachments/assets/dee72b5a-1499-4140-9be5-9a69de6b4dbd" />
+<img width="1074" height="572" alt="image" src="https://github.com/user-attachments/assets/cca1d693-c547-4869-b37b-bbdf17feb91e" />
