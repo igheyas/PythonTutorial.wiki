@@ -177,3 +177,19 @@ print(z)
 print(x[2])
 ```
 <img width="2226" height="486" alt="image" src="https://github.com/user-attachments/assets/01dfce86-e5f2-41f4-a8a6-e85c5256b049" />
+
+<img width="1384" height="542" alt="image" src="https://github.com/user-attachments/assets/6321ff30-d396-475f-922b-f44c65fd09bd" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/content/dataX.xlsx")
+print(df)
+x=df.isnull().sum()
+print(x)
+z=type(x)
+print(z)
+print(x[2])
+y=df.isnull().sum().sum()
+print(y)
+```
+<img width="2170" height="534" alt="image" src="https://github.com/user-attachments/assets/3ca5ae11-ee98-4c58-a70a-93a896845f6d" />
