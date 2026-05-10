@@ -89,3 +89,9 @@ df.describe().T
 <img width="1428" height="766" alt="image" src="https://github.com/user-attachments/assets/d3b1d87b-f808-455b-ba36-64b9c0537b4d" />
 <img width="1336" height="558" alt="image" src="https://github.com/user-attachments/assets/dee72b5a-1499-4140-9be5-9a69de6b4dbd" />
 <img width="1074" height="572" alt="image" src="https://github.com/user-attachments/assets/cca1d693-c547-4869-b37b-bbdf17feb91e" />
+<img width="1736" height="806" alt="image" src="https://github.com/user-attachments/assets/acfd29ae-b75a-473d-a1e7-6fefb4fed1ed" />
+<img width="1364" height="880" alt="image" src="https://github.com/user-attachments/assets/c8ad6f67-9ea5-4665-8afe-a0bbb0753080" />
+<img width="1420" height="534" alt="image" src="https://github.com/user-attachments/assets/c8a54805-6d99-49f1-80a1-b5501fa6f255" />
+<img width="1510" height="588" alt="image" src="https://github.com/user-attachments/assets/cbe40857-b59a-424a-bedc-bcd25cb51079" />
+<img width="1226" height="606" alt="image" src="https://github.com/user-attachments/assets/9e0d014a-8e04-49dd-9b15-9f73cded8e5d" />
+<img width="1116" height="854" alt="image" src="https://github.com/user-attachments/assets/9008d7d6-dd34-4914-a09d-f8a33a3bf4c4" />
