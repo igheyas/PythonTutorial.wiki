@@ -319,3 +319,15 @@ print(vx)
 <img width="1426" height="774" alt="image" src="https://github.com/user-attachments/assets/5b5a5ab7-b63b-470b-bec6-0211c713f2e1" />
 
 <img width="1430" height="234" alt="image" src="https://github.com/user-attachments/assets/20e64402-4d5b-4caf-b644-1f3c8e502b8d" />
+
+#Isolating one row using [ ] 
+<img width="1452" height="758" alt="image" src="https://github.com/user-attachments/assets/f2332c93-bc42-4b14-b303-103662bb6b59" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/content/dataX.xlsx")
+
+y=df[df.index==2]
+print(y)
+```
+<img width="640" height="292" alt="image" src="https://github.com/user-attachments/assets/6a131aca-750e-47b7-ad3f-074c49596a53" />
