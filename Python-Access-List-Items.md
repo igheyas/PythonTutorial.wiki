@@ -33,3 +33,11 @@ thislist = ["apple", "banana", "cherry", "orange", "kiwi", "melon", "mango"]
 print(thislist[2:])
 ```
 <img width="1746" height="456" alt="image" src="https://github.com/user-attachments/assets/8da0f27e-5618-4a8b-b4ae-eb16d8059b1b" />
+<img width="1170" height="436" alt="image" src="https://github.com/user-attachments/assets/a6a51dd5-a053-425c-9c71-30b00289b4cd" />
+
+```python
+thislist = ["apple", "banana", "cherry"]
+if "apple" in thislist:
+  print("Yes, 'apple' is in the fruits list")
+```
+<img width="1784" height="258" alt="image" src="https://github.com/user-attachments/assets/04cde3c4-527f-47da-b63e-493e41d75cca" />
