@@ -331,3 +331,15 @@ y=df[df.index==2]
 print(y)
 ```
 <img width="640" height="292" alt="image" src="https://github.com/user-attachments/assets/6a131aca-750e-47b7-ad3f-074c49596a53" />
+
+# Isolating two or more rows using []
+<img width="1268" height="362" alt="image" src="https://github.com/user-attachments/assets/37cecdb4-c64b-4fa9-8a8d-5044f45ceeb5" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/content/dataX.xlsx")
+
+v=df[df.index.isin(range(1,5))]
+print(v)
+```
+<img width="686" height="360" alt="image" src="https://github.com/user-attachments/assets/7d401032-264c-411f-92a2-1ef2ba1828d3" />
