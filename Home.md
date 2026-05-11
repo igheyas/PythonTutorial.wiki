@@ -9,6 +9,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Tuple](https://github.com/igheyas/PythonTutorial/wiki/Tuples)
 
+[Python List-New](https://github.com/igheyas/PythonTutorial/wiki/List)
+
 2. [python List](https://github.com/igheyas/PythonTutorial/wiki/python-List)
 
 3. [Python Set](https://github.com/igheyas/PythonTutorial/wiki/Python-Set)
