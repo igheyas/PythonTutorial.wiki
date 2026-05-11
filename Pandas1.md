@@ -292,3 +292,23 @@ print(v)
 print(v["Height"])
 ```
 <img width="688" height="638" alt="image" src="https://github.com/user-attachments/assets/4903a6f1-94cd-4edf-8b8c-a7ed1ae60a57" />
+
+Note: only column name will work, index will not work.
+
+<img width="1046" height="1352" alt="image" src="https://github.com/user-attachments/assets/1085eded-18e5-40f2-99a8-300c59e976f9" />
+
+# Isolating Two or more columns
+<img width="1462" height="1280" alt="image" src="https://github.com/user-attachments/assets/7cc02522-ac02-4e03-a656-3ce8f6a12c43" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+vx=v[['Height','sex']]
+print(vx)
+
+```
+<img width="768" height="682" alt="image" src="https://github.com/user-attachments/assets/05047c80-4c67-4b87-91e5-ea736ab54a52" />
+
+# You cannot use ':' in column names for slicing:
+<img width="980" height="418" alt="image" src="https://github.com/user-attachments/assets/48feca93-3739-4583-8104-6f2971da3e6a" />
