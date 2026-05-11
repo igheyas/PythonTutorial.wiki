@@ -312,3 +312,10 @@ print(vx)
 
 # You cannot use ':' in column names for slicing:
 <img width="980" height="418" alt="image" src="https://github.com/user-attachments/assets/48feca93-3739-4583-8104-6f2971da3e6a" />
+
+<img width="1758" height="732" alt="image" src="https://github.com/user-attachments/assets/a23ff50c-e849-4a82-89f4-763dd9c2e5f9" />
+
+<img width="1608" height="904" alt="image" src="https://github.com/user-attachments/assets/2f6039c5-933c-46df-8562-30b69d1c60e1" />
+<img width="1426" height="774" alt="image" src="https://github.com/user-attachments/assets/5b5a5ab7-b63b-470b-bec6-0211c713f2e1" />
+
+<img width="1430" height="234" alt="image" src="https://github.com/user-attachments/assets/20e64402-4d5b-4caf-b644-1f3c8e502b8d" />
