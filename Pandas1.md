@@ -281,3 +281,14 @@ print(df[df["sex"] == 0])  # Selects rows where BloodPressure is greater than 10
 print(df)
 ```
 <img width="1380" height="460" alt="image" src="https://github.com/user-attachments/assets/1b9237d0-9728-46c6-ac3b-6fc05d4ebeae" />
+
+# Isolating One Column
+<img width="1416" height="1084" alt="image" src="https://github.com/user-attachments/assets/8b77bf5b-6341-4a44-a92f-d633d44c1f92" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+print(v["Height"])
+```
+<img width="688" height="638" alt="image" src="https://github.com/user-attachments/assets/4903a6f1-94cd-4edf-8b8c-a7ed1ae60a57" />
