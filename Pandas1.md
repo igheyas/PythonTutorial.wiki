@@ -343,3 +343,40 @@ v=df[df.index.isin(range(1,5))]
 print(v)
 ```
 <img width="686" height="360" alt="image" src="https://github.com/user-attachments/assets/7d401032-264c-411f-92a2-1ef2ba1828d3" />
+
+# Using loc[] and iloc[] to fetch specific rows
+<img width="1378" height="276" alt="image" src="https://github.com/user-attachments/assets/98fcb10b-32ab-48df-9284-836f24e27dee" />
+
+```python
+df2.index = range(1,769)
+```
+<img width="1468" height="148" alt="image" src="https://github.com/user-attachments/assets/638f3f15-e17f-4a4e-9d38-4ca7a74dc2b3" />
+
+```python
+df2.loc[1]
+```
+<img width="1316" height="464" alt="image" src="https://github.com/user-attachments/assets/59b1460d-60d5-41ba-840b-b0b21f06b3b0" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+g=v.loc[2]
+print("g:",g)
+```
+<img width="886" height="566" alt="image" src="https://github.com/user-attachments/assets/1ab47d64-f906-4fa1-8ea2-33fc0797e208" />
+
+```python
+df2.iloc[1]
+```
+<img width="1336" height="442" alt="image" src="https://github.com/user-attachments/assets/c0400560-0f56-4973-8964-c5ed084df4dc" />
+
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+g=v.iloc[2]
+print("g:",g)
+```
+<img width="1134" height="550" alt="image" src="https://github.com/user-attachments/assets/3561cb70-1493-452f-9f0b-fa5bf8087fe2" />
