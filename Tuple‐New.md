@@ -12,6 +12,8 @@ Source: https://www.w3schools.com/python/python_tuples.asp
 
 6. [Tuple Methods](https://github.com/igheyas/PythonTutorial/wiki/Tuple-Methods)
 
+7. [Tuple Code Challenge](https://github.com/igheyas/PythonTutorial/wiki/Tuple-Code-Challenge)
+
 <img width="1982" height="964" alt="image" src="https://github.com/user-attachments/assets/f892ee41-d228-46a3-a06c-3682423d4a38" />
 <img width="590" height="184" alt="image" src="https://github.com/user-attachments/assets/8e266727-2bd3-45e1-a61a-cb642533ab8a" />
 
