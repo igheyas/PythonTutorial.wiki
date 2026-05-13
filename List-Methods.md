@@ -181,3 +181,50 @@ fruits.reverse()
 ```
 <img width="1850" height="498" alt="image" src="https://github.com/user-attachments/assets/ce05f383-2920-4f54-90a9-8f86b52663d9" />
 <img width="1062" height="654" alt="image" src="https://github.com/user-attachments/assets/018411df-4adf-465e-b8a8-0ee8ee49dfb3" />
+
+# sort() method
+<img width="1156" height="512" alt="image" src="https://github.com/user-attachments/assets/37039831-3baf-4421-9ee0-46312e91837f" />
+
+```python
+cars = ['Ford', 'BMW', 'Volvo']
+
+cars.sort()
+```
+<img width="1702" height="306" alt="image" src="https://github.com/user-attachments/assets/bd30a764-2f9e-4683-bab3-5aa6be1f12ec" />
+<img width="2020" height="972" alt="image" src="https://github.com/user-attachments/assets/5d3357df-a966-4167-bb1f-82533039332f" />
+<img width="692" height="314" alt="image" src="https://github.com/user-attachments/assets/1a23bb27-b4c4-47f1-a9df-dd430fba2f30" />
+
+```python
+cars = ['Ford', 'BMW', 'Volvo']
+
+cars.sort(reverse=True)
+```
+<img width="1606" height="306" alt="image" src="https://github.com/user-attachments/assets/80ff999b-60a2-485b-b274-172f74cdbd46" />
+<img width="822" height="196" alt="image" src="https://github.com/user-attachments/assets/ffb2d66a-e156-4f46-b343-d3157e24e4ca" />
+
+```python
+# A function that returns the length of the value:
+def myFunc(e):
+  return len(e)
+
+cars = ['Ford', 'Mitsubishi', 'BMW', 'VW']
+
+cars.sort(key=myFunc)
+```
+<img width="1964" height="384" alt="image" src="https://github.com/user-attachments/assets/12a05c8e-2e34-4b1d-a682-d9f6167128a6" />
+
+Note: 'e' can be replaced with anything.
+
+<img width="2014" height="558" alt="image" src="https://github.com/user-attachments/assets/5e41abc4-e04b-45a3-99fd-bdd157cd6ae6" />
+<img width="1044" height="204" alt="image" src="https://github.com/user-attachments/assets/8b6dbe46-164c-428c-8c5e-ae2e58f7282d" />
+
+```python
+# A function that returns the length of the value:
+def myFunc(e):
+  return len(e)
+
+cars = ['Ford', 'Mitsubishi', 'BMW', 'VW']
+
+cars.sort(reverse=True, key=myFunc)
+```
+<img width="1220" height="396" alt="image" src="https://github.com/user-attachments/assets/d0fa921b-8cc4-41b4-b818-f5fc1fbd53b4" />
