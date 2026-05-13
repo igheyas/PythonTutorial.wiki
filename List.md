@@ -6,6 +6,9 @@ source: https://www.w3schools.com/python/python_lists.asp
 
 [Add List Items](https://github.com/igheyas/PythonTutorial/wiki/Add-List-Items)
 
+[Remove List Items](https://github.com/igheyas/PythonTutorial/wiki/Python--Remove-List-Items)
+
+
 <img width="1984" height="804" alt="image" src="https://github.com/user-attachments/assets/d3fbf3ab-1f15-4763-ab7b-5a01d7d2beb6" />
 
 ```python
