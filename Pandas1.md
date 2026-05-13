@@ -474,6 +474,8 @@ print(g)
 ```python
 df.loc[df['BloodPressure'] > 100, ['Pregnancies', 'Glucose', 'BloodPressure']]
 ```
+<img width="1392" height="1084" alt="image" src="https://github.com/user-attachments/assets/cd9490e8-8b4e-487e-a7db-bfc5990cc84d" />
+
 <img width="1908" height="756" alt="image" src="https://github.com/user-attachments/assets/b1a63318-14f5-423f-95e5-75c2cd3d6939" />
 <img width="1580" height="764" alt="image" src="https://github.com/user-attachments/assets/4527fdb5-c6b0-4742-9f4e-2ee6f20df081" />
 <img width="1542" height="800" alt="image" src="https://github.com/user-attachments/assets/46f3972d-929a-45ee-b7af-07d6704dc54f" />
