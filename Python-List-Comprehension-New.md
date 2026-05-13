@@ -79,3 +79,6 @@ newlist = [x if x != "banana" else "orange" for x in fruits]
 print(newlist)
 ```
 <img width="2126" height="256" alt="image" src="https://github.com/user-attachments/assets/4bbd94d7-1786-47dc-aef9-43c846157588" />
+
+<img width="1064" height="240" alt="image" src="https://github.com/user-attachments/assets/449c2d03-49f8-4dac-8782-b781da5458cd" />
+
