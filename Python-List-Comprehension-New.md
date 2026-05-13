@@ -59,3 +59,23 @@ newlist = [x.upper() for x in fruits]
 print(newlist)
 ```
 <img width="2030" height="314" alt="image" src="https://github.com/user-attachments/assets/c45fdeb0-eefb-4780-a77a-92fc207a3590" />
+<img width="1078" height="354" alt="image" src="https://github.com/user-attachments/assets/346f5ee6-2617-4593-83af-20b6604f1006" />
+
+```python
+fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+
+newlist = ['hello' for x in fruits]
+
+print(newlist)
+
+```
+<img width="2216" height="364" alt="image" src="https://github.com/user-attachments/assets/a7b0b90f-af98-4c18-a09b-5784d9d2e675" />
+<img width="1552" height="350" alt="image" src="https://github.com/user-attachments/assets/e23c7ec9-5e60-447e-b67c-599480d97c8a" />
+fruits = ["apple", "banana", "cherry", "kiwi", "mango"]
+
+```python
+newlist = [x if x != "banana" else "orange" for x in fruits]
+
+print(newlist)
+```
+<img width="2126" height="256" alt="image" src="https://github.com/user-attachments/assets/4bbd94d7-1786-47dc-aef9-43c846157588" />
