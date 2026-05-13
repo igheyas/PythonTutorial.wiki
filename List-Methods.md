@@ -44,3 +44,14 @@ print(x)
 <img width="1746" height="322" alt="image" src="https://github.com/user-attachments/assets/85dbfaa1-905a-41b7-ac6c-c9fbe2260103" />
 
 <img width="1146" height="688" alt="image" src="https://github.com/user-attachments/assets/d0477c34-ea2c-4cfd-afbc-c72c039d3776" />
+
+# count() method
+<img width="1430" height="506" alt="image" src="https://github.com/user-attachments/assets/68f3f961-835a-4806-a041-285c762bfc8f" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+x = fruits.count("cherry")
+print(x)
+```
+<img width="1322" height="280" alt="image" src="https://github.com/user-attachments/assets/2222051c-77ae-4664-8da7-07383a09f8d6" />
