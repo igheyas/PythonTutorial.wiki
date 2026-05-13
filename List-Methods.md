@@ -30,3 +30,17 @@ print(fruits)
 ```
 <img width="878" height="234" alt="image" src="https://github.com/user-attachments/assets/a9c3653f-1eea-4d8d-a61d-d3b614cf4f62" />
 <img width="890" height="676" alt="image" src="https://github.com/user-attachments/assets/4028631e-46fe-4ed4-accb-032460415b04" />
+
+# Copy method
+<img width="1218" height="546" alt="image" src="https://github.com/user-attachments/assets/165aef22-49d2-4e63-9da8-22cfe43fbe7d" />
+
+```python
+fruits = ['apple', 'banana', 'cherry', 'orange']
+
+x = fruits.copy()
+print(x)
+```
+
+<img width="1746" height="322" alt="image" src="https://github.com/user-attachments/assets/85dbfaa1-905a-41b7-ac6c-c9fbe2260103" />
+
+<img width="1146" height="688" alt="image" src="https://github.com/user-attachments/assets/d0477c34-ea2c-4cfd-afbc-c72c039d3776" />
