@@ -228,3 +228,25 @@ cars = ['Ford', 'Mitsubishi', 'BMW', 'VW']
 cars.sort(reverse=True, key=myFunc)
 ```
 <img width="1220" height="396" alt="image" src="https://github.com/user-attachments/assets/d0fa921b-8cc4-41b4-b818-f5fc1fbd53b4" />
+
+
+```python
+def myFunc(e):
+  return e['year']
+
+cars = [
+  {'car': 'Ford', 'year': 2005},
+  {'car': 'Mitsubishi', 'year': 2000},
+  {'car': 'BMW', 'year': 2019},
+  {'car': 'VW', 'year': 2011}
+]
+
+cars.sort(key=myFunc)
+```
+<img width="2552" height="536" alt="image" src="https://github.com/user-attachments/assets/3427ce9e-4a29-46fa-90fe-06845a859c4d" />
+<img width="1242" height="634" alt="image" src="https://github.com/user-attachments/assets/f7b66587-442f-41f9-9c04-3379431c237f" />
+<img width="1784" height="1056" alt="image" src="https://github.com/user-attachments/assets/7858c14e-cc8c-4670-b74f-273762179fd6" />
+<img width="1734" height="822" alt="image" src="https://github.com/user-attachments/assets/d0217aa0-ac17-4863-a9fe-2c3a670e7ac2" />
+<img width="1356" height="630" alt="image" src="https://github.com/user-attachments/assets/fc1aac90-d564-4c3b-a260-2439148a12e2" />
+<img width="1548" height="932" alt="image" src="https://github.com/user-attachments/assets/e4e1573b-f390-47f6-93ec-35b8869f703e" />
+<img width="1596" height="352" alt="image" src="https://github.com/user-attachments/assets/a69b93aa-cbc3-47b5-9a87-09458c1cdb5c" />
