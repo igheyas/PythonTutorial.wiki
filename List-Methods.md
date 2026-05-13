@@ -170,3 +170,14 @@ fruits.remove("banana")
 <img width="1576" height="310" alt="image" src="https://github.com/user-attachments/assets/0ee8ef8c-9821-4d01-9fe8-77fdad126dfd" />
 
 <img width="1938" height="824" alt="image" src="https://github.com/user-attachments/assets/090830df-804c-4303-bf19-2a0c187d563e" />
+
+# reverse() method
+<img width="1142" height="494" alt="image" src="https://github.com/user-attachments/assets/a2828320-a583-4dc3-b7dc-ac170739be24" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+fruits.reverse()
+```
+<img width="1850" height="498" alt="image" src="https://github.com/user-attachments/assets/ce05f383-2920-4f54-90a9-8f86b52663d9" />
+<img width="1062" height="654" alt="image" src="https://github.com/user-attachments/assets/018411df-4adf-465e-b8a8-0ee8ee49dfb3" />
