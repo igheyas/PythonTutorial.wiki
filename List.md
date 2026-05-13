@@ -18,6 +18,8 @@ source: https://www.w3schools.com/python/python_lists.asp
 
 [Python Join List](https://github.com/igheyas/PythonTutorial/wiki/Python-Join-List)
 
+[List Methods](https://github.com/igheyas/PythonTutorial/wiki/List-Methods)
+
 <img width="1984" height="804" alt="image" src="https://github.com/user-attachments/assets/d3fbf3ab-1f15-4763-ab7b-5a01d7d2beb6" />
 
 ```python
