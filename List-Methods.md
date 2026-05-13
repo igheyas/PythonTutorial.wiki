@@ -126,3 +126,14 @@ print(x)
 ```
 <img width="1348" height="406" alt="image" src="https://github.com/user-attachments/assets/c71ae467-2bec-40e8-89e4-1c1c2b6bb88e" />
 <img width="1378" height="198" alt="image" src="https://github.com/user-attachments/assets/a44d2da3-4350-472a-b4b4-1b05191cc570" />
+
+# insert() method
+<img width="1112" height="526" alt="image" src="https://github.com/user-attachments/assets/0cbdf1b2-5a94-4568-a8dc-dc5a7c076144" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+fruits.insert(1, "orange")
+```
+<img width="1906" height="380" alt="image" src="https://github.com/user-attachments/assets/36f8b97f-5c0f-4ff3-ab27-0c4a4babb3be" />
+<img width="2022" height="894" alt="image" src="https://github.com/user-attachments/assets/54194add-652a-4823-ae05-a8b6cece923e" />
