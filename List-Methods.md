@@ -137,3 +137,24 @@ fruits.insert(1, "orange")
 ```
 <img width="1906" height="380" alt="image" src="https://github.com/user-attachments/assets/36f8b97f-5c0f-4ff3-ab27-0c4a4babb3be" />
 <img width="2022" height="894" alt="image" src="https://github.com/user-attachments/assets/54194add-652a-4823-ae05-a8b6cece923e" />
+
+# pop() method
+<img width="1238" height="580" alt="image" src="https://github.com/user-attachments/assets/0050b476-19ac-4093-8890-13ce211fe34f" />
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+g=fruits.pop(1)
+print(g)
+print(fruits)
+```
+<img width="978" height="326" alt="image" src="https://github.com/user-attachments/assets/ec684b2f-a085-41c1-979c-fac8f9a1aed1" />
+<img width="2022" height="814" alt="image" src="https://github.com/user-attachments/assets/4dd10b81-dc32-4738-8cbd-8d584bdb85d2" />
+<img width="818" height="336" alt="image" src="https://github.com/user-attachments/assets/2e8e597d-3e29-4ea1-9309-cd225cbf363a" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+x = fruits.pop(1)
+```
+<img width="1542" height="432" alt="image" src="https://github.com/user-attachments/assets/0ba8934a-8601-4419-af5e-70c4caccd56e" />
+<img width="764" height="168" alt="image" src="https://github.com/user-attachments/assets/ff5aea8e-3f32-419f-95ff-52e1511b6e7f" />
