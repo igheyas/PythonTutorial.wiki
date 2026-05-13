@@ -376,3 +376,26 @@ df.describe(percentiles=[0.3, 0.5, 0.7])
 ```
 
 <img width="1538" height="530" alt="image" src="https://github.com/user-attachments/assets/a43398ac-a1c4-4512-8e40-c27144b19d76" />
+
+# Cleaning data using pandas 
+<img width="1312" height="230" alt="image" src="https://github.com/user-attachments/assets/809a4c43-7ed8-40c7-b6b6-a0b781671cc8" />
+
+```python
+df2.isnull().sum()
+```
+<img width="1280" height="540" alt="image" src="https://github.com/user-attachments/assets/87dc0d69-7f79-4e97-8b05-2a390e0f5bd3" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+v=pd.DataFrame(v)
+print(v)
+g=v.isnull().sum()
+print(g)
+```
+<img width="988" height="684" alt="image" src="https://github.com/user-attachments/assets/effe1b60-7935-4494-8672-554954c0ef6e" />
+<img width="1712" height="1042" alt="image" src="https://github.com/user-attachments/assets/a9b9868e-51d3-437f-b645-4ac3616b6886" />
+<img width="1620" height="594" alt="image" src="https://github.com/user-attachments/assets/d2f506a5-3690-44c1-a389-d0db39842266" />
+<img width="1622" height="1014" alt="image" src="https://github.com/user-attachments/assets/f0ee839f-1511-491b-8b51-daa28a9aa1ce" />
+<img width="1280" height="576" alt="image" src="https://github.com/user-attachments/assets/602260ce-4d4e-45fd-95ab-00ad4918540d" />
+<img width="1446" height="710" alt="image" src="https://github.com/user-attachments/assets/4a18dd07-8882-4936-9168-cdf11e3984a7" />
