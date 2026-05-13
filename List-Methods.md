@@ -75,3 +75,54 @@ print(x)
 ```
 <img width="1488" height="366" alt="image" src="https://github.com/user-attachments/assets/333fa373-80fb-4bc7-8bed-afe20b885138" />
 
+# Extend method
+<img width="1148" height="600" alt="image" src="https://github.com/user-attachments/assets/1f9eb3ca-db24-4330-9aae-44a01c1cf153" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+cars = ['Ford', 'BMW', 'Volvo']
+
+fruits.extend(cars)
+```
+<img width="2164" height="518" alt="image" src="https://github.com/user-attachments/assets/22cbc30c-25fe-4e8b-aeef-e9c4cda25f28" />
+<img width="1714" height="1136" alt="image" src="https://github.com/user-attachments/assets/51f4f249-9018-4224-92dd-4a191e6fe157" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+points = (1, 4, 5, 9)
+
+fruits.extend(points)
+```
+<img width="2056" height="456" alt="image" src="https://github.com/user-attachments/assets/f197c994-3a70-4ccf-b0b2-36a7af77cc37" />
+
+# index() method
+<img width="1204" height="528" alt="image" src="https://github.com/user-attachments/assets/8ffa7054-0ae1-4539-961f-b803a9317323" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+x = fruits.index("cherry")
+```
+<img width="1490" height="384" alt="image" src="https://github.com/user-attachments/assets/39b020d3-9602-453b-b641-48fc64b3c446" />
+
+<img width="1960" height="922" alt="image" src="https://github.com/user-attachments/assets/eb752f4b-6747-4fc0-9d47-636697255426" />
+<img width="728" height="340" alt="image" src="https://github.com/user-attachments/assets/4fc5b6f9-301f-498f-8dd0-df7f7540ded4" />
+
+```python
+fruits = [4, 55, 64, 32, 16, 32]
+
+x = fruits.index(32)
+```
+<img width="1452" height="360" alt="image" src="https://github.com/user-attachments/assets/ef5dc6e1-73e0-4664-b084-05c3eb73aed3" />
+
+<img width="946" height="226" alt="image" src="https://github.com/user-attachments/assets/0cd36961-95d9-47c1-93aa-81d82a19baa8" />
+
+```python
+fruits = ['apple', 'banana', 'cherry', 'kiwi', 'mango', 'orange', 'cherry']
+x = fruits.index("cherry", 4)
+print(x)
+```
+<img width="1348" height="406" alt="image" src="https://github.com/user-attachments/assets/c71ae467-2bec-40e8-89e4-1c1c2b6bb88e" />
+<img width="1378" height="198" alt="image" src="https://github.com/user-attachments/assets/a44d2da3-4350-472a-b4b4-1b05191cc570" />
