@@ -54,4 +54,24 @@ fruits = ['apple', 'banana', 'cherry']
 x = fruits.count("cherry")
 print(x)
 ```
-<img width="1322" height="280" alt="image" src="https://github.com/user-attachments/assets/2222051c-77ae-4664-8da7-07383a09f8d6" />
+<img width="942" height="290" alt="image" src="https://github.com/user-attachments/assets/627806e5-c41b-43ac-bdfe-0a8009137d95" />
+
+
+<img width="1958" height="1140" alt="image" src="https://github.com/user-attachments/assets/d5e71029-25ae-425f-ad15-12968b999f57" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+x = fruits.count("cherry")
+```
+<img width="1560" height="480" alt="image" src="https://github.com/user-attachments/assets/b0760357-14a7-4054-8063-077368202f84" />
+<img width="1822" height="1132" alt="image" src="https://github.com/user-attachments/assets/6740f04a-8b52-4242-a5be-382572e6bd96" />
+
+```python
+points = [1, 4, 2, 9, 7, 8, 9, 3, 1]
+
+x = points.count(9)
+print(x)
+```
+<img width="1488" height="366" alt="image" src="https://github.com/user-attachments/assets/333fa373-80fb-4bc7-8bed-afe20b885138" />
+
