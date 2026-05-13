@@ -18,3 +18,15 @@ b = ["Ford", "BMW", "Volvo"]
 a.append(b)
 ```
 <img width="1052" height="252" alt="image" src="https://github.com/user-attachments/assets/f0f623c3-c7a7-4627-8a82-8aabe3738a79" />
+
+# clear() method
+<img width="1176" height="508" alt="image" src="https://github.com/user-attachments/assets/b5827368-84c6-46ca-82aa-768f54ce1d16" />
+
+```python
+fruits = ['apple', 'banana', 'cherry', 'orange']
+
+fruits.clear()
+print(fruits)
+```
+<img width="878" height="234" alt="image" src="https://github.com/user-attachments/assets/a9c3653f-1eea-4d8d-a61d-d3b614cf4f62" />
+<img width="890" height="676" alt="image" src="https://github.com/user-attachments/assets/4028631e-46fe-4ed4-accb-032460415b04" />
