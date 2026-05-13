@@ -439,3 +439,20 @@ g=v.iloc[[1,3,5]]
 print("g:",g)
 ```
 <img width="1120" height="602" alt="image" src="https://github.com/user-attachments/assets/4d44f691-c60d-4d99-8575-3724f9d2982c" />
+<img width="1358" height="612" alt="image" src="https://github.com/user-attachments/assets/81aee427-e967-4210-a25b-7ce6f4810a99" />
+<img width="1358" height="612" alt="image" src="https://github.com/user-attachments/assets/81aee427-e967-4210-a25b-7ce6f4810a99" />
+<img width="1446" height="550" alt="image" src="https://github.com/user-attachments/assets/05ba52b8-2c3d-42ac-a9fe-6c5fdc46386b" />
+<img width="1404" height="1070" alt="image" src="https://github.com/user-attachments/assets/24f8152e-843a-401e-b95c-7631e2dea973" />
+<img width="1048" height="860" alt="image" src="https://github.com/user-attachments/assets/c2cbf48f-e7f4-4fc5-a9ba-0ee58a310662" />
+<img width="1450" height="960" alt="image" src="https://github.com/user-attachments/assets/fc8de51d-ccaf-47d6-873a-5dc38505bcaf" />
+<img width="1454" height="824" alt="image" src="https://github.com/user-attachments/assets/65835ca6-3a4f-4cdc-87ff-ac124233829d" />
+<img width="1180" height="104" alt="image" src="https://github.com/user-attachments/assets/bc0310f3-f3cc-4861-8587-750d2db2575c" />
+
+```python
+df2.loc[df['Age']==81, ['Age']] = 80
+```
+<img width="1658" height="764" alt="image" src="https://github.com/user-attachments/assets/4fec6dd3-7afc-4207-991e-28818784446a" />
+<img width="1476" height="990" alt="image" src="https://github.com/user-attachments/assets/050c3004-7ce0-43f4-8017-99b193d9a873" />
+<img width="1336" height="826" alt="image" src="https://github.com/user-attachments/assets/dd1b6eff-40b9-4b34-9d6a-dbb1092a5699" />
+<img width="1786" height="690" alt="image" src="https://github.com/user-attachments/assets/be5d0ed9-1109-412c-927d-e3c96f98c54d" />
+<img width="1908" height="886" alt="image" src="https://github.com/user-attachments/assets/1e5072d7-60c4-4e95-ad94-3d8f01c3e638" />
