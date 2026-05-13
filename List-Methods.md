@@ -158,3 +158,15 @@ x = fruits.pop(1)
 ```
 <img width="1542" height="432" alt="image" src="https://github.com/user-attachments/assets/0ba8934a-8601-4419-af5e-70c4caccd56e" />
 <img width="764" height="168" alt="image" src="https://github.com/user-attachments/assets/ff5aea8e-3f32-419f-95ff-52e1511b6e7f" />
+
+# remove() method
+<img width="1450" height="504" alt="image" src="https://github.com/user-attachments/assets/c3e1e7d1-a724-4409-9734-15e7bef3d1ba" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+fruits.remove("banana")
+```
+<img width="1576" height="310" alt="image" src="https://github.com/user-attachments/assets/0ee8ef8c-9821-4d01-9fe8-77fdad126dfd" />
+
+<img width="1938" height="824" alt="image" src="https://github.com/user-attachments/assets/090830df-804c-4303-bf19-2a0c187d563e" />
