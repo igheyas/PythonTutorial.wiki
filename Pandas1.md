@@ -380,3 +380,62 @@ g=v.iloc[2]
 print("g:",g)
 ```
 <img width="1134" height="550" alt="image" src="https://github.com/user-attachments/assets/3561cb70-1493-452f-9f0b-fa5bf8087fe2" />
+
+<img width="1230" height="138" alt="image" src="https://github.com/user-attachments/assets/c0c2d6cb-bab0-4c6f-87bb-69373e448305" />
+
+```python
+df2.loc[100:110]
+```
+<img width="1326" height="696" alt="image" src="https://github.com/user-attachments/assets/e29c3898-79a9-4d10-b8bd-0502f0e1a19d" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+g=v.loc[1:4]
+print("g:",g)
+```
+<img width="768" height="610" alt="image" src="https://github.com/user-attachments/assets/9f958ba7-a0c6-45b7-867b-38878c4008a8" />
+
+```python
+df2.iloc[100:110]
+```
+<img width="1438" height="686" alt="image" src="https://github.com/user-attachments/assets/b3e73ff3-7469-4744-9ab6-a36979ac2db4" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+g=v.iloc[1:4]
+print("g:",g)
+```
+<img width="718" height="588" alt="image" src="https://github.com/user-attachments/assets/2bf1f0b9-a4a7-486e-ae7a-8e78a9ff3b6b" />
+<img width="1366" height="116" alt="image" src="https://github.com/user-attachments/assets/33f14043-6a74-4c86-848b-12fa0de6bce2" />
+
+```python
+df2.loc[[100, 200, 300]]
+```
+<img width="1384" height="342" alt="image" src="https://github.com/user-attachments/assets/1c432898-df92-48a2-9ea7-bdf2e1477f9d" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+g=v.loc[[1,3,5]]
+print("g:",g)
+```
+<img width="808" height="592" alt="image" src="https://github.com/user-attachments/assets/6915ba9c-322b-47d0-b4da-96dbd257b00e" />
+
+```python
+df2.iloc[[100, 200, 300]]
+```
+<img width="1420" height="362" alt="image" src="https://github.com/user-attachments/assets/1e6ff0a9-936d-4778-a7dc-3a10cd72a11c" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+g=v.iloc[[1,3,5]]
+print("g:",g)
+```
+<img width="1120" height="602" alt="image" src="https://github.com/user-attachments/assets/4d44f691-c60d-4d99-8575-3724f9d2982c" />
