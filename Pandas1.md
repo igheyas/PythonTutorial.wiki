@@ -456,3 +456,39 @@ df2.loc[df['Age']==81, ['Age']] = 80
 <img width="1336" height="826" alt="image" src="https://github.com/user-attachments/assets/dd1b6eff-40b9-4b34-9d6a-dbb1092a5699" />
 <img width="1786" height="690" alt="image" src="https://github.com/user-attachments/assets/be5d0ed9-1109-412c-927d-e3c96f98c54d" />
 <img width="1908" height="886" alt="image" src="https://github.com/user-attachments/assets/1e5072d7-60c4-4e95-ad94-3d8f01c3e638" />
+
+# Conditional slicing (that fits certain conditions)
+<img width="1410" height="828" alt="image" src="https://github.com/user-attachments/assets/7f3d2e95-6f3c-4026-9576-ec7245a4a12e" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+g=v[v.weight==60]
+print(g)
+```
+<img width="750" height="512" alt="image" src="https://github.com/user-attachments/assets/14713875-efe3-4001-8ac5-54b751c62c8a" />
+<img width="1398" height="1132" alt="image" src="https://github.com/user-attachments/assets/5fda1f8e-0a5b-4705-9393-29b49dc3e8e3" />
+<img width="1242" height="218" alt="image" src="https://github.com/user-attachments/assets/aa3ef78c-e7bb-4cdb-9e87-10a1eb4e1c10" />
+
+```python
+df.loc[df['BloodPressure'] > 100, ['Pregnancies', 'Glucose', 'BloodPressure']]
+```
+<img width="1908" height="756" alt="image" src="https://github.com/user-attachments/assets/b1a63318-14f5-423f-95e5-75c2cd3d6939" />
+<img width="1580" height="764" alt="image" src="https://github.com/user-attachments/assets/4527fdb5-c6b0-4742-9f4e-2ee6f20df081" />
+<img width="1542" height="800" alt="image" src="https://github.com/user-attachments/assets/46f3972d-929a-45ee-b7af-07d6704dc54f" />
+<img width="1502" height="716" alt="image" src="https://github.com/user-attachments/assets/ff1453b4-4c15-4941-ac67-a534d2cadc7b" />
+<img width="1734" height="910" alt="image" src="https://github.com/user-attachments/assets/b7fe7865-0eec-4a5b-87c2-bc62b9fe143e" />
+<img width="1594" height="840" alt="image" src="https://github.com/user-attachments/assets/6aa9a567-9be3-4bc8-b124-b414f9e5ae42" />
+<img width="1442" height="544" alt="image" src="https://github.com/user-attachments/assets/d1650f24-902d-4744-a33f-67cc1547379e" />
+<img width="1660" height="900" alt="image" src="https://github.com/user-attachments/assets/85a013cb-4141-44ec-b732-5075037d2f53" />
+<img width="1358" height="210" alt="image" src="https://github.com/user-attachments/assets/20077d5a-24cb-4bd1-8f04-88483a0a6db7" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+print(v)
+g=v.loc[v['Height']>5.4,['Patient','weight','sex']]
+print(g)
+```
+<img width="958" height="558" alt="image" src="https://github.com/user-attachments/assets/328e61f7-f472-4116-ba5d-b65928ef31a4" />
