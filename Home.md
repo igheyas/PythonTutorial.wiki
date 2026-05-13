@@ -37,6 +37,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [While Loop](https://github.com/igheyas/PythonTutorial/wiki/While-Loop)
 
+[Python Function](https://github.com/igheyas/PythonTutorial/wiki/Python-Function)
+
 [Class, Object, Inheritence, Function](https://github.com/igheyas/PythonTutorial/wiki/Function-Class-Object-Inheritence)
 
 [Pandas](https://github.com/igheyas/PythonTutorial/wiki/Pandas%E2%80%90Tutorial)
