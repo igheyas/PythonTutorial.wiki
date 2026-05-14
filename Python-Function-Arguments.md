@@ -60,3 +60,59 @@ my_function()
 my_function("Brazil")
 ```
 <img width="776" height="456" alt="image" src="https://github.com/user-attachments/assets/0f0433a7-9ce0-49ac-9e41-1e2b1753a7c1" />
+
+# Keyword Arguments
+<img width="1054" height="454" alt="image" src="https://github.com/user-attachments/assets/f47e32de-49b8-4abf-8b20-2ea5ad18a329" />
+
+```python
+def my_function(animal, name):
+  print("I have a", animal)
+  print("My", animal + "'s name is", name)
+
+my_function(animal = "dog", name = "Buddy")
+```
+<img width="884" height="300" alt="image" src="https://github.com/user-attachments/assets/99ed84d6-622a-4d15-8d09-482382acf670" />
+<img width="1170" height="272" alt="image" src="https://github.com/user-attachments/assets/e0bc17e2-c2b8-40fa-9b2e-9bfd1b258fcb" />
+
+```python
+def my_function(animal, name):
+  print("I have a", animal)
+  print("My", animal + "'s name is", name)
+
+my_function(name = "Buddy", animal = "dog")
+```
+<img width="820" height="298" alt="image" src="https://github.com/user-attachments/assets/4d5ce4a3-fe5d-453a-9cc1-8e7baf799f7e" />
+<img width="1460" height="256" alt="image" src="https://github.com/user-attachments/assets/f1d12ceb-2802-406e-ba0a-408700cbdf17" />
+
+# Positional Arguments
+<img width="1646" height="454" alt="image" src="https://github.com/user-attachments/assets/d2525734-a664-424c-ab08-b8aad30c4de9" />
+
+```python
+def my_function(animal, name):
+  print("I have a", animal)
+  print("My", animal + "'s name is", name)
+
+my_function("dog", "Buddy")
+```
+<img width="992" height="306" alt="image" src="https://github.com/user-attachments/assets/494d6517-124b-4e58-b572-8e888072d5e4" />
+<img width="976" height="364" alt="image" src="https://github.com/user-attachments/assets/d11724eb-33e7-4cb2-873c-66c632d7465a" />
+
+```python
+def my_function(animal, name):
+  print("I have a", animal)
+  print("My", animal + "'s name is", name)
+
+my_function("Buddy", "dog")
+```
+<img width="872" height="322" alt="image" src="https://github.com/user-attachments/assets/59fd43ac-a89e-4934-ac9f-7ad9b14deab4" />
+
+# Mixing Positional and Keyword Arguments
+<img width="1538" height="454" alt="image" src="https://github.com/user-attachments/assets/f1c5e659-496e-435a-8c11-bd26f3af2ef7" />
+
+```python
+def my_function(animal, name, age):
+  print("I have a", age, "year old", animal, "named", name)
+
+my_function("dog", name = "Buddy", age = 5)
+```
+<img width="1214" height="256" alt="image" src="https://github.com/user-attachments/assets/9bd23b7f-b15c-4e08-b8b9-4ae0a6e46caf" />
