@@ -563,3 +563,53 @@ print(v1)
 <img width="1852" height="692" alt="image" src="https://github.com/user-attachments/assets/73f2f439-4dd7-411f-8e66-add85c61c005" />
 <img width="1454" height="1066" alt="image" src="https://github.com/user-attachments/assets/ff7de1f0-92f9-463e-a452-f6f81833c118" />
 <img width="1398" height="232" alt="image" src="https://github.com/user-attachments/assets/14b6a3fd-95c0-473b-94a9-0c3693a1844d" />
+
+# Dealing with missing data technique #2: Replacing missing values
+<img width="1496" height="486" alt="image" src="https://github.com/user-attachments/assets/7bbf298d-7d52-41aa-b471-175d9b943552" />
+
+```python
+df3 = df2.copy()
+# Get the mean of Pregnancies
+mean_value = df3['Pregnancies'].mean()
+# Fill missing values using .fillna()
+df3 = df3.fillna(mean_value)
+```
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+v=pd.DataFrame(v)
+print(v)
+v1=v.copy()
+m=v1['weight'].mean()
+v2=v1.fillna(m)
+
+print(v2)
+
+```
+<img width="750" height="794" alt="image" src="https://github.com/user-attachments/assets/9b3ec3f2-ff93-4092-8b02-9d9e31a591c5" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+v=pd.DataFrame(v)
+print(v)
+v1=v.copy()
+m=v1['weight'].mean()
+v1.fillna(m, inplace=True)
+
+print(v1)
+```
+<img width="886" height="820" alt="image" src="https://github.com/user-attachments/assets/c7c95715-5c94-423e-828a-a49603f91ab6" />
+
+<img width="1038" height="536" alt="image" src="https://github.com/user-attachments/assets/3fc284a2-b8a3-4edf-bf85-1cebd78bb002" />
+<img width="1814" height="916" alt="image" src="https://github.com/user-attachments/assets/35a9cd65-ff1d-4895-8584-cc9b625d6b4e" />
+<img width="1384" height="534" alt="image" src="https://github.com/user-attachments/assets/8ccc70ae-844d-468e-a6d3-ac64e948f298" />
+<img width="1660" height="1000" alt="image" src="https://github.com/user-attachments/assets/ee2642d4-865d-4b3b-b498-df98587b93aa" />
+<img width="1760" height="950" alt="image" src="https://github.com/user-attachments/assets/1b729f07-a13c-4db4-bfe0-673e2e108d1c" />
+<img width="1314" height="1142" alt="image" src="https://github.com/user-attachments/assets/c56f1f84-91df-4252-8d27-c89cfe69ca0d" />
+<img width="1754" height="940" alt="image" src="https://github.com/user-attachments/assets/5134bd0f-fc19-433d-b9c5-10651f9860f3" />
+<img width="1622" height="676" alt="image" src="https://github.com/user-attachments/assets/508d0817-e94b-4c26-a138-35ddebb42b34" />
+<img width="1542" height="720" alt="image" src="https://github.com/user-attachments/assets/e7225770-91a8-4526-9c8f-27de2e0b72ed" />
+<img width="1764" height="800" alt="image" src="https://github.com/user-attachments/assets/2e7ee81e-df51-4f29-a6d5-53e53854e3cd" />
+<img width="1422" height="250" alt="image" src="https://github.com/user-attachments/assets/58efd2a7-1aa0-4bf0-950f-18fa1c4e07ba" />
