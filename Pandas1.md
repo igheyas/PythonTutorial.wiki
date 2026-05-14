@@ -558,3 +558,8 @@ print(v1.shape)
 print(v1)
 ```
 <img width="972" height="822" alt="image" src="https://github.com/user-attachments/assets/4515325a-f1ed-4b13-b28e-73d07051d7c9" />
+<img width="1996" height="910" alt="image" src="https://github.com/user-attachments/assets/77af48d9-3153-48d7-910f-f53225238249" />
+<img width="1436" height="862" alt="image" src="https://github.com/user-attachments/assets/bf772f37-c26b-4783-96d8-87fed302b3a4" />
+<img width="1852" height="692" alt="image" src="https://github.com/user-attachments/assets/73f2f439-4dd7-411f-8e66-add85c61c005" />
+<img width="1454" height="1066" alt="image" src="https://github.com/user-attachments/assets/ff7de1f0-92f9-463e-a452-f6f81833c118" />
+<img width="1398" height="232" alt="image" src="https://github.com/user-attachments/assets/14b6a3fd-95c0-473b-94a9-0c3693a1844d" />
