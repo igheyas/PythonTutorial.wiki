@@ -494,3 +494,67 @@ g=v.loc[v['Height']>5.4,['Patient','weight','sex']]
 print(g)
 ```
 <img width="958" height="558" alt="image" src="https://github.com/user-attachments/assets/328e61f7-f472-4116-ba5d-b65928ef31a4" />
+
+# Cleaning data using pandas 
+<img width="1536" height="412" alt="image" src="https://github.com/user-attachments/assets/e2f9c473-a6cf-45c6-b226-3b08a25a5d98" />
+
+```python
+df2.isnull().sum()
+```
+<img width="1072" height="568" alt="image" src="https://github.com/user-attachments/assets/ea7040ba-c3f3-421c-b67b-83d0cafc67bd" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+v=pd.DataFrame(v)
+print(v)
+g=v.isnull().sum()
+print(g)
+```
+<img width="1060" height="668" alt="image" src="https://github.com/user-attachments/assets/6a4dc665-cf62-41b7-bbb7-5e9e3b600914" />
+
+# Dealing with missing data technique #1: Dropping missing values
+<img width="1498" height="392" alt="image" src="https://github.com/user-attachments/assets/afcc6652-d7a5-41ed-be1e-a4277494d6f3" />
+
+```python
+df3 = df2.copy()
+df3 = df3.dropna()
+df3.shape
+```
+<img width="1520" height="522" alt="image" src="https://github.com/user-attachments/assets/0ae697e3-6aa3-4b73-84b7-78c5c291469e" />
+
+```python
+df3 = df2.copy()
+df3.dropna(inplace=True, axis=1)
+df3.head()
+```
+<img width="1646" height="596" alt="image" src="https://github.com/user-attachments/assets/26b407c9-b0b4-4082-a729-8bdea128b3b2" />
+
+```python
+df3 = df2.copy()
+df3.dropna(inplace=True, how='all')
+```
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+v=pd.DataFrame(v)
+print(v)
+v1=v.copy()
+v1.dropna(inplace=True)
+print(v1.shape)
+print(v1)
+```
+<img width="990" height="694" alt="image" src="https://github.com/user-attachments/assets/3f115e49-d406-4230-ae47-42002af006fb" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+v=pd.DataFrame(v)
+print(v)
+v1=v.copy()
+v1.dropna(inplace=True,axis=1)
+print(v1.shape)
+print(v1)
+```
+<img width="972" height="822" alt="image" src="https://github.com/user-attachments/assets/4515325a-f1ed-4b13-b28e-73d07051d7c9" />
