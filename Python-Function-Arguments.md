@@ -244,3 +244,15 @@ def my_function(*, name):
 my_function("Emil")
 ```
 <img width="2356" height="384" alt="image" src="https://github.com/user-attachments/assets/2811034e-15eb-4ba2-8f95-7e80db1fb71e" />
+
+# https://www.w3schools.com/python/python_arguments.asp#:~:text=Combining%20Positional%2DOnly%20and%20Keyword%2DOnly
+<img width="1550" height="446" alt="image" src="https://github.com/user-attachments/assets/aeb976bc-57e2-41cc-ac31-681c6e79f1b4" />
+
+```python
+def my_function(a, b, /, *, c, d):
+  return a + b + c + d
+
+result = my_function(5, 10, c = 15, d = 20)
+print(result)
+```
+<img width="1040" height="264" alt="image" src="https://github.com/user-attachments/assets/cf0cb244-6738-4019-9d49-afbf1dd0c192" />
