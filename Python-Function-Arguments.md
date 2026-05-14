@@ -214,3 +214,33 @@ my_function(name = "Emil")
 <img width="1802" height="780" alt="image" src="https://github.com/user-attachments/assets/ba806fee-d1f1-4e2e-946d-9de1a4055df8" />
 <img width="1570" height="604" alt="image" src="https://github.com/user-attachments/assets/c45d44d5-1969-4aed-bf03-e89247efdced" />
 <img width="1488" height="900" alt="image" src="https://github.com/user-attachments/assets/6ffab25c-2600-4c57-844d-e6980337ba7e" />
+
+# Keyword-Only Arguments
+<img width="1426" height="370" alt="image" src="https://github.com/user-attachments/assets/4288f763-8a4c-496b-a295-e010dfad8852" />
+
+```python
+def my_function(*, name):
+  print("Hello", name)
+
+my_function(name = "Emil")
+```
+<img width="562" height="236" alt="image" src="https://github.com/user-attachments/assets/06bb2859-68b7-4310-bc2e-7dc7a688b2de" />
+<img width="1586" height="256" alt="image" src="https://github.com/user-attachments/assets/c986bfce-ae3b-4368-951c-e267376a2b39" />
+
+```python
+def my_function(name):
+  print("Hello", name)
+
+my_function("Emil")
+```
+<img width="544" height="256" alt="image" src="https://github.com/user-attachments/assets/7e8d2fa5-91ae-4c3b-a277-7ac4ce37e286" />
+<img width="1446" height="270" alt="image" src="https://github.com/user-attachments/assets/04fbae49-7045-4995-bfa9-d9b7da4475de" />
+<img width="1082" height="240" alt="image" src="https://github.com/user-attachments/assets/c7f6b738-bc7c-4c19-a547-19b448a54019" />
+
+```python
+def my_function(*, name):
+  print("Hello", name)
+
+my_function("Emil")
+```
+<img width="2356" height="384" alt="image" src="https://github.com/user-attachments/assets/2811034e-15eb-4ba2-8f95-7e80db1fb71e" />
