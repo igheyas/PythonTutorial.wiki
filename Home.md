@@ -49,6 +49,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Print](https://github.com/igheyas/PythonTutorial/wiki/Print)
 
+[Error Type](https://github.com/igheyas/PythonTutorial/wiki/Error-Type)
+
 [Python Math](https://github.com/igheyas/PythonTutorial/wiki/Python-Math)
 
 [Python Operators](https://github.com/igheyas/PythonTutorial/wiki/Python-Operators)
