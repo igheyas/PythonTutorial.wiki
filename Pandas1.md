@@ -619,3 +619,24 @@ print(v1)
 <img width="1758" height="688" alt="image" src="https://github.com/user-attachments/assets/cc074cda-f4d6-4030-87d2-0c1a4833ca93" />
 <img width="1184" height="648" alt="image" src="https://github.com/user-attachments/assets/54b0bf05-4f77-48ec-92b8-62d422084030" />
 <img width="1530" height="1054" alt="image" src="https://github.com/user-attachments/assets/14178236-ca22-475b-a462-6ddf77bf8e46" />
+
+```python
+import pandas as pd
+v=pd.read_excel("/content/dataX.xlsx")
+v=pd.DataFrame(v)
+print(v)
+v1=v.copy()
+m=v1[['Height','weight']].mean()
+print(type(m))
+n1=v1['sex'].mode()[0]
+n1x=type(n1)
+print(n1x)
+mz=pd.Series({'sex':n1})
+print(type(mz))
+c=pd.concat([m,mz])
+print(c)
+v1.fillna(c,inplace=True)
+print(v1)
+```
+<img width="1160" height="1228" alt="image" src="https://github.com/user-attachments/assets/36528de3-c37e-4800-b846-115c57a6071f" />
+
