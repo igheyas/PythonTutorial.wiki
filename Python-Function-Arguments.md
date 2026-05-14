@@ -116,3 +116,96 @@ def my_function(animal, name, age):
 my_function("dog", name = "Buddy", age = 5)
 ```
 <img width="1214" height="256" alt="image" src="https://github.com/user-attachments/assets/9bd23b7f-b15c-4e08-b8b9-4ae0a6e46caf" />
+
+# Passing Different Data Types
+<img width="1476" height="542" alt="image" src="https://github.com/user-attachments/assets/38fb8cdd-37cd-428e-b4e8-c31355a313d6" />
+
+```python
+def my_function(fruits):
+  for fruit in fruits:
+    print(fruit)
+
+my_fruits = ["apple", "banana", "cherry"]
+my_function(my_fruits)
+```
+<img width="792" height="354" alt="image" src="https://github.com/user-attachments/assets/ad1dc87c-bf70-4452-a905-2a703bab039b" />
+<img width="746" height="234" alt="image" src="https://github.com/user-attachments/assets/fe3ba817-f5e2-4817-aaae-0528e71fca11" />
+
+```python
+def my_function(person):
+  print("Name:", person["name"])
+  print("Age:", person["age"])
+
+my_person = {"name": "Emil", "age": 25}
+my_function(my_person)
+```
+<img width="980" height="336" alt="image" src="https://github.com/user-attachments/assets/2c89d9fe-bfa1-467d-bd1b-f3ad9e9e7e2a" />
+
+# Return Values
+<img width="1238" height="388" alt="image" src="https://github.com/user-attachments/assets/42b142e3-7572-4132-a577-d246c149577d" />
+
+```python
+def my_function(x, y):
+  return x + y
+
+result = my_function(5, 3)
+print(result)
+```
+<img width="790" height="274" alt="image" src="https://github.com/user-attachments/assets/7aa36be2-c730-4010-9ff3-ed726e83ea83" />
+
+# Returning Different Data Types
+<img width="1260" height="458" alt="image" src="https://github.com/user-attachments/assets/1f973210-a39a-479d-91fa-6e24d811978a" />
+
+```python
+def my_function():
+  return ["apple", "banana", "cherry"]
+
+fruits = my_function()
+print(fruits[0])
+print(fruits[1])
+print(fruits[2])
+```
+<img width="946" height="406" alt="image" src="https://github.com/user-attachments/assets/fd45d980-3ce1-4472-a04a-b988544ad0a2" />
+
+<img width="632" height="242" alt="image" src="https://github.com/user-attachments/assets/e64aa40d-cb08-4545-93e5-9b5960f366c5" />
+
+```python
+def my_function():
+  return (10, 20)
+
+x, y = my_function()
+print("x:", x)
+print("y:", y)
+```
+<img width="470" height="378" alt="image" src="https://github.com/user-attachments/assets/8f0eb8b2-459e-455e-ae71-815ccad5a784" />
+
+# Positional-Only Arguments
+<img width="1274" height="490" alt="image" src="https://github.com/user-attachments/assets/ddb67ce4-2b39-4f50-8c3d-8b8894326ffb" />
+
+```python
+def my_function(name, /):
+  print("Hello", name)
+
+my_function("Emil")
+```
+<img width="676" height="250" alt="image" src="https://github.com/user-attachments/assets/c25e051a-f904-4b96-8cd3-b4e3fa35fe53" />
+<img width="1814" height="256" alt="image" src="https://github.com/user-attachments/assets/780f6f3a-8f88-4633-85ab-177eb0f641ca" />
+
+```python
+def my_function(name):
+  print("Hello", name)
+
+my_function(name = "Emil")
+```
+<img width="742" height="250" alt="image" src="https://github.com/user-attachments/assets/ad27f806-33ab-44fd-9fe4-72400ae0c64b" />
+
+<img width="1190" height="258" alt="image" src="https://github.com/user-attachments/assets/3af3c605-d80f-4008-963e-8e63fe0f6a36" />
+
+```python
+def my_function(name, /):
+  print("Hello", name)
+
+my_function(name = "Emil")
+```
+<img width="2474" height="320" alt="image" src="https://github.com/user-attachments/assets/3428d0d8-2485-455e-bac2-37bdb932ddb5" />
+
