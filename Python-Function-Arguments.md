@@ -209,3 +209,8 @@ my_function(name = "Emil")
 ```
 <img width="2474" height="320" alt="image" src="https://github.com/user-attachments/assets/3428d0d8-2485-455e-bac2-37bdb932ddb5" />
 
+<img width="1994" height="1010" alt="image" src="https://github.com/user-attachments/assets/58f77759-e604-4cee-9944-17fcef67feee" />
+<img width="1668" height="632" alt="image" src="https://github.com/user-attachments/assets/f42743fd-d33d-4b12-8c5d-5a64b20187a1" />
+<img width="1802" height="780" alt="image" src="https://github.com/user-attachments/assets/ba806fee-d1f1-4e2e-946d-9de1a4055df8" />
+<img width="1570" height="604" alt="image" src="https://github.com/user-attachments/assets/c45d44d5-1969-4aed-bf03-e89247efdced" />
+<img width="1488" height="900" alt="image" src="https://github.com/user-attachments/assets/6ffab25c-2600-4c57-844d-e6980337ba7e" />
