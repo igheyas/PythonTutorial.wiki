@@ -723,3 +723,9 @@ df['Outcome'].value_counts(sort=False)
 <img width="1502" height="1034" alt="image" src="https://github.com/user-attachments/assets/b773dc16-a688-452b-89f7-7811324ce582" />
 <img width="1716" height="822" alt="image" src="https://github.com/user-attachments/assets/9e50b019-4845-4f8c-ba5b-b683b396193a" />
 <img width="1676" height="696" alt="image" src="https://github.com/user-attachments/assets/7d21baa5-0c8d-435e-95c4-c3ea1f3d4892" />
+<img width="1496" height="180" alt="image" src="https://github.com/user-attachments/assets/fc1b282a-782e-4dfd-af94-bf57dc0305ec" />
+
+```python
+df.value_counts(subset=['Pregnancies', 'Outcome'])
+```
+<img width="1278" height="1296" alt="image" src="https://github.com/user-attachments/assets/faecd028-06ed-4ebf-b8e5-67b54d852208" />
