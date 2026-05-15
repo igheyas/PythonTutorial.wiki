@@ -112,7 +112,20 @@ my_function("emil123", age = 25, city = "Oslo", hobby = "coding")
 ```
 <img width="1234" height="434" alt="image" src="https://github.com/user-attachments/assets/6e0e684f-3341-4bf0-a3b5-5f47e2e367be" />
 
-ggggggggggggggggggggggg
+
+# Combining *args and **kwargs
+<img width="1322" height="644" alt="image" src="https://github.com/user-attachments/assets/ee04154b-4287-46e0-ac50-71ad9bcb2dbc" />
+
+```python
+def my_function(title, *args, **kwargs):
+  print("Title:", title)
+  print("Positional arguments:", args)
+  print("Keyword arguments:", kwargs)
+
+my_function("User Info", "Emil", "Tobias", age = 25, city = "Oslo")
+```
+<img width="1084" height="312" alt="image" src="https://github.com/user-attachments/assets/b9b40f71-a700-4af6-9c06-df21a4d10fe1" />
+
 
 <img width="1954" height="638" alt="image" src="https://github.com/user-attachments/assets/5a5e6265-57d9-4eab-a9ac-64f41d9caae5" />
 
@@ -125,3 +138,16 @@ result = my_function(*numbers) # Same as: my_function(1, 2, 3)
 print(result)
 ```
 <img width="1300" height="882" alt="image" src="https://github.com/user-attachments/assets/ed688126-c0a0-48e8-8641-aa85e16c7609" />
+
+# Unpacking Dictionaries with **
+<img width="1392" height="450" alt="image" src="https://github.com/user-attachments/assets/c8f2ea15-d06c-4fe1-948e-f05250938a43" />
+
+```python
+def my_function(fname, lname):
+  print("Hello", fname, lname)
+
+person = {"fname": "Emil", "lname": "Refsnes"}
+my_function(**person) # Same as: my_function(fname="Emil", lname="Refsnes")
+```
+
+<img width="1176" height="228" alt="image" src="https://github.com/user-attachments/assets/bb592d78-6d6e-4da3-9688-fb21b8e3f322" />
