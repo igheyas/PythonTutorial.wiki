@@ -419,3 +419,31 @@ hello()
 <img width="790" height="614" alt="image" src="https://github.com/user-attachments/assets/2b55154e-bc2a-4af9-9953-a375f0df941f" />
 <img width="926" height="1018" alt="image" src="https://github.com/user-attachments/assets/30217ada-2a53-4474-bae8-d31b3a6411fe" />
 <img width="906" height="544" alt="image" src="https://github.com/user-attachments/assets/497512d2-25a5-493a-8dbb-9f13e8fb2a6f" />
+
+# Teacher: CL
+<img width="1796" height="848" alt="image" src="https://github.com/user-attachments/assets/845ce601-7465-46fa-970d-38b893ae0acb" />
+<img width="824" height="140" alt="image" src="https://github.com/user-attachments/assets/063ac407-68ed-4bb3-b758-46a2a53b0221" />
+
+```python
+def changecase(func):      # decorator function — takes a function as input
+    def myinner():         # wrapper function defined inside
+        return func().upper()  # calls original function + adds .upper()
+    return myinner         # returns the wrapper (NOT calling it!)
+```
+<img width="854" height="134" alt="image" src="https://github.com/user-attachments/assets/57dce84f-6148-457a-8b9f-da9f63b14ae8" />
+
+```python
+@changecase
+def myfunction():
+    return "Hello Sally"
+```
+<img width="656" height="96" alt="image" src="https://github.com/user-attachments/assets/6aa36196-cf97-46bd-b40f-8b8c2bd0b369" />
+
+```python
+myfunction = changecase(myfunction)
+# myfunction is now REPLACED by myinner!
+```
+<img width="1414" height="748" alt="image" src="https://github.com/user-attachments/assets/8e5f72f0-c956-4ba1-8fe3-ee7a2d4d9c9f" />
+<img width="1370" height="568" alt="image" src="https://github.com/user-attachments/assets/610f24a9-2dbf-4a4d-8cc9-f20139548eb8" />
+<img width="1558" height="636" alt="image" src="https://github.com/user-attachments/assets/18586930-28bd-4600-89d4-e14ecfb96465" />
+<img width="1438" height="594" alt="image" src="https://github.com/user-attachments/assets/93d36887-93a7-45ce-bf0b-6b0e6d92e06e" />
