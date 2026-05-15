@@ -153,3 +153,19 @@ def myfunc():
 <img width="1420" height="614" alt="image" src="https://github.com/user-attachments/assets/3ea8f184-0b2a-4438-881f-7138d699f7e9" />
 <img width="1550" height="770" alt="image" src="https://github.com/user-attachments/assets/bf182b01-0200-4661-ba1c-e3053a7a3a6e" />
 
+<img width="1852" height="696" alt="image" src="https://github.com/user-attachments/assets/5b7c30e4-b40b-458a-b44f-0cc467261009" />
+
+```python
+x = "global"
+
+def outer():
+  x = "enclosing"
+  def inner():
+    x = "local"
+    print("Inner:", x)
+  inner()
+  print("Outer:", x)
+
+outer()
+print("Global:", x)
+```
