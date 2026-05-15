@@ -713,3 +713,9 @@ df['Outcome'].value_counts()
 df['Outcome'].value_counts(normalize=True)
 ```
 
+<img width="1540" height="440" alt="image" src="https://github.com/user-attachments/assets/a3087dc5-db76-4e59-b249-a45c49af7c2b" />
+
+```python
+df['Outcome'].value_counts(sort=False)
+```
+<img width="1010" height="316" alt="image" src="https://github.com/user-attachments/assets/b442749e-792c-40b7-b299-010ff8a4a79c" />
