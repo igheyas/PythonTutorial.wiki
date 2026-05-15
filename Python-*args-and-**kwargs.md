@@ -111,6 +111,9 @@ def my_function(username, **details):
 my_function("emil123", age = 25, city = "Oslo", hobby = "coding")
 ```
 <img width="1234" height="434" alt="image" src="https://github.com/user-attachments/assets/6e0e684f-3341-4bf0-a3b5-5f47e2e367be" />
+
+ggggggggggggggggggggggg
+
 <img width="1954" height="638" alt="image" src="https://github.com/user-attachments/assets/5a5e6265-57d9-4eab-a9ac-64f41d9caae5" />
 
 ```python
