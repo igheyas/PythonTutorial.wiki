@@ -158,3 +158,264 @@ make_pizza("Margherita", paid=True)
 <img width="1338" height="1288" alt="image" src="https://github.com/user-attachments/assets/e596911a-18d8-4540-b585-84440a80b492" />
 <img width="1170" height="648" alt="image" src="https://github.com/user-attachments/assets/811156fa-d05a-40db-b506-c6a7d5514414" />
 <img width="1498" height="514" alt="image" src="https://github.com/user-attachments/assets/0c3d73ff-9834-4a2b-ad3a-ea1f070059b3" />
+
+# Teacher: CH
+<img width="1876" height="846" alt="image" src="https://github.com/user-attachments/assets/a57d387e-1abc-44ff-be60-5ac7b206f812" />
+<img width="944" height="818" alt="image" src="https://github.com/user-attachments/assets/f4fef2cb-7cfa-475a-af43-4d58ed5502dc" />
+<img width="1162" height="978" alt="image" src="https://github.com/user-attachments/assets/c8e77d77-6b84-41a3-b270-79a6acdbf438" />
+<img width="1406" height="950" alt="image" src="https://github.com/user-attachments/assets/1c478c61-38d4-403b-8623-74b17ba45936" />
+<img width="1182" height="522" alt="image" src="https://github.com/user-attachments/assets/316a9b84-a1f4-49ca-851a-9acc17c81b9e" />
+
+```python
+def outer():
+
+    def inner():
+        print("Inside inner")
+
+    inner()
+
+outer()
+```
+<img width="972" height="294" alt="image" src="https://github.com/user-attachments/assets/2424df96-9a67-408e-8501-82c836e0d62c" />
+<img width="1170" height="514" alt="image" src="https://github.com/user-attachments/assets/e3050907-9d6d-409e-9577-09124857663d" />
+
+```python
+def outer():
+
+    def inner():
+        print("Inside inner")
+
+    return inner
+```
+<img width="374" height="120" alt="image" src="https://github.com/user-attachments/assets/5fd60732-0841-4a31-8c2d-cf990ef4967b" />
+
+```python
+x = outer()
+
+x()
+```
+
+```python
+def outer():
+
+    def inner():
+        print("Inside inner")
+
+    return inner
+
+x = outer()
+
+x()
+```
+<img width="596" height="338" alt="image" src="https://github.com/user-attachments/assets/c740dd0b-3779-4cd0-84e3-835ced1eb283" />
+<img width="1176" height="734" alt="image" src="https://github.com/user-attachments/assets/c15da449-272c-4635-b1a2-778eedfd5e5b" />
+<img width="906" height="198" alt="image" src="https://github.com/user-attachments/assets/5560b70c-143c-42d7-babb-926fd7e3b082" />
+
+```python
+def my_decorator(func):
+
+    def wrapper():
+        print("Before function")
+
+        func()
+
+        print("After function")
+
+    return wrapper
+```
+<img width="446" height="116" alt="image" src="https://github.com/user-attachments/assets/c3e96045-d75f-428b-b15e-2894494a4003" />
+
+```python
+def say_hello():
+    print("Hello")
+```
+<img width="384" height="88" alt="image" src="https://github.com/user-attachments/assets/32a684ac-5f28-4665-ab75-aa87e80f6114" />
+
+```python
+say_hello = my_decorator(say_hello)
+
+say_hello()
+```
+<img width="734" height="600" alt="image" src="https://github.com/user-attachments/assets/8d8c8aed-e169-4c97-8105-dbc42f8c3566" />
+
+```python
+say_hello = my_decorator(say_hello)
+```
+
+<img width="1108" height="774" alt="image" src="https://github.com/user-attachments/assets/ff6033d2-b476-4b46-8632-4a784ec07f01" />
+
+```python
+say_hello = my_decorator(say_hello)
+```
+<img width="1194" height="1056" alt="image" src="https://github.com/user-attachments/assets/3f084267-b22f-4af7-a40f-f0747a4f137d" />
+<img width="964" height="200" alt="image" src="https://github.com/user-attachments/assets/ef3bceb5-1d17-4546-a6d8-abae83f420df" />
+
+```python
+def f1():
+    print("Logging")
+    print("Real work")
+
+def f2():
+    print("Logging")
+    print("Real work")
+```
+<img width="562" height="186" alt="image" src="https://github.com/user-attachments/assets/ecbbc73a-b627-4a46-9071-5c07f3d386c7" />
+
+```python
+def logger(func):
+
+    def wrapper():
+        print("Logging started")
+        func()
+
+    return wrapper
+```
+<img width="454" height="144" alt="image" src="https://github.com/user-attachments/assets/3196ea5c-eba4-4c93-bba9-82ad3674f657" />
+
+```python
+@logger
+def process_data():
+    print("Processing")
+
+@logger
+def train_model():
+    print("Training")
+```
+<img width="776" height="336" alt="image" src="https://github.com/user-attachments/assets/af08bf5f-13f2-454d-83b3-0ca4621a149f" />
+
+```python
+@my_decorator
+def add(a, b):
+    print(a + b)
+```
+<img width="794" height="242" alt="image" src="https://github.com/user-attachments/assets/68e131b6-6346-4440-8384-f2b0279d4f8f" />
+
+```python
+def my_decorator(func):
+
+    def wrapper(*args, **kwargs):
+
+        print("Before")
+
+        func(*args, **kwargs)
+
+        print("After")
+
+    return wrapper
+```
+<img width="306" height="120" alt="image" src="https://github.com/user-attachments/assets/02ed9414-962c-4830-8091-b10c0688f120" />
+
+```python
+@my_decorator
+def add(a, b):
+    print(a + b)
+
+add(3, 4)
+```
+<img width="960" height="342" alt="image" src="https://github.com/user-attachments/assets/608ddc8c-8a3a-4442-87c3-e5364a657dd4" />
+
+```python
+def f(*args):
+    print(args)
+
+f(1,2,3)
+```
+<img width="756" height="576" alt="image" src="https://github.com/user-attachments/assets/f3297aa3-2c24-425a-90a9-bbac27fd3ea2" />
+
+```python
+def f(**kwargs):
+    print(kwargs)
+
+f(name="Iffat", age=40)
+```
+<img width="1270" height="514" alt="image" src="https://github.com/user-attachments/assets/6a85a382-6f9e-49a7-bb3a-f196d6f420f0" />
+<img width="618" height="212" alt="image" src="https://github.com/user-attachments/assets/de38a003-036a-4f2b-8112-fc612d2429cd" />
+
+```python
+def decorator(func):
+
+    def wrapper(*args, **kwargs):
+
+        result = func(*args, **kwargs)
+
+        return result
+
+    return wrapper
+```
+<img width="594" height="108" alt="image" src="https://github.com/user-attachments/assets/b2c9eb16-04bc-4ffe-acaf-f76818e7773d" />
+
+```python
+@decorator
+def multiply(a,b):
+    return a*b
+
+x = multiply(3,4)
+
+print(x)
+```
+<img width="942" height="280" alt="image" src="https://github.com/user-attachments/assets/4e63e4e3-fa21-48c8-9ac9-724233532c00" />
+<img width="938" height="190" alt="image" src="https://github.com/user-attachments/assets/439bd463-9d42-4cb8-a42f-419ae3f57a77" />
+
+```python
+import time
+
+def timer(func):
+
+    def wrapper(*args, **kwargs):
+
+        start = time.time()
+
+        result = func(*args, **kwargs)
+
+        end = time.time()
+
+        print("Execution time:", end-start)
+
+        return result
+
+    return wrapper
+```
+<img width="284" height="86" alt="image" src="https://github.com/user-attachments/assets/a7b8b126-438a-440c-9c9c-23aab478a57c" />
+
+```python
+@timer
+def slow_function():
+
+    time.sleep(2)
+
+    print("Done")
+
+slow_function()
+```
+<img width="748" height="362" alt="image" src="https://github.com/user-attachments/assets/ca4ed3b6-53d2-4116-a514-915ba139085a" />
+
+<img width="1200" height="1184" alt="image" src="https://github.com/user-attachments/assets/1c399e87-0aac-4cb9-9a68-5610cf4a9a01" />
+<img width="1078" height="1118" alt="image" src="https://github.com/user-attachments/assets/3c4ea652-8608-404b-b697-caff8d316e9a" />
+<img width="866" height="188" alt="image" src="https://github.com/user-attachments/assets/35ed2558-98da-47e7-b9f5-ba2ade77b30c" />
+
+```python
+def repeat(n):
+
+    def decorator(func):
+
+        def wrapper(*args, **kwargs):
+
+            for i in range(n):
+                func(*args, **kwargs)
+
+        return wrapper
+
+    return decorator
+```
+<img width="278" height="114" alt="image" src="https://github.com/user-attachments/assets/05900dac-0a45-4417-a586-9aa747822550" />
+
+```python
+@repeat(3)
+def hello():
+    print("Hello")
+
+hello()
+```
+<img width="790" height="614" alt="image" src="https://github.com/user-attachments/assets/2b55154e-bc2a-4af9-9953-a375f0df941f" />
+<img width="926" height="1018" alt="image" src="https://github.com/user-attachments/assets/30217ada-2a53-4474-bae8-d31b3a6411fe" />
+<img width="906" height="544" alt="image" src="https://github.com/user-attachments/assets/497512d2-25a5-493a-8dbb-9f13e8fb2a6f" />
