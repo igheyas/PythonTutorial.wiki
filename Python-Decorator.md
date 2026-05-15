@@ -447,3 +447,19 @@ myfunction = changecase(myfunction)
 <img width="1370" height="568" alt="image" src="https://github.com/user-attachments/assets/610f24a9-2dbf-4a4d-8cc9-f20139548eb8" />
 <img width="1558" height="636" alt="image" src="https://github.com/user-attachments/assets/18586930-28bd-4600-89d4-e14ecfb96465" />
 <img width="1438" height="594" alt="image" src="https://github.com/user-attachments/assets/93d36887-93a7-45ce-bf0b-6b0e6d92e06e" />
+
+# Teacher CP
+<img width="1788" height="772" alt="image" src="https://github.com/user-attachments/assets/6b935f1f-fb20-4e6d-b75e-feb56cd1b0fa" />
+<img width="1338" height="694" alt="image" src="https://github.com/user-attachments/assets/288853e7-3971-4f2c-a90f-a40f6dff92e1" />
+<img width="1112" height="766" alt="image" src="https://github.com/user-attachments/assets/0a0177de-846f-42c4-a492-e68efe758260" />
+<img width="1654" height="750" alt="image" src="https://github.com/user-attachments/assets/0d5d4c27-a2d8-45ce-9081-4e20d3df8a40" />
+<img width="1396" height="712" alt="image" src="https://github.com/user-attachments/assets/c64a6c2f-0a1f-4e2e-bc8a-56996d44b05f" />
+<img width="1560" height="890" alt="image" src="https://github.com/user-attachments/assets/bdf6cd91-2de8-46e4-8e9b-289d7905a644" />
+<img width="1546" height="1010" alt="image" src="https://github.com/user-attachments/assets/9c2d12a6-9423-4554-b86c-a31e61ebdf16" />
+<img width="1890" height="634" alt="image" src="https://github.com/user-attachments/assets/d8ad7f39-78e1-473d-855b-4980abf5c9f5" />
+<img width="1734" height="716" alt="image" src="https://github.com/user-attachments/assets/4e84ea2b-5e91-4fbf-a651-3d73674b497a" />
+<img width="1880" height="866" alt="image" src="https://github.com/user-attachments/assets/1f73673c-adeb-4da6-8b70-646835a0b002" />
+<img width="1544" height="918" alt="image" src="https://github.com/user-attachments/assets/8cc202e8-52f5-4d90-921f-8e563d0ea3f3" />
+<img width="1648" height="790" alt="image" src="https://github.com/user-attachments/assets/b1c136a5-3387-44b1-8408-fe2ae8edb83e" />
+<img width="1304" height="410" alt="image" src="https://github.com/user-attachments/assets/c8b52eab-3034-450f-b0a4-3ca49a2cb81e" />
+<img width="1622" height="664" alt="image" src="https://github.com/user-attachments/assets/168893a3-7b59-422d-bfba-07bb15fad7fe" />
