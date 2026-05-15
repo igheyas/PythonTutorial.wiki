@@ -24,3 +24,23 @@ def my_function(*args):
 my_function("Emil", "Tobias", "Linus")
 ```
 <img width="978" height="452" alt="image" src="https://github.com/user-attachments/assets/098345e7-7b9d-483d-bc7b-86df63ec3015" />
+
+# Using *args with Regular Arguments
+<img width="1206" height="540" alt="image" src="https://github.com/user-attachments/assets/30c27032-e4ae-4212-9837-847a3be6de5d" />
+
+```python
+def my_function(greeting, *names):
+  for name in names:
+    print(greeting, name)
+
+my_function("Hello", "Emil", "Tobias", "Linus")
+
+```
+<img width="826" height="312" alt="image" src="https://github.com/user-attachments/assets/c50b8459-0823-41b3-bf72-601c35a96399" />
+<img width="1568" height="164" alt="image" src="https://github.com/user-attachments/assets/76e28a35-7585-427f-a245-4ea05f41c29d" />
+<img width="1560" height="754" alt="image" src="https://github.com/user-attachments/assets/6d4b72df-87f1-44ea-b25c-a0b68803d61a" />
+<img width="1334" height="872" alt="image" src="https://github.com/user-attachments/assets/571d10ff-2a68-48fc-898c-2abf7b98d169" />
+<img width="1730" height="738" alt="image" src="https://github.com/user-attachments/assets/0b151758-85e2-4f5e-8208-7d08f11a6abd" />
+<img width="1266" height="864" alt="image" src="https://github.com/user-attachments/assets/1f2eba05-59ec-4a12-8655-80db0ab17307" />
+<img width="1570" height="896" alt="image" src="https://github.com/user-attachments/assets/f9204ccd-bbe4-4a68-9fca-26ec75b3f99f" />
+
