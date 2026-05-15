@@ -6,7 +6,7 @@ Source:https://www.w3schools.com/python/python_functions.asp
 
 3. [Python Scope](https://github.com/igheyas/PythonTutorial/wiki/Python-Scope)
 
-4. {Python Decorator](https://www.w3schools.com/python/python_decorators.asp)
+4. [Python Decorator](https://www.w3schools.com/python/python_decorators.asp)
 
 <img width="1484" height="902" alt="image" src="https://github.com/user-attachments/assets/8da01fa0-0254-469a-823e-574b3aae1e91" />
 
