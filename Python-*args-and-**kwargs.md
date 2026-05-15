@@ -79,6 +79,46 @@ print(my_function(3, 7, 2, 9, 1))
 <img width="1912" height="612" alt="image" src="https://github.com/user-attachments/assets/739cfb17-4fda-4376-886b-37c126655dd3" />
 
 ```python
+def my_function(**kid):
+  print("His last name is " + kid["lname"])
 
+my_function(fname = "Tobias", lname = "Refsnes")
+```
+<img width="866" height="230" alt="image" src="https://github.com/user-attachments/assets/f4defa3d-f25b-483a-b016-735991f6dd73" />
+<img width="1672" height="240" alt="image" src="https://github.com/user-attachments/assets/dcb7ee09-86c6-4157-a617-580fe293f9f5" />
+<img width="1618" height="570" alt="image" src="https://github.com/user-attachments/assets/175f68a6-09cc-4d69-88d1-fc9b6b250921" />
+
+```python
+def my_function(**myvar):
+  print("Type:", type(myvar))
+  print("Name:", myvar["name"])
+  print("Age:", myvar["age"])
+  print("All data:", myvar)
+
+my_function(name = "Tobias", age = 30, city = "Bergen")
 
 ```
+<img width="1012" height="424" alt="image" src="https://github.com/user-attachments/assets/c4fdef64-c554-4c44-975a-2d755ea396df" />
+<img width="1350" height="480" alt="image" src="https://github.com/user-attachments/assets/742d9606-54d4-49c5-8962-099e5d00e4d6" />
+
+```python
+def my_function(username, **details):
+  print("Username:", username)
+  print("Additional details:")
+  for key, value in details.items():
+    print(" ", key + ":", value)
+
+my_function("emil123", age = 25, city = "Oslo", hobby = "coding")
+```
+<img width="1234" height="434" alt="image" src="https://github.com/user-attachments/assets/6e0e684f-3341-4bf0-a3b5-5f47e2e367be" />
+<img width="1954" height="638" alt="image" src="https://github.com/user-attachments/assets/5a5e6265-57d9-4eab-a9ac-64f41d9caae5" />
+
+```python
+def my_function(a, b, c):
+  return a + b + c
+
+numbers = [1, 2, 3]
+result = my_function(*numbers) # Same as: my_function(1, 2, 3)
+print(result)
+```
+<img width="1300" height="882" alt="image" src="https://github.com/user-attachments/assets/ed688126-c0a0-48e8-8641-aa85e16c7609" />
