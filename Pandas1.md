@@ -692,3 +692,24 @@ df.median()
 <img width="1230" height="600" alt="image" src="https://github.com/user-attachments/assets/2959a4d5-a50c-4e29-aecf-d932f488f821" />
 
 # Create new columns based on existing columns 
+
+<img width="1416" height="320" alt="image" src="https://github.com/user-attachments/assets/b64e002f-0b43-4528-a7eb-cea98d809428" />
+
+```python
+df2['Glucose_Insulin_Ratio'] = df2['Glucose']/df2['Insulin']
+df2.head()
+```
+<img width="1488" height="432" alt="image" src="https://github.com/user-attachments/assets/afa693a0-d838-491f-91f9-ebd5c51db780" />
+
+#Counting using .value_counts()
+<img width="1480" height="376" alt="image" src="https://github.com/user-attachments/assets/d481bbef-8a7c-4150-91ab-dfe4c592dd1c" />
+
+```python
+df['Outcome'].value_counts()
+```
+<img width="1370" height="358" alt="image" src="https://github.com/user-attachments/assets/eb7a430c-e396-4211-93b0-f414bb46d2e2" />
+
+```python
+df['Outcome'].value_counts(normalize=True)
+```
+
