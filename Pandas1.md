@@ -746,3 +746,6 @@ df.groupby(['Pregnancies', 'Outcome']).mean()
 <img width="1864" height="664" alt="image" src="https://github.com/user-attachments/assets/9fe04d31-9a09-4aed-aa8f-6b02e28880a2" />
 <img width="1812" height="998" alt="image" src="https://github.com/user-attachments/assets/e0aead45-0e5b-411c-b57d-13af9c43a358" />
 <img width="1348" height="790" alt="image" src="https://github.com/user-attachments/assets/33ff0d02-8a25-4974-9974-773389927c16" />
+<img width="1914" height="432" alt="image" src="https://github.com/user-attachments/assets/bf2177d4-5fa5-45cb-9c6c-ccfcb6ccc428" />
+<img width="1220" height="990" alt="image" src="https://github.com/user-attachments/assets/b970c534-1b40-46de-98b3-f56bb370f043" />
+<img width="1458" height="662" alt="image" src="https://github.com/user-attachments/assets/e2a1df67-6cb0-494b-84d4-85cf4672f461" />
