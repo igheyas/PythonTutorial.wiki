@@ -1,4 +1,48 @@
 Source:https://www.w3schools.com/python/python_decorators.asp
+
+<img width="1618" height="896" alt="image" src="https://github.com/user-attachments/assets/5677b0a7-1fa2-4c86-bed5-a68322a474bc" />
+
+```python
+def changecase(func):
+  def myinner():
+    return func().upper()
+  return myinner
+
+@changecase
+def myfunction():
+  return "Hello Sally"
+
+print(myfunction())
+
+```
+<img width="554" height="310" alt="image" src="https://github.com/user-attachments/assets/d0f24429-1b4b-45c7-aa66-12a41779a139" />
+
+<img width="1962" height="272" alt="image" src="https://github.com/user-attachments/assets/29055f9b-6bfc-4a27-b086-56a89a785485" />
+
+# Multiple Decorator Calls
+<img width="1558" height="320" alt="image" src="https://github.com/user-attachments/assets/16f29bdb-4d4a-4baa-88bc-be88a5dbf073" />
+
+```python
+def changecase(func):
+  def myinner():
+    return func().upper()
+  return myinner
+
+@changecase
+def myfunction():
+  return "Hello Sally"
+
+@changecase
+def otherfunction():
+  return "I am speed!"
+
+print(myfunction())
+print(otherfunction())
+
+```
+<img width="594" height="480" alt="image" src="https://github.com/user-attachments/assets/86105a7b-edc7-4525-979c-379b75134a98" />
+
+# EXPLANATION 
 <img width="1752" height="668" alt="image" src="https://github.com/user-attachments/assets/d9ec1109-ebda-47b7-bcb1-c8863f3667ae" />
 <img width="1478" height="716" alt="image" src="https://github.com/user-attachments/assets/08cbe067-3e57-4322-a870-0aae64980e4a" />
 <img width="1652" height="446" alt="image" src="https://github.com/user-attachments/assets/b0f39eb4-115d-428e-8811-b2a176f7e27f" />
