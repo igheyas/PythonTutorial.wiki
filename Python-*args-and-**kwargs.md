@@ -74,3 +74,11 @@ def my_function(*numbers):
 print(my_function(3, 7, 2, 9, 1))
 ```
 <img width="752" height="408" alt="image" src="https://github.com/user-attachments/assets/e28f1b3b-e8f0-4f92-a669-8ab0c9d810c5" />
+
+# Arbitrary Keyword Arguments - **kwargs
+<img width="1912" height="612" alt="image" src="https://github.com/user-attachments/assets/739cfb17-4fda-4376-886b-37c126655dd3" />
+
+```python
+
+
+```
