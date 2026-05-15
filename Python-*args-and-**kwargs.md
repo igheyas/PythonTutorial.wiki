@@ -44,3 +44,33 @@ my_function("Hello", "Emil", "Tobias", "Linus")
 <img width="1266" height="864" alt="image" src="https://github.com/user-attachments/assets/1f2eba05-59ec-4a12-8655-80db0ab17307" />
 <img width="1570" height="896" alt="image" src="https://github.com/user-attachments/assets/f9204ccd-bbe4-4a68-9fca-26ec75b3f99f" />
 
+# Practical Example with *args
+<img width="1056" height="442" alt="image" src="https://github.com/user-attachments/assets/ec0c16d9-3b38-42cc-92be-b5d025c77940" />
+
+```python
+def my_function(*numbers):
+  total = 0
+  for num in numbers:
+    total += num
+  return total
+
+print(my_function(1, 2, 3))
+print(my_function(10, 20, 30, 40))
+print(my_function(5))
+```
+<img width="734" height="442" alt="image" src="https://github.com/user-attachments/assets/1f54ab62-0949-41c8-9e35-bcd1543b8ee4" />
+<img width="580" height="232" alt="image" src="https://github.com/user-attachments/assets/9b4bc476-c7e2-4cd1-87c4-a384c9e151e5" />
+
+```python
+def my_function(*numbers):
+  if len(numbers) == 0:
+    return None
+  max_num = numbers[0]
+  for num in numbers:
+    if num > max_num:
+      max_num = num
+  return max_num
+
+print(my_function(3, 7, 2, 9, 1))
+```
+<img width="752" height="408" alt="image" src="https://github.com/user-attachments/assets/e28f1b3b-e8f0-4f92-a669-8ab0c9d810c5" />
