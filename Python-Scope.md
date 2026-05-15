@@ -110,3 +110,46 @@ print(myfunc1())
 <img width="1648" height="884" alt="image" src="https://github.com/user-attachments/assets/32c4c2f6-c917-4c4e-b9b8-4d588b14c757" />
 <img width="1366" height="646" alt="image" src="https://github.com/user-attachments/assets/2cf63a05-c1ab-402e-b4a9-c22480eb91ac" />
 <img width="1362" height="760" alt="image" src="https://github.com/user-attachments/assets/55e703ed-59a8-4c54-8105-300cfbb34892" />
+
+# LGB Rule
+<img width="2030" height="1084" alt="image" src="https://github.com/user-attachments/assets/e6a35328-414e-4fe3-a7a0-c89628e1d75e" />
+<img width="1334" height="610" alt="image" src="https://github.com/user-attachments/assets/560554dc-67d9-4696-817f-9416251d8c39" />
+<img width="1390" height="204" alt="image" src="https://github.com/user-attachments/assets/5862bfa4-cce8-4ee6-b08c-d44e47e169c4" />
+
+```python
+def outer():
+    x = "outer"        # ← Enclosing variable
+
+    def inner():
+        print(x)       # not found locally → looks in enclosing → finds "outer" ✅
+
+    inner()
+```
+
+<img width="1180" height="282" alt="image" src="https://github.com/user-attachments/assets/e3b007ab-c888-4554-a708-572ea1e86eec" />
+<img width="1388" height="400" alt="image" src="https://github.com/user-attachments/assets/ae2be6a1-0385-43ed-b494-76909c903cb9" />
+
+```python
+x = "global"      # ← Global variable
+
+def myfunc():
+    print(x)      # not found locally → not enclosing → finds global ✅
+```
+
+<img width="1694" height="410" alt="image" src="https://github.com/user-attachments/assets/ab98e092-166a-4bb3-b616-eb83e3bebb85" />
+
+<img width="1646" height="852" alt="image" src="https://github.com/user-attachments/assets/5970cc6c-e40a-47db-b69e-67308002fc6c" />
+<img width="430" height="66" alt="image" src="https://github.com/user-attachments/assets/e591975c-c597-4b2d-ba66-cf92598fd1e8" />
+<img width="1542" height="766" alt="image" src="https://github.com/user-attachments/assets/78d6a24f-411a-43a8-932f-1114cbfb9241" />
+
+<img width="1404" height="784" alt="image" src="https://github.com/user-attachments/assets/277ad181-3ae4-4ac9-aaeb-af32b60f660f" />
+<img width="1434" height="984" alt="image" src="https://github.com/user-attachments/assets/4b83d987-ec6c-41d6-942d-ffa9909bc8ad" />
+<img width="1496" height="614" alt="image" src="https://github.com/user-attachments/assets/43e61d21-d18d-45fd-8fda-74bd85e82c18" />
+<img width="1582" height="852" alt="image" src="https://github.com/user-attachments/assets/ffcc7273-4e60-484e-95eb-cc32dd0e9f09" />
+
+<img width="1602" height="598" alt="image" src="https://github.com/user-attachments/assets/908116a1-8180-486b-b7b4-0c50dec9f8cd" />
+<img width="1472" height="666" alt="image" src="https://github.com/user-attachments/assets/a803b38b-1609-49c5-a0dd-61d8951cda14" />
+<img width="1452" height="678" alt="image" src="https://github.com/user-attachments/assets/d5fae052-9f11-4786-9917-474ff5181dc8" />
+<img width="1420" height="614" alt="image" src="https://github.com/user-attachments/assets/3ea8f184-0b2a-4438-881f-7138d699f7e9" />
+<img width="1550" height="770" alt="image" src="https://github.com/user-attachments/assets/bf182b01-0200-4661-ba1c-e3053a7a3a6e" />
+
