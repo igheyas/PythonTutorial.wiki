@@ -758,3 +758,20 @@ print(df)
 df.groupby("sex").mean()
 ```
 <img width="942" height="614" alt="image" src="https://github.com/user-attachments/assets/edf712f4-dd90-42ec-8abd-0a314f68e5e8" />
+
+# Pivot Table
+<img width="1598" height="420" alt="image" src="https://github.com/user-attachments/assets/911629bc-bbf3-459b-8875-f8b26fcdec0c" />
+
+```python
+pd.pivot_table(df, values="BMI", index='Pregnancies', 
+               columns=['Outcome'], aggfunc='mean')
+```
+<img width="912" height="1202" alt="image" src="https://github.com/user-attachments/assets/7a1c903a-4282-41eb-bab3-4fb3f4614438" />
+<img width="1550" height="590" alt="image" src="https://github.com/user-attachments/assets/cffbef38-56a9-480f-9a27-eaa9de853f15" />
+<img width="1338" height="686" alt="image" src="https://github.com/user-attachments/assets/b4291c52-8c06-43b5-8968-fbf6d420a0ea" />
+
+<img width="1314" height="626" alt="image" src="https://github.com/user-attachments/assets/f2644310-19b6-471d-853b-5a4d28d6eb5f" />
+<img width="1162" height="630" alt="image" src="https://github.com/user-attachments/assets/921d0e4a-af92-40d8-959c-c9d5d8cd9734" />
+<img width="1414" height="622" alt="image" src="https://github.com/user-attachments/assets/3234b998-3742-47da-8129-686813cf2bf7" />
+<img width="1076" height="524" alt="image" src="https://github.com/user-attachments/assets/4dffa386-429a-4c64-824a-9ed7b675eb9e" />
+<img width="1416" height="712" alt="image" src="https://github.com/user-attachments/assets/f6db026c-c792-4ae5-9c79-97afb092db19" />
