@@ -108,3 +108,53 @@ def make_pizza():
     pass
 ```
 <img width="1546" height="330" alt="image" src="https://github.com/user-attachments/assets/13a729a4-eb5d-455e-ab45-f372a3da2883" />
+
+<img width="1750" height="516" alt="image" src="https://github.com/user-attachments/assets/f37240d6-65e5-4dda-a628-8d866842c2fd" />
+
+```python
+import time
+
+# Decorator 1: Logs the time an action starts
+def log_time(func):
+    def wrapper(*args, **kwargs):
+        current_time = time.strftime("%H:%M:%S")
+        print(f"⏰ [LOG] Order received at {current_time}")
+        
+        # Run the next step in line
+        result = func(*args, **kwargs)
+        
+        return result
+    return wrapper
+
+# Decorator 2: Checks if the customer has paid
+def check_payment(func):
+    def wrapper(*args, **kwargs):
+        # We look at the 'paid' argument passed to the function
+        is_paid = kwargs.get('paid', False)
+        
+        if is_paid:
+            print("💳 [PAYMENT] Verified! Starting preparation...")
+            return func(*args, **kwargs) # Run the original function
+        else:
+            print("❌ [PAYMENT] Denied! Pizza canceled.")
+            return None
+    return wrapper
+
+# --- Applying both decorators ---
+@log_time
+@check_payment
+def make_pizza(pizza_type, paid=False):
+    print(f"🍕 [KITCHEN] Baking a delicious {pizza_type} pizza!")
+
+# --- Let's test it out! ---
+
+print("--- TEST 1: Customer has not paid ---")
+make_pizza("Pepperoni", paid=False)
+
+print("\n--- TEST 2: Customer has paid ---")
+make_pizza("Margherita", paid=True)
+
+```
+<img width="1338" height="1288" alt="image" src="https://github.com/user-attachments/assets/e596911a-18d8-4540-b585-84440a80b492" />
+<img width="1170" height="648" alt="image" src="https://github.com/user-attachments/assets/811156fa-d05a-40db-b506-c6a7d5514414" />
+<img width="1498" height="514" alt="image" src="https://github.com/user-attachments/assets/0c3d73ff-9834-4a2b-ad3a-ea1f070059b3" />
