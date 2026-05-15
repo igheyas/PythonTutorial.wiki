@@ -656,3 +656,19 @@ df3.shape
 <img width="1420" height="236" alt="image" src="https://github.com/user-attachments/assets/b31bd4c1-f919-423d-a5d5-0d93fe412209" />
 
 # Renaming columns
+<img width="1452" height="296" alt="image" src="https://github.com/user-attachments/assets/dfb38736-ba9a-42b1-b741-ea57c734812e" />
+
+```python
+df3.rename(columns = {'DiabetesPedigreeFunction':'DPF'}, inplace = True)
+df3.head()
+```
+
+<img width="1566" height="602" alt="image" src="https://github.com/user-attachments/assets/f4ffb502-1c4d-4d6a-9527-9f3cbef04020" />
+
+```python
+df3.columns = ['Glucose', 'BloodPressure', 'SkinThickness', 'Insulin', 'BMI', 'DPF', 'Age', 'Outcome', 'STF']
+df3.head()
+```
+<img width="1492" height="678" alt="image" src="https://github.com/user-attachments/assets/f16d96d9-03e4-4712-bf08-aad993efa9ab" />
+
+# Data analysis in pandas
