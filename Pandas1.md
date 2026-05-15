@@ -640,3 +640,19 @@ print(v1)
 ```
 <img width="1160" height="1228" alt="image" src="https://github.com/user-attachments/assets/36528de3-c37e-4800-b846-115c57a6071f" />
 
+# Dealing with Duplicate Data
+<img width="1414" height="214" alt="image" src="https://github.com/user-attachments/assets/ca69b193-6a3c-41f9-b1b4-e48e3eb14c88" />
+
+```python
+df3 = pd.concat([df2, df2])
+df3.shape
+```
+<img width="1424" height="374" alt="image" src="https://github.com/user-attachments/assets/35dfbafd-6a0d-46b0-8ee5-4cf9f0699cee" />
+
+```python
+df3 = df3.drop_duplicates()
+df3.shape
+```
+<img width="1420" height="236" alt="image" src="https://github.com/user-attachments/assets/b31bd4c1-f919-423d-a5d5-0d93fe412209" />
+
+# Renaming columns
