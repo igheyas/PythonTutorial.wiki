@@ -719,3 +719,7 @@ df['Outcome'].value_counts(normalize=True)
 df['Outcome'].value_counts(sort=False)
 ```
 <img width="1010" height="316" alt="image" src="https://github.com/user-attachments/assets/b442749e-792c-40b7-b299-010ff8a4a79c" />
+<img width="1628" height="1006" alt="image" src="https://github.com/user-attachments/assets/b31ac820-ab67-4c61-9eb6-ca4acf1a2211" />
+<img width="1502" height="1034" alt="image" src="https://github.com/user-attachments/assets/b773dc16-a688-452b-89f7-7811324ce582" />
+<img width="1716" height="822" alt="image" src="https://github.com/user-attachments/assets/9e50b019-4845-4f8c-ba5b-b683b396193a" />
+<img width="1676" height="696" alt="image" src="https://github.com/user-attachments/assets/7d21baa5-0c8d-435e-95c4-c3ea1f3d4892" />
