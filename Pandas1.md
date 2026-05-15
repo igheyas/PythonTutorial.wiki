@@ -729,3 +729,20 @@ df['Outcome'].value_counts(sort=False)
 df.value_counts(subset=['Pregnancies', 'Outcome'])
 ```
 <img width="1278" height="1296" alt="image" src="https://github.com/user-attachments/assets/faecd028-06ed-4ebf-b8e5-67b54d852208" />
+
+# Aggregating data with .groupby() in pandas
+<img width="1480" height="292" alt="image" src="https://github.com/user-attachments/assets/2501dff9-321f-4397-98cc-466b43617843" />
+
+```python
+df.groupby('Outcome').mean()
+```
+<img width="1480" height="494" alt="image" src="https://github.com/user-attachments/assets/d3149833-b16d-4d43-a3f7-edfe16d19bf2" />
+
+```python
+df.groupby(['Pregnancies', 'Outcome']).mean()
+```
+<img width="1152" height="1282" alt="image" src="https://github.com/user-attachments/assets/39b877f0-ff29-4eda-9f92-e4b7530e4aae" />
+<img width="1040" height="106" alt="image" src="https://github.com/user-attachments/assets/3b5a69d4-ede6-42a4-854a-f2e4e6b057d7" />
+<img width="1864" height="664" alt="image" src="https://github.com/user-attachments/assets/9fe04d31-9a09-4aed-aa8f-6b02e28880a2" />
+<img width="1812" height="998" alt="image" src="https://github.com/user-attachments/assets/e0aead45-0e5b-411c-b57d-13af9c43a358" />
+<img width="1348" height="790" alt="image" src="https://github.com/user-attachments/assets/33ff0d02-8a25-4974-9974-773389927c16" />
