@@ -672,3 +672,23 @@ df3.head()
 <img width="1492" height="678" alt="image" src="https://github.com/user-attachments/assets/f16d96d9-03e4-4712-bf08-aad993efa9ab" />
 
 # Data analysis in pandas
+
+<img width="1534" height="442" alt="image" src="https://github.com/user-attachments/assets/e868c47a-09af-4b77-83cd-f5106f352cb7" />
+
+```python
+df.mean()
+```
+<img width="1010" height="524" alt="image" src="https://github.com/user-attachments/assets/fb486194-9d9c-4e2d-8318-6b55e722aadc" />
+<img width="1110" height="110" alt="image" src="https://github.com/user-attachments/assets/109ddc18-4c60-48c6-8111-8137b0ad1264" />
+
+```python
+df.mode()
+```
+<img width="1496" height="402" alt="image" src="https://github.com/user-attachments/assets/d87bcc90-f981-4290-becc-ded43ae685b6" />
+
+```python
+df.median()
+```
+<img width="1230" height="600" alt="image" src="https://github.com/user-attachments/assets/2959a4d5-a50c-4e29-aecf-d932f488f821" />
+
+# Create new columns based on existing columns 
