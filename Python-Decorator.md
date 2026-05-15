@@ -88,3 +88,23 @@ def make_pizza():
     pass
 ```
 <img width="1456" height="248" alt="image" src="https://github.com/user-attachments/assets/2d77bbf9-c044-468e-b576-1dcab7b89ca5" />
+
+<img width="1586" height="892" alt="image" src="https://github.com/user-attachments/assets/45d31c0b-3233-4e0a-bcf1-2c21d5107a8b" />
+<img width="1576" height="408" alt="image" src="https://github.com/user-attachments/assets/c5b68ad8-ee69-4867-808f-f1b900204a8f" />
+
+```python
+@log_time
+@check_payment
+def make_pizza():
+    pass
+```
+<img width="1546" height="624" alt="image" src="https://github.com/user-attachments/assets/33881bd3-8d28-42d5-9708-1285541327b2" />
+<img width="1348" height="624" alt="image" src="https://github.com/user-attachments/assets/9cb5a5c8-29a8-4ca9-8d21-bcc3735ca1fc" />
+
+```python
+@check_payment
+@log_time
+def make_pizza():
+    pass
+```
+<img width="1546" height="330" alt="image" src="https://github.com/user-attachments/assets/13a729a4-eb5d-455e-ab45-f372a3da2883" />
