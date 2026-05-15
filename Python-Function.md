@@ -4,6 +4,8 @@ Source:https://www.w3schools.com/python/python_functions.asp
 
 2. [Python *args and **kwargs](https://github.com/igheyas/PythonTutorial/wiki/Python-*args-and-**kwargs)
 
+3. [Python Scope](https://github.com/igheyas/PythonTutorial/wiki/Python-Scope)
+
 <img width="1484" height="902" alt="image" src="https://github.com/user-attachments/assets/8da01fa0-0254-469a-823e-574b3aae1e91" />
 
 ```python
