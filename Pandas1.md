@@ -749,3 +749,12 @@ df.groupby(['Pregnancies', 'Outcome']).mean()
 <img width="1914" height="432" alt="image" src="https://github.com/user-attachments/assets/bf2177d4-5fa5-45cb-9c6c-ccfcb6ccc428" />
 <img width="1220" height="990" alt="image" src="https://github.com/user-attachments/assets/b970c534-1b40-46de-98b3-f56bb370f043" />
 <img width="1458" height="662" alt="image" src="https://github.com/user-attachments/assets/e2a1df67-6cb0-494b-84d4-85cf4672f461" />
+
+```python
+import pandas as pd
+df=pd.read_excel("/content/data1.xlsx")
+
+print(df)
+df.groupby("sex").mean()
+```
+<img width="942" height="614" alt="image" src="https://github.com/user-attachments/assets/edf712f4-dd90-42ec-8abd-0a314f68e5e8" />
