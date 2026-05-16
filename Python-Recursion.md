@@ -134,34 +134,11 @@ def fibonacci(n):
 print(fibonacci(7))
 ```
 
-No file chosen
-Attach files by dragging & dropping, selecting or pasting them.
-Edit message
-Write a small message here explaining this change. (Optional)
-Footer
-© 2026 GitHub, Inc.
-Footer navigation
-Terms
-Privacy
-Security
-Status
-Community
-Docs
-Contact
-Manage cookies
-Do not share my personal information
-    return n
-  else:
-    return fibonacci(n - 1) + fibonacci(n - 2)
-
-print(fibonacci(7))
-```
-
 <img width="1006" height="350" alt="image" src="https://github.com/user-attachments/assets/19b4037a-9a1b-466c-8062-d686153ada77" />
 
 Note: You can replace 'fibonacci' name with anything say (zz)
 
-# Explanation~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 
 # Teacher: G
 <img width="1678" height="738" alt="image" src="https://github.com/user-attachments/assets/32a1eaeb-0699-4553-a30c-06b051eea328" />
