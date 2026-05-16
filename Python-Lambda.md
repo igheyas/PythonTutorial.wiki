@@ -14,6 +14,14 @@ print(x(5, 6))
 ```
 <img width="658" height="168" alt="image" src="https://github.com/user-attachments/assets/3b0f67aa-bf38-4350-af6b-9e4d71004aff" />
 
+<img width="908" height="198" alt="image" src="https://github.com/user-attachments/assets/c748e702-4460-46de-83f5-ba7b67d8b55f" />
+
+```python
+x = lambda a, b, c : a + b + c
+print(x(5, 6, 2))
+```
+
+
 # Lambda learning~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##
 <img width="1648" height="632" alt="image" src="https://github.com/user-attachments/assets/f82ee5e7-bf15-4c11-94ff-410cbdcde1a5" />
 
@@ -25,6 +33,8 @@ def add(x, y):
 # Same thing as lambda:
 add = lambda x, y: x + y
 ```
+<img width="924" height="166" alt="image" src="https://github.com/user-attachments/assets/a6533b57-e21e-49c8-a459-6223812b2526" />
+
 <img width="1086" height="848" alt="image" src="https://github.com/user-attachments/assets/e12ce355-c5f7-48bc-98e9-86183f18b1d8" />
 <img width="516" height="114" alt="image" src="https://github.com/user-attachments/assets/3313b43e-b244-4ef6-9947-b3242f1cf5fa" />
 
