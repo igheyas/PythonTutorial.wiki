@@ -1,6 +1,18 @@
 Source: https://www.w3schools.com/python/python_lambda.asp
 <img width="1282" height="1136" alt="image" src="https://github.com/user-attachments/assets/e6753309-c8d9-4302-a0bd-c05123ba07f6" />
 
+```python
+x = lambda a : a + 10
+print(x(5))
+```
+<img width="596" height="174" alt="image" src="https://github.com/user-attachments/assets/0534d4aa-8897-4b65-bdbd-a6498291c5d1" />
+<img width="1056" height="336" alt="image" src="https://github.com/user-attachments/assets/d26cdebb-d3b3-4afc-a5e5-056167cbfad9" />
+
+```python
+x = lambda a, b : a * b
+print(x(5, 6))
+```
+<img width="658" height="168" alt="image" src="https://github.com/user-attachments/assets/3b0f67aa-bf38-4350-af6b-9e4d71004aff" />
 
 # Lambda learning~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##
 <img width="1648" height="632" alt="image" src="https://github.com/user-attachments/assets/f82ee5e7-bf15-4c11-94ff-410cbdcde1a5" />
