@@ -102,6 +102,8 @@ print(myfunction())
 <img width="538" height="484" alt="image" src="https://github.com/user-attachments/assets/958f56d1-e4d0-40cf-b293-76a94b96f638" />
 
 #Multiple Decorators
+
+
 <img width="1218" height="558" alt="image" src="https://github.com/user-attachments/assets/215fbb1e-958d-45ed-b1e5-81f33b64d785" />
 
 ```python
@@ -124,6 +126,117 @@ print(myfunction())
 ```
 <img width="702" height="486" alt="image" src="https://github.com/user-attachments/assets/12b0a77d-e18b-4b87-b57d-de49f190ba6a" />
 
+# Preserving Function Metadata
+<img width="1462" height="466" alt="image" src="https://github.com/user-attachments/assets/d8dd0eeb-2679-4bd4-a510-7ae18d3ed333" />
+
+```python
+def myfunction():
+  return "Have a great day!"
+
+print(myfunction.__name__)
+```
+<img width="602" height="188" alt="image" src="https://github.com/user-attachments/assets/4a063d8d-879c-4c4d-9a7d-52b8c81e6e98" />
+<img width="1376" height="314" alt="image" src="https://github.com/user-attachments/assets/07a540c9-e0e0-46b5-87c4-fadb3643bffa" />
+
+```python
+def changecase(func):
+  def myinner():
+    return func().upper()
+  return myinner
+
+@changecase
+def myfunction():
+  return "Have a great day!"
+
+print(myfunction.__name__)
+```
+<img width="568" height="332" alt="image" src="https://github.com/user-attachments/assets/33c1159e-9700-4afb-be71-473358089db0" />
+
+<img width="1886" height="312" alt="image" src="https://github.com/user-attachments/assets/ce365394-e83c-4fdb-91bc-580638875093" />
+
+```python
+import functools
+
+def changecase(func):
+  @functools.wraps(func)
+  def myinner():
+    return func().upper()
+  return myinner
+
+@changecase
+def myfunction():
+  return "Have a great day!"
+
+print(myfunction.__name__)
+```
+<img width="590" height="420" alt="image" src="https://github.com/user-attachments/assets/b090d340-958a-49cf-9521-e5e35226dc9c" />
+
+#explanationnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
+<img width="1694" height="362" alt="image" src="https://github.com/user-attachments/assets/ccd8b529-954b-49be-bb92-e362915d2b24" />
+```python
+def changecase(func):
+    def myinner():
+        return func().upper()
+    return myinner
+
+@changecase
+def myfunction():
+    """This function returns a greeting"""  # ← docstring
+    return "Hello Sally"
+
+print(myfunction.__name__)  # → "myinner" ❌ wrong!
+print(myfunction.__doc__)   # → None      ❌ lost!
+```
+
+<img width="890" height="402" alt="image" src="https://github.com/user-attachments/assets/25251c4e-e171-4297-85dd-04fa221fde22" />
+<img width="1624" height="838" alt="image" src="https://github.com/user-attachments/assets/d7eaad0a-7c0f-45ce-96be-a5075ac00f68" />
+<img width="572" height="124" alt="image" src="https://github.com/user-attachments/assets/78cd2998-8aa4-4114-ab61-48eeffb063f9" />
+
+```python
+import functools
+
+def changecase(func):
+    @functools.wraps(func)    # ← preserves metadata!
+    def myinner():
+        return func().upper()
+    return myinner
+
+@changecase
+def myfunction():
+    """This function returns a greeting"""
+    return "Hello Sally"
+
+print(myfunction.__name__)  # → "myfunction" ✅ preserved!
+print(myfunction.__doc__)   # → "This function returns a greeting" ✅ preserved!
+```
+<img width="1092" height="504" alt="image" src="https://github.com/user-attachments/assets/116c2649-c0d3-46c7-8249-202ca36b6bcc" />
+<img width="1512" height="828" alt="image" src="https://github.com/user-attachments/assets/0dacc3b0-f0cd-4988-9f70-a6642ba656c5" />
+<img width="616" height="128" alt="image" src="https://github.com/user-attachments/assets/162acdf3-0143-404b-9a62-cd26590e803a" />
+
+```python
+import functools
+
+def my_decorator(func):
+    @functools.wraps(func)      # ← always include this!
+    def wrapper(*args, **kwargs):  # ← accepts any arguments
+        print("Before function")
+        result = func(*args, **kwargs)
+        print("After function")
+        return result
+    return wrapper
+
+@my_decorator
+def greet(name):
+    """Greets a person"""
+    return f"Hello {name}"
+
+print(greet("Emil"))
+print(greet.__name__)   # → "greet" ✅
+print(greet.__doc__)    # → "Greets a person" ✅
+```
+
+<img width="1540" height="796" alt="image" src="https://github.com/user-attachments/assets/44bf7f54-6f6d-45dd-90e7-2ebea404ea2e" />
+<img width="1558" height="292" alt="image" src="https://github.com/user-attachments/assets/614a44c6-2a35-4c15-a2b1-4ba1be14f09c" />
 
 # EXPLANATION ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <img width="1752" height="668" alt="image" src="https://github.com/user-attachments/assets/d9ec1109-ebda-47b7-bcb1-c8863f3667ae" />
