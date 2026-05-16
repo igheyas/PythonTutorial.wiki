@@ -34,6 +34,7 @@ mydoubler = myfunc(2)
 print(mydoubler(11))
 ```
 <img width="802" height="350" alt="image" src="https://github.com/user-attachments/assets/c62a1b62-52ac-4a4d-9271-4ffa7286dbfc" />
+=========================================================
 <img width="1846" height="614" alt="image" src="https://github.com/user-attachments/assets/2a36170e-61f2-4192-866e-0038b33dfdfe" />
 
 ```python
@@ -54,6 +55,128 @@ myfunc(2)
 <img width="1660" height="818" alt="image" src="https://github.com/user-attachments/assets/6c69d035-9df8-4385-bba6-69968f4fe2ce" />
 <img width="1640" height="1052" alt="image" src="https://github.com/user-attachments/assets/396f172c-3238-4e90-bf95-d7cf9d8ee001" />
 <img width="1272" height="228" alt="image" src="https://github.com/user-attachments/assets/a674fd52-a5cc-4c5c-bf99-918f36a89288" />
+================================================================
+<img width="1542" height="254" alt="image" src="https://github.com/user-attachments/assets/9515c7d4-9d95-4f6c-a896-e6a80e008889" />
+
+```python
+def myfunc(n):
+  return lambda a : a * n
+
+mytripler = myfunc(3)
+
+print(mytripler(11))
+```
+
+<img width="716" height="312" alt="image" src="https://github.com/user-attachments/assets/029fd389-e782-49a5-b933-d48f7a0009c3" />
+
+<img width="1172" height="228" alt="image" src="https://github.com/user-attachments/assets/10d8ceb0-ab55-4833-9cdb-b21125900ff9" />
+
+```python
+def myfunc(n):
+  return lambda a : a * n
+
+mydoubler = myfunc(2)
+mytripler = myfunc(3)
+
+print(mydoubler(11))
+print(mytripler(11))
+```
+<img width="642" height="392" alt="image" src="https://github.com/user-attachments/assets/001f0bcb-3974-4176-acbc-64b75c432f58" />
+
+<img width="1350" height="126" alt="image" src="https://github.com/user-attachments/assets/6a51e2e9-f163-4cf4-8977-138ab0e2546f" />
+
+# Lambda with Built-in Functions
+<img width="1636" height="576" alt="image" src="https://github.com/user-attachments/assets/1fa59741-8857-4994-a1cf-81f866caa251" />
+
+# What is map() function
+<img width="1816" height="642" alt="image" src="https://github.com/user-attachments/assets/adeaa70d-c168-46dc-abd9-243b64832537" />
+<img width="658" height="372" alt="image" src="https://github.com/user-attachments/assets/420e476f-54da-44a4-a0a7-e52941b299d9" />
+
+```python
+nums = [1, 2, 3, 4, 5]
+
+result = map(lambda x: x * 2, nums)
+print(list(result)) 
+```
+<img width="752" height="252" alt="image" src="https://github.com/user-attachments/assets/9a76aa52-bd4e-4a31-bf7c-5d471da7133a" />
+<img width="1292" height="558" alt="image" src="https://github.com/user-attachments/assets/d2674714-0deb-4074-9e82-0c4ca2b4125e" />
+
+```python
+def double(x):
+    return x * 2
+
+nums = [1, 2, 3, 4, 5]
+result = list(map(double, nums))
+```
+<img width="754" height="314" alt="image" src="https://github.com/user-attachments/assets/548af53a-a919-42b3-8851-9816a40ccc02" />
+<img width="442" height="114" alt="image" src="https://github.com/user-attachments/assets/9b7b7f1a-ed03-4ef6-91a6-d74eaa354cec" />
+
+```python
+nums1 = [1, 2, 3]
+nums2 = [10, 20, 30]
+
+result = list(map(lambda x, y: x + y, nums1, nums2))
+```
+<img width="910" height="284" alt="image" src="https://github.com/user-attachments/assets/3821b10f-fd04-4b7c-a025-5e8140e48a04" />
+# Common use cases:
+
+```python
+# Convert strings to integers
+nums = ["1", "2", "3", "4"]
+result = list(map(int, nums))
+→ [1, 2, 3, 4]
+
+# Convert to uppercase
+words = ["hello", "world"]
+result = list(map(str.upper, words))
+→ ["HELLO", "WORLD"]
+
+# Square all numbers
+nums = [1, 2, 3, 4, 5]
+result = list(map(lambda x: x**2, nums))
+→ [1, 4, 9, 16, 25]
+
+# Round all floats
+nums = [1.5, 2.7, 3.1]
+result = list(map(round, nums))
+→ [2, 3, 3]
+```
+
+#map() vs for loop:
+
+```python
+# For loop way:
+result = []
+for x in nums:
+    result.append(x * 2)
+
+# map() way — cleaner!
+result = list(map(lambda x: x * 2, nums))
+```
+<img width="870" height="432" alt="image" src="https://github.com/user-attachments/assets/f8ec7864-72e0-46b5-bdb4-6a99e6e057df" />
+# Map Vs List Comprehension
+
+```python
+nums = [1, 2, 3, 4, 5]
+
+# map()
+list(map(lambda x: x * 2, nums))    → [2, 4, 6, 8, 10]
+
+# list comprehension — often preferred
+[x * 2 for x in nums]               → [2, 4, 6, 8, 10]
+```
+<img width="1302" height="482" alt="image" src="https://github.com/user-attachments/assets/cc8e21c7-5d62-46b2-a8c7-7867abe16ea2" />
+<img width="1302" height="482" alt="image" src="https://github.com/user-attachments/assets/1ad6fb59-f760-4b40-960a-85c2841966e2" />
+
+```python
+nums = [1, 2, 3, 4, 5, 6]
+
+map(lambda x: x*2, nums)      → [2, 4, 6, 8, 10, 12]  # all transformed
+filter(lambda x: x%2==0, nums) → [2, 4, 6]              # only evens kept
+reduce(lambda x,y: x+y, nums)  → 21                     # all added together
+```
+<img width="1300" height="516" alt="image" src="https://github.com/user-attachments/assets/a25c8f9c-9635-4f54-8282-01b361954c43" />
+
 
 # Lambda learning~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##
 <img width="1648" height="632" alt="image" src="https://github.com/user-attachments/assets/f82ee5e7-bf15-4c11-94ff-410cbdcde1a5" />
