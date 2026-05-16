@@ -175,3 +175,4 @@ my_list = [1, 2, 3, 4, 5]
 print(sum_list(my_list))
 ```
 
+<img width="1042" height="398" alt="image" src="https://github.com/user-attachments/assets/64646033-84ce-4e5d-98ae-2ddf9532df4c" />
