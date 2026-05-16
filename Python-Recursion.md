@@ -161,7 +161,6 @@ Note: You can replace 'fibonacci' name with anything say (zz)
 <img width="1620" height="994" alt="image" src="https://github.com/user-attachments/assets/6ded9410-5190-48d2-9cb1-71baf1ebc02f" />
 <img width="1270" height="236" alt="image" src="https://github.com/user-attachments/assets/ec7d254c-f181-4f9b-8c46-abb3e3c7185c" />
 
-~~~~~~~~~~~~~~~~~~~~~~~~
 # Recursion with Lists
 <img width="1320" height="410" alt="image" src="https://github.com/user-attachments/assets/0f26f8e7-b5c7-48a3-9836-9f79b8e5b6e5" />
 
