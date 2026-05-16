@@ -22,6 +22,38 @@ print(x(5, 6, 2))
 ```
 <img width="720" height="180" alt="image" src="https://github.com/user-attachments/assets/cc7631d6-cb9d-4858-8373-cfab0d475cea" />
 
+# Why Use Lambda Function
+<img width="1820" height="700" alt="image" src="https://github.com/user-attachments/assets/b7b87248-6850-4433-b85a-799ae2b97861" />
+
+```python
+def myfunc(n):
+  return lambda a : a * n
+
+mydoubler = myfunc(2)
+
+print(mydoubler(11))
+```
+<img width="802" height="350" alt="image" src="https://github.com/user-attachments/assets/c62a1b62-52ac-4a4d-9271-4ffa7286dbfc" />
+<img width="1846" height="614" alt="image" src="https://github.com/user-attachments/assets/2a36170e-61f2-4192-866e-0038b33dfdfe" />
+
+```python
+def myfunc(n):
+    return lambda a: a * n
+```
+<img width="1334" height="264" alt="image" src="https://github.com/user-attachments/assets/a7d54483-a86a-47d0-8f32-10f7cc80c227" />
+
+```python
+myfunc(2)
+# n = 2
+# returns: lambda a: a * 2
+# so mydoubler IS this lambda function!
+```
+
+<img width="1658" height="534" alt="image" src="https://github.com/user-attachments/assets/6e72e6c2-f3d7-44d8-b78a-4c7838825fca" />
+<img width="1112" height="698" alt="image" src="https://github.com/user-attachments/assets/409fe401-7694-4845-afc4-fab2a7b02952" />
+<img width="1660" height="818" alt="image" src="https://github.com/user-attachments/assets/6c69d035-9df8-4385-bba6-69968f4fe2ce" />
+<img width="1640" height="1052" alt="image" src="https://github.com/user-attachments/assets/396f172c-3238-4e90-bf95-d7cf9d8ee001" />
+<img width="1272" height="228" alt="image" src="https://github.com/user-attachments/assets/a674fd52-a5cc-4c5c-bf99-918f36a89288" />
 
 # Lambda learning~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##
 <img width="1648" height="632" alt="image" src="https://github.com/user-attachments/assets/f82ee5e7-bf15-4c11-94ff-410cbdcde1a5" />
