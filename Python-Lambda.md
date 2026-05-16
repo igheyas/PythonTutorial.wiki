@@ -63,3 +63,44 @@ sorted(cars, key=lambda x: x["year"])
 → Ford(2005), VW(2011), BMW(2019)
 ```
 <img width="954" height="340" alt="image" src="https://github.com/user-attachments/assets/50e3de41-956a-408a-a3d9-35b20f471da9" />
+<img width="386" height="100" alt="image" src="https://github.com/user-attachments/assets/4d75dc3a-627f-43ea-879f-ea6ddb9e4f82" />
+
+```python
+nums = [1, 2, 3, 4, 5]
+doubled = list(map(lambda x: x * 2, nums))
+```
+<img width="986" height="206" alt="image" src="https://github.com/user-attachments/assets/cfc0edae-4d07-4aba-aa8d-6d32ef4099ca" />
+<img width="452" height="108" alt="image" src="https://github.com/user-attachments/assets/9a835f9b-33b6-4b70-8b84-3f8f347d06ed" />
+
+```python
+nums = [1, 2, 3, 4, 5, 6]
+evens = list(filter(lambda x: x % 2 == 0, nums))
+```
+<img width="908" height="206" alt="image" src="https://github.com/user-attachments/assets/9f43031c-4c75-46c2-bd74-50ddb3b8d1a4" />
+<img width="1604" height="776" alt="image" src="https://github.com/user-attachments/assets/387fd21b-08b1-45b8-9f56-3628aef18220" />
+
+```python
+# ❌ Cannot have multiple lines
+lambda x: 
+    y = x * 2      # SyntaxError!
+    return y
+
+# ❌ Cannot have statements
+lambda x: if x > 0: x   # SyntaxError!
+
+# ✅ Only ONE expression allowed
+lambda x: x * 2 if x > 0 else 0   # ✅ ternary is one expression
+```
+<img width="1460" height="602" alt="image" src="https://github.com/user-attachments/assets/285c3104-9ee5-44e0-85f1-666fa58fe62e" />
+
+```python
+f = lambda x: x * 2
+type(f)  → <class 'function'>
+```
+<img width="456" height="140" alt="image" src="https://github.com/user-attachments/assets/f7677424-6e4c-47b1-ad67-eaf8846f643d" />
+
+```python
+result = (lambda x, y: x if x > y else y)(10, 20)
+print(result)  → ?
+```
+<img width="872" height="166" alt="image" src="https://github.com/user-attachments/assets/e810b350-25e0-42d7-908e-bce18bedd0d4" />
