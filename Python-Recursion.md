@@ -176,3 +176,40 @@ print(sum_list(my_list))
 ```
 
 <img width="1042" height="398" alt="image" src="https://github.com/user-attachments/assets/64646033-84ce-4e5d-98ae-2ddf9532df4c" />
+
+<img width="686" height="182" alt="image" src="https://github.com/user-attachments/assets/ac064d56-65f7-44ea-aadd-3dd325349086" />
+
+```python
+def find_max(numbers):
+  if len(numbers) == 1:
+    return numbers[0]
+  else:
+    max_of_rest = find_max(numbers[1:])
+    return numbers[0] if numbers[0] > max_of_rest else max_of_rest
+
+my_list = [3, 7, 2, 9, 1]
+print(find_max(my_list))
+```
+<img width="1218" height="656" alt="image" src="https://github.com/user-attachments/assets/a7447142-dadd-40fc-8022-93169eb89a70" />
+<img width="1618" height="860" alt="image" src="https://github.com/user-attachments/assets/255df209-8add-4892-82a6-76b77ed6682a" />
+<img width="1432" height="846" alt="image" src="https://github.com/user-attachments/assets/1cfd8d7f-798e-4263-a29a-472e822fc34d" />
+<img width="1396" height="972" alt="image" src="https://github.com/user-attachments/assets/f9e20db3-2772-485f-a878-7da1227b919e" />
+<img width="1552" height="956" alt="image" src="https://github.com/user-attachments/assets/2f528606-fb0c-46e0-b444-b2e30df6b059" />
+
+# Recursion Depth Limit
+<img width="1478" height="420" alt="image" src="https://github.com/user-attachments/assets/6e3c1075-cbac-414b-b597-cee22af924f1" />
+
+```python
+import sys
+print(sys.getrecursionlimit())
+```
+<img width="608" height="178" alt="image" src="https://github.com/user-attachments/assets/332487e3-fb41-4da3-8c69-65f6ea6f49de" />
+<img width="1406" height="226" alt="image" src="https://github.com/user-attachments/assets/1474c9c3-2bcc-46be-bb1b-f40c31625a18" />
+
+```python
+import sys
+sys.setrecursionlimit(2000)
+print(sys.getrecursionlimit())
+```
+
+<img width="672" height="206" alt="image" src="https://github.com/user-attachments/assets/df9c562a-60b6-4765-8224-475fcdf83565" />
