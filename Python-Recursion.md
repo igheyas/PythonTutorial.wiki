@@ -162,3 +162,17 @@ Note: You can replace 'fibonacci' name with anything say (zz)
 <img width="1270" height="236" alt="image" src="https://github.com/user-attachments/assets/ec7d254c-f181-4f9b-8c46-abb3e3c7185c" />
 
 ~~~~~~~~~~~~~~~~~~~~~~~~
+# Recursion with Lists
+<img width="1320" height="410" alt="image" src="https://github.com/user-attachments/assets/0f26f8e7-b5c7-48a3-9836-9f79b8e5b6e5" />
+
+```python
+def sum_list(numbers):
+  if len(numbers) == 0:
+    return 0
+  else:
+    return numbers[0] + sum_list(numbers[1:])
+
+my_list = [1, 2, 3, 4, 5]
+print(sum_list(my_list))
+```
+<img width="1042" height="398" alt="image" src="https://github.com/user-attachments/assets/df8f132c-7c4f-443c-819f-4342eb683b96" />
