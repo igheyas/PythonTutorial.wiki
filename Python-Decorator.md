@@ -42,7 +42,25 @@ print(otherfunction())
 ```
 <img width="594" height="480" alt="image" src="https://github.com/user-attachments/assets/86105a7b-edc7-4525-979c-379b75134a98" />
 
-# EXPLANATION 
+# Arguments in the Decorated Function
+<img width="1662" height="456" alt="image" src="https://github.com/user-attachments/assets/3a320d6c-58cb-4ee9-8710-d6803483c5d3" />
+
+```python
+def changecase(func):
+  def myinner(x):
+    return func(x).upper()
+  return myinner
+
+@changecase
+def myfunction(nam):
+  return "Hello " + nam
+
+print(myfunction("John"))
+
+```
+<img width="632" height="336" alt="image" src="https://github.com/user-attachments/assets/db92a2c9-56db-4056-bf6a-b7f80a5fac80" />
+
+# EXPLANATION ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <img width="1752" height="668" alt="image" src="https://github.com/user-attachments/assets/d9ec1109-ebda-47b7-bcb1-c8863f3667ae" />
 <img width="1478" height="716" alt="image" src="https://github.com/user-attachments/assets/08cbe067-3e57-4322-a870-0aae64980e4a" />
 <img width="1652" height="446" alt="image" src="https://github.com/user-attachments/assets/b0f39eb4-115d-428e-8811-b2a176f7e27f" />
