@@ -177,6 +177,39 @@ reduce(lambda x,y: x+y, nums)  → 21                     # all added together
 ```
 <img width="1300" height="516" alt="image" src="https://github.com/user-attachments/assets/a25c8f9c-9635-4f54-8282-01b361954c43" />
 
+#Lambda with Built-in Functions
+<img width="1362" height="594" alt="image" src="https://github.com/user-attachments/assets/4b5acb13-8dc7-4af8-a5bd-c28bed0d45a9" />
+
+```python
+numbers = [1, 2, 3, 4, 5]
+doubled = list(map(lambda x: x * 2, numbers))
+print(doubled)
+```
+<img width="812" height="198" alt="image" src="https://github.com/user-attachments/assets/7240834e-2a81-4430-adc4-c895f71d4bc8" />
+<img width="1220" height="446" alt="image" src="https://github.com/user-attachments/assets/da18874b-aa3e-4245-b0d5-a6ac8ea2556f" />
+
+```python
+numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+odd_numbers = list(filter(lambda x: x % 2 != 0, numbers))
+print(odd_numbers)
+```
+<img width="1000" height="218" alt="image" src="https://github.com/user-attachments/assets/352da18e-1fa3-4841-9c55-35ac5edf4af9" />
+<img width="1154" height="428" alt="image" src="https://github.com/user-attachments/assets/d860e39a-a54c-4d4a-8091-c4ebd86904c8" />
+
+```python
+students = [("Emil", 25), ("Tobias", 22), ("Linus", 28)]
+sorted_students = sorted(students, key=lambda x: x[1])
+print(sorted_students)
+```
+<img width="934" height="214" alt="image" src="https://github.com/user-attachments/assets/712e8934-2302-4c35-b915-08ee461221df" />
+<img width="592" height="222" alt="image" src="https://github.com/user-attachments/assets/353d6683-fcb5-4774-a7f6-6f4e8e197181" />
+
+```python
+words = ["apple", "pie", "banana", "cherry"]
+sorted_words = sorted(words, key=lambda x: len(x))
+print(sorted_words)
+```
+<img width="858" height="238" alt="image" src="https://github.com/user-attachments/assets/bbeaf9f8-04cd-4b15-9ea2-9c337198f6e2" />
 
 # Lambda learning~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##
 <img width="1648" height="632" alt="image" src="https://github.com/user-attachments/assets/f82ee5e7-bf15-4c11-94ff-410cbdcde1a5" />
