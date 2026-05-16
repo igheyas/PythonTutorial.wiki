@@ -60,6 +60,71 @@ print(myfunction("John"))
 ```
 <img width="632" height="336" alt="image" src="https://github.com/user-attachments/assets/db92a2c9-56db-4056-bf6a-b7f80a5fac80" />
 
+# *args and **kwargs
+
+<img width="2030" height="656" alt="image" src="https://github.com/user-attachments/assets/9a023d96-649c-4163-bfab-582bf1826173" />
+
+```python
+def changecase(func):
+  def myinner(*args, **kwargs):
+    return func(*args, **kwargs).upper()
+  return myinner
+
+@changecase
+def myfunction(nam):
+  return "Hello " + nam
+
+print(myfunction("John"))
+```
+<img width="658" height="318" alt="image" src="https://github.com/user-attachments/assets/342644ad-89c9-4fbc-b224-821930cd7539" />
+
+# Decorator With Arguments
+<img width="1590" height="406" alt="image" src="https://github.com/user-attachments/assets/aea94b26-12ce-43d2-be2b-3cc8e206eb2b" />
+
+```python
+def changecase(n):
+  def changecase(func):
+    def myinner():
+      if n == 1:
+        a = func().lower()
+      else:
+        a = func().upper()
+      return a
+    return myinner
+  return changecase
+
+@changecase(1)
+def myfunction():
+  return "Hello Linus"
+
+print(myfunction())
+```
+<img width="538" height="484" alt="image" src="https://github.com/user-attachments/assets/958f56d1-e4d0-40cf-b293-76a94b96f638" />
+
+#Multiple Decorators
+<img width="1218" height="558" alt="image" src="https://github.com/user-attachments/assets/215fbb1e-958d-45ed-b1e5-81f33b64d785" />
+
+```python
+def changecase(func):
+  def myinner():
+    return func().upper()
+  return myinner
+
+def addgreeting(func):
+  def myinner():
+    return "Hello " + func() + " Have a good day!"
+  return myinner
+
+@changecase
+@addgreeting
+def myfunction():
+  return "Tobias"
+
+print(myfunction())
+```
+<img width="702" height="486" alt="image" src="https://github.com/user-attachments/assets/12b0a77d-e18b-4b87-b57d-de49f190ba6a" />
+
+
 # EXPLANATION ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <img width="1752" height="668" alt="image" src="https://github.com/user-attachments/assets/d9ec1109-ebda-47b7-bcb1-c8863f3667ae" />
 <img width="1478" height="716" alt="image" src="https://github.com/user-attachments/assets/08cbe067-3e57-4322-a870-0aae64980e4a" />
