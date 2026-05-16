@@ -20,6 +20,7 @@ print(x(5, 6))
 x = lambda a, b, c : a + b + c
 print(x(5, 6, 2))
 ```
+<img width="720" height="180" alt="image" src="https://github.com/user-attachments/assets/cc7631d6-cb9d-4858-8373-cfab0d475cea" />
 
 
 # Lambda learning~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##
