@@ -30,6 +30,53 @@ for num in count_up_to(5):
 <img width="620" height="516" alt="image" src="https://github.com/user-attachments/assets/d8a39ad8-a2b5-4e5e-92db-f3303544989d" />
 <img width="1514" height="168" alt="image" src="https://github.com/user-attachments/assets/a55a3443-0987-4cb0-835b-527e99e8a025" />
 
+# Generators Saves Memory
+<img width="1684" height="534" alt="image" src="https://github.com/user-attachments/assets/e479f351-0783-48e8-bddc-91a43c55e05d" />
+
+```python
+def large_sequence(n):
+  for i in range(n):
+    yield i
+
+# This doesn't create a million numbers in memory
+gen = large_sequence(1000000)
+print(next(gen))
+print(next(gen))
+print(next(gen))
+```
+<img width="1550" height="620" alt="image" src="https://github.com/user-attachments/assets/c0cff0c9-c61d-4401-ba7d-ede500b36dd4" />
+
+#Using next() with Generators
+<img width="1116" height="362" alt="image" src="https://github.com/user-attachments/assets/210beeba-4c48-4856-84bd-be85c83551e4" />
+
+```python
+def simple_gen():
+  yield "Emil"
+  yield "Tobias"
+  yield "Linus"
+
+gen = simple_gen()
+print(next(gen))
+print(next(gen))
+print(next(gen))
+```
+<img width="1564" height="416" alt="image" src="https://github.com/user-attachments/assets/54c935c9-a28a-458c-9ac1-0ce311efe9d1" />
+<img width="1726" height="282" alt="image" src="https://github.com/user-attachments/assets/4cb164cd-e3e4-41dd-b3bd-d8a86e2ae18a" />
+
+```python
+def simple_gen():
+  yield 1
+  yield 2
+
+gen = simple_gen()
+print(next(gen))
+print(next(gen))
+print(next(gen)) # This will raise StopIteration
+```
+<img width="1868" height="442" alt="image" src="https://github.com/user-attachments/assets/6a1eff23-2ea0-47a0-865d-cce2d103bf3f" />
+
+# Generator Expressions
+
 # LEARNING
 # Teacher: G
 <img width="1784" height="714" alt="image" src="https://github.com/user-attachments/assets/7758ce2d-846b-4761-8ef0-3e325883bfdc" />
