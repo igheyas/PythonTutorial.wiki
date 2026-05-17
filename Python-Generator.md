@@ -77,6 +77,68 @@ print(next(gen)) # This will raise StopIteration
 
 # Generator Expressions
 
+<img width="1830" height="438" alt="image" src="https://github.com/user-attachments/assets/2ae70b19-76d9-4afd-bf2b-c64830d0ff65" />
+
+```python
+# List comprehension - creates a list
+list_comp = [x * x for x in range(5)]
+print(list_comp)
+
+# Generator expression - creates a generator
+gen_exp = (x * x for x in range(5))
+print(gen_exp)
+print(list(gen_exp))
+```
+<img width="2160" height="542" alt="image" src="https://github.com/user-attachments/assets/99a73624-45a5-4f67-8cda-dd0030f6aa49" />
+<img width="750" height="204" alt="image" src="https://github.com/user-attachments/assets/4c9e0cbc-9881-44a0-b85b-053dd57e3a35" />
+
+```python
+# Calculate sum of squares without creating a list
+total = sum(x * x for x in range(10))
+print(total)
+```
+<img width="1762" height="302" alt="image" src="https://github.com/user-attachments/assets/a516617c-f652-4116-a3e0-c06c7376f3ea" />
+
+# Fibonacci Sequence Generator
+<img width="1300" height="502" alt="image" src="https://github.com/user-attachments/assets/c90b3508-01a6-4dff-a532-10e60c69653d" />
+
+```python
+def fibonacci():
+  a, b = 0, 1
+  while True:
+    yield a
+    a, b = b, a + b
+
+# Get first 100 Fibonacci numbers
+gen = fibonacci()
+for _ in range(100):
+  print(next(gen))
+```
+<img width="1218" height="1028" alt="image" src="https://github.com/user-attachments/assets/5ee63f1c-096a-43aa-b2db-62593778f0c3" />
+<img width="1364" height="794" alt="image" src="https://github.com/user-attachments/assets/4df85d32-16ab-48b0-aafa-0dd06951ed58" />
+<img width="1666" height="502" alt="image" src="https://github.com/user-attachments/assets/968502ca-0ed7-4564-a656-7bd60e82ee7e" />
+<img width="1246" height="448" alt="image" src="https://github.com/user-attachments/assets/3e82233e-07a4-4dce-889f-56dbe04ba3be" />
+<img width="1434" height="616" alt="image" src="https://github.com/user-attachments/assets/0c63130d-315e-4c02-b606-c9e8dc66d5fb" />
+<img width="1576" height="726" alt="image" src="https://github.com/user-attachments/assets/a880bc62-bdc7-476b-b392-0797f480a939" />
+<img width="1606" height="726" alt="image" src="https://github.com/user-attachments/assets/259a837f-fc2f-41a5-903f-3bc6490b9861" />
+<img width="1644" height="866" alt="image" src="https://github.com/user-attachments/assets/12223fe2-49c4-4355-919b-a2d4b163ffa0" />
+<img width="1530" height="700" alt="image" src="https://github.com/user-attachments/assets/cda7ddfe-b7b1-4324-bd96-afd812b621da" />
+<img width="1064" height="434" alt="image" src="https://github.com/user-attachments/assets/b4b40ddb-f86a-4065-9a5d-3e3b65d179fe" />
+<img width="1586" height="704" alt="image" src="https://github.com/user-attachments/assets/5ecc26ea-ec09-46a6-a378-85f2d3a1eb0a" />
+<img width="1466" height="712" alt="image" src="https://github.com/user-attachments/assets/7eab2ac8-3724-4839-a083-dcb5aef5448f" />
+<img width="1658" height="326" alt="image" src="https://github.com/user-attachments/assets/94d990c4-7087-4c5c-9110-0abe4904cdcc" />
+<img width="1610" height="856" alt="image" src="https://github.com/user-attachments/assets/48cb0808-e291-4990-9b19-df96bd7bbdb7" />
+<img width="1292" height="646" alt="image" src="https://github.com/user-attachments/assets/3c7509cf-fb72-4add-8599-ae77a1a77099" />
+<img width="1624" height="750" alt="image" src="https://github.com/user-attachments/assets/04ccb201-7eea-4ed6-b585-4ddbfcad90f2" />
+<img width="1626" height="464" alt="image" src="https://github.com/user-attachments/assets/6a330599-3ac2-465e-9dbe-124f8b9b40ed" />
+<img width="1506" height="736" alt="image" src="https://github.com/user-attachments/assets/dcd83aae-d4a9-48a8-b8cb-1e7a7db6d756" />
+<img width="1390" height="478" alt="image" src="https://github.com/user-attachments/assets/0cdf068a-8a85-403b-8bae-49248ce82f54" />
+<img width="1552" height="462" alt="image" src="https://github.com/user-attachments/assets/f5a846f3-0917-4157-92c7-653f9c6d68c3" />
+<img width="1598" height="692" alt="image" src="https://github.com/user-attachments/assets/a1a11787-a983-4b67-ba2f-a5111044f9d7" />
+<img width="1624" height="686" alt="image" src="https://github.com/user-attachments/assets/d1b2b1a0-84e6-4902-a83c-43c7650bb665" />
+<img width="1812" height="748" alt="image" src="https://github.com/user-attachments/assets/76fd2fce-4fc2-4ed3-a713-ccc79ccec8a5" />
+<img width="1634" height="240" alt="image" src="https://github.com/user-attachments/assets/e4613509-1a22-4772-9d88-f34bb3c8bc74" />
+
 # LEARNING
 # Teacher: G
 <img width="1784" height="714" alt="image" src="https://github.com/user-attachments/assets/7758ce2d-846b-4761-8ef0-3e325883bfdc" />
