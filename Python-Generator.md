@@ -1,7 +1,7 @@
 
 
 
-~~~~~~~~~~~~~~~~~~~~~LEARNING~~~~~~~~~~~~~~~~~~~~~~~~~~
+# LEARNING
 # Teacher: G
 <img width="1784" height="714" alt="image" src="https://github.com/user-attachments/assets/7758ce2d-846b-4761-8ef0-3e325883bfdc" />
 <img width="1648" height="550" alt="image" src="https://github.com/user-attachments/assets/a6bce851-9eb6-4714-ba6a-bb0c61ce1330" />
@@ -17,7 +17,7 @@ def donut_chef():
     
     print("Cooking donut #3...")
     yield "🍩 Jelly Donut"
-
+```
 # 1. Create the generator object
 chef = donut_chef() 
 print("Chef is ready, but hasn't started cooking yet.")
