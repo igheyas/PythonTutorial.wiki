@@ -1,5 +1,34 @@
 
+<img width="1842" height="558" alt="image" src="https://github.com/user-attachments/assets/a015fa8e-5a54-45ab-a485-078ca362d2e6" />
 
+```python
+def my_generator():
+  yield 1
+  yield 2
+  yield 3
+
+for value in my_generator():
+  print(value)
+```
+<img width="810" height="406" alt="image" src="https://github.com/user-attachments/assets/58a0b5c3-3d81-4a8c-8f03-cc1a559bd096" />
+<img width="1226" height="284" alt="image" src="https://github.com/user-attachments/assets/97b236dc-f3d9-444a-9ed3-5002aa509845" />
+
+# The Yield Keyword
+<img width="1994" height="518" alt="image" src="https://github.com/user-attachments/assets/835d11fc-df7d-4e36-a8f6-f8aacc58c551" />
+
+```python
+def count_up_to(n):
+  count = 1
+  while count <= n:
+    yield count
+    count += 1
+
+for num in count_up_to(5):
+  print(num)
+```
+
+<img width="620" height="516" alt="image" src="https://github.com/user-attachments/assets/d8a39ad8-a2b5-4e5e-92db-f3303544989d" />
+<img width="1514" height="168" alt="image" src="https://github.com/user-attachments/assets/a55a3443-0987-4cb0-835b-527e99e8a025" />
 
 # LEARNING
 # Teacher: G
