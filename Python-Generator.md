@@ -360,3 +360,61 @@ print(atm.send(-10)) # Sent -10. Balance is now 60. Output: 60
 ```
 
 <img width="1510" height="188" alt="image" src="https://github.com/user-attachments/assets/b41a62dd-ce2c-41b4-81fa-a847cd5a73c3" />
+
+# Teacher: CL
+<img width="1838" height="1110" alt="image" src="https://github.com/user-attachments/assets/f7cce98c-24f1-45bc-9d7f-4983f6b24a8d" />
+<img width="1208" height="664" alt="image" src="https://github.com/user-attachments/assets/6e1ac93e-04d4-4efa-9789-2420a331970c" />
+<img width="1418" height="832" alt="image" src="https://github.com/user-attachments/assets/55400d1a-4936-4dbb-bcd3-1754abd658d7" />
+<img width="1346" height="906" alt="image" src="https://github.com/user-attachments/assets/0adf74dc-83ec-4f2a-ba47-0e61ed7094b8" />
+<img width="1532" height="838" alt="image" src="https://github.com/user-attachments/assets/387a9615-c3b9-42b2-a493-b509e8f27a5e" />
+
+<img width="1268" height="688" alt="image" src="https://github.com/user-attachments/assets/ba7a2e92-0f0c-4dbb-bb2d-b85d4a306e1b" />
+
+```python
+def accumulator():
+    total = 0
+    while True:
+        value = yield total    # yields current total, receives new value
+        total += value
+
+gen = accumulator()
+next(gen)              # prime
+
+gen.send(10)   → 10   # total = 0 + 10
+gen.send(20)   → 30   # total = 10 + 20
+gen.send(5)    → 35   # total = 30 + 5
+```
+<img width="1346" height="658" alt="image" src="https://github.com/user-attachments/assets/3cfecd76-749e-4179-b678-a10331451b91" />
+
+# Teacher CP
+<img width="1828" height="1134" alt="image" src="https://github.com/user-attachments/assets/1b76f326-6438-4bfa-b1a4-b7986d98693d" />
+
+<img width="1760" height="502" alt="image" src="https://github.com/user-attachments/assets/d6e2aaf7-9542-4afc-8185-7c580583fc3a" />
+<img width="1274" height="876" alt="image" src="https://github.com/user-attachments/assets/1f3c01da-b728-4c7e-ae66-d7e6ee1b073e" />
+<img width="1290" height="956" alt="image" src="https://github.com/user-attachments/assets/e5d1e9d6-a710-4fd6-8b71-314079745cb0" />
+<img width="1560" height="810" alt="image" src="https://github.com/user-attachments/assets/dafb0fda-4bda-49d9-9fd5-e51893ede051" />
+<img width="1620" height="1164" alt="image" src="https://github.com/user-attachments/assets/5c7025e8-d64a-4371-a87b-385a15ce36bb" />
+<img width="1620" height="778" alt="image" src="https://github.com/user-attachments/assets/b2b118e2-4e1b-4fad-9529-c154e27bf603" />
+<img width="1648" height="506" alt="image" src="https://github.com/user-attachments/assets/dc84024c-1ea7-4e9d-9c69-0cfbeff6668d" />
+<img width="1618" height="992" alt="image" src="https://github.com/user-attachments/assets/898c82a6-34f2-437f-ad3e-305905caac87" />
+<img width="1232" height="746" alt="image" src="https://github.com/user-attachments/assets/87a36ba3-b888-495b-816c-904dba445562" />
+
+# Teacher CH
+<img width="1988" height="1104" alt="image" src="https://github.com/user-attachments/assets/af99649e-7341-44a0-a91c-21a742ae17a1" />
+<img width="1086" height="1162" alt="image" src="https://github.com/user-attachments/assets/2601cfbb-0923-409d-be50-3037841acd12" />
+<img width="1014" height="812" alt="image" src="https://github.com/user-attachments/assets/42092e5b-77d0-4da6-a48a-4eb6d6b4dd5c" />
+<img width="1176" height="800" alt="image" src="https://github.com/user-attachments/assets/af7b29d3-60be-48b8-b279-37c0925bc1db" />
+<img width="782" height="638" alt="image" src="https://github.com/user-attachments/assets/9c580643-6699-47d8-8999-9abf6d9e3cd0" />
+<img width="838" height="780" alt="image" src="https://github.com/user-attachments/assets/427458c7-b8f6-4a0b-960f-756528f36793" />
+<img width="794" height="1040" alt="image" src="https://github.com/user-attachments/assets/987c6e06-1c06-4432-8ed9-aff2d71d881b" />
+<img width="1060" height="888" alt="image" src="https://github.com/user-attachments/assets/56c17dc3-f1b9-4fca-9131-069a987116e3" />
+<img width="960" height="1072" alt="image" src="https://github.com/user-attachments/assets/d2c6dc11-b71f-493b-9f15-0b487b562765" />
+<img width="1206" height="922" alt="image" src="https://github.com/user-attachments/assets/279fc623-50cc-43df-9263-f28e2e6ed151" />
+<img width="778" height="716" alt="image" src="https://github.com/user-attachments/assets/aeec4100-9c64-4274-8bbd-83f684abc3a7" />
+<img width="838" height="910" alt="image" src="https://github.com/user-attachments/assets/6dfb3848-9ac1-4097-aef5-cccd7b3062c2" />
+<img width="968" height="742" alt="image" src="https://github.com/user-attachments/assets/9e482dfc-e6ca-40bc-b9c8-e3caefe0ca42" />
+<img width="1290" height="1024" alt="image" src="https://github.com/user-attachments/assets/e50d3650-3562-44a8-b155-0bc8a053e6ed" />
+<img width="1162" height="586" alt="image" src="https://github.com/user-attachments/assets/3ac4fb04-7721-4aa4-a6a0-29c885df68b5" />
+<img width="1042" height="852" alt="image" src="https://github.com/user-attachments/assets/cc7005fd-1940-40fb-b4c4-68627e7f67d7" />
+<img width="868" height="822" alt="image" src="https://github.com/user-attachments/assets/a9e46809-4658-4150-8bd2-ad055eefe574" />
+<img width="1336" height="1052" alt="image" src="https://github.com/user-attachments/assets/39589810-bcd9-4700-a77c-b5b075c9d11f" />
