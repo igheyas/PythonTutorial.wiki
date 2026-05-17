@@ -783,3 +783,17 @@ pd.pivot_table(df, values="BMI", index='Pregnancies',
 df[['BMI', 'Glucose']].plot.line()
 ```
 <img width="1244" height="964" alt="image" src="https://github.com/user-attachments/assets/fc1f5b57-c1fb-422a-b2d1-daf9acda84d9" />
+<img width="1390" height="158" alt="image" src="https://github.com/user-attachments/assets/4870c283-e279-41e1-be14-030d78dac6c0" />
+
+```python
+df.plot.line(subplots=True)
+```
+<img width="1324" height="962" alt="image" src="https://github.com/user-attachments/assets/399c7801-a740-4bc2-9e0e-e6e70e38a655" />
+
+# Bar plots in Pandas
+<img width="1450" height="258" alt="image" src="https://github.com/user-attachments/assets/407065da-ace8-409b-a18d-7dc327f737d8" />
+
+```python
+df['Outcome'].value_counts().plot.bar()
+```
+<img width="1418" height="934" alt="image" src="https://github.com/user-attachments/assets/f3b20877-87e0-426f-af44-2cf696d1a6b4" />
