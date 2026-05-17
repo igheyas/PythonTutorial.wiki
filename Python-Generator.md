@@ -418,3 +418,11 @@ gen.send(5)    → 35   # total = 30 + 5
 <img width="1042" height="852" alt="image" src="https://github.com/user-attachments/assets/cc7005fd-1940-40fb-b4c4-68627e7f67d7" />
 <img width="868" height="822" alt="image" src="https://github.com/user-attachments/assets/a9e46809-4658-4150-8bd2-ad055eefe574" />
 <img width="1336" height="1052" alt="image" src="https://github.com/user-attachments/assets/39589810-bcd9-4700-a77c-b5b075c9d11f" />
+<img width="1368" height="1170" alt="image" src="https://github.com/user-attachments/assets/8ad24141-bef3-46b6-9d38-7c2fa064920e" />
+<img width="1390" height="834" alt="image" src="https://github.com/user-attachments/assets/08495379-8f17-455f-804a-2653c2eb4871" />
+<img width="744" height="796" alt="image" src="https://github.com/user-attachments/assets/87d0a5c2-f32c-466d-9b75-765107b5267e" />
+<img width="934" height="658" alt="image" src="https://github.com/user-attachments/assets/e5cb395d-2c68-48e5-99b4-e65eb9900380" />
+<img width="1286" height="1132" alt="image" src="https://github.com/user-attachments/assets/510bbc9f-c550-4d5f-9edc-f1813453cf4c" />
+<img width="1160" height="1036" alt="image" src="https://github.com/user-attachments/assets/8039d1ea-0275-4020-8397-3452c2312d3c" />
+<img width="1040" height="960" alt="image" src="https://github.com/user-attachments/assets/9cc0dccf-5817-4128-8356-a5226a7e0a20" />
+<img width="950" height="656" alt="image" src="https://github.com/user-attachments/assets/fedc5636-5a55-4beb-8531-8dc18becd000" />
