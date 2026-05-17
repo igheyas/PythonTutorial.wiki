@@ -1,4 +1,4 @@
-
+Source: https://www.w3schools.com/python/python_generators.asp
 <img width="1842" height="558" alt="image" src="https://github.com/user-attachments/assets/a015fa8e-5a54-45ab-a485-078ca362d2e6" />
 
 ```python
@@ -311,3 +311,52 @@ sum(gen())    → 6            # works directly!
 
 <img width="486" height="102" alt="image" src="https://github.com/user-attachments/assets/b831d6ad-8f10-406b-9690-2e1601c795d0" />
 <img width="1232" height="478" alt="image" src="https://github.com/user-attachments/assets/3a54ca09-12b4-464e-a1d7-2fd82ba26cc1" />
+
+# Generator send method Learning
+## Teacher G:
+<img width="1838" height="1086" alt="image" src="https://github.com/user-attachments/assets/a0739641-711e-40dd-93f8-89717c00902e" />
+
+<img width="1584" height="602" alt="image" src="https://github.com/user-attachments/assets/c3a0a195-2f18-4b35-b68f-da3ed00b9c47" />
+<img width="1860" height="962" alt="image" src="https://github.com/user-attachments/assets/93573d3f-22b0-4cdc-9ec9-62627f9fff70" />
+
+```python
+gen = echo_generator()
+next(gen)  # Prime the generator
+```
+<img width="1850" height="590" alt="image" src="https://github.com/user-attachments/assets/b05ea257-dab8-403d-af03-80df9f92b2dc" />
+
+```python
+gen.send("Hello")
+```
+<img width="1494" height="462" alt="image" src="https://github.com/user-attachments/assets/5f69c79b-cb3e-44db-806f-ba9307c61a99" />
+
+```python
+print("Received:", "Hello")  # Prints: Received: Hello
+```
+<img width="1584" height="498" alt="image" src="https://github.com/user-attachments/assets/55bb1566-90b8-42f1-a435-860807365fc2" />
+
+```python
+gen.send("World")
+```
+<img width="1316" height="510" alt="image" src="https://github.com/user-attachments/assets/acb8dfc7-9a04-4904-8f15-e787c5d53287" />
+<img width="1672" height="356" alt="image" src="https://github.com/user-attachments/assets/8a52033f-5a6a-4c0a-b6fd-b414bea89d7b" />
+
+```python
+def bank_account():
+    balance = 0
+    while True:
+        # Pushes out the current balance, pauses, and waits for a transaction amount
+        transaction = yield balance 
+        
+        if transaction is not None:
+            balance += transaction
+
+atm = bank_account()
+print(next(atm))     # Output: 0  (Primed, shows initial balance)
+
+print(atm.send(50))  # Sent 50. Balance is now 50. Output: 50
+print(atm.send(20))  # Sent 20. Balance is now 70. Output: 70
+print(atm.send(-10)) # Sent -10. Balance is now 60. Output: 60
+```
+
+<img width="1510" height="188" alt="image" src="https://github.com/user-attachments/assets/b41a62dd-ce2c-41b4-81fa-a847cd5a73c3" />
