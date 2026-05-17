@@ -797,3 +797,4 @@ df.plot.line(subplots=True)
 df['Outcome'].value_counts().plot.bar()
 ```
 <img width="1418" height="934" alt="image" src="https://github.com/user-attachments/assets/f3b20877-87e0-426f-af44-2cf696d1a6b4" />
+<img width="1500" height="650" alt="image" src="https://github.com/user-attachments/assets/293d8a7e-0d6e-410a-b22c-9792f051d67a" />
