@@ -139,6 +139,22 @@ for _ in range(100):
 <img width="1812" height="748" alt="image" src="https://github.com/user-attachments/assets/76fd2fce-4fc2-4ed3-a713-ccc79ccec8a5" />
 <img width="1634" height="240" alt="image" src="https://github.com/user-attachments/assets/e4613509-1a22-4772-9d88-f34bb3c8bc74" />
 
+# Generator Method: send() method
+<img width="1190" height="608" alt="image" src="https://github.com/user-attachments/assets/6c4134c8-7833-49d8-9716-631b8ec9112b" />
+
+```python
+def echo_generator():
+  while True:
+    received = yield
+    print("Received:", received)
+
+gen = echo_generator()
+next(gen) # Prime the generator
+gen.send("Hello")
+gen.send("World")
+```
+<img width="1096" height="856" alt="image" src="https://github.com/user-attachments/assets/cc078809-42a5-422a-b2f1-7f89800566f2" />
+
 # LEARNING
 # Teacher: G
 <img width="1784" height="714" alt="image" src="https://github.com/user-attachments/assets/7758ce2d-846b-4761-8ef0-3e325883bfdc" />
