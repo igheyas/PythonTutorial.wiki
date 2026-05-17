@@ -12,6 +12,8 @@ Source:https://www.w3schools.com/python/python_functions.asp
 
 6.[Python Recursion](https://github.com/igheyas/PythonTutorial/wiki/Python-Recursion)
 
+7. [Python Generator](https://github.com/igheyas/PythonTutorial/wiki/Python-Generator)
+
 <img width="1484" height="902" alt="image" src="https://github.com/user-attachments/assets/8da01fa0-0254-469a-823e-574b3aae1e91" />
 
 ```python
