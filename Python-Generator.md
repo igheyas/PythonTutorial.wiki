@@ -444,6 +444,22 @@ gen.send(5)    → 35   # total = 30 + 5
 <img width="950" height="656" alt="image" src="https://github.com/user-attachments/assets/fedc5636-5a55-4beb-8531-8dc18becd000" />
 
 # Close Method
+<img width="870" height="388" alt="image" src="https://github.com/user-attachments/assets/e51834a8-adaa-47c3-b0b4-0c105a3ad920" />
+
+```python
+def my_gen():
+  try:
+    yield 1
+    yield 2
+    yield 3
+  finally:
+    print("Generator closed")
+
+gen = my_gen()
+print(next(gen))
+gen.close()
+```
+<img width="808" height="646" alt="image" src="https://github.com/user-attachments/assets/2fc17d11-a7a8-4397-a45a-15a4b1d113bb" />
 
 # Learning--Close method
 ## Teacher: G
