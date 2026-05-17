@@ -4,6 +4,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Intro](https://github.com/igheyas/PythonTutorial/wiki/Python-Intro)
 
+[Python Getting Started](https://github.com/igheyas/PythonTutorial/wiki/Python-Getting-Started)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
