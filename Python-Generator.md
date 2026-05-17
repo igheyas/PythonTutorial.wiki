@@ -118,6 +118,58 @@ next(gen)  → prints "Done", raises StopIteration
 <img width="1186" height="254" alt="image" src="https://github.com/user-attachments/assets/0d4b9b6f-b427-46af-aad7-21390f14a290" />
 
 ```python
+def countdown(n):
+    while n > 0:
+        yield n
+        n -= 1
 
+for num in countdown(5):
+    print(num)
+→ 5
+  4
+  3
+  2
+  1
 
 ```
+<img width="692" height="512" alt="image" src="https://github.com/user-attachments/assets/aac6c82c-cf8c-4a73-bb5c-2751b6d1f328" />
+<img width="1152" height="214" alt="image" src="https://github.com/user-attachments/assets/e39303d6-7e2f-4c70-87e2-63e1617effd9" />
+
+```python
+# List comprehension — stores ALL values immediately
+squares_list = [x**2 for x in range(10)]    # uses memory
+
+# Generator expression — produces values one at a time
+squares_gen  = (x**2 for x in range(10))    # uses minimal memory
+#               ↑ parentheses instead of square brackets!
+```
+<img width="790" height="134" alt="image" src="https://github.com/user-attachments/assets/c36ec49f-73c9-45d5-8712-ba04403f0d96" />
+
+```python
+# Bad — loads entire file into memory
+def read_file(filename):
+    with open(filename) as f:
+        return f.readlines()    # ALL lines in memory!
+
+# Good — reads one line at a time
+def read_file(filename):
+    with open(filename) as f:
+        for line in f:
+            yield line          # one line at a time ✅
+```
+<img width="480" height="114" alt="image" src="https://github.com/user-attachments/assets/a2b0f415-925d-4f34-91d1-2e585be6335a" />
+
+```python
+def gen():
+    yield 1
+    yield 2
+    yield 3
+
+list(gen())   → [1, 2, 3]   # converts to list
+tuple(gen())  → (1, 2, 3)   # converts to tuple
+sum(gen())    → 6            # works directly!
+```
+<img width="1332" height="784" alt="image" src="https://github.com/user-attachments/assets/6d956c75-7696-414b-b4e7-61f02dc338a8" />
+
+<img width="486" height="102" alt="image" src="https://github.com/user-attachments/assets/b831d6ad-8f10-406b-9690-2e1601c795d0" />
+<img width="1232" height="478" alt="image" src="https://github.com/user-attachments/assets/3a54ca09-12b4-464e-a1d7-2fd82ba26cc1" />
