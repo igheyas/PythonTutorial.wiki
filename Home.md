@@ -2,6 +2,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Google Colab Open](https://github.com/igheyas/PythonTutorial/wiki/Google-colab-file-open)
 
+[Python Intro](https://github.com/igheyas/PythonTutorial/wiki/Python-Intro)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
