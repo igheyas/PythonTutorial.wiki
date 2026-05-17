@@ -6,6 +6,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Getting Started](https://github.com/igheyas/PythonTutorial/wiki/Python-Getting-Started)
 
+[Python Syntax](https://github.com/igheyas/PythonTutorial/wiki/Python-Syntax)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
