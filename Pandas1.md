@@ -775,3 +775,11 @@ pd.pivot_table(df, values="BMI", index='Pregnancies',
 <img width="1414" height="622" alt="image" src="https://github.com/user-attachments/assets/3234b998-3742-47da-8129-686813cf2bf7" />
 <img width="1076" height="524" alt="image" src="https://github.com/user-attachments/assets/4dffa386-429a-4c64-824a-9ed7b675eb9e" />
 <img width="1416" height="712" alt="image" src="https://github.com/user-attachments/assets/f6db026c-c792-4ae5-9c79-97afb092db19" />
+
+# Data Visaulisation in Pandas
+<img width="1592" height="588" alt="image" src="https://github.com/user-attachments/assets/8e66f5d7-5e84-4165-9e12-271dcdc543ab" />
+
+```python
+df[['BMI', 'Glucose']].plot.line()
+```
+<img width="1244" height="964" alt="image" src="https://github.com/user-attachments/assets/fc1f5b57-c1fb-422a-b2d1-daf9acda84d9" />
