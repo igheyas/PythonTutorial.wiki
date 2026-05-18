@@ -8,6 +8,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Syntax](https://github.com/igheyas/PythonTutorial/wiki/Python-Syntax)
 
+[Python Statements](https://github.com/igheyas/PythonTutorial/wiki/Python-Statements)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
