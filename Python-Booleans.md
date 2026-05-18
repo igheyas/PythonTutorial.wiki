@@ -89,3 +89,4 @@ myobj = myclass()
 print(bool(myobj))
 ```
 <img width="652" height="306" alt="image" src="https://github.com/user-attachments/assets/aa8ff291-8bcf-47d4-b5b6-35c2269ed0f1" />
+<img width="1580" height="672" alt="image" src="https://github.com/user-attachments/assets/2ea64432-1521-46ce-9158-2653aa5a337f" />
