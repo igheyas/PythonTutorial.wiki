@@ -90,3 +90,80 @@ print(bool(myobj))
 ```
 <img width="652" height="306" alt="image" src="https://github.com/user-attachments/assets/aa8ff291-8bcf-47d4-b5b6-35c2269ed0f1" />
 <img width="1580" height="672" alt="image" src="https://github.com/user-attachments/assets/2ea64432-1521-46ce-9158-2653aa5a337f" />
+<img width="1210" height="328" alt="image" src="https://github.com/user-attachments/assets/2407e069-02a5-4ff7-8309-7d928beb7c2f" />
+<img width="1532" height="712" alt="image" src="https://github.com/user-attachments/assets/2c4086cb-ad2e-49fe-8dda-4c352933b27c" />
+<img width="1440" height="448" alt="image" src="https://github.com/user-attachments/assets/5ff2596f-16ef-4228-b942-14f48c25993d" />
+<img width="1478" height="446" alt="image" src="https://github.com/user-attachments/assets/fdd36fbc-2d74-423f-96b3-b599269312bc" />
+
+```python
+class myclass:
+    # 1. This initializes the object and sets x to 0 if the user doesn't give a value
+    def __init__(self, x=0):
+        self.x = x  # Store x inside the object
+
+    # 2. This controls how len() and bool() see the object
+    def __init_subclass__(self):
+        pass
+
+    def __len__(self):
+        return self.x  # Return the integer value stored in self.x
+        
+# --- Testing the code ---
+
+# Test 1: Explicitly setting x=0
+myobj1 = myclass(x=0)
+print("When x=0, bool is:", bool(myobj1))  # Outputs: False
+
+# Test 2: Specifying no value (defaults to 0)
+myobj2 = myclass()
+print("When default, bool is:", bool(myobj2))  # Outputs: False
+
+# Test 3: Setting x to a truthy value (greater than 0)
+myobj3 = myclass(x=5)
+print("When x=5, bool is:", bool(myobj3))  # Outputs: True
+```
+<img width="1646" height="408" alt="image" src="https://github.com/user-attachments/assets/29b83682-ab63-4a30-b16a-ee23586dc749" />
+
+```python
+class myclass:
+    def __init__(self, x=0):
+        self.x = x
+
+    def __bool__(self):
+        # Explicitly return True if self.x is not zero, else False
+        return self.x != 0
+```
+<img width="1524" height="190" alt="image" src="https://github.com/user-attachments/assets/1e1b8e86-2824-4085-bcf9-4b0e555847ac" />
+<img width="1930" height="1438" alt="image" src="https://github.com/user-attachments/assets/13ed4a68-f25c-4b19-b1e8-93e7dccf570b" />
+<img width="1908" height="1080" alt="image" src="https://github.com/user-attachments/assets/64105745-3a54-49b5-ad3f-a4796d2f8e5b" />
+<img width="1656" height="926" alt="image" src="https://github.com/user-attachments/assets/6185bd88-c99d-41ca-95b4-04333e059231" />
+
+```python
+class myclass:
+    def __init__(self, x=0):
+        self.x = x
+
+myobj = myclass(x=0)
+print(bool(myobj))  # ❌ This will print TRUE!
+```
+<img width="1536" height="632" alt="image" src="https://github.com/user-attachments/assets/2ba09cf7-51b1-4fdb-97a3-b2e388cf700a" />
+<img width="1436" height="594" alt="image" src="https://github.com/user-attachments/assets/43751dae-330c-422a-9b97-7fe93209ad84" />
+
+```python
+class myclass:
+    def __init__(self, x=0):
+        self.x = x  # Saves the value
+
+    def __len__(self):
+        return self.x  # Tells bool() to look at self.x
+```
+<img width="1416" height="174" alt="image" src="https://github.com/user-attachments/assets/f0666c7f-39fc-4d87-8f9b-0a3739b4918a" />
+
+<img width="1522" height="894" alt="image" src="https://github.com/user-attachments/assets/cba33190-bf1d-44cb-a34e-9dca9c948e86" />
+
+<img width="990" height="178" alt="image" src="https://github.com/user-attachments/assets/94b3de4b-3c34-4d35-a931-a8197dfd6128" />
+
+<img width="1506" height="536" alt="image" src="https://github.com/user-attachments/assets/d16de08e-e82d-4fc1-8f00-94c08b079af2" />
+<img width="1574" height="522" alt="image" src="https://github.com/user-attachments/assets/8f4c00a6-9989-493e-a3dd-479d1b8e5655" />
+<img width="1582" height="560" alt="image" src="https://github.com/user-attachments/assets/ccfc54be-054e-4118-9450-befae776a3d3" />
+<img width="1572" height="796" alt="image" src="https://github.com/user-attachments/assets/81eefdd0-82d0-4f43-bf09-1fb91ba893d7" />
