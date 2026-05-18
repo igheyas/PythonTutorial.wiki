@@ -14,6 +14,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Print Numbers](https://github.com/igheyas/PythonTutorial/wiki/Print-Numbers)
 
+[Python Comments](https://github.com/igheyas/PythonTutorial/wiki/Python-Comments)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
