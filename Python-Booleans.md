@@ -167,3 +167,33 @@ class myclass:
 <img width="1574" height="522" alt="image" src="https://github.com/user-attachments/assets/8f4c00a6-9989-493e-a3dd-479d1b8e5655" />
 <img width="1582" height="560" alt="image" src="https://github.com/user-attachments/assets/ccfc54be-054e-4118-9450-befae776a3d3" />
 <img width="1572" height="796" alt="image" src="https://github.com/user-attachments/assets/81eefdd0-82d0-4f43-bf09-1fb91ba893d7" />
+
+# Functions can Return a Boolean
+<img width="1180" height="432" alt="image" src="https://github.com/user-attachments/assets/9e1624db-352f-4c2f-823a-dc1b1086ac1f" />
+
+```python
+def myFunction() :
+  return True
+
+print(myFunction())
+```
+<img width="460" height="234" alt="image" src="https://github.com/user-attachments/assets/4dd4b2a2-193b-4db9-aa32-2975eb8e0dbf" />
+<img width="1184" height="334" alt="image" src="https://github.com/user-attachments/assets/2cb3356d-332b-4fe7-b7f5-e3d3a6b47054" />
+
+```python
+def myFunction() :
+  return True
+
+if myFunction():
+  print("YES!")
+else:
+  print("NO!")
+```
+<img width="582" height="342" alt="image" src="https://github.com/user-attachments/assets/90d299cf-dcb5-4227-9d64-31a0c900b16d" />
+<img width="1868" height="394" alt="image" src="https://github.com/user-attachments/assets/f02fcd70-fcf6-4a3c-913e-50327e7a7547" />
+
+```python
+x = 200
+print(isinstance(x, int))
+```
+<img width="586" height="192" alt="image" src="https://github.com/user-attachments/assets/baf8fcaf-77b1-4ae0-886b-6579ae86361a" />
