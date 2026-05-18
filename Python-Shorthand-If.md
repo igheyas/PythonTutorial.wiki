@@ -79,3 +79,11 @@ print(grade)  # Output: Pass
 ```
 <img width="1664" height="534" alt="image" src="https://github.com/user-attachments/assets/9643fd74-e90e-49d9-8b98-cb8c93c7d9e0" />
 <img width="1618" height="708" alt="image" src="https://github.com/user-attachments/assets/6f55dcbb-1e01-4992-b6e1-5a1afba13089" />
+<img width="590" height="202" alt="image" src="https://github.com/user-attachments/assets/7f1139ad-eef4-44f7-9456-0ae91cae0e95" />
+
+```python
+username = ""
+display_name = username if username else "Guest"
+print("Welcome,", display_name)
+```
+<img width="2034" height="690" alt="image" src="https://github.com/user-attachments/assets/a1d00442-e6b1-44cb-8150-2dbc3bc41912" />
