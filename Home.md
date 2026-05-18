@@ -12,6 +12,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Output](https://github.com/igheyas/PythonTutorial/wiki/Python-Output)
 
+[Print Numbers](https://github.com/igheyas/PythonTutorial/wiki/Print-Numbers)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
