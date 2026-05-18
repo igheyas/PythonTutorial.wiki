@@ -2,6 +2,8 @@ Source: https://www.w3schools.com/python/python_conditions.asp
 
 [Python Elif Statement](https://github.com/igheyas/PythonTutorial/wiki/Python-Elif-Statement)
 
+[Python Else Statement](https://github.com/igheyas/PythonTutorial/wiki/Python-Else)
+
 
 <img width="1502" height="1186" alt="image" src="https://github.com/user-attachments/assets/c6f19f30-e6dd-4b14-a011-bfca0092d386" />
 
