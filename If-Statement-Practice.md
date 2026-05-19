@@ -57,3 +57,12 @@ if user_data:  # True if dictionary has keys
 <img width="1112" height="522" alt="image" src="https://github.com/user-attachments/assets/9cdfaba0-6a33-4695-a6f8-ab7b818139f1" />
 <img width="1344" height="1056" alt="image" src="https://github.com/user-attachments/assets/8275a462-3042-4c8f-8cc5-beee46abfb3d" />
 <img width="1638" height="808" alt="image" src="https://github.com/user-attachments/assets/2439e580-dfe8-46f4-ae41-82b1d3e8ba78" />
+<img width="1690" height="790" alt="image" src="https://github.com/user-attachments/assets/87d0a031-97a8-4788-8dc1-cf920537ce81" />
+<img width="1386" height="734" alt="image" src="https://github.com/user-attachments/assets/a627ed4b-f5bc-4918-9a6d-fa8461fd9ab2" />
+<img width="1118" height="496" alt="image" src="https://github.com/user-attachments/assets/efaa3e0b-dd9a-44db-8e7f-6e759d2d1267" />
+<img width="1866" height="856" alt="image" src="https://github.com/user-attachments/assets/7919652c-42c4-40ae-b68c-50ed2e24aff8" />
+<img width="1256" height="478" alt="image" src="https://github.com/user-attachments/assets/bfc218b3-d924-427a-a489-65b019d18d43" />
+<img width="1426" height="678" alt="image" src="https://github.com/user-attachments/assets/c9e84b7b-de60-4dfc-9e92-9c9fa8a9a3f6" />
+<img width="1354" height="504" alt="image" src="https://github.com/user-attachments/assets/782d18a0-b1e1-42ca-873b-354d7484eff3" />
+<img width="1306" height="794" alt="image" src="https://github.com/user-attachments/assets/76a0ff4b-c5c0-4fec-bc90-a0523be87849" />
+<img width="1182" height="234" alt="image" src="https://github.com/user-attachments/assets/cba9df37-b01d-47c5-9925-2b5bf6bb77b2" />
