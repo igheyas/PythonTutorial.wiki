@@ -64,3 +64,8 @@ clean_text = re.sub(r"\w+\d+", "[REDACTED]", text)
 print(clean_text)  # Output: My password is [REDACTED] and his is [REDACTED]
 ```
 <img width="1662" height="372" alt="image" src="https://github.com/user-attachments/assets/fa5fe18a-9210-4c69-8622-71f7ee8dc46f" />
+
+<img width="1474" height="924" alt="image" src="https://github.com/user-attachments/assets/c779c2f3-8b0c-4c0a-a144-062d6a710893" />
+
+<img width="1730" height="586" alt="image" src="https://github.com/user-attachments/assets/3d381fc0-7a17-43f7-831e-a1de253d3887" />
+<img width="1854" height="716" alt="image" src="https://github.com/user-attachments/assets/419f0195-5236-45ff-9c32-e4b95b3b0d94" />
