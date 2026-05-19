@@ -75,3 +75,114 @@ re.search(r"a..c", "abdcm hbc ttty amc")
 ```
 <img width="886" height="196" alt="image" src="https://github.com/user-attachments/assets/fe0ea329-4f38-45b8-87fe-7b2125c7102b" />
 <img width="1662" height="816" alt="image" src="https://github.com/user-attachments/assets/e91ba93b-b3ab-416f-8761-22d0613ecdbf" />
+<img width="1154" height="630" alt="image" src="https://github.com/user-attachments/assets/16479fe1-ba74-497e-a694-9ac605fb370c" />
+<img width="1326" height="518" alt="image" src="https://github.com/user-attachments/assets/4dc41e96-b1fd-499e-90cc-49ab664e95c9" />
+<img width="1496" height="604" alt="image" src="https://github.com/user-attachments/assets/a7dd7b78-0564-4daf-9955-178c0fdb7b37" />
+<img width="1452" height="594" alt="image" src="https://github.com/user-attachments/assets/5dfe6fb2-72c7-47fc-8e93-c2b9d67ad647" />
+<img width="1606" height="878" alt="image" src="https://github.com/user-attachments/assets/0333f5a5-24a3-489b-b88e-7c3d3434a98f" />
+<img width="1504" height="1014" alt="image" src="https://github.com/user-attachments/assets/996f9bcd-c36b-4d71-92b6-4a853397cff1" />
+<img width="1540" height="742" alt="image" src="https://github.com/user-attachments/assets/7a90fb2a-7590-40cc-98dc-03f0b67c3c8a" />
+<img width="1584" height="590" alt="image" src="https://github.com/user-attachments/assets/fd9baf2c-79a5-4724-a5bc-42502dcb1765" />
+<img width="1354" height="890" alt="image" src="https://github.com/user-attachments/assets/2ee7f64a-c2c1-495a-bb3d-1c7157104ee1" />
+<img width="1294" height="214" alt="image" src="https://github.com/user-attachments/assets/770d4837-3820-4104-a7b7-f62cbd6c14f9" />
+<img width="1760" height="796" alt="image" src="https://github.com/user-attachments/assets/c1c5b7e3-caee-41eb-b20e-9b3ca058386b" />
+
+```python
+re.search(pattern, string)
+```
+<img width="700" height="132" alt="image" src="https://github.com/user-attachments/assets/e79d5fc1-d83d-4487-a113-54380529369a" />
+
+```python
+import re
+
+text = "My name is Emil and Emil is 25"
+
+result = re.search(r"Emil", text)
+print(result)
+→ <re.Match object; span=(11, 15), match='Emil'>
+```
+<img width="1386" height="248" alt="image" src="https://github.com/user-attachments/assets/9c2f9c36-6132-460b-99ac-888a7d2a845f" />
+
+```python
+# Outcome 1 — match found
+result = re.search(r"Emil", "My name is Emil")
+print(result)          → <re.Match object...>
+print(result.group())  → "Emil"   ✅
+
+# Outcome 2 — no match
+result = re.search(r"John", "My name is Emil")
+print(result)          → None   ❌
+
+# Outcome 3 — checking safely
+result = re.search(r"Emil", "My name is Emil")
+if result:
+    print("Found:", result.group())
+else:
+    print("Not found")
+```
+<img width="706" height="110" alt="image" src="https://github.com/user-attachments/assets/9b9dbf23-2236-4435-a76f-3893614557cd" />
+
+```python
+text = "cat bat rat"
+
+# Pattern at START
+re.search(r"cat", text)   → match='cat'  ✅
+
+# Pattern in MIDDLE
+re.search(r"bat", text)   → match='bat'  ✅
+
+# Pattern at END
+re.search(r"rat", text)   → match='rat'  ✅
+```
+<img width="1322" height="280" alt="image" src="https://github.com/user-attachments/assets/b6e91fa4-a653-4dd8-b03d-ef5374a94577" />
+
+```python
+text = "My phone is 07123456789"
+result = re.search(r"\d+", text)
+
+result.group()   → "07123456789"   # matched text
+result.start()   → 12             # start position
+result.end()     → 23             # end position
+result.span()    → (12, 23)       # both as tuple
+```
+<img width="630" height="134" alt="image" src="https://github.com/user-attachments/assets/927124ca-4b2e-49bc-898b-9d78edbba558" />
+
+```python
+# Find first number
+re.search(r"\d+", "I am 25 and weight 70kg").group()
+→ "25"   # first number only!
+
+# Find first email
+re.search(r"\w+@\w+\.\w+", "contact me at test@gmail.com please").group()
+→ "test@gmail.com"
+
+# Find first word starting with capital
+re.search(r"[A-Z]\w+", "hello World how Are you").group()
+→ "World"   # first capital word!
+
+# Find first date pattern
+re.search(r"\d{2}/\d{2}/\d{4}", "born 15/03/1990 today 19/05/2026").group()
+→ "15/03/1990"   # first date!
+```
+
+<img width="1426" height="556" alt="image" src="https://github.com/user-attachments/assets/c3b1b04f-cb25-48e2-a284-d97087b1725a" />
+<img width="1038" height="160" alt="image" src="https://github.com/user-attachments/assets/b84744e6-63bf-4892-9a85-738b1b919f77" />
+
+```python
+# ❌ Dangerous — crashes if no match!
+result = re.search(r"John", "My name is Emil")
+print(result.group())   # AttributeError: 'NoneType' has no attribute 'group'
+
+# ✅ Safe way:
+result = re.search(r"John", "My name is Emil")
+if result:
+    print(result.group())
+else:
+    print("Not found")
+```
+<img width="1726" height="992" alt="image" src="https://github.com/user-attachments/assets/c444b94e-b460-4abe-bdcd-8462d50b85ae" />
+<img width="1822" height="1012" alt="image" src="https://github.com/user-attachments/assets/f3d02200-df5d-4593-b8fc-0a7464e6e743" />
+<img width="1208" height="630" alt="image" src="https://github.com/user-attachments/assets/1dae8f75-8d96-4cb0-9ff8-a141488890a1" />
+<img width="1328" height="830" alt="image" src="https://github.com/user-attachments/assets/5952bfe9-db06-4f94-a0a9-cbcbb38c1538" />
+<img width="1254" height="1010" alt="image" src="https://github.com/user-attachments/assets/3f6d5f40-ec55-453d-a7a7-9a8037e88ca3" />
+<img width="1428" height="770" alt="image" src="https://github.com/user-attachments/assets/82ffe81f-1d35-4d8c-ba58-24e367f08cad" />
