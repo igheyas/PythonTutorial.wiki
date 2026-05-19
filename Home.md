@@ -61,6 +61,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Class, Object, Inheritence, Function](https://github.com/igheyas/PythonTutorial/wiki/Function-Class-Object-Inheritence)
 
+[Python RegEx](https://github.com/igheyas/PythonTutorial/wiki/RegEx)
+
 [Pandas](https://github.com/igheyas/PythonTutorial/wiki/Pandas%E2%80%90Tutorial)
 
 [Numpy](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
