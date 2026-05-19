@@ -6,6 +6,8 @@ Source: https://www.w3schools.com/python/python_conditions.asp
 
 [Python shorthand if](https://github.com/igheyas/PythonTutorial/wiki/Python-Shorthand-If)
 
+[Python Logical Operators](https://github.com/igheyas/PythonTutorial/wiki/Python-Logical-Operators)
+
 <img width="1502" height="1186" alt="image" src="https://github.com/user-attachments/assets/c6f19f30-e6dd-4b14-a011-bfca0092d386" />
 
 ```python
