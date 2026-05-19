@@ -66,3 +66,11 @@ if user_data:  # True if dictionary has keys
 <img width="1354" height="504" alt="image" src="https://github.com/user-attachments/assets/782d18a0-b1e1-42ca-873b-354d7484eff3" />
 <img width="1306" height="794" alt="image" src="https://github.com/user-attachments/assets/76a0ff4b-c5c0-4fec-bc90-a0523be87849" />
 <img width="1182" height="234" alt="image" src="https://github.com/user-attachments/assets/cba9df37-b01d-47c5-9925-2b5bf6bb77b2" />
+
+Note: you can use more than one dot
+
+```python
+import re
+re.search(r"a..c", "abdcm hbc ttty amc")
+```
+<img width="886" height="196" alt="image" src="https://github.com/user-attachments/assets/fe0ea329-4f38-45b8-87fe-7b2125c7102b" />
