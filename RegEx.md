@@ -69,3 +69,49 @@ print(clean_text)  # Output: My password is [REDACTED] and his is [REDACTED]
 
 <img width="1730" height="586" alt="image" src="https://github.com/user-attachments/assets/3d381fc0-7a17-43f7-831e-a1de253d3887" />
 <img width="1854" height="716" alt="image" src="https://github.com/user-attachments/assets/419f0195-5236-45ff-9c32-e4b95b3b0d94" />
+
+
+```python
+import re
+
+text = "Call me at 555-123-4567 tomorrow."
+
+# The pattern: 3 digits, a hyphen, 3 digits, a hyphen, 4 digits
+pattern = r"\d\d\d-\d\d\d-\d\d\d\d"
+
+# Search the text for the pattern
+match = re.search(pattern, text)
+print(match)
+if match:
+    print("Found a phone number:", match.group())  # .group() extracts the matched text
+else:
+    print("No match found.")
+```
+<img width="1492" height="594" alt="image" src="https://github.com/user-attachments/assets/9847757a-0bf2-4ff0-bc8f-7e06cecd9504" />
+<img width="1502" height="1086" alt="image" src="https://github.com/user-attachments/assets/96859480-5e65-4ab6-9719-c666bae1887e" />
+<img width="1598" height="536" alt="image" src="https://github.com/user-attachments/assets/e6766200-5046-4b99-8b22-c75b13eb7e00" />
+
+```python
+import re
+
+text = "Call me at 555-123-4567 and 041-777-553 tomorrow."
+
+# Cleaned up pattern using quantifiers: 
+# \d{3,4} means "match between 3 and 4 digits" so it catches both numbers!
+pattern = r"\d{3}-\d{3}-\d{3,4}"
+
+# re.findall returns a standard Python list
+matches = re.findall(pattern, text)
+
+# A non-empty list evaluates to True!
+if matches:
+    print("Found phone numbers:", matches) 
+    
+    print("\nPrinting them one by one:")
+    for num in matches:
+        print(num)
+else:
+    print("No match found.")
+```
+<img width="1324" height="928" alt="image" src="https://github.com/user-attachments/assets/0573b586-325f-45f6-b9f2-60a65d2ae6e9" />
+<img width="1284" height="568" alt="image" src="https://github.com/user-attachments/assets/86edf0ab-3d7b-4746-90bb-73ea0426c9ee" />
