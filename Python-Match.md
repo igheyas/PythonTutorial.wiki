@@ -66,6 +66,79 @@ match day:
     print("A weekday in May")
   case _:
     print("No match")
-
 ```
 <img width="928" height="434" alt="image" src="https://github.com/user-attachments/assets/6fb4d8e4-ff61-4bc5-8a7c-c29d9efb4f5f" />
+
+# Learning
+## Teacher G
+<img width="1964" height="966" alt="image" src="https://github.com/user-attachments/assets/a4618964-7e50-4a96-b337-019fa868dff4" />
+
+```python
+command = "left"
+
+if command == "up":
+    print("Moving north")
+elif command == "down":
+    print("Moving south")
+elif command == "left":
+    print("Moving west")
+else:
+    print("Unknown command")
+
+```
+
+<img width="772" height="490" alt="image" src="https://github.com/user-attachments/assets/2c249751-d4cc-4efb-bee5-d746bde33e10" />
+
+<img width="724" height="164" alt="image" src="https://github.com/user-attachments/assets/db576183-4c30-4780-8756-56e14ca01b4c" />
+
+```python
+command = "left"
+
+match command:
+    case "up":
+        print("Moving north")
+    case "down":
+        print("Moving south")
+    case "left":
+        print("Moving west")
+    case _:  # The underscore means "anything else" (like the final else)
+        print("Unknown command")
+```
+<img width="1300" height="482" alt="image" src="https://github.com/user-attachments/assets/f8ee8d3b-fc84-4a4d-b951-dbfd1acfa77c" />
+<img width="1768" height="516" alt="image" src="https://github.com/user-attachments/assets/46bbb935-e749-4732-b9e8-9417a27ac1f9" />
+
+```python
+day = "Saturday"
+
+match day:
+    case "Monday" | "Tuesday" | "Wednesday" | "Thursday" | "Friday":
+        print("Time to work! 💼")
+    case "Saturday" | "Sunday":
+        print("Weekend baby! 🎉")
+```
+<img width="1086" height="346" alt="image" src="https://github.com/user-attachments/assets/abbf9db5-af31-4c82-8500-4a5cc69ba776" />
+<img width="1726" height="412" alt="image" src="https://github.com/user-attachments/assets/3c44a887-fbe0-423e-8ecd-484440ae24b2" />
+
+```python
+# Try changing this to ["move", "left"] or ["quit"]
+action = ["move", "up"] 
+
+match action:
+    # Matches an empty list
+    case []:
+        print("No action provided.")
+        
+    # Matches a list with exactly one item: "quit"
+    case ["quit"]:
+        print("Goodbye!")
+        
+    # Matches a list with two items, where the first item MUST be "move"
+    # Python automatically assigns the second item to the variable 'direction'!
+    case ["move", direction]:
+        print(f"Moving in direction: {direction}")
+        
+    case _:
+        print("Command format not recognized.")
+```
+<img width="1422" height="760" alt="image" src="https://github.com/user-attachments/assets/3ebaaaa9-5c0c-4685-a1b8-32792b3eda9e" />
+<img width="1636" height="432" alt="image" src="https://github.com/user-attachments/assets/098e9c8e-3711-42cd-b3ce-95eac1e90237" />
