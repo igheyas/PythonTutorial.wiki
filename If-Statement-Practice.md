@@ -186,3 +186,25 @@ else:
 <img width="1328" height="830" alt="image" src="https://github.com/user-attachments/assets/5952bfe9-db06-4f94-a0a9-cbcbb38c1538" />
 <img width="1254" height="1010" alt="image" src="https://github.com/user-attachments/assets/3f6d5f40-ec55-453d-a7a7-9a8037e88ca3" />
 <img width="1428" height="770" alt="image" src="https://github.com/user-attachments/assets/82ffe81f-1d35-4d8c-ba58-24e367f08cad" />
+<img width="1854" height="622" alt="image" src="https://github.com/user-attachments/assets/224941b5-df41-40db-9576-3bb966cdf1a1" />
+<img width="1424" height="690" alt="image" src="https://github.com/user-attachments/assets/8812d8e6-b90d-487a-af77-adf3c43d1eff" />
+<img width="1314" height="724" alt="image" src="https://github.com/user-attachments/assets/9ad8b8de-2cd0-479a-92f9-9624e2c88a5d" />
+<img width="1442" height="624" alt="image" src="https://github.com/user-attachments/assets/76a73421-9b43-4021-90ea-dbd5c43c1142" />
+<img width="1020" height="396" alt="image" src="https://github.com/user-attachments/assets/d0a8d093-3b62-4d8f-9d11-cc4c839b187b" />
+<img width="1386" height="706" alt="image" src="https://github.com/user-attachments/assets/0d08aa4f-f28d-44af-a1e0-90335608d792" />
+<img width="1512" height="598" alt="image" src="https://github.com/user-attachments/assets/4cf06c7e-1220-406e-9456-594d663d78fb" />
+<img width="1780" height="684" alt="image" src="https://github.com/user-attachments/assets/4ceedcb4-b671-48c7-b8c1-3c69ca577f32" />
+<img width="590" height="104" alt="image" src="https://github.com/user-attachments/assets/fafc4e15-767f-4182-825f-c5c6ee972324" />
+
+```python
+# UK postcode pattern
+re.search(r"[A-Z]{1,2}\d{1,2}", "SW1A 2AA")  → "SW1"
+
+# Password — at least 8 characters
+re.search(r"\w{8,}", "mypassword")   → "mypassword" ✅
+re.search(r"\w{8,}", "pass")         → None ❌
+
+# Date pattern DD/MM/YYYY
+re.search(r"\d{2}/\d{2}/\d{4}", "15/03/1990")  → "15/03/1990" ✅
+```
+<img width="1352" height="656" alt="image" src="https://github.com/user-attachments/assets/999727d6-0ee3-4278-a5f2-2e1c5520cf02" />
