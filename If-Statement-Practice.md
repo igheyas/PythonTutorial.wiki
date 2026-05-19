@@ -74,3 +74,4 @@ import re
 re.search(r"a..c", "abdcm hbc ttty amc")
 ```
 <img width="886" height="196" alt="image" src="https://github.com/user-attachments/assets/fe0ea329-4f38-45b8-87fe-7b2125c7102b" />
+<img width="1662" height="816" alt="image" src="https://github.com/user-attachments/assets/e91ba93b-b3ab-416f-8761-22d0613ecdbf" />
