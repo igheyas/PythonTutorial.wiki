@@ -142,3 +142,46 @@ match action:
 ```
 <img width="1422" height="760" alt="image" src="https://github.com/user-attachments/assets/3ebaaaa9-5c0c-4685-a1b8-32792b3eda9e" />
 <img width="1636" height="432" alt="image" src="https://github.com/user-attachments/assets/098e9c8e-3711-42cd-b3ce-95eac1e90237" />
+
+```python
+match action:
+    case ["move", direction] if direction in ["up", "down", "left", "right"]:
+        print(f"Moving safely to the {direction}")
+        
+    case ["move", direction]:
+        print(f"Danger! You cannot move to '{direction}'!")
+```
+<img width="1758" height="164" alt="image" src="https://github.com/user-attachments/assets/bda44dc1-68f2-428f-ad23-d96cabb1e50d" />
+<img width="2058" height="892" alt="image" src="https://github.com/user-attachments/assets/f6076ff8-5c52-4455-8a44-96a5fc025269" />
+<img width="1750" height="966" alt="image" src="https://github.com/user-attachments/assets/c33254e7-e645-4bc1-b9c4-940ac663e954" />
+<img width="1620" height="216" alt="image" src="https://github.com/user-attachments/assets/85c26593-84b2-43b6-9e8a-1a48fcbf561a" />
+
+```python
+direction = "left"
+
+# Checks if "left" is one of the strings inside the brackets
+if direction in ["up", "down", "left", "right"]:
+    print("This is a valid direction!")
+else:
+    print("Invalid direction!")
+```
+<img width="1418" height="218" alt="image" src="https://github.com/user-attachments/assets/85610ed4-4edb-48bd-bbed-df4ce20d95af" />
+
+```python
+email = "support@company.com"
+
+# Checks if the text "@" exists anywhere inside the email string
+if "@" in email:
+    print("Looks like a valid email address.")
+```
+<img width="1806" height="270" alt="image" src="https://github.com/user-attachments/assets/240f40b7-efef-4352-a93f-b44d81101378" />
+
+```python
+banned_users = ["troll123", "spammer99"]
+current_user = "happy_coder"
+
+if current_user not in banned_users:
+    print("Access granted! Welcome to the forum.")
+```
+<img width="934" height="290" alt="image" src="https://github.com/user-attachments/assets/40070ee9-ba88-4560-b8f7-92f7633a1bef" />
+<img width="1762" height="926" alt="image" src="https://github.com/user-attachments/assets/62800f02-0fa2-49f1-b820-0610755f0d8a" />
