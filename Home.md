@@ -28,7 +28,7 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Try-Except](https://github.com/igheyas/PythonTutorial/wiki/Try-Except)
 
-[File Handling](https://github.com/igheyas/PythonTutorial/wiki/_new)
+[File Handling](https://github.com/igheyas/PythonTutorial/wiki/File-Handling)
 
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
