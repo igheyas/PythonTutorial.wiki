@@ -167,6 +167,22 @@ else:
 # Flags
 <img width="2056" height="1022" alt="image" src="https://github.com/user-attachments/assets/a79ffa06-a4cc-4b4d-8a63-0160454853aa" />
 
+```python
+import re
+
+txt = "Åland"
+
+#Find all ASCII matches:
+print(re.findall("\w", txt, re.ASCII))
+
+#Without the flag, the example would return all character:
+print(re.findall("\w", txt))
+
+
+#Same result using the shorthand re.A flag:
+print(re.findall("\w", txt, re.A))
+```
+<img width="1776" height="642" alt="image" src="https://github.com/user-attachments/assets/dff96aa6-e9fe-4304-a543-db3ede81e1ca" />
 
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
