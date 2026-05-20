@@ -218,6 +218,19 @@ print(re.findall("spain", txt, re.DEBUG))
 <img width="968" height="712" alt="image" src="https://github.com/user-attachments/assets/336ddba9-46ea-401b-871d-114543e1dd5d" />
 <img width="1344" height="1270" alt="image" src="https://github.com/user-attachments/assets/01af5a19-7fb7-44c4-bbe3-3b55b9cf7ee2" />
 <img width="966" height="504" alt="image" src="https://github.com/user-attachments/assets/955beee8-c427-41db-a573-feaeeac14870" />
+<img width="1362" height="508" alt="image" src="https://github.com/user-attachments/assets/613b2c9a-2cfc-489d-80dc-c55545656e14" />
+<img width="1750" height="876" alt="image" src="https://github.com/user-attachments/assets/0af63ad0-cb2f-47eb-8ae5-0be40de0a4f9" />
+<img width="1750" height="1236" alt="image" src="https://github.com/user-attachments/assets/b198ed52-b521-49eb-bc73-4b199d47ef57" />
+<img width="1670" height="1042" alt="image" src="https://github.com/user-attachments/assets/d7457954-6d06-4617-9035-17dfe1f1e9c0" />
+<img width="1684" height="1084" alt="image" src="https://github.com/user-attachments/assets/2446f252-1534-4f4d-8f07-6bc78375bb01" />
+<img width="1062" height="410" alt="image" src="https://github.com/user-attachments/assets/96cb1da4-f5b9-43ba-96b3-47a299c8f419" />
+<img width="1708" height="1036" alt="image" src="https://github.com/user-attachments/assets/fdc00eac-7e34-448f-9b52-654d5ee4dc1a" />
+<img width="1246" height="782" alt="image" src="https://github.com/user-attachments/assets/7e3ffc2f-6634-44e6-b012-27051c339816" />
+<img width="1370" height="1004" alt="image" src="https://github.com/user-attachments/assets/0e48cf60-836b-4cd8-8bdd-85b51c08efc7" />
+<img width="1670" height="922" alt="image" src="https://github.com/user-attachments/assets/0f9d9a06-0e6a-4381-ac8a-2581a568f0b9" />
+<img width="1156" height="776" alt="image" src="https://github.com/user-attachments/assets/9f59918d-dc5f-4c92-bf3e-0bfd9621b759" />
+<img width="1302" height="980" alt="image" src="https://github.com/user-attachments/assets/52b083e1-a0a2-4006-a684-b68de87eed87" />
+<img width="1144" height="618" alt="image" src="https://github.com/user-attachments/assets/dee0b915-33db-4ffb-8489-926d1807a450" />
 
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
