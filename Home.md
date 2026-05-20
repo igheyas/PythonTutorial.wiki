@@ -22,6 +22,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Match](https://github.com/igheyas/PythonTutorial/wiki/Python-Match)
 
+[RegEx](https://github.com/igheyas/PythonTutorial/wiki/RegEx)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
