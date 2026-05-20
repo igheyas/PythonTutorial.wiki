@@ -318,6 +318,28 @@ print(re.findall(pattern, text, re.X))
 <img width="1142" height="564" alt="image" src="https://github.com/user-attachments/assets/b19f34c3-4e64-4e4d-ab4f-ad0056e879a5" />
 <img width="1588" height="600" alt="image" src="https://github.com/user-attachments/assets/6e6a2a3d-e2b7-4cc5-a776-f5a1d0279e85" />
 
+<img width="1776" height="230" alt="image" src="https://github.com/user-attachments/assets/00d363d3-41cf-4ca9-9ce8-adb387744006" />
+
+<img width="1844" height="1088" alt="image" src="https://github.com/user-attachments/assets/102caba9-7115-4921-a29a-f07063c32dbe" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if the string starts with "The":
+
+x = re.findall("\AThe", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is a match!")
+else:
+  print("No match")
+```
+<img width="1666" height="620" alt="image" src="https://github.com/user-attachments/assets/6f6ba8e1-e475-453e-b633-879d6baca06c" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
