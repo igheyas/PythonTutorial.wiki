@@ -1,5 +1,23 @@
 Source: https://www.w3schools.com/python/python_regex.asp
 
+<img width="1462" height="900" alt="image" src="https://github.com/user-attachments/assets/907ff35c-f4c4-4b1f-a4f1-ff2cdbbcf1d5" />
+<img width="1572" height="392" alt="image" src="https://github.com/user-attachments/assets/f48dcacf-39ee-46ce-9da4-af8110388176" />
+<img width="1240" height="402" alt="image" src="https://github.com/user-attachments/assets/7ba868c9-275e-42c7-bd12-de781e0833d7" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.search("^The.*Spain$", txt)
+```
+<img width="1048" height="290" alt="image" src="https://github.com/user-attachments/assets/60343f25-bf58-43a6-a6ce-e3e131798506" />
+<img width="1786" height="480" alt="image" src="https://github.com/user-attachments/assets/794ff8f1-93ae-4953-92b0-8d5bfb26e6ac" />
+
+<img width="1576" height="402" alt="image" src="https://github.com/user-attachments/assets/2cb9df46-8e2a-4ef1-845e-79556dea79ac" />
+<img width="1764" height="636" alt="image" src="https://github.com/user-attachments/assets/b01e5b9c-6422-41ad-8b08-51a2a16557dc" />
+<img width="1266" height="932" alt="image" src="https://github.com/user-attachments/assets/20038233-aa0e-4ce1-89cb-c272044b588d" />
+<img width="1578" height="824" alt="image" src="https://github.com/user-attachments/assets/b57b8817-341c-4ec6-bc6e-eecda07f388b" />
+<img width="1462" height="984" alt="image" src="https://github.com/user-attachments/assets/9d9eb572-74bf-4000-acf8-65606500c4b3" />
 
 # Learning
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
