@@ -340,6 +340,37 @@ else:
 ```
 <img width="1666" height="620" alt="image" src="https://github.com/user-attachments/assets/6f6ba8e1-e475-453e-b633-879d6baca06c" />
 
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if "ain" is present at the beginning of a WORD:
+
+x = re.findall(r"\bain", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+
+```
+<img width="1720" height="536" alt="image" src="https://github.com/user-attachments/assets/c300e00a-67bf-4208-af96-ec617bee2a89" />
+
+<img width="1880" height="1018" alt="image" src="https://github.com/user-attachments/assets/da34af60-e1cb-4840-9c50-a2bc5fc90d49" />
+<img width="1418" height="970" alt="image" src="https://github.com/user-attachments/assets/62a31423-1318-477c-bb4f-7261f9ed18db" />
+<img width="1326" height="794" alt="image" src="https://github.com/user-attachments/assets/b0f7c30e-c2c9-40cf-9214-8841a0252964" />
+<img width="1308" height="936" alt="image" src="https://github.com/user-attachments/assets/a4e25a96-61a2-48a9-9dd0-1121e14804da" />
+<img width="1050" height="764" alt="image" src="https://github.com/user-attachments/assets/118f2c8c-ea9e-4633-bb8e-d0b5e7d9b1d4" />
+<img width="1500" height="626" alt="image" src="https://github.com/user-attachments/assets/84ef89c2-86f3-4ed8-a276-700af88a1cd4" />
+<img width="1640" height="768" alt="image" src="https://github.com/user-attachments/assets/97760891-1c73-4d1e-b41b-34f82a25d6c1" />
+<img width="1672" height="756" alt="image" src="https://github.com/user-attachments/assets/c3649ada-614a-44e9-b416-9e0928811544" />
+<img width="1368" height="896" alt="image" src="https://github.com/user-attachments/assets/ee196ffc-4c80-47a9-bee2-d9784f5aa7ea" />
+<img width="878" height="384" alt="image" src="https://github.com/user-attachments/assets/2f3a9117-4a0a-48c0-990e-71e042c004b7" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
