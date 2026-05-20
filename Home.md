@@ -24,6 +24,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [RegEx](https://github.com/igheyas/PythonTutorial/wiki/RegEx)
 
+[Try-Except](https://github.com/igheyas/PythonTutorial/wiki/Try-Except)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
