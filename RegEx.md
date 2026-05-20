@@ -283,6 +283,41 @@ print(re.findall("\w", txt, re.U))
 
 <img width="1732" height="520" alt="image" src="https://github.com/user-attachments/assets/7e48f501-49be-4e71-8d2b-ed8866250104" />
 
+```python
+import re
+
+text = "The rain in Spain falls mainly on the plain"
+
+#Find and return words that contains the phrase "ain":
+
+pattern = """
+[A-Za-z]* #starts with any letter
+ain+      #contains 'ain'
+[a-z]*    #followed by any small letter
+"""
+
+print(re.findall(pattern, text, re.VERBOSE))
+
+#The example would return nothing without the re.VERBOSE flag
+print(re.findall(pattern, text))
+
+
+#Same result with the shorthand re.X flag:
+print(re.findall(pattern, text, re.X))
+```
+<img width="2060" height="828" alt="image" src="https://github.com/user-attachments/assets/d7a43349-732a-4135-99fe-2bca5e1d27d7" />
+<img width="1712" height="796" alt="image" src="https://github.com/user-attachments/assets/57d8975d-7f80-46e5-913f-d11895488a04" />
+<img width="1282" height="808" alt="image" src="https://github.com/user-attachments/assets/f768ec5f-6108-4d95-bbb2-1bde7836c9b7" />
+<img width="1658" height="656" alt="image" src="https://github.com/user-attachments/assets/ce0f6a3e-6fa0-48e9-a1b2-18d974a26419" />
+<img width="1258" height="616" alt="image" src="https://github.com/user-attachments/assets/99d3f84b-11aa-4da4-ace5-aeed2cecc883" />
+<img width="1750" height="936" alt="image" src="https://github.com/user-attachments/assets/90b27258-aabe-4f82-af04-1710eb239ce0" />
+<img width="1680" height="616" alt="image" src="https://github.com/user-attachments/assets/f5895330-6aef-4949-86d5-563bc12fe60e" />
+<img width="1658" height="606" alt="image" src="https://github.com/user-attachments/assets/e92aece6-460d-4808-a50d-65c6596bbf39" />
+<img width="1418" height="774" alt="image" src="https://github.com/user-attachments/assets/6f3b88b2-adb3-47fb-866c-0201790e209e" />
+<img width="1372" height="898" alt="image" src="https://github.com/user-attachments/assets/4c6d7ab8-450d-49e1-85ae-34f44e0ee85f" />
+<img width="1142" height="564" alt="image" src="https://github.com/user-attachments/assets/b19f34c3-4e64-4e4d-ab4f-ad0056e879a5" />
+<img width="1588" height="600" alt="image" src="https://github.com/user-attachments/assets/6e6a2a3d-e2b7-4cc5-a776-f5a1d0279e85" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
