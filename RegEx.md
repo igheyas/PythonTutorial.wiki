@@ -232,6 +232,41 @@ print(re.findall("spain", txt, re.DEBUG))
 <img width="1302" height="980" alt="image" src="https://github.com/user-attachments/assets/52b083e1-a0a2-4006-a684-b68de87eed87" />
 <img width="1144" height="618" alt="image" src="https://github.com/user-attachments/assets/dee0b915-33db-4ffb-8489-926d1807a450" />
 
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Use a case-insensitive search when finding a match for Spain in the text:
+print(re.findall("spain", txt, re.IGNORECASE))
+
+
+#Same result using the shorthand re.I flag:
+print(re.findall("spain", txt, re.I))
+
+```
+<img width="1468" height="384" alt="image" src="https://github.com/user-attachments/assets/0356a4fd-7d6a-4232-ace6-5fa72513a3f1" />
+
+```python
+import re
+
+txt = """There
+aint much
+rain in 
+Spain"""
+
+#Search for the sequence "ain", at the beginning of a line:
+print(re.findall("^ain", txt, re.MULTILINE))
+
+#This example would return no matches without the re.MULTILINE flag, because the ^ character without re.MULTILINE only get a match at the very beginning of the text:
+print(re.findall("^ain", txt))
+
+
+#Same result with the shorthand re.M flag:
+print(re.findall("^ain", txt, re.M))
+```
+<img width="1798" height="690" alt="image" src="https://github.com/user-attachments/assets/d4383400-db70-432e-88a4-bf60fa9c6a7a" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
