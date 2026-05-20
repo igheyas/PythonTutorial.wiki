@@ -265,3 +265,45 @@ print(re.findall(r"\d{2}", text))
 ```
 <img width="960" height="932" alt="image" src="https://github.com/user-attachments/assets/3a4602ca-db07-4da3-963c-b70f1be51efe" />
 <img width="1176" height="764" alt="image" src="https://github.com/user-attachments/assets/6a9fbdff-2f1c-4aae-9cf2-db207affcdc1" />
+<img width="864" height="878" alt="image" src="https://github.com/user-attachments/assets/dc041197-38ce-4147-87ba-74c46e786257" />
+<img width="1228" height="908" alt="image" src="https://github.com/user-attachments/assets/b73e181e-d4fc-49c9-8170-2fa5c8668e66" />
+<img width="1212" height="904" alt="image" src="https://github.com/user-attachments/assets/f12d6131-3818-4193-a91d-732c7af87c4b" />
+<img width="716" height="904" alt="image" src="https://github.com/user-attachments/assets/c0235829-887a-49a1-a3ec-e72d6bc27f17" />
+<img width="926" height="858" alt="image" src="https://github.com/user-attachments/assets/133f3f92-573e-4b95-bf68-4d52b0dff288" />
+<img width="618" height="142" alt="image" src="https://github.com/user-attachments/assets/84b4ea83-ae65-45cd-a760-67afa7f6c111" />
+
+```python
+text = "apple,banana;orange"
+
+print(re.split(r"[,;]", text))
+```
+<img width="762" height="292" alt="image" src="https://github.com/user-attachments/assets/86f11d88-772c-4e9b-8f56-69e7c803ad33" />
+
+```python
+text = "My number is 12345"
+
+print(re.sub(r"\d", "*", text))
+```
+<img width="658" height="262" alt="image" src="https://github.com/user-attachments/assets/25e7f421-d2a2-444f-9c9e-9163ae4ff047" />
+<img width="590" height="348" alt="image" src="https://github.com/user-attachments/assets/9624e13a-0bcc-4b25-a158-9883fbd94202" />
+
+```python
+text = "2026-05-18"
+
+match = re.search(r"(\d{4})-(\d{2})-(\d{2})", text)
+
+print(match.group(1))
+print(match.group(2))
+print(match.group(3))
+```
+<img width="816" height="478" alt="image" src="https://github.com/user-attachments/assets/b1a64e6b-ccbc-42eb-9e47-dec2e9ee281b" />
+<img width="830" height="982" alt="image" src="https://github.com/user-attachments/assets/850eddb7-4cf8-4c88-baf4-a479f0a4ba2e" />
+<img width="1084" height="1142" alt="image" src="https://github.com/user-attachments/assets/b087195d-9f10-4ed9-b7fc-0317b70b5997" />
+<img width="1290" height="914" alt="image" src="https://github.com/user-attachments/assets/9ec5d824-5b5e-47de-9620-b1068f4ccb70" />
+<img width="854" height="1000" alt="image" src="https://github.com/user-attachments/assets/e9ff6114-0d79-4d5f-8131-91e084b6bb85" />
+<img width="702" height="890" alt="image" src="https://github.com/user-attachments/assets/43d64d04-a36a-4f95-bb42-e266b3663886" />
+<img width="1270" height="926" alt="image" src="https://github.com/user-attachments/assets/d605979a-d1fa-4286-82e4-3be458ae54b5" />
+<img width="1124" height="1156" alt="image" src="https://github.com/user-attachments/assets/b52c61ac-555c-4047-8988-881cffdf3ede" />
+<img width="1644" height="1220" alt="image" src="https://github.com/user-attachments/assets/1343ed92-5c76-4439-b730-61058852cf2c" />
+<img width="1220" height="976" alt="image" src="https://github.com/user-attachments/assets/e6a7e4ef-336b-490d-9e78-638af4ddac9a" />
+<img width="1202" height="876" alt="image" src="https://github.com/user-attachments/assets/e434f072-71fc-4b67-b3d5-b390b77856b7" />
