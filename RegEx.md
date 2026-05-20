@@ -164,6 +164,9 @@ else:
 ```
 <img width="1824" height="588" alt="image" src="https://github.com/user-attachments/assets/b3b38f01-d8a1-471d-969d-c59f4c6fd7e2" />
 
+# Flags
+<img width="2056" height="1022" alt="image" src="https://github.com/user-attachments/assets/a79ffa06-a4cc-4b4d-8a63-0160454853aa" />
+
 
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
