@@ -34,7 +34,138 @@ print(x)
 ```
 <img width="1826" height="400" alt="image" src="https://github.com/user-attachments/assets/fcf53755-1e75-4ff8-a14d-a6a652d43399" />
 
-# Learning
+```python
+import re
+
+txt = "That will be 59 dollars"
+
+#Find all digit characters:
+
+x = re.findall("\d", txt)
+print(x)
+```
+<img width="1548" height="540" alt="image" src="https://github.com/user-attachments/assets/59f883ef-ade0-4e5a-ae46-f83c279cd689" />
+
+```python
+import re
+
+txt = "hello planet"
+
+#Search for a sequence that starts with "he", followed by two (any) characters, and an "o":
+
+x = re.findall("he..o", txt)
+print(x)
+```
+<img width="1622" height="420" alt="image" src="https://github.com/user-attachments/assets/d24d2fe4-bebf-43f5-92b0-7fbb8fb22662" />
+
+```python
+import re
+
+txt = "hello planet"
+
+#Check if the string starts with 'hello':
+
+x = re.findall("^hello", txt)
+if x:
+  print("Yes, the string starts with 'hello'")
+else:
+  print("No match")
+
+```
+<img width="2002" height="424" alt="image" src="https://github.com/user-attachments/assets/aca6e80a-4586-47ed-9354-d0573dd1ec2a" />
+
+```python
+import re
+
+txt = "hello planet"
+
+#Check if the string ends with 'planet':
+
+x = re.findall("planet$", txt)
+if x:
+  print("Yes, the string ends with 'planet'")
+else:
+  print("No match")
+
+```
+
+<img width="1822" height="424" alt="image" src="https://github.com/user-attachments/assets/04f1104e-0ad6-4a57-b212-291aef14175e" />
+
+```python
+import re
+
+txt = "hello planet"
+
+#Search for a sequence that starts with "he", followed by 0 or more  (any) characters, and an "o":
+
+x = re.findall("he.*o", txt)
+
+print(x)
+```
+
+<img width="1598" height="492" alt="image" src="https://github.com/user-attachments/assets/05b7bf79-f7a8-4517-81a2-51febfa9f7bd" />
+
+```python
+import re
+
+txt = "hello planet"
+
+#Search for a sequence that starts with "he", followed by 0 or more  (any) characters, and an "o":
+
+x = re.findall("he.*o", txt)
+
+print(x)
+```
+<img width="1454" height="468" alt="image" src="https://github.com/user-attachments/assets/464dccee-78e3-470c-9488-e848f1564266" />
+
+```python
+import re
+
+txt = "hello planet"
+
+#Search for a sequence that starts with "he", followed by 0 or 1  (any) character, and an "o":
+
+x = re.findall("he.?o", txt)
+
+print(x)
+
+#This time we got no match, because there were not zero, not one, but two characters between "he" and the "o"
+```
+<img width="1616" height="548" alt="image" src="https://github.com/user-attachments/assets/7bc34466-8a53-42ad-a8b3-269d954c0ce6" />
+
+```python
+import re
+
+txt = "hello planet"
+
+#Search for a sequence that starts with "he", followed excactly 2 (any) characters, and an "o":
+
+x = re.findall("he.{2}o", txt)
+
+print(x)
+```
+<img width="1638" height="546" alt="image" src="https://github.com/user-attachments/assets/623876c0-d4c0-4c48-9fad-27557eeb131d" />
+
+```python
+import re
+
+txt = "The rain in Spain falls mainly in the plain!"
+
+#Check if the string contains either "falls" or "stays":
+
+x = re.findall("falls|stays", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="1824" height="588" alt="image" src="https://github.com/user-attachments/assets/b3b38f01-d8a1-471d-969d-c59f4c6fd7e2" />
+
+
+# Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
 ```python
