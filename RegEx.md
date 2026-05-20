@@ -267,6 +267,22 @@ print(re.findall("^ain", txt, re.M))
 ```
 <img width="1798" height="690" alt="image" src="https://github.com/user-attachments/assets/d4383400-db70-432e-88a4-bf60fa9c6a7a" />
 
+```python
+import re
+
+txt = "Åland"
+
+#Find all UNICODE matches:
+print(re.findall("\w", txt, re.UNICODE))
+
+
+#Same result using the shorthand re.U flag:
+print(re.findall("\w", txt, re.U))
+
+```
+
+<img width="1732" height="520" alt="image" src="https://github.com/user-attachments/assets/7e48f501-49be-4e71-8d2b-ed8866250104" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
