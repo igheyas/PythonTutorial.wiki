@@ -19,6 +19,21 @@ x = re.search("^The.*Spain$", txt)
 <img width="1578" height="824" alt="image" src="https://github.com/user-attachments/assets/b57b8817-341c-4ec6-bc6e-eecda07f388b" />
 <img width="1462" height="984" alt="image" src="https://github.com/user-attachments/assets/9d9eb572-74bf-4000-acf8-65606500c4b3" />
 
+<img width="1610" height="730" alt="image" src="https://github.com/user-attachments/assets/3aca9942-89c8-4cc7-890a-0bab5030431b" />
+<img width="2070" height="1152" alt="image" src="https://github.com/user-attachments/assets/efda2546-93ad-456e-9c64-5415324b0353" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Find all lower case characters alphabetically between "a" and "m":
+
+x = re.findall("[a-m]", txt)
+print(x)
+```
+<img width="1826" height="400" alt="image" src="https://github.com/user-attachments/assets/fcf53755-1e75-4ff8-a14d-a6a652d43399" />
+
 # Learning
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
