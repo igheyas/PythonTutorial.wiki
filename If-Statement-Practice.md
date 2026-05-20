@@ -208,3 +208,60 @@ re.search(r"\w{8,}", "pass")         → None ❌
 re.search(r"\d{2}/\d{2}/\d{4}", "15/03/1990")  → "15/03/1990" ✅
 ```
 <img width="1352" height="656" alt="image" src="https://github.com/user-attachments/assets/999727d6-0ee3-4278-a5f2-2e1c5520cf02" />
+
+# Teacher CH:
+<img width="1774" height="922" alt="image" src="https://github.com/user-attachments/assets/7b64b0bf-ea55-49ae-b32f-5b95046f0802" />
+<img width="804" height="760" alt="image" src="https://github.com/user-attachments/assets/00351195-8f41-49aa-95ef-cc5865a074a8" />
+<img width="712" height="452" alt="image" src="https://github.com/user-attachments/assets/75e937aa-80ca-4524-8764-6cf7359d9d8e" />
+<img width="756" height="132" alt="image" src="https://github.com/user-attachments/assets/584ed8dd-07fb-456d-b857-c29ed9d62dab" />
+
+```python
+import re
+
+text = "My age is 40"
+
+result = re.search("40", text)
+
+print(result)
+```
+<img width="714" height="460" alt="image" src="https://github.com/user-attachments/assets/1039303e-9ece-4b55-aec2-5457756f8f07" />
+<img width="714" height="460" alt="image" src="https://github.com/user-attachments/assets/1039303e-9ece-4b55-aec2-5457756f8f07" />
+<img width="898" height="350" alt="image" src="https://github.com/user-attachments/assets/b5aa1520-7b3f-4d06-b246-8cebc5cbac19" />
+<img width="812" height="182" alt="image" src="https://github.com/user-attachments/assets/76542752-96a1-4940-a8aa-b1b654730f7c" />
+
+```python
+print(result.group())
+```
+<img width="978" height="250" alt="image" src="https://github.com/user-attachments/assets/674543ff-95b9-4f18-98b2-55ffde5ffa6e" />
+<img width="1400" height="818" alt="image" src="https://github.com/user-attachments/assets/7e1935c2-df01-4ee9-9393-ae7c4dfe2be7" />
+<img width="1196" height="472" alt="image" src="https://github.com/user-attachments/assets/ae054007-bd59-40eb-a589-9bc04304beda" />
+
+```python
+import re
+
+text = "abc 123 xyz 456"
+
+print(re.findall(r"\d", text))
+```
+<img width="1066" height="276" alt="image" src="https://github.com/user-attachments/assets/f0ba0b35-8dda-42c5-bb66-cfdc05ef79f9" />
+<img width="1262" height="946" alt="image" src="https://github.com/user-attachments/assets/f870e91c-856e-4764-9800-a01fbc622262" />
+<img width="1096" height="968" alt="image" src="https://github.com/user-attachments/assets/45c57db0-efee-402b-b932-1874405d0802" />
+<img width="1276" height="848" alt="image" src="https://github.com/user-attachments/assets/59de0e4c-f7fd-454e-b942-29344bf6f1c0" />
+<img width="540" height="160" alt="image" src="https://github.com/user-attachments/assets/08cc36b1-f267-42b0-98fb-23cf9782b353" />
+
+```python
+text = "Hello 123"
+
+print(re.findall(r"\w", text))
+```
+<img width="836" height="286" alt="image" src="https://github.com/user-attachments/assets/4b7d061d-2fbb-4008-ba4c-1a078312430e" />
+<img width="1394" height="794" alt="image" src="https://github.com/user-attachments/assets/349cef3b-e1b9-431e-badb-6ceaeb78d1de" />
+<img width="486" height="174" alt="image" src="https://github.com/user-attachments/assets/a3044987-bcb6-4b40-a753-0e591d5417ef" />
+
+```python
+text = "111 22 3333"
+
+print(re.findall(r"\d{2}", text))
+```
+<img width="960" height="932" alt="image" src="https://github.com/user-attachments/assets/3a4602ca-db07-4da3-963c-b70f1be51efe" />
+<img width="1176" height="764" alt="image" src="https://github.com/user-attachments/assets/6a9fbdff-2f1c-4aae-9cf2-db207affcdc1" />
