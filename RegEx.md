@@ -408,8 +408,8 @@ print(re.findall("^ain", txt))
 print(re.findall("^ain", txt, re.M))
 
 ```
+<img width="2092" height="652" alt="image" src="https://github.com/user-attachments/assets/61c8d7e0-269a-4bd7-8d42-24fbc2ca307e" />
 
-<img width="1658" height="654" alt="image" src="https://github.com/user-attachments/assets/1d2b8043-1303-4c89-a9ee-7c3f7cc97d8d" />
 
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
