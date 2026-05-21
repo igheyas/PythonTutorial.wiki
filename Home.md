@@ -24,6 +24,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Output Variables](https://github.com/igheyas/PythonTutorial/wiki/Python--Output-Variables)
 
+[Python Global Variables](https://github.com/igheyas/PythonTutorial/wiki/Python--Global-Variables)
+
 [Python Boolean](https://github.com/igheyas/PythonTutorial/wiki/Python-Booleans)
 
 [Python If-Statement](https://github.com/igheyas/PythonTutorial/wiki/Python-If-Statement)
