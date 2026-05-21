@@ -371,6 +371,46 @@ else:
 <img width="1368" height="896" alt="image" src="https://github.com/user-attachments/assets/ee196ffc-4c80-47a9-bee2-d9784f5aa7ea" />
 <img width="878" height="384" alt="image" src="https://github.com/user-attachments/assets/2f3a9117-4a0a-48c0-990e-71e042c004b7" />
 
+```python
+import re
+
+txt = """There
+aint much
+rain in 
+Spain"""
+
+#Search for the sequence "ain", at the beginning of a line:
+print(re.findall("^ain", txt, re.MULTILINE))
+
+#This example would return no matches without the re.MULTILINE flag, because the ^ character without re.MULTILINE only get a match at the very beginning of the text:
+print(re.findall("^ain", txt))
+
+
+#Same result with the shorthand re.M flag:
+print(re.findall("^ain", txt, re.M))
+
+```
+<img width="2082" height="784" alt="image" src="https://github.com/user-attachments/assets/a16e28a1-4d34-4a71-bdb8-94a217abe7ea" />
+
+```python
+import re
+
+txt = """There aint much rain in Spain"""
+
+#Search for the sequence "ain", at the beginning of a line:
+print(re.findall("^ain", txt, re.MULTILINE))
+
+#This example would return no matches without the re.MULTILINE flag, because the ^ character without re.MULTILINE only get a match at the very beginning of the text:
+print(re.findall("^ain", txt))
+
+
+#Same result with the shorthand re.M flag:
+print(re.findall("^ain", txt, re.M))
+
+```
+
+<img width="1658" height="654" alt="image" src="https://github.com/user-attachments/assets/1d2b8043-1303-4c89-a9ee-7c3f7cc97d8d" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
