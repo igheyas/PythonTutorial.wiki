@@ -410,6 +410,20 @@ print(re.findall("^ain", txt, re.M))
 ```
 <img width="2092" height="652" alt="image" src="https://github.com/user-attachments/assets/61c8d7e0-269a-4bd7-8d42-24fbc2ca307e" />
 
+# Unicode Example
+
+```python
+
+txt = "Åland"
+
+#Find all UNICODE matches:
+print(re.findall("\w", txt, re.UNICODE))
+
+
+#Same result using the shorthand re.U flag:
+print(re.findall("\w", txt, re.U))
+```
+<img width="1736" height="522" alt="image" src="https://github.com/user-attachments/assets/9f7c8fca-3add-4190-8696-dd975bdf66c5" />
 
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
