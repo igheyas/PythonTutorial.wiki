@@ -611,6 +611,168 @@ else:
 ```
 <img width="1788" height="534" alt="image" src="https://github.com/user-attachments/assets/7a044bfe-3d46-4e22-9083-b13c3865dde8" />
 
+# Sets
+<img width="1788" height="836" alt="image" src="https://github.com/user-attachments/assets/427d14a7-2bbd-47e8-972b-0d7976eab48a" />
+
+# Sets [arn]
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if the string has any a, r, or n characters:
+
+x = re.findall("[arn]", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="1732" height="590" alt="image" src="https://github.com/user-attachments/assets/764c814d-42b2-4c63-b679-1f7e187d81e0" />
+
+# Sets [a-n]
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if the string has any characters between a and n:
+
+x = re.findall("[a-n]", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="2050" height="608" alt="image" src="https://github.com/user-attachments/assets/f6fa0538-92e7-4e38-a675-196c49f1b355" />
+
+# Sets[^arn]
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if the string has other characters than a, r, or n:
+
+x = re.findall("[^arn]", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+
+```
+<img width="2148" height="446" alt="image" src="https://github.com/user-attachments/assets/05b7cf29-7769-4b82-b9bb-d22d0a352883" />
+
+# Set [0123]
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if the string has any 0, 1, 2, or 3 digits:
+
+x = re.findall("[0123]", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="1522" height="562" alt="image" src="https://github.com/user-attachments/assets/141c47cb-7d14-4226-9c9c-76e2a2a65476" />
+
+# Sets [0-9]
+
+```python
+import re
+
+txt = "8 times before 11:45 AM"
+
+#Check if the string has any digits:
+
+x = re.findall("[0-9]", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="1748" height="484" alt="image" src="https://github.com/user-attachments/assets/2426e5a3-5d11-489c-8e8a-f8a982debb95" />
+
+# Set [0-5][0-9]
+
+```python
+import re
+
+txt = "8 times before 11:45 AM"
+
+#Check if the string has any two-digit numbers, from 00 to 59:
+
+x = re.findall("[0-5][0-9]", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="1750" height="520" alt="image" src="https://github.com/user-attachments/assets/b52ac8e6-8b12-441f-9cc2-2709460a39ed" />
+
+# Set [a-zA-Z]
+
+```python
+import re
+
+txt = "8 times before 11:45 AM"
+
+#Check if the string has any characters from a to z lower case, and A to Z upper case:
+
+x = re.findall("[a-zA-Z]", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="2382" height="512" alt="image" src="https://github.com/user-attachments/assets/691d6b2a-0fcb-4142-9f43-f40e7038e476" />
+
+```python
+import re
+
+txt = "8 times before 11:45 AM"
+
+#Check if the string has any + characters:
+
+x = re.findall("[+]", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+
+```
+<img width="1492" height="516" alt="image" src="https://github.com/user-attachments/assets/6b4c6c06-75b2-4795-a021-c68a517c231d" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
