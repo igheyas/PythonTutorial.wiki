@@ -22,6 +22,7 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Variables- Assign Multiple Values](https://github.com/igheyas/PythonTutorial/wiki/Python-Variables--Assign-Multiple-Values)
 
+[Python Output Variables](https://github.com/igheyas/PythonTutorial/wiki/Python--Output-Variables)
 
 [Python Boolean](https://github.com/igheyas/PythonTutorial/wiki/Python-Booleans)
 
