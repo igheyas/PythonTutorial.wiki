@@ -855,6 +855,100 @@ print(x)
 <img width="808" height="262" alt="image" src="https://github.com/user-attachments/assets/94ee70a1-165a-495a-8d9f-5eac2fcdafbe" />
 <img width="612" height="270" alt="image" src="https://github.com/user-attachments/assets/967c5325-7cbd-45e6-9c5e-f3fc91e5cd16" />
 
+# Split function
+<img width="1000" height="338" alt="image" src="https://github.com/user-attachments/assets/bbae566a-122c-4bb8-bf65-892e266c8420" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.split("\s", txt)
+print(x)
+```
+<img width="694" height="262" alt="image" src="https://github.com/user-attachments/assets/d0c2502a-c150-4f0d-924f-d9a6a5937bd7" />
+<img width="1182" height="258" alt="image" src="https://github.com/user-attachments/assets/a9926dee-36ff-4e9e-ab91-6c19d075a234" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.split("\s", txt, 1)
+print(x)
+```
+<img width="592" height="258" alt="image" src="https://github.com/user-attachments/assets/abb2b701-995f-488a-a3e0-41f7f7346426" />
+
+# The Sub() function
+<img width="872" height="354" alt="image" src="https://github.com/user-attachments/assets/65f0af3a-391c-499b-a4cf-db7fcc47aa2f" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.sub(r"\s", "9", txt)
+print(x)
+```
+<img width="938" height="282" alt="image" src="https://github.com/user-attachments/assets/c0e530f3-8b76-4f25-beca-15e1d4326324" />
+<img width="1148" height="272" alt="image" src="https://github.com/user-attachments/assets/15bff04e-c30e-4bc4-9412-13919afe1464" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.sub(r"\s", "9", txt, 2)
+print(x)
+```
+<img width="584" height="260" alt="image" src="https://github.com/user-attachments/assets/61e4d9b7-e984-4375-98bd-e04f5f946f6d" />
+
+# Match Object
+<img width="1158" height="534" alt="image" src="https://github.com/user-attachments/assets/e43ebfe7-342e-41ea-9da6-b91ec9b6c6bb" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.search("ai", txt)
+print(x) #this will print an object
+```
+<img width="888" height="284" alt="image" src="https://github.com/user-attachments/assets/76c343ad-a249-4f76-ba1a-7c1907282147" />
+<img width="1574" height="492" alt="image" src="https://github.com/user-attachments/assets/b2fc7dbc-5612-480c-ad77-623c0fa0f401" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.search(r"\bS\w+", txt)
+print(x.span())
+```
+<img width="634" height="284" alt="image" src="https://github.com/user-attachments/assets/fba24fa6-10c0-40c0-8a6f-e602153edbb9" />
+<img width="1576" height="986" alt="image" src="https://github.com/user-attachments/assets/3d59970e-2100-4050-8920-efdd0d5a80f9" />
+<img width="1406" height="774" alt="image" src="https://github.com/user-attachments/assets/b24490f4-b3b0-42ba-97be-ad84af939acb" />
+<img width="868" height="656" alt="image" src="https://github.com/user-attachments/assets/0da8ecbf-eeb5-4471-8b60-b7cf8074a09b" />
+<img width="1586" height="910" alt="image" src="https://github.com/user-attachments/assets/ce1098c2-1e83-42c4-923f-785c6cb2c8bb" />
+<img width="1248" height="700" alt="image" src="https://github.com/user-attachments/assets/9eb3c717-e78e-41e4-b8fe-14ae5473b236" />
+<img width="1338" height="878" alt="image" src="https://github.com/user-attachments/assets/9d9d619f-86ac-4b52-8647-2080a6a8c0da" />
+<img width="1514" height="1102" alt="image" src="https://github.com/user-attachments/assets/4885f9b0-5f00-41c6-8f82-53f89d2da538" />
+<img width="520" height="170" alt="image" src="https://github.com/user-attachments/assets/3742e002-de47-4a51-aaeb-0a1249f4fb48" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.search(r"\bS\w+", txt)
+print(x.string)
+```
+<img width="694" height="284" alt="image" src="https://github.com/user-attachments/assets/f6811fc4-497b-4678-9854-f8b42724bc5a" />
+<img width="966" height="232" alt="image" src="https://github.com/user-attachments/assets/a5437a92-cbad-408a-bb79-964115faa36c" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.search(r"\bS\w+", txt)
+print(x.group())
+```
+<img width="694" height="266" alt="image" src="https://github.com/user-attachments/assets/53816cd9-a964-43b5-aed0-372fa520b4cb" />
+<img width="1134" height="214" alt="image" src="https://github.com/user-attachments/assets/624a5594-2bc2-44e6-acdc-0d733ac24f50" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
