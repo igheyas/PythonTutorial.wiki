@@ -425,6 +425,192 @@ print(re.findall("\w", txt, re.U))
 ```
 <img width="1736" height="522" alt="image" src="https://github.com/user-attachments/assets/9f7c8fca-3add-4190-8696-dd975bdf66c5" />
 
+# Special Sequences \B
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if "ain" is present, but NOT at the beginning of a word:
+
+x = re.findall(r"\Bain", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+
+```
+
+<img width="1912" height="648" alt="image" src="https://github.com/user-attachments/assets/8014ccba-a0a3-41a0-9156-d202577364e3" />
+
+# Special Sequences: r"ain\B"
+
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if "ain" is present, but NOT at the end of a word:
+
+x = re.findall(r"ain\B", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="1590" height="560" alt="image" src="https://github.com/user-attachments/assets/1de818b1-2f2a-4daa-a913-3148d99698fb" />
+
+# Specual Sequence \d
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if the string contains any digits (numbers from 0-9):
+
+x = re.findall("\d", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="1384" height="580" alt="image" src="https://github.com/user-attachments/assets/acc55f3d-4225-4c6d-a9cc-54ab78162d6d" />
+
+# Special Sequence \D
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Return a match at every no-digit character:
+
+x = re.findall("\D", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="2474" height="578" alt="image" src="https://github.com/user-attachments/assets/06088e79-600f-44bb-8d4d-d23af86f0fad" />
+
+# Special sequence \s
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Return a match at every white-space character:
+
+x = re.findall("\s", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+```
+<img width="1880" height="512" alt="image" src="https://github.com/user-attachments/assets/a8c4edd9-59f1-4ecd-864f-5d3f5fe1ef38" />
+
+# Special Sequence: \S
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Return a match at every NON white-space character:
+
+x = re.findall("\S", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+
+```
+<img width="2294" height="538" alt="image" src="https://github.com/user-attachments/assets/e66a6cd2-c657-45a0-916a-101f2314502f" />
+
+# Special Sequence: \w
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Return a match at every word character (characters from a to Z, digits from 0-9, and the underscore _ character):
+
+x = re.findall("\w", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+
+```
+<img width="2242" height="564" alt="image" src="https://github.com/user-attachments/assets/e70fbd57-6817-4f3e-a376-ea38a4c00d62" />
+
+# Special Sequence: \W
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Return a match at every NON word character (characters NOT between a and Z. Like "!", "?" white-space etc.):
+
+x = re.findall("\W", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is at least one match!")
+else:
+  print("No match")
+
+```
+<img width="2032" height="516" alt="image" src="https://github.com/user-attachments/assets/8995ea62-718b-4d70-9b21-d587adbc848d" />
+
+# Special Sequence: \Z
+
+```python
+import re
+
+txt = "The rain in Spain"
+
+#Check if the string ends with "Spain":
+
+x = re.findall("Spain\Z", txt)
+
+print(x)
+
+if x:
+  print("Yes, there is a match!")
+else:
+  print("No match")
+```
+<img width="1788" height="534" alt="image" src="https://github.com/user-attachments/assets/7a044bfe-3d46-4e22-9083-b13c3865dde8" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
