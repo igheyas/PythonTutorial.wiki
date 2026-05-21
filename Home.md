@@ -20,6 +20,9 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Variable Names](https://github.com/igheyas/PythonTutorial/wiki/Variable-Names)
 
+[Python Variables- Assign Multiple Values](https://github.com/igheyas/PythonTutorial/wiki/Python-Variables--Assign-Multiple-Values)
+
+
 [Python Boolean](https://github.com/igheyas/PythonTutorial/wiki/Python-Booleans)
 
 [Python If-Statement](https://github.com/igheyas/PythonTutorial/wiki/Python-If-Statement)
