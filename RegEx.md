@@ -773,6 +773,88 @@ else:
 ```
 <img width="1492" height="516" alt="image" src="https://github.com/user-attachments/assets/6b4c6c06-75b2-4795-a021-c68a517c231d" />
 
+# The findall() Function
+<img width="792" height="336" alt="image" src="https://github.com/user-attachments/assets/021c84f7-d512-490e-85b6-ee57dbab8e46" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.findall("ai", txt)
+print(x)
+```
+<img width="746" height="332" alt="image" src="https://github.com/user-attachments/assets/a815ef49-6651-4bd9-9add-de5c0fc8d2ef" />
+<img width="912" height="338" alt="image" src="https://github.com/user-attachments/assets/56b58560-6bb2-4609-b8b2-9b761c8af9a9" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.findall("Portugal", txt)
+print(x)
+
+```
+<img width="914" height="292" alt="image" src="https://github.com/user-attachments/assets/18428f98-85eb-4fb6-84ed-5da08f375c5b" />
+
+# The search() Function
+<img width="1266" height="428" alt="image" src="https://github.com/user-attachments/assets/c84abff0-5e4f-417c-b01d-e703b96b0ff8" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.search("\s", txt)
+
+print("The first white-space character is located in position:", x.start())
+```
+<img width="1330" height="450" alt="image" src="https://github.com/user-attachments/assets/404cf8ab-576e-46a2-bfc1-f095ffe90238" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.search("\s", txt)
+
+print("The first white-space character is located in position:", x.start()) 
+
+```
+<img width="2102" height="424" alt="image" src="https://github.com/user-attachments/assets/84add99f-6ee0-4540-83cc-489f40773619" />
+<img width="770" height="288" alt="image" src="https://github.com/user-attachments/assets/b6df0188-7273-4df5-87b1-21c3f8bec904" />
+
+<img width="1370" height="440" alt="image" src="https://github.com/user-attachments/assets/b4ff22c4-7e95-4f53-bb37-249cf2732ae9" />
+
+<img width="1562" height="752" alt="image" src="https://github.com/user-attachments/assets/b9ea514f-d67d-441e-9310-62683a99c080" />
+
+```python
+x = re.search("\s", txt)
+
+```
+<img width="1578" height="928" alt="image" src="https://github.com/user-attachments/assets/053d35a0-0e05-4525-a02b-a0b3e16a3070" />
+<img width="1378" height="970" alt="image" src="https://github.com/user-attachments/assets/91924e34-e00b-42dc-a8a1-fdad7b1cd778" />
+
+```python
+x = re.search(r"\s", txt)
+
+```
+<img width="1206" height="314" alt="image" src="https://github.com/user-attachments/assets/b5931e45-a6c9-4f92-b2f8-fdc7f02ad984" />
+<img width="1174" height="506" alt="image" src="https://github.com/user-attachments/assets/ebe38183-ea54-44b9-b741-dc87d17960c1" />
+
+```python
+x = re.search(r"\s", txt)
+
+```
+<img width="1434" height="1038" alt="image" src="https://github.com/user-attachments/assets/4887acfb-640f-4205-9d6d-887928a02bd3" />
+
+```python
+import re
+
+txt = "The rain in Spain"
+x = re.search("Portugal", txt)
+print(x)
+```
+<img width="808" height="262" alt="image" src="https://github.com/user-attachments/assets/94ee70a1-165a-495a-8d9f-5eac2fcdafbe" />
+<img width="612" height="270" alt="image" src="https://github.com/user-attachments/assets/967c5325-7cbd-45e6-9c5e-f3fc91e5cd16" />
+
 # Learning~~~~~~~~~~~~~~~~~~
 <img width="1778" height="980" alt="image" src="https://github.com/user-attachments/assets/c6f88f24-e27a-4878-88fe-d28f6cdc95e6" />
 
