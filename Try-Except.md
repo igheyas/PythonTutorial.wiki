@@ -96,3 +96,53 @@ finally:
 
 ```
 <img width="1700" height="756" alt="image" src="https://github.com/user-attachments/assets/bf4cc98b-72a8-45b9-958e-6293962ed426" />
+<img width="1546" height="376" alt="image" src="https://github.com/user-attachments/assets/8f8f66f0-5309-4961-b4c4-c69525cee3a0" />
+
+# Finally
+<img width="1428" height="340" alt="image" src="https://github.com/user-attachments/assets/586ab3ce-859d-43f1-ab41-f04a4639476c" />
+
+```python
+
+try:
+  print(x)
+except:
+  print("Something went wrong")
+finally:
+  print("The 'try except' is finished"
+```
+<img width="1816" height="422" alt="image" src="https://github.com/user-attachments/assets/7323982f-7457-49b8-9939-a2de61ef14a7" />
+
+```python
+try:
+  f = open("demofile.txt")
+  try:
+    f.write("Lorum Ipsum")
+  except:
+    print("Something went wrong when writing to the file")
+  finally:
+    f.close()
+except:
+  print("Something went wrong when opening the file")
+```
+<img width="2098" height="548" alt="image" src="https://github.com/user-attachments/assets/2766d3a5-a489-4628-b848-33ecf9e8bc44" />
+<img width="978" height="158" alt="image" src="https://github.com/user-attachments/assets/61277f9c-bf6d-4f6a-be56-9e5de100f1a0" />
+
+# Raise an exception
+<img width="1226" height="530" alt="image" src="https://github.com/user-attachments/assets/26255b5d-ce75-4e20-a5f6-c8a589cbaf2b" />
+
+```python
+x = -1
+
+if x < 0:
+  raise Exception("Sorry, no numbers below zero")
+```
+<img width="2100" height="298" alt="image" src="https://github.com/user-attachments/assets/4492ed5a-64ff-4c08-9c71-3333aee5bc24" />
+<img width="1110" height="402" alt="image" src="https://github.com/user-attachments/assets/f4c84303-b77c-4d2a-862d-5e4d63ee743e" />
+
+```python
+x = "hello"
+
+if not type(x) is int:
+  raise TypeError("Only integers are allowed")
+```
+<img width="2182" height="388" alt="image" src="https://github.com/user-attachments/assets/de22727c-3046-41a1-959b-e7beee090802" />
