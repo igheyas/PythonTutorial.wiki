@@ -8,6 +8,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Membership Operators](https://github.com/igheyas/PythonTutorial/wiki/Python-Membership-Operators)
 
+[Python Operator Precedence](https://github.com/igheyas/PythonTutorial/wiki/Python-Operator-Precedence)
+
 [Google Colab Open](https://github.com/igheyas/PythonTutorial/wiki/Google-colab-file-open)
 
 [Python Intro](https://github.com/igheyas/PythonTutorial/wiki/Python-Intro)
