@@ -4,6 +4,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Comparison Operator](https://github.com/igheyas/PythonTutorial/wiki/Comparison-Operator)
 
+[Python Identity Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Identity-Operator)
+
 [Google Colab Open](https://github.com/igheyas/PythonTutorial/wiki/Google-colab-file-open)
 
 [Python Intro](https://github.com/igheyas/PythonTutorial/wiki/Python-Intro)
