@@ -30,6 +30,8 @@ https://www.w3schools.com/python/python_file_handling.asp
 
 [Python Number](https://github.com/igheyas/PythonTutorial/wiki/Python-Numbers)
 
+[Python Casting](https://github.com/igheyas/PythonTutorial/wiki/Python-Casting)
+
 [Python Boolean](https://github.com/igheyas/PythonTutorial/wiki/Python-Booleans)
 
 [Python If-Statement](https://github.com/igheyas/PythonTutorial/wiki/Python-If-Statement)
