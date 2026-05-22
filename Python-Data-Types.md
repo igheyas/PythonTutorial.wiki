@@ -194,3 +194,202 @@ print(type(x))
 <img width="1116" height="690" alt="image" src="https://github.com/user-attachments/assets/bde36b25-6601-4fa2-a7b1-c8bcc207b490" />
 <img width="940" height="966" alt="image" src="https://github.com/user-attachments/assets/582badc1-d39a-4666-9377-03e7d7df088e" />
 <img width="840" height="314" alt="image" src="https://github.com/user-attachments/assets/087c15ce-30d8-474a-8bf2-ca5f48a5cf28" />
+
+# Setting the Specific Data Type
+<img width="1702" height="256" alt="image" src="https://github.com/user-attachments/assets/4bef4e2c-dcaf-4f20-baf8-207dd738421c" />
+<img width="1854" height="1080" alt="image" src="https://github.com/user-attachments/assets/0fe24a07-880c-40b6-b35b-b69144a716f0" />
+<img width="1874" height="412" alt="image" src="https://github.com/user-attachments/assets/8d17fb83-ec8e-466f-bc48-7d9e5af493d6" />
+
+# str
+
+```python
+x = str("Hello World")
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+
+```
+<img width="1524" height="394" alt="image" src="https://github.com/user-attachments/assets/5f1d7e28-6561-4ebf-b102-b1ec02a168b8" />
+
+# int
+
+```python
+x = int(20)
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+
+```
+<img width="1534" height="408" alt="image" src="https://github.com/user-attachments/assets/0a9b1410-3a4e-4033-bdca-2f117e151362" />
+
+# float
+```python
+x = float(20.5)
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+```
+<img width="1526" height="440" alt="image" src="https://github.com/user-attachments/assets/8c25817d-afb8-4d75-a7fc-3731fce8b5eb" />
+
+# Complex
+
+```python
+x = complex(1j)
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+```
+
+<img width="1742" height="384" alt="image" src="https://github.com/user-attachments/assets/0752ad00-4892-4741-ae41-928530c0bcd5" />
+
+# List
+
+```python
+x = list(("apple", "banana", "cherry"))
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+
+```
+<img width="1890" height="402" alt="image" src="https://github.com/user-attachments/assets/d8909276-6726-496d-8ebe-7baf783157b7" />
+
+# Tuple
+
+```python
+x = tuple(("apple", "banana", "cherry"))
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+
+```
+<img width="1756" height="398" alt="image" src="https://github.com/user-attachments/assets/f0e163f4-1618-4ca0-8daa-d3842d6d0488" />
+
+# Ranges
+
+```python
+x = range(3, 10)
+
+#display x:
+print(x)
+
+#convert to list to display the content of x:
+print(list(x))
+```
+<img width="1752" height="446" alt="image" src="https://github.com/user-attachments/assets/8d912460-cfb0-4e63-9296-677b74d6648f" />
+
+# dict
+
+```python
+x = dict(name="John", age=36)
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+
+```
+<img width="1716" height="394" alt="image" src="https://github.com/user-attachments/assets/ca3cb1cd-f5fb-487e-9c11-cea8b154cea1" />
+
+# Set
+
+```python
+x = set(("apple", "banana", "cherry"))
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+```
+<img width="1780" height="380" alt="image" src="https://github.com/user-attachments/assets/73a7a648-5c60-42e8-8d7c-f613dba2b166" />
+
+# frozenset
+
+```python
+x = frozenset(("apple", "banana", "cherry"))
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+```
+<img width="2060" height="364" alt="image" src="https://github.com/user-attachments/assets/e577c140-4aad-40e7-b896-36ce569ad3ef" />
+
+# bool
+
+```python
+x = bool(5)
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+
+```
+
+<img width="1678" height="444" alt="image" src="https://github.com/user-attachments/assets/70cecff2-765a-4cb1-a9ab-eb275a685da6" />
+
+# bytes
+
+```python
+x = bytes(5)
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+
+```
+
+<img width="1666" height="428" alt="image" src="https://github.com/user-attachments/assets/23a12e96-acdf-4e5b-b2a5-e49e7e9875c0" />
+
+#bytearray
+
+```python
+x = bytearray(5)
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+
+```
+<img width="1934" height="374" alt="image" src="https://github.com/user-attachments/assets/fcecfc0c-4d8e-4b61-9707-deea08a46e4f" />
+
+#memoryview
+
+```python
+x = memoryview(bytes(5))
+
+#display x:
+print(x)
+
+#display the data type of x:
+print(type(x)) 
+
+```
+<img width="1806" height="462" alt="image" src="https://github.com/user-attachments/assets/d7c092fb-d456-4ee4-84b1-e44491989fe0" />
+
