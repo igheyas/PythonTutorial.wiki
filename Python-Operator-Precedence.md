@@ -102,4 +102,44 @@ The calculation above reads 100 - 15 = 85
 
 # Bitwise left and right shifts
 
+```python
+print(8 >> 4 - 2)
 
+"""
+Bitwise right shift has a lower precedence than subtraction, and we need to calculate the subtraction first.
+The calculation above reads 8 >> 2 = 2
+
+More explanation:
+The >> operator moves each bit the specified number of times to the right. Empty holes at the left are filled with 0's.
+
+If you move each bit 2 times to the right, 8 becomes 2:
+ 8 = 0000000000001000
+becomes
+ 2 = 0000000000000010
+
+Decimal numbers and their binary values:
+ 0 = 0000000000000000
+ 1 = 0000000000000001
+ 2 = 0000000000000010
+ 3 = 0000000000000011
+ 4 = 0000000000000100
+ 5 = 0000000000000101
+ 6 = 0000000000000110
+ 7 = 0000000000000111
+ 8 = 0000000000001000
+ 9 = 0000000000001001
+10 = 0000000000001010
+11 = 0000000000001011
+12 = 0000000000001100
+"""
+```
+<img width="1588" height="1150" alt="image" src="https://github.com/user-attachments/assets/b59fd3d0-34a4-4b23-a700-61baf5c49f35" />
+<img width="1598" height="1050" alt="image" src="https://github.com/user-attachments/assets/11e76d60-73b4-48c0-8cc8-f184b8f036a3" />
+<img width="1558" height="1012" alt="image" src="https://github.com/user-attachments/assets/9f7ea9c7-b93c-4144-a433-5f8d04cdc6c3" />
+
+<img width="1634" height="718" alt="image" src="https://github.com/user-attachments/assets/a5c24975-5462-4adc-a49b-ba3a160ee598" />
+<img width="1338" height="1048" alt="image" src="https://github.com/user-attachments/assets/5aff530d-a0f3-4f8f-950e-5dc8406fbb87" />
+<img width="1440" height="906" alt="image" src="https://github.com/user-attachments/assets/dcbd95d6-788a-4cee-ba3b-6aa0c5444f0e" />
+
+<img width="1246" height="1068" alt="image" src="https://github.com/user-attachments/assets/c1d5bdf8-4f2f-4a1e-85c0-4846d8cc089d" />
+<img width="886" height="294" alt="image" src="https://github.com/user-attachments/assets/362e43aa-4e07-485a-a398-271643dcee7a" />
