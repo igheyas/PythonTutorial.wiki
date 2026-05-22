@@ -143,3 +143,161 @@ Decimal numbers and their binary values:
 
 <img width="1246" height="1068" alt="image" src="https://github.com/user-attachments/assets/c1d5bdf8-4f2f-4a1e-85c0-4846d8cc089d" />
 <img width="886" height="294" alt="image" src="https://github.com/user-attachments/assets/362e43aa-4e07-485a-a398-271643dcee7a" />
+
+# Bitwise AND
+
+```python
+print(6 & 2 + 1)
+
+"""
+Bitwise AND has a lower precedence than addition, and we need to calculate the addition first.
+The calculation above reads 6 & 3 = 2
+
+More explanation:
+The & operator compares each bit and set it to 1 if both are 1, otherwise it is set to 0:
+
+6 = 0000000000000110
+3 = 0000000000000011
+--------------------
+2 = 0000000000000010
+====================
+
+Decimal numbers and their binary values:
+0 = 0000000000000000
+1 = 0000000000000001
+2 = 0000000000000010
+3 = 0000000000000011
+4 = 0000000000000100
+5 = 0000000000000101
+6 = 0000000000000110
+7 = 0000000000000111
+"""
+
+```
+<img width="1632" height="1032" alt="image" src="https://github.com/user-attachments/assets/4de9c61b-4c57-42f2-96b1-40e2b031aa7b" />
+
+# Bitwise XOR
+```python
+print(6 ^ 2 + 1)
+
+"""
+Bitwise XOR has a lower precedence than addition, and we need to calculate the addition first.
+The calculation above reads 6 ^ 3 = 5
+
+More explanation:
+The ^ operator compares each bit and set it to 1 if only one is 1, otherwise (if both are 1 or both are 0) it is set to 0:
+
+6 = 0000000000000110
+3 = 0000000000000011
+--------------------
+5 = 0000000000000101
+====================
+
+Decimal numbers and their binary values:
+0 = 0000000000000000
+1 = 0000000000000001
+2 = 0000000000000010
+3 = 0000000000000011
+4 = 0000000000000100
+5 = 0000000000000101
+6 = 0000000000000110
+7 = 0000000000000111
+"""
+
+```
+<img width="1710" height="1086" alt="image" src="https://github.com/user-attachments/assets/ebd194a0-8c8f-4f71-84e9-ce94962c51e8" />
+
+# Bitwise OR
+
+```python
+print(6 | 2 + 1)
+
+"""
+Bitwise OR has a lower precedence than addition, and we need to calculate the addition first.
+The calculation above reads 6 | 3 = 7
+
+More explanation:
+The | operator compares each bit and set it to 1 if one or both is 1, otherwise it is set to 0:
+
+6 = 0000000000000110
+3 = 0000000000000011
+--------------------
+7 = 0000000000000111
+====================
+
+Decimal numbers and their binary values:
+0 = 0000000000000000
+1 = 0000000000000001
+2 = 0000000000000010
+3 = 0000000000000011
+4 = 0000000000000100
+5 = 0000000000000101
+6 = 0000000000000110
+7 = 0000000000000111
+"""
+
+```
+<img width="1426" height="1010" alt="image" src="https://github.com/user-attachments/assets/7c38c0a6-d4a2-4453-99bc-5e6c42413fb3" />
+
+# Comparison, Identity, and Membership Operators
+
+```python
+print(5 == 4 + 1)
+
+"""
+The "like" comparison has a lower precedence than addition, and we need to calculate the addition first.
+The calculation above reads 5 == 5 = True
+"""
+
+```
+<img width="1666" height="534" alt="image" src="https://github.com/user-attachments/assets/df289cd4-72ae-47b6-b071-ec440495903b" />
+
+# Logical Not
+
+```python
+print(not 5 == 5)
+
+"""
+The logical NOT operator has a lower precedence than "like" comparison, and we need to calculate the comparison first.
+The calculation above reads: not True = False
+"""
+```
+<img width="1652" height="392" alt="image" src="https://github.com/user-attachments/assets/16bf9170-8a41-4b71-aedc-9cd5226ea2e0" />
+
+# AND operator
+```python
+print(1 or 2 and 3)
+
+"""
+The and operator has a higher precedence than or, and we need to calculate the and expression first.
+The calculation above reads: 1 or 3 = 1
+"""
+```
+<img width="1276" height="458" alt="image" src="https://github.com/user-attachments/assets/cb58ab59-d6bd-44dd-a377-9c5ed1b68590" />
+
+<img width="1602" height="1092" alt="image" src="https://github.com/user-attachments/assets/1042d684-3b89-48d9-acc5-afb0c7cab354" />
+<img width="1204" height="822" alt="image" src="https://github.com/user-attachments/assets/627e4b12-23fd-48d4-8bfe-5a247ee4d42a" />
+<img width="1036" height="652" alt="image" src="https://github.com/user-attachments/assets/4c24735e-920b-4b02-bebb-ce59c6b596bf" />
+<img width="1060" height="1008" alt="image" src="https://github.com/user-attachments/assets/d4dbb6f7-07da-450b-b38a-8be908d7d02f" />
+<img width="1300" height="582" alt="image" src="https://github.com/user-attachments/assets/fb50569e-18d4-4c3f-b28f-827e826a00fa" />
+<img width="1136" height="954" alt="image" src="https://github.com/user-attachments/assets/f85cde52-5124-41bf-99f4-000de5b23209" />
+<img width="1008" height="506" alt="image" src="https://github.com/user-attachments/assets/379e18e2-32ed-4e03-adb7-20017ba65aa2" />
+<img width="1564" height="822" alt="image" src="https://github.com/user-attachments/assets/b765c05f-7083-4947-b15d-e897e7915178" />
+
+# OR Operator
+
+```python
+print(4 or 5 + 10 or 8)
+
+"""
+The or operator has a lower precedence than addition, and we need to calculate the addition first.
+The calculation above reads: 4 or 15 or 8 = 4
+"""
+```
+<img width="1362" height="436" alt="image" src="https://github.com/user-attachments/assets/aae39987-a5c5-404c-994e-d4476081bd5f" />
+<img width="1696" height="1002" alt="image" src="https://github.com/user-attachments/assets/90c6fdb5-7e8a-456f-a820-aae1f41466ec" />
+<img width="1404" height="952" alt="image" src="https://github.com/user-attachments/assets/5b225fd7-920e-4c4a-acd7-deef46abedba" />
+<img width="1324" height="934" alt="image" src="https://github.com/user-attachments/assets/db793b36-41f1-49ce-a3c6-a747dc88e3ac" />
+<img width="1412" height="594" alt="image" src="https://github.com/user-attachments/assets/84743875-635d-4fca-b43a-982990975dc5" />
+<img width="1150" height="1090" alt="image" src="https://github.com/user-attachments/assets/3afe70f7-6b82-4849-b828-f57d6348ce5c" />
+<img width="790" height="770" alt="image" src="https://github.com/user-attachments/assets/d02d2c04-255d-4374-b453-1146ea5c693e" />
