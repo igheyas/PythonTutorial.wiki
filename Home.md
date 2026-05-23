@@ -1,5 +1,9 @@
 'Source: https://www.w3schools.com/python/python_file_handling.asp
+
 # Python Operator
+
+[Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
+
 [Python Assignment Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Assignment-Operator)
 
 [Python Logical Operator](https://github.com/igheyas/PythonTutorial/wiki/Logical-Operator)
