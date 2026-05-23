@@ -66,6 +66,8 @@
 
 [Python Match](https://github.com/igheyas/PythonTutorial/wiki/Python-Match)
 
+[Python Range](https://github.com/igheyas/PythonTutorial/wiki/Python-Range)
+
 [RegEx](https://github.com/igheyas/PythonTutorial/wiki/RegEx)
 
 [Try-Except](https://github.com/igheyas/PythonTutorial/wiki/Try-Except)
