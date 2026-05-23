@@ -58,6 +58,8 @@
 
 [Format Strings](https://github.com/igheyas/PythonTutorial/wiki/Format-Strings)
 
+[Python Escape Characters](https://github.com/igheyas/PythonTutorial/wiki/Python-Escape-Characters)
+
 [Python Boolean](https://github.com/igheyas/PythonTutorial/wiki/Python-Booleans)
 
 [Python If-Statement](https://github.com/igheyas/PythonTutorial/wiki/Python-If-Statement)
