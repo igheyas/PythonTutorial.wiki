@@ -107,3 +107,38 @@ print(x)
 <img width="1190" height="648" alt="image" src="https://github.com/user-attachments/assets/03253895-11fe-4cc1-9398-f22a640c8e82" />
 <img width="1324" height="714" alt="image" src="https://github.com/user-attachments/assets/0195bbd4-2f71-45d5-b5ec-96e14ac69088" />
 <img width="1064" height="678" alt="image" src="https://github.com/user-attachments/assets/5714ef10-9a6f-47b9-98fd-22dfb45ed546" />
+
+# Operator: &=
+
+```python
+x = 5
+
+x &= 3
+
+print(x)
+```
+<img width="1520" height="430" alt="image" src="https://github.com/user-attachments/assets/195fb411-046c-46ff-80c3-e368846c49d0" />
+<img width="1752" height="1154" alt="image" src="https://github.com/user-attachments/assets/f396a1f2-6fbd-4482-a62a-ee0e3418ba3c" />
+<img width="1318" height="984" alt="image" src="https://github.com/user-attachments/assets/adfb4020-708a-443d-93fc-bdb1d3135ec6" />
+<img width="1272" height="580" alt="image" src="https://github.com/user-attachments/assets/8e63f89c-0ac0-4615-8772-104fc3ea3959" />
+<img width="1208" height="878" alt="image" src="https://github.com/user-attachments/assets/0803b799-69b5-42e2-a8b4-06d36514f0c9" />
+<img width="1176" height="930" alt="image" src="https://github.com/user-attachments/assets/5925644e-a8e5-4c8e-a8bd-dee3365c67d3" />
+<img width="1630" height="806" alt="image" src="https://github.com/user-attachments/assets/c9cfb275-9215-48d7-a8b2-36395948f45d" />
+<img width="1182" height="290" alt="image" src="https://github.com/user-attachments/assets/12e9da09-5fba-437e-9088-154a8be5e731" />
+
+# Operator: |=
+
+```python
+x = 5
+
+x |= 3
+
+print(x)
+```
+<img width="1366" height="432" alt="image" src="https://github.com/user-attachments/assets/24d53ae9-ccad-4bed-984f-61e281f6aba4" />
+<img width="1668" height="886" alt="image" src="https://github.com/user-attachments/assets/a24ef5fb-43cd-4664-bbe6-3818ebb85c16" />
+<img width="1528" height="990" alt="image" src="https://github.com/user-attachments/assets/1c810eb3-37c6-4776-a1e8-2f98e453bb13" />
+<img width="1570" height="800" alt="image" src="https://github.com/user-attachments/assets/58613aae-433c-487d-afcb-6373282e22c2" />
+<img width="1388" height="896" alt="image" src="https://github.com/user-attachments/assets/b23c10e5-4490-4bf7-8102-455916980ff6" />
+<img width="1028" height="924" alt="image" src="https://github.com/user-attachments/assets/2b04f50b-9b42-4177-b140-824d0f64af14" />
+<img width="1048" height="1004" alt="image" src="https://github.com/user-attachments/assets/e6ed531f-3db0-436d-8b31-e88ad2bf47d1" />
