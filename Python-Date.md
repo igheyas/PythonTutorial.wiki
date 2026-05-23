@@ -69,3 +69,96 @@ x = datetime.datetime(2018, 6, 1)
 print(x.strftime("%B"))
 ```
 <img width="1492" height="380" alt="image" src="https://github.com/user-attachments/assets/11369541-efd6-4e69-adb8-d23864416f90" />
+
+<img width="1906" height="1042" alt="image" src="https://github.com/user-attachments/assets/2a04bcff-f256-44c0-aa91-09029d6109ac" />
+<img width="1892" height="1242" alt="image" src="https://github.com/user-attachments/assets/3615803d-20c8-4b15-962d-1bf83c752670" />
+<img width="1862" height="558" alt="image" src="https://github.com/user-attachments/assets/bf3bba3f-299c-4e4d-9cb1-69bcaa026c3f" />
+
+# Operator: %a
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%a"))
+
+```
+<img width="1386" height="254" alt="image" src="https://github.com/user-attachments/assets/23406567-2400-46b5-9651-f91c5b4e3e30" />
+
+# Operator: %A
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%A"))
+```
+<img width="1396" height="242" alt="image" src="https://github.com/user-attachments/assets/342c0161-3462-4d0d-9c15-3e5ee4faa305" />
+
+# Operator: %w
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%w"))
+```
+<img width="1600" height="286" alt="image" src="https://github.com/user-attachments/assets/3c6e1a1c-12f4-4a19-8be1-760228dd3de2" />
+
+# Operator:%d
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%d"))
+```
+<img width="1560" height="332" alt="image" src="https://github.com/user-attachments/assets/4d6985dc-7be0-4554-85c9-4b216928adc8" />
+# Operator: %b
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%b"))
+
+```
+<img width="1374" height="340" alt="image" src="https://github.com/user-attachments/assets/bb237c47-02ae-4605-8af7-b3cb0e61ae2f" />
+
+# Operator: %B
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%B"))
+```
+<img width="1326" height="322" alt="image" src="https://github.com/user-attachments/assets/0cb7a7bf-bca0-49dc-9ed8-24fadc1811e0" />
+
+# Operator: %m
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%m"))
+```
+<img width="1508" height="414" alt="image" src="https://github.com/user-attachments/assets/858743cc-be0a-4345-9b2a-73a656bda147" />
+
+# Operator: %y
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%y"))
+```
+<img width="1304" height="312" alt="image" src="https://github.com/user-attachments/assets/cbc40d01-af01-4b29-b2ec-f3746bb6373f" />
+
+
