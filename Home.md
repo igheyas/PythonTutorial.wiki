@@ -68,6 +68,8 @@
 
 [Python Range](https://github.com/igheyas/PythonTutorial/wiki/Python-Range)
 
+[Python Iterator](https://github.com/igheyas/PythonTutorial/wiki/Python-Iterator)
+
 [Python Date](https://github.com/igheyas/PythonTutorial/wiki/Python-Date)
 
 [RegEx](https://github.com/igheyas/PythonTutorial/wiki/RegEx)
