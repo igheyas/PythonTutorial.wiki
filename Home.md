@@ -48,6 +48,8 @@
 
 [Python Casting](https://github.com/igheyas/PythonTutorial/wiki/Python-Casting)
 
+[Python String](https://github.com/igheyas/PythonTutorial/wiki/Python-Strings)
+
 [Python Boolean](https://github.com/igheyas/PythonTutorial/wiki/Python-Booleans)
 
 [Python If-Statement](https://github.com/igheyas/PythonTutorial/wiki/Python-If-Statement)
