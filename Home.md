@@ -52,6 +52,8 @@
 
 [Python Slicing Strings](https://github.com/igheyas/PythonTutorial/wiki/Python--Slicing-Strings)
 
+[Modify Strings](https://github.com/igheyas/PythonTutorial/wiki/Modify-Strings)
+
 [Python Boolean](https://github.com/igheyas/PythonTutorial/wiki/Python-Booleans)
 
 [Python If-Statement](https://github.com/igheyas/PythonTutorial/wiki/Python-If-Statement)
