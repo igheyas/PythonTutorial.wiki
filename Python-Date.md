@@ -23,3 +23,49 @@ print(x)
 <img width="1378" height="908" alt="image" src="https://github.com/user-attachments/assets/5e86d0e8-f4ea-42e8-9458-5841c8f59844" />
 <img width="1260" height="664" alt="image" src="https://github.com/user-attachments/assets/727463d2-4ae0-4ef0-ad0b-901020f291fd" />
 <img width="1120" height="702" alt="image" src="https://github.com/user-attachments/assets/cf94c798-4117-4cac-8ff9-249b58eb302a" />
+
+# Date Output
+<img width="1548" height="778" alt="image" src="https://github.com/user-attachments/assets/bd5f04fc-c764-4c65-9750-659a5083fa57" />
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.year)
+print(x.strftime("%A"))
+
+```
+<img width="680" height="364" alt="image" src="https://github.com/user-attachments/assets/fbe7b76f-94e9-461b-96b4-f68d4d18c384" />
+
+# Creating Date Objects
+<img width="1674" height="548" alt="image" src="https://github.com/user-attachments/assets/570f9938-3a8a-4244-aeb5-46184ef1c160" />
+
+```python
+import datetime
+
+x = datetime.datetime(2020, 5, 17)
+
+print(x)
+```
+<img width="1108" height="328" alt="image" src="https://github.com/user-attachments/assets/4899f314-80f3-4bcc-9267-d6baa8790c63" />
+<img width="1972" height="204" alt="image" src="https://github.com/user-attachments/assets/2f676842-3c00-4598-af06-618ec26f3da3" />
+<img width="1640" height="778" alt="image" src="https://github.com/user-attachments/assets/a845ce18-a588-400c-98c2-0ca4c943b8c4" />
+<img width="1604" height="896" alt="image" src="https://github.com/user-attachments/assets/df92a9ee-001d-4e50-a894-59f1c1926f00" />
+<img width="1296" height="482" alt="image" src="https://github.com/user-attachments/assets/5ceff69d-2efe-48a5-a51d-a4d1957e4966" />
+<img width="1586" height="844" alt="image" src="https://github.com/user-attachments/assets/a918634f-efe3-4a3f-b3ce-a21961957354" />
+<img width="1444" height="1034" alt="image" src="https://github.com/user-attachments/assets/9d5094ea-bfba-4a9a-817f-9b7e2432d419" />
+<img width="1884" height="792" alt="image" src="https://github.com/user-attachments/assets/c01879a1-472f-486e-920b-55b50e23821f" />
+<img width="1382" height="884" alt="image" src="https://github.com/user-attachments/assets/42b69068-8e31-4a88-8708-b6399f472b16" />
+
+# The strftime() Method
+<img width="1758" height="552" alt="image" src="https://github.com/user-attachments/assets/17fdd19f-2731-489d-927f-055540c7b4a2" />
+
+```python
+import datetime
+
+x = datetime.datetime(2018, 6, 1)
+
+print(x.strftime("%B"))
+```
+<img width="1492" height="380" alt="image" src="https://github.com/user-attachments/assets/11369541-efd6-4e69-adb8-d23864416f90" />
