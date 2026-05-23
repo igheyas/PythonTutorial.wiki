@@ -162,3 +162,130 @@ print(x.strftime("%y"))
 <img width="1304" height="312" alt="image" src="https://github.com/user-attachments/assets/cbc40d01-af01-4b29-b2ec-f3746bb6373f" />
 
 
+# Operator: %Y
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%Y"))
+```
+<img width="1348" height="318" alt="image" src="https://github.com/user-attachments/assets/1e12ac76-bcfc-48a7-8410-9c06ffa7e44b" />
+
+# Operator: %H
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%H"))
+```
+<img width="1466" height="316" alt="image" src="https://github.com/user-attachments/assets/f94151b5-5d70-4a90-83cc-f4ecc495c4c5" />
+
+# Operator: %I
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%I"))
+```
+<img width="1500" height="394" alt="image" src="https://github.com/user-attachments/assets/de6fbe86-cf61-4c65-aecf-089d128e6ac7" />
+
+# Operator: %p
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%p"))
+```
+<img width="1496" height="362" alt="image" src="https://github.com/user-attachments/assets/a649f0b2-457a-4bfd-b6db-ea8d5bc1cb25" />
+
+# Operator: %M
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%M"))
+```
+<img width="1532" height="300" alt="image" src="https://github.com/user-attachments/assets/2d43039b-1b3a-4bc9-81d1-cc09b64989dc" />
+
+# Operator: %S
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%S"))
+```
+<img width="1346" height="422" alt="image" src="https://github.com/user-attachments/assets/48194b7d-2ff6-4852-a01c-91186b3b5f40" />
+
+# Operator: %f
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%f"))
+```
+<img width="1364" height="330" alt="image" src="https://github.com/user-attachments/assets/49e4d45c-7e10-44c2-a2c9-80e95fa7a0b5" />
+
+# Operator: %j
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%j"))
+
+```
+<img width="1676" height="258" alt="image" src="https://github.com/user-attachments/assets/596d2d6a-53ae-4f64-93b4-f2dd0d6f4e9a" />
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%U"))
+```
+<img width="710" height="274" alt="image" src="https://github.com/user-attachments/assets/619ea148-765d-48cd-96b2-186f8f600c9f" />
+<img width="1690" height="1114" alt="image" src="https://github.com/user-attachments/assets/0b057d3c-fc40-432c-8994-b7be09817e49" />
+<img width="1282" height="682" alt="image" src="https://github.com/user-attachments/assets/01b85535-e72d-4e52-abe1-016db2199df2" />
+<img width="1278" height="1074" alt="image" src="https://github.com/user-attachments/assets/a15dad1a-1ddd-400b-88e0-a1cdfc13f4cf" />
+<img width="1934" height="926" alt="image" src="https://github.com/user-attachments/assets/4912f455-8d7c-4df8-bea7-d912280d9db6" />
+<img width="1882" height="1064" alt="image" src="https://github.com/user-attachments/assets/78ea4b2f-8b07-430b-b4ef-418d44d44a59" />
+<img width="1244" height="798" alt="image" src="https://github.com/user-attachments/assets/13f9ba11-0c39-4378-aa4c-b2b01c087541" />
+<img width="1306" height="1124" alt="image" src="https://github.com/user-attachments/assets/4390dce6-f79c-4bc9-b836-f4254ddcb81a" />
+<img width="1410" height="882" alt="image" src="https://github.com/user-attachments/assets/a5d0c2af-f8d9-4d27-bb8d-92f7c17948bd" />
+
+# Operator: %W
+
+```python
+import datetime
+
+x = datetime.datetime(2018, 5, 31)
+
+print(x.strftime("%W"))
+```
+<img width="1456" height="438" alt="image" src="https://github.com/user-attachments/assets/eb1556a8-f2bc-43d8-b73a-8a51820c408a" />
+
+# Operator: %c
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%c"))
+```
+<img width="676" height="304" alt="image" src="https://github.com/user-attachments/assets/bd343281-c4cb-47ca-842b-8ac9d7603673" />
