@@ -56,6 +56,8 @@
 
 [Python String Concatenation](https://github.com/igheyas/PythonTutorial/wiki/Python--String-Concatenation)
 
+[Format Strings](https://github.com/igheyas/PythonTutorial/wiki/Format-Strings)
+
 [Python Boolean](https://github.com/igheyas/PythonTutorial/wiki/Python-Booleans)
 
 [Python If-Statement](https://github.com/igheyas/PythonTutorial/wiki/Python-If-Statement)
