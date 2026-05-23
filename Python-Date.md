@@ -343,3 +343,18 @@ print(x.strftime("%u"))
 <img width="1738" height="1042" alt="image" src="https://github.com/user-attachments/assets/bb04a826-da86-449c-a2d2-84c83a9ad49e" />
 <img width="1364" height="754" alt="image" src="https://github.com/user-attachments/assets/25e691b2-203d-47fc-bb23-49650bf80d51" />
 
+# Operator: %V
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+
+print(x.strftime("%V"))
+```
+<img width="610" height="256" alt="image" src="https://github.com/user-attachments/assets/3b58dc11-aee0-4792-86c0-843dd2075a30" />
+<img width="1728" height="1170" alt="image" src="https://github.com/user-attachments/assets/b8929109-16d4-4e9e-b217-248ad5b1b8c4" />
+<img width="1380" height="1142" alt="image" src="https://github.com/user-attachments/assets/1db1f0c9-8926-458d-8b5b-b80b854be8e2" />
+<img width="1584" height="728" alt="image" src="https://github.com/user-attachments/assets/69ce9fd4-7114-40a0-b5cb-977e6010abb1" />
+<img width="1480" height="730" alt="image" src="https://github.com/user-attachments/assets/8ae5a5bd-3439-4704-becc-ccbb985c4f9b" />
+
