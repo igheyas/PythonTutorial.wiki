@@ -117,6 +117,8 @@
 
 [Class, Object, Inheritence, Function](https://github.com/igheyas/PythonTutorial/wiki/Function-Class-Object-Inheritence)
 
+[Python Module](https://github.com/igheyas/PythonTutorial/wiki/Python-Modules)
+
 [Python RegEx](https://github.com/igheyas/PythonTutorial/wiki/RegEx)
 
 [Pandas](https://github.com/igheyas/PythonTutorial/wiki/Pandas%E2%80%90Tutorial)
