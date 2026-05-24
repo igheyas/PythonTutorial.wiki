@@ -3,6 +3,8 @@
 
 [Getting Started](https://github.com/igheyas/PythonTutorial/wiki/Machine-Learning)
 
+[ML: Mean, Median, Mode](https://github.com/igheyas/PythonTutorial/wiki/ML-mean-median-mode)
+
 # DSA
 
 [Python DSA](https://github.com/igheyas/PythonTutorial/wiki/DSA-with-Python)
