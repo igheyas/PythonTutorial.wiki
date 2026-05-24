@@ -74,3 +74,8 @@ x = math.pi
 print(x)
 ```
 <img width="1518" height="254" alt="image" src="https://github.com/user-attachments/assets/f9f97cbe-95f1-41ed-9ab0-e78b4ee22ab6" />
+
+<img width="2048" height="1062" alt="image" src="https://github.com/user-attachments/assets/a5c0c709-388a-4510-b84e-9d3fb6db7bc4" />
+<img width="1974" height="1280" alt="image" src="https://github.com/user-attachments/assets/d7147250-9eb1-49ba-b6fb-c4f1df294cb0" />
+<img width="1982" height="1330" alt="image" src="https://github.com/user-attachments/assets/dee6ae0f-1605-4769-931d-eec993e29c7f" />
+<img width="2028" height="602" alt="image" src="https://github.com/user-attachments/assets/b5f01f3c-bc32-489c-8395-4caec9b22734" />
