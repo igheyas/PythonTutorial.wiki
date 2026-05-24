@@ -121,6 +121,8 @@
 
 [Python Random Module](https://github.com/igheyas/PythonTutorial/wiki/Python-Random-Module)
 
+[Python Statistics Module](https://github.com/igheyas/PythonTutorial/wiki/Python-Statistics-Module-New)
+
 [Python RegEx](https://github.com/igheyas/PythonTutorial/wiki/RegEx)
 
 [Pandas](https://github.com/igheyas/PythonTutorial/wiki/Pandas%E2%80%90Tutorial)
