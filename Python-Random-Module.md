@@ -32,3 +32,14 @@ random.seed(10)
 print(random.random())
 ```
 <img width="2032" height="472" alt="image" src="https://github.com/user-attachments/assets/43b0aa35-c929-4bea-a782-191c5f607987" />
+
+# Python Random randrange() Method
+<img width="1542" height="508" alt="image" src="https://github.com/user-attachments/assets/e1dcaeee-53d1-4fe8-b520-88de9baa97b8" />
+
+```python
+import random
+
+print(random.randrange(3, 9))
+```
+<img width="962" height="206" alt="image" src="https://github.com/user-attachments/assets/5ecb70a9-ec2d-4dd8-953d-7108f5bf801e" />
+<img width="2074" height="1072" alt="image" src="https://github.com/user-attachments/assets/560762a4-a84f-45ab-8659-5ab4db2b2b08" />
