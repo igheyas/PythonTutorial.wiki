@@ -53,3 +53,50 @@ a = mx.person1["age"]
 print(a)
 ```
 <img width="1460" height="268" alt="image" src="https://github.com/user-attachments/assets/571e12e4-e477-49ca-bc15-92913a2bc98c" />
+
+# Built-in Modules
+<img width="1402" height="516" alt="image" src="https://github.com/user-attachments/assets/4c492f9f-6155-43a0-8a86-8f94d64a867d" />
+
+```python
+import platform
+
+x = platform.system()
+print(x)
+```
+<img width="1380" height="338" alt="image" src="https://github.com/user-attachments/assets/6963a1c3-6fb8-430b-a31c-4427139bfbb1" />
+
+# Using the dir() Function
+<img width="1782" height="482" alt="image" src="https://github.com/user-attachments/assets/fa556f01-cf61-4496-bd10-bc18cacff089" />
+
+```python
+import platform
+
+x = dir(platform)
+print(x)
+```
+<img width="2364" height="384" alt="image" src="https://github.com/user-attachments/assets/c0883fa9-d6d0-4e1a-a87b-dfa5ec1a2ed6" />
+
+<img width="1216" height="162" alt="image" src="https://github.com/user-attachments/assets/468f9410-5a77-44f0-b66f-ba493a5cdcfd" />
+
+# Import From Module
+<img width="1780" height="434" alt="image" src="https://github.com/user-attachments/assets/68b362b6-e33d-4a89-b4c2-5208cd697617" />
+
+```python
+def greeting(name):
+  print("Hello, " + name)
+
+person1 = {
+  "name": "John",
+  "age": 36,
+  "country": "Norway"
+}
+```
+<img width="978" height="196" alt="image" src="https://github.com/user-attachments/assets/a4c6ba98-ddc6-46fe-aa86-30d551bb5c02" />
+
+```python
+from mymodule import person1
+
+print (person1["age"])
+```
+<img width="1392" height="158" alt="image" src="https://github.com/user-attachments/assets/9d332e2e-513e-472e-aff7-71b44792cca4" />
+<img width="1882" height="266" alt="image" src="https://github.com/user-attachments/assets/51bdb37b-8643-426a-969a-11949b4fd735" />
