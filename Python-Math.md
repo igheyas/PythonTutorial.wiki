@@ -40,3 +40,37 @@ print(x)
 
 
 <img width="642" height="324" alt="image" src="https://github.com/user-attachments/assets/bbf37f41-afd5-4226-ae65-0fcbeef47996" />
+
+<img width="1656" height="818" alt="image" src="https://github.com/user-attachments/assets/3bb0b0bc-4c15-42a8-b611-6eeb9dbd09d8" />
+
+```python
+import math
+
+x = math.sqrt(64)
+
+print(x)
+```
+<img width="1368" height="230" alt="image" src="https://github.com/user-attachments/assets/e3114f87-8a67-4c61-bbb9-e0cf0ce94c26" />
+
+<img width="1962" height="320" alt="image" src="https://github.com/user-attachments/assets/5921032c-3000-45df-bd3a-7979434885d7" />
+
+```python
+import math
+
+x = math.ceil(1.4)
+y = math.floor(1.4)
+
+print(x) # returns 2
+print(y) # returns 1
+```
+<img width="1400" height="452" alt="image" src="https://github.com/user-attachments/assets/c56fa121-d6c8-4249-9d04-323028aca6a0" />
+<img width="928" height="240" alt="image" src="https://github.com/user-attachments/assets/81b02f0b-0b7d-4602-858d-b3a40c21a764" />
+
+```python
+import math
+
+x = math.pi
+
+print(x)
+```
+<img width="1518" height="254" alt="image" src="https://github.com/user-attachments/assets/f9f97cbe-95f1-41ed-9ab0-e78b4ee22ab6" />
