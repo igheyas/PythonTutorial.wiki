@@ -85,3 +85,30 @@ print(next(myiter))
 <img width="688" height="844" alt="image" src="https://github.com/user-attachments/assets/59157b39-fb3c-46c3-95ff-ae5a2053cd69" />
 <img width="1610" height="962" alt="image" src="https://github.com/user-attachments/assets/8b7b5d68-9e57-49e5-bd28-0194c44caba7" />
 <img width="1488" height="452" alt="image" src="https://github.com/user-attachments/assets/231ea5c3-e004-41c7-b5da-7eddfad4c5da" />
+<img width="1604" height="674" alt="image" src="https://github.com/user-attachments/assets/06161678-e938-4e92-8365-acacae1b0cf2" />
+<img width="1176" height="644" alt="image" src="https://github.com/user-attachments/assets/bd42ea9d-c709-4c02-8061-b9e5ecffa90b" />
+
+# StopIteration
+<img width="1948" height="682" alt="image" src="https://github.com/user-attachments/assets/999d48ed-8b02-4dfe-917c-a182ce6a8c91" />
+
+```python
+class MyNumbers:
+  def __iter__(self):
+    self.a = 1
+    return self
+
+  def __next__(self):
+    if self.a <= 20:
+      x = self.a
+      self.a += 1
+      return x
+    else:
+      raise StopIteration
+
+myclass = MyNumbers()
+myiter = iter(myclass)
+
+for x in myiter:
+  print(x)
+```
+<img width="1362" height="1358" alt="image" src="https://github.com/user-attachments/assets/f2d6d14c-7670-4bbc-9a65-6de8a3eae024" />
