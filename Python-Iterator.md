@@ -112,3 +112,76 @@ for x in myiter:
   print(x)
 ```
 <img width="1362" height="1358" alt="image" src="https://github.com/user-attachments/assets/f2d6d14c-7670-4bbc-9a65-6de8a3eae024" />
+
+
+<img width="1796" height="900" alt="image" src="https://github.com/user-attachments/assets/08df8092-0d0f-420b-9625-43c92332bc63" />
+
+```python
+# Iterator — built manually using a CLASS
+class MyNumbers:
+    def __iter__(self):
+        self.a = 1
+        return self
+    def __next__(self):
+        x = self.a
+        self.a += 1
+        return x
+
+myiter = iter(MyNumbers())
+next(myiter)  → 1
+next(myiter)  → 2
+
+```
+
+<img width="1366" height="242" alt="image" src="https://github.com/user-attachments/assets/42b8faa4-64d7-4ea9-a3d1-6545562ab3bd" />
+
+```python
+# Same thing as above — but using generator!
+def my_numbers():
+    a = 1
+    while True:
+        yield a
+        a += 1
+
+gen = my_numbers()
+next(gen)  → 1
+next(gen)  → 2
+```
+<img width="1498" height="766" alt="image" src="https://github.com/user-attachments/assets/e5e48dc0-bd9e-4829-90fd-5309ff422e8f" />
+<img width="996" height="858" alt="image" src="https://github.com/user-attachments/assets/cdd7520e-554e-4f36-8ca7-aec6e29298f8" />
+<img width="608" height="94" alt="image" src="https://github.com/user-attachments/assets/41c4c115-35f1-4803-84b8-7592d0854e68" />
+
+```python
+# Iterator — verbose, manual state
+class Counter:
+    def __iter__(self):
+        self.n = 0
+        return self
+    def __next__(self):
+        self.n += 1
+        return self.n
+
+# Generator — concise, automatic state
+def counter():
+    n = 0
+    while True:
+        n += 1
+        yield n
+```
+<img width="1172" height="282" alt="image" src="https://github.com/user-attachments/assets/ea2b9128-1985-45d6-b54a-7ce4b395b061" />
+
+```python
+# Way 1 — class based iterator
+class MyIter:
+    def __iter__(self): ...
+    def __next__(self): ...
+
+# Way 2 — generator function
+def my_gen():
+    yield 1
+    yield 2
+
+# Way 3 — generator expression
+gen = (x**2 for x in range(5))
+```
+<img width="1406" height="624" alt="image" src="https://github.com/user-attachments/assets/c74a715d-fb15-474d-947c-b4d217bc1fe1" />
