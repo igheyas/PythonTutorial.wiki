@@ -1,6 +1,42 @@
 Source:https://www.w3schools.com/python/python_json.asp
 
+<img width="1446" height="800" alt="image" src="https://github.com/user-attachments/assets/b87210a0-b20e-4bda-b26c-7e5308d765b7" />
+<img width="1486" height="654" alt="image" src="https://github.com/user-attachments/assets/fe3429a3-1553-4fea-949c-f883233fcfbc" />
 
+```python
+import json
+
+# some JSON:
+x =  '{ "name":"John", "age":30, "city":"New York"}'
+
+# parse x:
+y = json.loads(x)
+
+# the result is a Python dictionary:
+print(y["age"])
+
+```
+<img width="952" height="494" alt="image" src="https://github.com/user-attachments/assets/8c460993-9389-40ca-84ec-6e087e8cab98" />
+
+<img width="1542" height="428" alt="image" src="https://github.com/user-attachments/assets/e042323f-1430-44a3-9393-e3164a34f7a8" />
+
+```python
+import json
+
+# a Python object (dict):
+x = {
+  "name": "John",
+  "age": 30,
+  "city": "New York"
+}
+
+# convert into JSON:
+y = json.dumps(x)
+
+# the result is a JSON string:
+print(y)
+```
+<img width="958" height="628" alt="image" src="https://github.com/user-attachments/assets/b4171848-3060-490b-8238-13bd6d954c3c" />
 
 
 # Learning ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -87,3 +123,26 @@ json.dumps(data, indent=4, sort_keys=True)
       "name": "Emil"
   }
 ```
+<img width="996" height="96" alt="image" src="https://github.com/user-attachments/assets/cf0379cc-74d7-4ebd-9eac-6ffb14ebd5f2" />
+
+```python
+import json
+
+# Simulating API response (comes as JSON string)
+api_response = '{"status": "ok", "temperature": 15.5, "city": "London"}'
+
+# Convert to Python dict
+weather = json.loads(api_response)
+
+# Now use it like a normal dict
+print(weather["city"])          → "London"
+print(weather["temperature"])   → 15.5
+
+# Modify and convert back to JSON
+weather["temperature"] = 16.0
+updated = json.dumps(weather)
+print(updated)
+→ '{"status": "ok", "temperature": 16.0, "city": "London"}'
+```
+<img width="1440" height="716" alt="image" src="https://github.com/user-attachments/assets/fa5f076e-9016-43c9-82af-00d40a13ec92" />
+
