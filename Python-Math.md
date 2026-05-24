@@ -96,3 +96,36 @@ print(math.log(1))
 
 <img width="2060" height="902" alt="image" src="https://github.com/user-attachments/assets/59be3170-0d17-489c-af93-e82294188814" />
 <img width="2070" height="398" alt="image" src="https://github.com/user-attachments/assets/fbbceb31-73ac-4235-ae7a-72a6a187da2e" />
+
+# Python math.log10() Method
+
+<img width="1338" height="496" alt="image" src="https://github.com/user-attachments/assets/58efc277-eedd-4bb5-884d-389e00da336b" />
+
+```python
+# Import math Library
+import math
+
+# Return the base-10 logarithm of different numbers
+print(math.log10(2.7183))
+print(math.log10(2))
+print(math.log10(1))
+```
+<img width="1022" height="398" alt="image" src="https://github.com/user-attachments/assets/a786dd76-5335-4019-91bb-6e3124fa5a47" />
+
+<img width="1986" height="816" alt="image" src="https://github.com/user-attachments/assets/e34e24a5-daa8-4a5d-906c-fb7765f36a8b" />
+<img width="1616" height="270" alt="image" src="https://github.com/user-attachments/assets/ce982161-29b5-4643-a215-a5e4f9ee13db" />
+
+# Python math.log2() Method
+<img width="1306" height="484" alt="image" src="https://github.com/user-attachments/assets/7e7df281-1a91-4e52-88a0-873f17461397" />
+
+```python
+# Import math Library
+import math
+
+# Return the base-2 logarithm of different numbers
+print(math.log2(2.7183))
+print(math.log2(2))
+print(math.log2(1))
+```
+<img width="1024" height="396" alt="image" src="https://github.com/user-attachments/assets/893881f3-8652-439b-9056-4586d2a896d8" />
+<img width="2008" height="1146" alt="image" src="https://github.com/user-attachments/assets/72ed6cbb-7e62-4411-9549-a9b72c74a8b2" />
