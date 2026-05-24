@@ -89,6 +89,8 @@
 
 [File Handling](https://github.com/igheyas/PythonTutorial/wiki/File-Handling)
 
+[Python File Open](https://github.com/igheyas/PythonTutorial/wiki/Python-File-Open)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
