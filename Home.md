@@ -81,6 +81,8 @@
 
 [Python Date](https://github.com/igheyas/PythonTutorial/wiki/Python-Date)
 
+[Python JSON](https://github.com/igheyas/PythonTutorial/wiki/Python-JSON)
+
 [RegEx](https://github.com/igheyas/PythonTutorial/wiki/RegEx)
 
 [Try-Except](https://github.com/igheyas/PythonTutorial/wiki/Try-Except)
