@@ -21,3 +21,34 @@ print(statistics.harmonic_mean([10, 30, 50, 70, 90]))
 <img width="1336" height="874" alt="image" src="https://github.com/user-attachments/assets/b92b01fa-e902-4b53-86fd-9057f176a365" />
 <img width="1558" height="698" alt="image" src="https://github.com/user-attachments/assets/d43cdd3c-18b5-4b8d-ab81-aac3e2564e66" />
 <img width="1078" height="746" alt="image" src="https://github.com/user-attachments/assets/bb317509-101b-4268-8467-f3e4609ba05a" />
+
+# Python statistics.mean() Method
+
+<img width="1486" height="622" alt="image" src="https://github.com/user-attachments/assets/298aa42c-bf80-4da9-9adc-74bcb8b7f5a7" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate average values
+print(statistics.mean([1, 3, 5, 7, 9, 11, 13]))
+print(statistics.mean([1, 3, 5, 7, 9, 11]))
+print(statistics.mean([-11, 5.5, -3.4, 7.1, -9, 22]))
+```
+<img width="1092" height="440" alt="image" src="https://github.com/user-attachments/assets/814f78f4-4183-4c9b-a200-52309c6fbca0" />
+<img width="1944" height="1136" alt="image" src="https://github.com/user-attachments/assets/b86162be-38e8-4096-b7ed-b3c6b06ce179" />
+<img width="1848" height="514" alt="image" src="https://github.com/user-attachments/assets/9176c5a5-0b25-4b28-9da1-619f41cb33fb" />
+
+# Python statistics.median() Method
+<img width="1486" height="654" alt="image" src="https://github.com/user-attachments/assets/41f05379-82e4-4f81-b216-77b91ccacdd1" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate middle values
+print(statistics.median([1, 3, 5, 7, 9, 11, 13]))
+print(statistics.median([1, 3, 5, 7, 9, 11]))
+print(statistics.median([-11, 5.5, -3.4, 7.1, -9, 22]))
+```
+<img width="1342" height="446" alt="image" src="https://github.com/user-attachments/assets/64c10f12-9505-4dc9-aa83-63071c80c9b8" />
