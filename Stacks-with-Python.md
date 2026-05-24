@@ -133,3 +133,68 @@ print("Size: ",len(stack))
 
 ```
 <img width="982" height="1170" alt="image" src="https://github.com/user-attachments/assets/ee03037d-5a99-4193-91e6-4014185223d6" />
+
+<img width="1836" height="418" alt="image" src="https://github.com/user-attachments/assets/8a628294-0518-4f26-ba8e-046a313b8c7f" />
+
+```python
+class Stack:
+  def __init__(self):
+    self.stack = []
+
+  def push(self, element):
+    self.stack.append(element)
+
+  def pop(self):
+    if self.isEmpty():
+      return "Stack is empty"
+    return self.stack.pop()
+
+  def peek(self):
+    if self.isEmpty():
+      return "Stack is empty"
+    return self.stack[-1]
+
+  def isEmpty(self):
+    return len(self.stack) == 0
+
+  def size(self):
+    return len(self.stack)
+
+# Create a stack
+myStack = Stack()
+
+myStack.push('A')
+myStack.push('B')
+myStack.push('C')
+
+print("Stack: ", myStack.stack)
+print("Pop: ", myStack.pop())
+print("Stack after Pop: ", myStack.stack)
+print("Peek: ", myStack.peek())
+print("isEmpty: ", myStack.isEmpty())
+print("Size: ", myStack.size())
+
+```
+<img width="916" height="516" alt="image" src="https://github.com/user-attachments/assets/1dcf6d3d-1252-42ab-a0ba-a51eb4c7b18c" />
+<img width="1904" height="638" alt="image" src="https://github.com/user-attachments/assets/78dd976d-a93c-48df-86c1-b6932b2cd621" />
+<img width="2050" height="722" alt="image" src="https://github.com/user-attachments/assets/2300d3fd-e7bd-45bb-85c2-277839ef5f46" />
+
+<img width="1662" height="472" alt="image" src="https://github.com/user-attachments/assets/4f535c47-83d9-474d-8325-1c646a22f6d6" />
+<img width="900" height="658" alt="image" src="https://github.com/user-attachments/assets/b62eeaba-1a1f-40b3-a428-3d9aece3e07d" />
+<img width="1238" height="642" alt="image" src="https://github.com/user-attachments/assets/fafffe1e-07b8-4fe0-b4a3-305ba7298bae" />
+<img width="1418" height="898" alt="image" src="https://github.com/user-attachments/assets/68d5531d-b536-453a-8b45-2fdb05475659" />
+<img width="1356" height="332" alt="image" src="https://github.com/user-attachments/assets/ea07e995-7deb-429f-962e-48f76f4485d2" />
+<img width="962" height="944" alt="image" src="https://github.com/user-attachments/assets/3575658f-0ecf-4f0e-90cd-60c18529a676" />
+<img width="1160" height="724" alt="image" src="https://github.com/user-attachments/assets/96e7ab10-2878-4c13-9479-a39e4319634e" />
+<img width="1570" height="948" alt="image" src="https://github.com/user-attachments/assets/9c2e8145-e3a4-49c0-b4dc-0d65931d555b" />
+<img width="942" height="500" alt="image" src="https://github.com/user-attachments/assets/b6cfa288-fa0d-4339-bcfe-0cdb081da8ef" />
+<img width="880" height="764" alt="image" src="https://github.com/user-attachments/assets/57853410-4dba-4be2-952e-e4baa05a87f7" />
+<img width="978" height="770" alt="image" src="https://github.com/user-attachments/assets/fa52f72a-f9e9-4775-9220-80b1d77c17b9" />
+<img width="880" height="566" alt="image" src="https://github.com/user-attachments/assets/624763ac-be41-4d8a-8667-34d3619b1aeb" />
+<img width="1014" height="482" alt="image" src="https://github.com/user-attachments/assets/4d0e25ec-70a7-4c2c-8b7e-6c92346db850" />
+<img width="792" height="636" alt="image" src="https://github.com/user-attachments/assets/45802329-588e-49b5-9393-9c1cfe132f23" />
+<img width="954" height="954" alt="image" src="https://github.com/user-attachments/assets/543f521f-a741-4565-b870-ee76be5f549f" />
+<img width="1354" height="1100" alt="image" src="https://github.com/user-attachments/assets/414df610-de83-42c7-a334-35fb7ab8705c" />
+<img width="1134" height="1116" alt="image" src="https://github.com/user-attachments/assets/7298859b-f03d-4046-8c70-a50486aad091" />
+<img width="1324" height="1140" alt="image" src="https://github.com/user-attachments/assets/fdc63e9e-2fd8-4bba-98f4-785d156f6408" />
+<img width="1258" height="978" alt="image" src="https://github.com/user-attachments/assets/1594c4e1-c356-40ae-a154-3d98bc84e500" />
