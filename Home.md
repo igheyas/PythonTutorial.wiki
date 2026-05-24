@@ -3,6 +3,10 @@
 
 [Getting Started](https://github.com/igheyas/PythonTutorial/wiki/Machine-Learning)
 
+# DSA
+
+[Python DSA](https://github.com/igheyas/PythonTutorial/wiki/DSA-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
