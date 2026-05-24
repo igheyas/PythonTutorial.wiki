@@ -1,1 +1,83 @@
 Source: https://www.w3schools.com/python/python_iterators.asp
+<img width="1924" height="872" alt="image" src="https://github.com/user-attachments/assets/72d1c4c4-dda2-43c4-a93b-3303051a7d66" />
+
+# Iterator vs Iterable
+<img width="1814" height="536" alt="image" src="https://github.com/user-attachments/assets/423f46dd-7d8e-4bcd-9255-d68b6e6d6ebb" />
+
+```python
+mytuple = ("apple", "banana", "cherry")
+myit = iter(mytuple)
+
+print(next(myit))
+print(next(myit))
+print(next(myit))
+```
+<img width="758" height="368" alt="image" src="https://github.com/user-attachments/assets/371a1bad-3266-4c45-b39f-0045fc5efb87" />
+<img width="756" height="616" alt="image" src="https://github.com/user-attachments/assets/a8e7e508-a617-4dfb-b788-f90fcb0c8059" />
+
+<img width="1374" height="330" alt="image" src="https://github.com/user-attachments/assets/40156598-ab6f-4bf6-9920-e684f510a6db" />
+
+```python
+mystr = "banana"
+myit = iter(mystr)
+
+print(next(myit))
+print(next(myit))
+print(next(myit))
+print(next(myit))
+print(next(myit))
+print(next(myit))
+```
+<img width="504" height="566" alt="image" src="https://github.com/user-attachments/assets/f6c0de78-1436-4c8e-8461-5ced3e8da58a" />
+
+# Looping Through an Iterator
+<img width="1172" height="480" alt="image" src="https://github.com/user-attachments/assets/f28c200f-f84f-4e62-9718-da501cda7330" />
+
+```python
+mytuple = ("apple", "banana", "cherry")
+
+for x in mytuple:
+  print(x)
+```
+<img width="1432" height="344" alt="image" src="https://github.com/user-attachments/assets/e00fbb1b-4410-4aad-be4a-a0d3fa73f000" />
+<img width="898" height="234" alt="image" src="https://github.com/user-attachments/assets/fe2fdd0a-815b-42d3-94c1-6302472ae2cc" />
+
+```python
+mystr = "banana"
+
+for x in mystr:
+  print(x)
+```
+<img width="1660" height="450" alt="image" src="https://github.com/user-attachments/assets/d290cd0e-749b-49f2-a27e-c9aa9f26703d" />
+
+<img width="1822" height="196" alt="image" src="https://github.com/user-attachments/assets/7ff3af87-b0c3-4d1d-a870-d868e3b4313d" />
+
+# Create an Iterator
+<img width="1962" height="812" alt="image" src="https://github.com/user-attachments/assets/7f2c025d-3454-4129-becc-ecd436d03ffc" />
+
+```python
+class MyNumbers:
+  def __iter__(self):
+    self.a = 1
+    return self
+
+  def __next__(self):
+    x = self.a
+    self.a += 1
+    return x
+
+myclass = MyNumbers()
+myiter = iter(myclass)
+
+print(next(myiter))
+print(next(myiter))
+print(next(myiter))
+print(next(myiter))
+print(next(myiter))
+```
+<img width="1488" height="828" alt="image" src="https://github.com/user-attachments/assets/64c6ff52-6c7c-4d70-b1b2-7068b34e777a" />
+<img width="1640" height="754" alt="image" src="https://github.com/user-attachments/assets/be9e7355-c0d7-45b0-bc81-30588b7fc7f4" />
+
+<img width="1256" height="476" alt="image" src="https://github.com/user-attachments/assets/f08ae0a4-bc8f-40ff-8774-b3315673d5dc" />
+<img width="1502" height="494" alt="image" src="https://github.com/user-attachments/assets/7eeb4ade-5c71-408c-80aa-3138408a32d2" />
+<img width="1376" height="494" alt="image" src="https://github.com/user-attachments/assets/97b5d50b-d8e5-4f5d-a9b5-dd878996d3d4" />
