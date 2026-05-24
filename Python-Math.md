@@ -79,3 +79,20 @@ print(x)
 <img width="1974" height="1280" alt="image" src="https://github.com/user-attachments/assets/d7147250-9eb1-49ba-b6fb-c4f1df294cb0" />
 <img width="1982" height="1330" alt="image" src="https://github.com/user-attachments/assets/dee6ae0f-1605-4769-931d-eec993e29c7f" />
 <img width="2028" height="602" alt="image" src="https://github.com/user-attachments/assets/b5f01f3c-bc32-489c-8395-4caec9b22734" />
+
+# Python math.log() Method
+<img width="1184" height="478" alt="image" src="https://github.com/user-attachments/assets/06dd5db2-e260-40cd-8c63-a8698e152794" />
+
+```python
+# Import math Library
+import math
+
+# Return the natural logarithm of different numbers
+print(math.log(2.7183))
+print(math.log(2))
+print(math.log(1))
+```
+<img width="954" height="400" alt="image" src="https://github.com/user-attachments/assets/e4faa349-3128-4f7c-b1df-3b57e20812d5" />
+
+<img width="2060" height="902" alt="image" src="https://github.com/user-attachments/assets/59be3170-0d17-489c-af93-e82294188814" />
+<img width="2070" height="398" alt="image" src="https://github.com/user-attachments/assets/fbbceb31-73ac-4235-ae7a-72a6a187da2e" />
