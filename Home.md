@@ -7,6 +7,8 @@
 
 [Python DSA](https://github.com/igheyas/PythonTutorial/wiki/DSA-with-Python)
 
+[Python List and Arrays](https://github.com/igheyas/PythonTutorial/wiki/Python-List-and-Arrays)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
