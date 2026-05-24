@@ -81,3 +81,7 @@ print(next(myiter))
 <img width="1256" height="476" alt="image" src="https://github.com/user-attachments/assets/f08ae0a4-bc8f-40ff-8774-b3315673d5dc" />
 <img width="1502" height="494" alt="image" src="https://github.com/user-attachments/assets/7eeb4ade-5c71-408c-80aa-3138408a32d2" />
 <img width="1376" height="494" alt="image" src="https://github.com/user-attachments/assets/97b5d50b-d8e5-4f5d-a9b5-dd878996d3d4" />
+<img width="1150" height="728" alt="image" src="https://github.com/user-attachments/assets/b8daca11-4821-4095-aeda-49c0cc580448" />
+<img width="688" height="844" alt="image" src="https://github.com/user-attachments/assets/59157b39-fb3c-46c3-95ff-ae5a2053cd69" />
+<img width="1610" height="962" alt="image" src="https://github.com/user-attachments/assets/8b7b5d68-9e57-49e5-bd28-0194c44caba7" />
+<img width="1488" height="452" alt="image" src="https://github.com/user-attachments/assets/231ea5c3-e004-41c7-b5da-7eddfad4c5da" />
