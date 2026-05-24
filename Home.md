@@ -11,6 +11,8 @@
 
 [Python List and Arrays](https://github.com/igheyas/PythonTutorial/wiki/Python-List-and-Arrays)
 
+[Stacks with Python](https://github.com/igheyas/PythonTutorial/wiki/Stacks-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
