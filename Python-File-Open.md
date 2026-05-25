@@ -60,3 +60,18 @@ with open("demofile.txt", "r") as f:
 ```
 <img width="1628" height="156" alt="image" src="https://github.com/user-attachments/assets/765a6238-564d-4867-9a24-f77012752e7e" />
 
+# Readlines()
+<img width="1170" height="498" alt="image" src="https://github.com/user-attachments/assets/e9710978-8475-4414-901f-752d51ff4490" />
+
+```python
+Read one line of the file:
+
+with open("demofile.txt") as f:
+  print(f.readline())
+```
+<img width="1890" height="256" alt="image" src="https://github.com/user-attachments/assets/ae1fdd5a-65ce-4163-a4fd-ac17f915fa85" />
+<img width="1234" height="378" alt="image" src="https://github.com/user-attachments/assets/199162eb-a5e8-403e-9a8c-02e1e1a529e9" />
+
+```python
+
+```
