@@ -36,11 +36,11 @@ with open("demofile.txt", "r") as f:
 
 # Close Files
 <img width="1766" height="594" alt="image" src="https://github.com/user-attachments/assets/8e2bdf7c-d328-4aa2-b6fb-bd881b32f5be" />
+
 ```python
 f = open("demofile.txt")
 print(f.readline())
 f.close()
-
 ```
 <img width="1884" height="514" alt="image" src="https://github.com/user-attachments/assets/345f377a-51a5-4fd8-88f4-e3a79da81f69" />
 <img width="1940" height="280" alt="image" src="https://github.com/user-attachments/assets/807ee62e-7321-4773-940b-bb8e9d718cb8" />
