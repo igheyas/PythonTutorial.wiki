@@ -97,3 +97,21 @@ print(txt)
 <img width="1896" height="1146" alt="image" src="https://github.com/user-attachments/assets/dfe5acfa-be04-4d54-9442-c73b76845d4e" />
 <img width="1792" height="1238" alt="image" src="https://github.com/user-attachments/assets/441c5e0c-0b04-4c36-b6b5-884227608705" />
 <img width="1000" height="196" alt="image" src="https://github.com/user-attachments/assets/c805a114-7303-4ad0-b87f-4e53b4c350c3" />
+
+# Operator: ":<"
+
+```python
+#To demonstrate, we insert the number 8 to set the available space for the value to 8 characters.
+
+#Use "<" to left-align the value:
+
+txt = f"We have {49:<8} chickens."
+print(txt)
+
+```
+<img width="1764" height="388" alt="image" src="https://github.com/user-attachments/assets/d71ce5ed-41b0-4bfa-b440-ea7dde19a068" />
+<img width="1894" height="612" alt="image" src="https://github.com/user-attachments/assets/001cc1ff-d6be-4cce-bf6d-ffc177e185c8" />
+<img width="1566" height="972" alt="image" src="https://github.com/user-attachments/assets/0ac2e4d0-df56-4da7-bc64-2ac1936c2614" />
+<img width="830" height="1224" alt="image" src="https://github.com/user-attachments/assets/d9cc8408-5329-474d-9c30-68dc9437e021" />
+<img width="820" height="534" alt="image" src="https://github.com/user-attachments/assets/87642863-2899-4efe-9636-b4880398d4d8" />
+<img width="1368" height="986" alt="image" src="https://github.com/user-attachments/assets/5378828c-0d9f-4672-8823-5243714fd852" />
