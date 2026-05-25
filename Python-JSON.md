@@ -37,7 +37,47 @@ y = json.dumps(x)
 print(y)
 ```
 <img width="958" height="628" alt="image" src="https://github.com/user-attachments/assets/b4171848-3060-490b-8238-13bd6d954c3c" />
+<img width="1728" height="662" alt="image" src="https://github.com/user-attachments/assets/eeece547-80ad-44b2-8a0f-192b3e239a25" />
+<img width="1344" height="240" alt="image" src="https://github.com/user-attachments/assets/fa2ded14-5a2f-47e9-91dd-501147eb0cce" />
 
+```python
+import json
+
+print(json.dumps({"name": "John", "age": 30}))
+print(json.dumps(["apple", "bananas"]))
+print(json.dumps(("apple", "bananas")))
+print(json.dumps("hello"))
+print(json.dumps(42))
+print(json.dumps(31.76))
+print(json.dumps(True))
+print(json.dumps(False))
+print(json.dumps(None))
+```
+
+<img width="1834" height="604" alt="image" src="https://github.com/user-attachments/assets/5c174ec2-e785-42e0-a711-7d1932ad9bf8" />
+
+<img width="1920" height="1070" alt="image" src="https://github.com/user-attachments/assets/fbc59e8c-0a1a-4f94-8de8-1f02a3184088" />
+
+# Explanation: Teacher CP
+<img width="2026" height="1086" alt="image" src="https://github.com/user-attachments/assets/914631f6-e3af-484c-9fe7-b5155f054499" />
+
+<img width="1724" height="776" alt="image" src="https://github.com/user-attachments/assets/7758bb95-7e44-420a-bea5-59878d86ec70" />
+<img width="864" height="628" alt="image" src="https://github.com/user-attachments/assets/5206e125-020d-497c-95d5-2b9733685efe" />
+<img width="1242" height="726" alt="image" src="https://github.com/user-attachments/assets/99e3f62b-ec37-4d58-9ff1-27c4012265e1" />
+<img width="1552" height="424" alt="image" src="https://github.com/user-attachments/assets/18489ff8-83e6-46e5-be6d-98a6067f5840" />
+<img width="1134" height="852" alt="image" src="https://github.com/user-attachments/assets/d5fdae45-fa16-475a-ac7b-ae88e0859086" />
+<img width="1616" height="694" alt="image" src="https://github.com/user-attachments/assets/9cfd3edc-f484-4207-beb7-971a6c44b51a" />
+<img width="1288" height="916" alt="image" src="https://github.com/user-attachments/assets/1b9152e5-98da-4816-b836-f5e178d61872" />
+<img width="1394" height="840" alt="image" src="https://github.com/user-attachments/assets/416ebe66-32d3-40a3-8ab8-85e5e0ebc096" />
+<img width="1378" height="1018" alt="image" src="https://github.com/user-attachments/assets/0c6ed296-e8af-4ea3-a07e-a0ca6133d87e" />
+<img width="928" height="288" alt="image" src="https://github.com/user-attachments/assets/a806a7b7-98f6-46a2-8087-9457ffe6280b" />
+<img width="1736" height="932" alt="image" src="https://github.com/user-attachments/assets/108d711b-dfe5-46a1-b581-1d9b798b0f90" />
+<img width="1258" height="506" alt="image" src="https://github.com/user-attachments/assets/4c9d2444-5c2c-4c18-8fbd-cb73aa24efab" />
+<img width="1470" height="652" alt="image" src="https://github.com/user-attachments/assets/ff5adb5c-ea64-456b-ba3d-61953d888bb8" />
+<img width="1456" height="816" alt="image" src="https://github.com/user-attachments/assets/cee710f6-4668-41a6-92ab-7a6f1f8ce719" />
+<img width="1392" height="894" alt="image" src="https://github.com/user-attachments/assets/bf084030-1e70-4498-b743-92cdabfcead1" />
+<img width="1452" height="794" alt="image" src="https://github.com/user-attachments/assets/d79e4634-c826-4431-9bc0-720164fa7608" />
+<img width="1356" height="206" alt="image" src="https://github.com/user-attachments/assets/b8970b74-5444-43cf-9a9d-4272bdbf9e4d" />
 
 # Learning ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <img width="1528" height="1018" alt="image" src="https://github.com/user-attachments/assets/4985182f-b513-463c-9cf1-566c66ccbd27" />
