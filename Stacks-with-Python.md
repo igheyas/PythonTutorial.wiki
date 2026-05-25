@@ -279,3 +279,17 @@ print("Size: ", myStack.stackSize())
 # Teacher: G
 <img width="1772" height="1166" alt="image" src="https://github.com/user-attachments/assets/eb310330-786f-4faa-bdbe-9881717f19d0" />
 <img width="1584" height="1038" alt="image" src="https://github.com/user-attachments/assets/850b9d72-4f5b-4f2c-a15f-33493a3a54c0" />
+<img width="1656" height="1014" alt="image" src="https://github.com/user-attachments/assets/43d47571-100b-4e2b-916a-7439e933741b" />
+<img width="1766" height="984" alt="image" src="https://github.com/user-attachments/assets/ac28866b-0747-483f-b00d-b0b84cf3d166" />
+<img width="1610" height="1040" alt="image" src="https://github.com/user-attachments/assets/d63b09ca-07b8-4e00-b151-6428af8a0465" />
+<img width="1662" height="932" alt="image" src="https://github.com/user-attachments/assets/42e2e1bc-4e29-41ef-8033-f1b9bc5ea0bc" />
+<img width="1650" height="928" alt="image" src="https://github.com/user-attachments/assets/b4c33bd2-875d-42d4-ae5c-90208b8c78c1" />
+<img width="1630" height="844" alt="image" src="https://github.com/user-attachments/assets/e5f9fd91-e82b-4d60-b65e-4ea3a153a52b" />
+<img width="1668" height="1094" alt="image" src="https://github.com/user-attachments/assets/5e6a2a2b-8708-41a6-8563-be10595f3b9a" />
+<img width="1718" height="904" alt="image" src="https://github.com/user-attachments/assets/dac869b4-c72f-4e6b-9a62-036534bd17f6" />
+<img width="1676" height="1038" alt="image" src="https://github.com/user-attachments/assets/23d3c7e6-bb5b-4a9f-a81a-f29dab5c283e" />
+<img width="1586" height="1062" alt="image" src="https://github.com/user-attachments/assets/9bb3bda5-c7bf-4acd-b983-451399e6af59" />
+<img width="1638" height="1022" alt="image" src="https://github.com/user-attachments/assets/d949acc4-1a1f-4ee7-a191-1e10d8bdcb70" />
+<img width="1816" height="972" alt="image" src="https://github.com/user-attachments/assets/13f8da8b-b0cc-4ad0-bc87-ac3dee7e0284" />
+<img width="1370" height="642" alt="image" src="https://github.com/user-attachments/assets/56d61826-975a-405f-8108-9b97eab5d751" />
+<img width="1636" height="222" alt="image" src="https://github.com/user-attachments/assets/fac96f0e-8855-4e9a-8f66-7257ef54f92f" />
