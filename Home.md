@@ -87,6 +87,8 @@
 
 [Python JSON](https://github.com/igheyas/PythonTutorial/wiki/Python-JSON)
 
+[Python String Formatting](https://github.com/igheyas/PythonTutorial/wiki/Python-String-Formattiing)
+
 [RegEx](https://github.com/igheyas/PythonTutorial/wiki/RegEx)
 
 [Try-Except](https://github.com/igheyas/PythonTutorial/wiki/Try-Except)
