@@ -102,6 +102,88 @@ print(json.dumps(x))
 ```
 <img width="2046" height="494" alt="image" src="https://github.com/user-attachments/assets/d7dcd066-0410-4fdb-ba5d-7aea9b6914c0" />
 
+# Format the Result
+<img width="1892" height="604" alt="image" src="https://github.com/user-attachments/assets/39cbd5b3-8886-4e64-b2ca-146cb872416a" />
+
+```python
+import json
+
+x = {
+  "name": "John",
+  "age": 30,
+  "married": True,
+  "divorced": False,
+  "children": ("Ann","Billy"),
+  "pets": None,
+  "cars": [
+    {"model": "BMW 230", "mpg": 27.5},
+    {"model": "Ford Edge", "mpg": 24.1}
+  ]
+}
+
+# use four indents to make it easier to read the result:
+print(json.dumps(x, indent=4))
+```
+<img width="862" height="1012" alt="image" src="https://github.com/user-attachments/assets/a3f339a7-2ad2-40ad-880d-9b6854931412" />
+<img width="1172" height="728" alt="image" src="https://github.com/user-attachments/assets/e4fb38ef-2053-4783-a27e-57f7893ed310" />
+<img width="1966" height="214" alt="image" src="https://github.com/user-attachments/assets/188b5248-55e7-436d-a19d-8bca31394a9d" />
+<img width="1884" height="598" alt="image" src="https://github.com/user-attachments/assets/681f9b72-c127-412a-9730-8a1d344d9bdb" />
+<img width="1268" height="1038" alt="image" src="https://github.com/user-attachments/assets/4a8c39b8-5f31-4b6e-9160-74d48a3bdf88" />
+<img width="1412" height="1002" alt="image" src="https://github.com/user-attachments/assets/1a109d08-f2a4-4f6c-965f-6af8b6c55224" />
+<img width="1112" height="568" alt="image" src="https://github.com/user-attachments/assets/9b93c0f6-a6fb-4955-8a89-e59e831a59f7" />
+<img width="1306" height="774" alt="image" src="https://github.com/user-attachments/assets/24e9b6a3-9831-4569-bef8-a67fabee32aa" />
+<img width="1442" height="730" alt="image" src="https://github.com/user-attachments/assets/7752c554-a642-42c0-ac0e-5a18f54ab041" />
+<img width="1708" height="612" alt="image" src="https://github.com/user-attachments/assets/b7e195c0-aa5a-4ca7-b4c1-02205003d058" />
+
+### Start tutorial again
+<img width="1158" height="244" alt="image" src="https://github.com/user-attachments/assets/50d4fdd3-d40c-46ac-bb60-afe915d05a2e" />
+
+```python
+import json
+
+x = {
+  "name": "John",
+  "age": 30,
+  "married": True,
+  "divorced": False,
+  "children": ("Ann","Billy"),
+  "pets": None,
+  "cars": [
+    {"model": "BMW 230", "mpg": 27.5},
+    {"model": "Ford Edge", "mpg": 24.1}
+  ]
+}
+
+# use . and a space to separate objects, and a space, a = and a space to separate keys from their values:
+print(json.dumps(x, indent=4, separators=(". ", " = ")))
+```
+<img width="844" height="1166" alt="image" src="https://github.com/user-attachments/assets/ec2d5060-57dd-4cf6-8642-3d8c36d63ea2" />
+
+# Order the Result
+<img width="1474" height="502" alt="image" src="https://github.com/user-attachments/assets/e4715f79-0f97-48a9-8d14-9bb20edd7777" />
+
+```python
+import json
+
+x = {
+  "name": "John",
+  "age": 30,
+  "married": True,
+  "divorced": False,
+  "children": ("Ann","Billy"),
+  "pets": None,
+  "cars": [
+    {"model": "BMW 230", "mpg": 27.5},
+    {"model": "Ford Edge", "mpg": 24.1}
+  ]
+}
+
+# sort the result alphabetically by keys:
+print(json.dumps(x, indent=4, sort_keys=True))
+```
+
+<img width="812" height="1174" alt="image" src="https://github.com/user-attachments/assets/f4599fbd-91b1-4c72-a087-1c38d9a9acb2" />
+
 # Learning ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <img width="1528" height="1018" alt="image" src="https://github.com/user-attachments/assets/4985182f-b513-463c-9cf1-566c66ccbd27" />
 <img width="1202" height="542" alt="image" src="https://github.com/user-attachments/assets/54607860-4aab-4ed1-924a-d8bb4564fe0b" />
