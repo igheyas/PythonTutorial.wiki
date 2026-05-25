@@ -84,3 +84,16 @@ print(txt)
 ```
 <img width="1244" height="316" alt="image" src="https://github.com/user-attachments/assets/1582b568-949e-44ac-b487-d191e7d32c48" />
 
+# More Modifiers
+<img width="1872" height="662" alt="image" src="https://github.com/user-attachments/assets/ba49d58a-7ba4-4924-8551-0a1e3fedc703" />
+
+```python
+price = 59000
+txt = f"The price is {price:,} dollars"
+print(txt)
+```
+
+<img width="774" height="244" alt="image" src="https://github.com/user-attachments/assets/057b3f82-13f8-402e-8696-0fb67553715b" />
+<img width="1896" height="1146" alt="image" src="https://github.com/user-attachments/assets/dfe5acfa-be04-4d54-9442-c73b76845d4e" />
+<img width="1792" height="1238" alt="image" src="https://github.com/user-attachments/assets/441c5e0c-0b04-4c36-b6b5-884227608705" />
+<img width="1000" height="196" alt="image" src="https://github.com/user-attachments/assets/c805a114-7303-4ad0-b87f-4e53b4c350c3" />
