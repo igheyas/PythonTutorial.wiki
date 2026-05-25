@@ -79,6 +79,29 @@ print(json.dumps(None))
 <img width="1452" height="794" alt="image" src="https://github.com/user-attachments/assets/d79e4634-c826-4431-9bc0-720164fa7608" />
 <img width="1356" height="206" alt="image" src="https://github.com/user-attachments/assets/b8970b74-5444-43cf-9a9d-4272bdbf9e4d" />
 
+<img width="1260" height="250" alt="image" src="https://github.com/user-attachments/assets/904d3446-f426-43b0-b709-616add5e8d49" />
+
+```python
+import json
+
+x = {
+  "name": "John",
+  "age": 30,
+  "married": True,
+  "divorced": False,
+  "children": ("Ann","Billy"),
+  "pets": None,
+  "cars": [
+    {"model": "BMW 230", "mpg": 27.5},
+    {"model": "Ford Edge", "mpg": 24.1}
+  ]
+}
+
+print(json.dumps(x))
+
+```
+<img width="2046" height="494" alt="image" src="https://github.com/user-attachments/assets/d7dcd066-0410-4fdb-ba5d-7aea9b6914c0" />
+
 # Learning ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <img width="1528" height="1018" alt="image" src="https://github.com/user-attachments/assets/4985182f-b513-463c-9cf1-566c66ccbd27" />
 <img width="1202" height="542" alt="image" src="https://github.com/user-attachments/assets/54607860-4aab-4ed1-924a-d8bb4564fe0b" />
