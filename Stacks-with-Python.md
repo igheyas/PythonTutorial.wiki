@@ -198,3 +198,84 @@ print("Size: ", myStack.size())
 <img width="1134" height="1116" alt="image" src="https://github.com/user-attachments/assets/7298859b-f03d-4046-8c70-a50486aad091" />
 <img width="1324" height="1140" alt="image" src="https://github.com/user-attachments/assets/fdc63e9e-2fd8-4bba-98f4-785d156f6408" />
 <img width="1258" height="978" alt="image" src="https://github.com/user-attachments/assets/1594c4e1-c356-40ae-a154-3d98bc84e500" />
+
+# Stack Implementation using Linked Lists
+<img width="1966" height="1016" alt="image" src="https://github.com/user-attachments/assets/82821e28-d934-4107-89d3-b74bbc7f9cf6" />
+<img width="836" height="250" alt="image" src="https://github.com/user-attachments/assets/e28177dc-5186-4fc4-96bc-9c031d65a64b" />
+
+```python
+class Node:
+  def __init__(self, value):
+    self.value = value
+    self.next = None
+
+class Stack:
+  def __init__(self):
+    self.head = None
+    self.size = 0
+
+  def push(self, value):
+    new_node = Node(value)
+    if self.head:
+      new_node.next = self.head
+    self.head = new_node
+    self.size += 1
+
+  def pop(self):
+    if self.isEmpty():
+      return "Stack is empty"
+    popped_node = self.head
+    self.head = self.head.next
+    self.size -= 1
+    return popped_node.value
+
+  def peek(self):
+    if self.isEmpty():
+      return "Stack is empty"
+    return self.head.value
+
+  def isEmpty(self):
+    return self.size == 0
+
+  def stackSize(self):
+    return self.size
+
+  def traverseAndPrint(self):
+    currentNode = self.head
+    while currentNode:
+      print(currentNode.value, end=" -> ")
+      currentNode = currentNode.next
+    print()
+
+myStack = Stack()
+myStack.push('A')
+myStack.push('B')
+myStack.push('C')
+
+print("LinkedList: ", end="")
+myStack.traverseAndPrint()
+print("Peek: ", myStack.peek())
+print("Pop: ", myStack.pop())
+print("LinkedList after Pop: ", end="")
+myStack.traverseAndPrint()
+print("isEmpty: ", myStack.isEmpty())
+print("Size: ", myStack.stackSize())
+```
+# Teacher CP
+<img width="1394" height="944" alt="image" src="https://github.com/user-attachments/assets/980f28db-e05c-4a5e-8765-abbd143ae366" />
+<img width="1416" height="812" alt="image" src="https://github.com/user-attachments/assets/76afa583-82e7-49a5-a7a9-fc11e0edbf02" />
+<img width="1550" height="1056" alt="image" src="https://github.com/user-attachments/assets/01627788-30a1-4582-b34a-48e2b4d2c13f" />
+<img width="1486" height="862" alt="image" src="https://github.com/user-attachments/assets/6d9509f1-6755-4b0e-b380-beb7f0566b67" />
+<img width="1300" height="760" alt="image" src="https://github.com/user-attachments/assets/d5286db0-1c60-4eab-abac-ccf582b25ceb" />
+<img width="1090" height="1102" alt="image" src="https://github.com/user-attachments/assets/6806ff4c-6d5c-42f1-9bcc-e6ad1deaa1c7" />
+<img width="1084" height="1094" alt="image" src="https://github.com/user-attachments/assets/bb13cd0b-14c6-4010-8f3c-af6fc934417d" />
+<img width="1238" height="1104" alt="image" src="https://github.com/user-attachments/assets/7a1ce84e-2420-43df-97dc-eac7124eb301" />
+<img width="1184" height="1160" alt="image" src="https://github.com/user-attachments/assets/35138620-0b5b-4ded-bb4a-1b62fee3aaa8" />
+<img width="1660" height="988" alt="image" src="https://github.com/user-attachments/assets/28d48bd1-b5df-4b8f-a8e2-f16bd09a42f9" />
+<img width="1204" height="948" alt="image" src="https://github.com/user-attachments/assets/4ae25436-24b6-4196-844b-04c603a93ef0" />
+<img width="1210" height="1042" alt="image" src="https://github.com/user-attachments/assets/4e9b965d-b43b-477a-81b5-32822d896810" />
+<img width="1540" height="796" alt="image" src="https://github.com/user-attachments/assets/5fe8d1aa-0359-41c3-8dcb-f217ad51296b" />
+
+# Teacher: G
+<img width="1772" height="1166" alt="image" src="https://github.com/user-attachments/assets/eb310330-786f-4faa-bdbe-9881717f19d0" />
+<img width="1584" height="1038" alt="image" src="https://github.com/user-attachments/assets/850b9d72-4f5b-4f2c-a15f-33493a3a54c0" />
