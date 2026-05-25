@@ -73,5 +73,16 @@ with open("demofile.txt") as f:
 <img width="1234" height="378" alt="image" src="https://github.com/user-attachments/assets/199162eb-a5e8-403e-9a8c-02e1e1a529e9" />
 
 ```python
-
+with open("demofile.txt") as f:
+  print(f.readline())
+  print(f.readline())
 ```
+<img width="2150" height="390" alt="image" src="https://github.com/user-attachments/assets/1f451e47-528e-4754-9755-3134036130ed" />
+<img width="1746" height="400" alt="image" src="https://github.com/user-attachments/assets/2d828abb-9d9f-4144-872e-c512b810d330" />
+
+```python
+with open("demofile.txt") as f:
+  for x in f:
+    print(x)
+```
+<img width="1914" height="492" alt="image" src="https://github.com/user-attachments/assets/0c38b90b-3036-4f66-ae09-d79a442dc548" />
