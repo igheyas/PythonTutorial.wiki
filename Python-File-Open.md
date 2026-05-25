@@ -57,7 +57,6 @@ f.close()
 ```python
 with open("demofile.txt", "r") as f:
   print(f.read(5))
-
-`
+```
 <img width="1628" height="156" alt="image" src="https://github.com/user-attachments/assets/765a6238-564d-4867-9a24-f77012752e7e" />
-``
+
