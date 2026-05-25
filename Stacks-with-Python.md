@@ -293,3 +293,42 @@ print("Size: ", myStack.stackSize())
 <img width="1816" height="972" alt="image" src="https://github.com/user-attachments/assets/13f8da8b-b0cc-4ad0-bc87-ac3dee7e0284" />
 <img width="1370" height="642" alt="image" src="https://github.com/user-attachments/assets/56d61826-975a-405f-8108-9b97eab5d751" />
 <img width="1636" height="222" alt="image" src="https://github.com/user-attachments/assets/fac96f0e-8855-4e9a-8f66-7257ef54f92f" />
+
+# Teacher: CL
+<img width="1544" height="1114" alt="image" src="https://github.com/user-attachments/assets/dc24d879-4f80-44f0-9adc-99050be3fba6" />
+<img width="1314" height="940" alt="image" src="https://github.com/user-attachments/assets/d5b0735c-ca21-42f2-872f-035178d5f417" />
+<img width="1388" height="970" alt="image" src="https://github.com/user-attachments/assets/a4e6fc09-3c7b-4d5f-b231-1c45bd8edc29" />
+<img width="1330" height="986" alt="image" src="https://github.com/user-attachments/assets/e3a5464b-2fac-47c3-bb95-9c1748926ee9" />
+<img width="752" height="346" alt="image" src="https://github.com/user-attachments/assets/ad06013c-ab3a-407d-8de9-60e04399da63" />
+<img width="1156" height="994" alt="image" src="https://github.com/user-attachments/assets/1db16877-bed9-4e89-9e2d-134b856e1f0c" />
+<img width="1432" height="544" alt="image" src="https://github.com/user-attachments/assets/89de4d33-3de5-4e39-bd1c-7382040237e1" />
+<img width="536" height="122" alt="image" src="https://github.com/user-attachments/assets/de12594d-1080-4f5f-9062-5715471166dc" />
+
+```python
+myStack.push('A')   # Stack: A
+myStack.push('B')   # Stack: B → A
+myStack.push('C')   # Stack: C → B → A
+
+myStack.traverseAndPrint()
+→ LinkedList: C -> B -> A ->
+
+myStack.peek()
+→ Peek: C    # top value, not removed
+
+myStack.pop()
+→ Pop: C     # removes C
+
+myStack.traverseAndPrint()
+→ LinkedList after Pop: B -> A ->
+
+myStack.isEmpty()
+→ isEmpty: False    # still has B and A
+
+myStack.stackSize()
+→ Size: 2
+
+```
+<img width="1420" height="994" alt="image" src="https://github.com/user-attachments/assets/a4faa8b0-0d2e-40f2-b989-b19bc3641a7e" />
+
+# Start of Tutorial
+<img width="1870" height="1014" alt="image" src="https://github.com/user-attachments/assets/82365cbf-8f2e-4dee-a127-322c934b5315" />
