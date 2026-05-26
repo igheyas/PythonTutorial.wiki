@@ -268,3 +268,30 @@ print(txt)
 <img width="1218" height="976" alt="image" src="https://github.com/user-attachments/assets/54b60549-386c-4511-a9ca-b3de8ba5cd16" />
 <img width="1554" height="670" alt="image" src="https://github.com/user-attachments/assets/40fa9d99-b550-4e39-8ca1-ab618d58af98" />
 <img width="1070" height="774" alt="image" src="https://github.com/user-attachments/assets/8251dc10-9450-423f-ac7e-2c439cc86cf6" />
+
+# Operator: X format
+
+```python
+#Use "X" to convert the number into upper-case Hex format:
+
+txt = f"The Hexadecimal version of 255 is {255:X}"
+
+print(txt)
+
+```
+<img width="1990" height="348" alt="image" src="https://github.com/user-attachments/assets/2d621033-53c7-4338-a061-fed969072275" />
+
+# Operator: %
+
+```python
+#Use "%" to convert the number into a percentage format:
+
+txt = f"You scored {0.25:%}"
+print(txt)
+
+#Or, without any decimals:
+
+txt = f"You scored {0.25:.0%}"
+print(txt)
+```
+<img width="1790" height="524" alt="image" src="https://github.com/user-attachments/assets/6c912c90-90e7-4972-a7b4-4aaa52814b4d" />
