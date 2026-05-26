@@ -359,4 +359,3 @@ print(myorder.format(carname = "Ford", model = "Mustang"))
 
 ```
 <img width="1974" height="286" alt="image" src="https://github.com/user-attachments/assets/6e8e061d-3fe1-433b-a47e-7f6d3866cafe" />
-<img width="1974" height="286" alt="image" src="https://github.com/user-attachments/assets/6e8e061d-3fe1-433b-a47e-7f6d3866cafe" />
