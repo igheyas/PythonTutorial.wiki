@@ -322,3 +322,43 @@ Conceptually:
 ```python id="
 ```
 <img width="682" height="400" alt="image" src="https://github.com/user-attachments/assets/4678b4c0-d0af-4d10-95ee-b4475d0a3d61" />
+
+```python
+
+---
+
+# 27. Important Python Clarification
+
+Python hides actual memory addresses.
+
+Unlike C/C++:
+- you rarely directly see addresses
+- but references still exist internally
+
+So linked lists in Python still fundamentally work through references.
+
+---
+
+# 28. Golden Rule
+
+## `head`
+
+= reference to node object
+
+---
+
+## `head.data`
+
+= actual value inside node
+
+---
+
+## `head.next`
+
+= reference to next node
+
+This distinction is absolutely central to understanding linked lists and DSA.
+```
+
+# End of node insertion code
+
