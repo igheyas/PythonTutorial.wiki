@@ -153,9 +153,11 @@ node1 = deleteSpecificNode(node1, node4)
 print("\nAfter deletion:")
 traverseAndPrint(node1)
 ```
+<img width="856" height="444" alt="image" src="https://github.com/user-attachments/assets/c09e1327-3949-46c9-9434-fc193268b127" />
+
 <img width="1890" height="144" alt="image" src="https://github.com/user-attachments/assets/c43e201d-3390-4c55-a680-03eae93e506e" />
 
-# Start of the explanation of the above code
+# Start of the explanation of the above code: CP
 <img width="1664" height="986" alt="image" src="https://github.com/user-attachments/assets/67c7ca60-d732-4b17-a531-8c127a14239d" />
 <img width="1162" height="332" alt="image" src="https://github.com/user-attachments/assets/7fd784e1-a1eb-4901-981f-6c68075a5050" />
 <img width="1266" height="1256" alt="image" src="https://github.com/user-attachments/assets/d2993fb0-1128-4aec-8dfe-52cdcb5b1789" />
@@ -180,4 +182,9 @@ traverseAndPrint(node1)
 <img width="1878" height="826" alt="image" src="https://github.com/user-attachments/assets/7f1b21bd-da83-4e10-b5c7-8f2359d99fad" />
 <img width="1854" height="750" alt="image" src="https://github.com/user-attachments/assets/8bfb51d5-a40b-4922-9f78-654df94b42b3" />
 <img width="1770" height="934" alt="image" src="https://github.com/user-attachments/assets/69bf2427-5ef2-48ee-942e-aa116c8e1fa8" />
+
+<img width="1998" height="980" alt="image" src="https://github.com/user-attachments/assets/3fa233db-b32a-44db-baf0-93c6eaef7181" />
+
+<img width="1600" height="872" alt="image" src="https://github.com/user-attachments/assets/acd27aa3-3de6-43f6-9af3-dfbb1b7de8ce" />
+
 # End of the above code explanation
