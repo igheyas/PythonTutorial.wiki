@@ -87,6 +87,19 @@ print("The lowest value in the linked list is:", findLowestValue(node1))
 
 ```
 
-# Delete a Node in a Linked List
 
 <img width="1872" height="894" alt="image" src="https://github.com/user-attachments/assets/ede2a009-e323-4ae2-a299-8c5e636d04d2" />
+
+# Delete a Node in a Linked List
+<img width="2028" height="1018" alt="image" src="https://github.com/user-attachments/assets/9342358b-7510-491b-a7a5-9ab3152bf978" />
+
+# Explaining: Delete a Node in the Linked list
+<img width="1782" height="966" alt="image" src="https://github.com/user-attachments/assets/97bf92a5-d2ed-48a6-af7d-9d2047823b50" />
+<img width="1336" height="770" alt="image" src="https://github.com/user-attachments/assets/a27a1345-eb4a-4ef9-95e5-c8b38f37d119" />
+<img width="1514" height="420" alt="image" src="https://github.com/user-attachments/assets/ff4967e2-79e9-4d36-bac5-e954adf5204b" />
+<img width="1272" height="928" alt="image" src="https://github.com/user-attachments/assets/8f3a0457-b081-4490-83f8-16f1e4426982" />
+<img width="1468" height="580" alt="image" src="https://github.com/user-attachments/assets/fa64e526-7de3-4313-8b0b-7d9914880e1f" />
+<img width="1700" height="872" alt="image" src="https://github.com/user-attachments/assets/06326c0f-58a6-4bed-aff5-bfeb328c319b" />
+<img width="1742" height="644" alt="image" src="https://github.com/user-attachments/assets/f1fef1b0-09f6-40d4-8a31-c8222a12f614" />
+<img width="1502" height="1020" alt="image" src="https://github.com/user-attachments/assets/e8bb00d7-3d31-4bd1-85cc-ba2464eca209" />
+# End of Delete linked list Node Explanation
