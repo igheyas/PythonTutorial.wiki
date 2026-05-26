@@ -99,6 +99,8 @@
 
 [Try-Except](https://github.com/igheyas/PythonTutorial/wiki/Try-Except)
 
+[Python User Input](https://github.com/igheyas/PythonTutorial/wiki/Python-User-Input)
+
 [File Handling](https://github.com/igheyas/PythonTutorial/wiki/File-Handling)
 
 [Python File Open](https://github.com/igheyas/PythonTutorial/wiki/Python-File-Open)
