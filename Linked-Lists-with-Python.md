@@ -86,4 +86,7 @@ node4.next = node5
 print("The lowest value in the linked list is:", findLowestValue(node1))
 
 ```
+
+# Delete a Node in a Linked List
+
 <img width="1872" height="894" alt="image" src="https://github.com/user-attachments/assets/ede2a009-e323-4ae2-a299-8c5e636d04d2" />
