@@ -169,3 +169,60 @@ print(txt)
 <img width="1278" height="1192" alt="image" src="https://github.com/user-attachments/assets/569550eb-24e9-4b6e-b100-e25c5bc2fd2e" />
 <img width="1420" height="846" alt="image" src="https://github.com/user-attachments/assets/eb15079c-45a6-403a-9973-498f598b5a8f" />
 <img width="1586" height="822" alt="image" src="https://github.com/user-attachments/assets/6dc311f1-4c2f-480e-ba81-d27c542b99b5" />
+
+# Operator: E
+
+```python
+#Use "E" to convert a number into scientific number format (with an upper-case E):
+
+txt = f"We have {5:E} chickens."
+
+print(txt)
+
+```
+<img width="1852" height="376" alt="image" src="https://github.com/user-attachments/assets/df0f4f64-8dcc-471e-b6ff-dbfd53301b82" />
+
+# Operator: f
+
+```python
+#Use "f" to convert a number into a fixed point number, default with 6 decimals, but use a period followed by a number to specify the number of decimals:
+
+txt = f"The price is {45:.2f} dollars."
+print(txt)
+
+#without the ".2" inside the placeholder, this number will be displayed like this:
+
+txt = f"The price is {45:f} dollars."
+print(txt)
+```
+<img width="1850" height="550" alt="image" src="https://github.com/user-attachments/assets/f1d58c31-337c-4011-bf00-ac64f6361b8b" />
+
+# Operator: F
+
+```python
+#Use "F" to convert a number into a fixed point number, but display inf and nan as INF and NAN:
+
+x = float('inf')
+
+txt = f"The price is {x:F} dollars."
+print(txt)
+
+#same example, but with a lower case f:
+
+txt = f"The price is {x:f} dollars."
+print(txt)
+```
+<img width="1814" height="580" alt="image" src="https://github.com/user-attachments/assets/4fe5b64f-129e-4d9b-bcd6-75bb1f78398c" />
+<img width="1692" height="970" alt="image" src="https://github.com/user-attachments/assets/19bfc067-4e0a-42fb-8d28-300f799b87c6" />
+<img width="1368" height="792" alt="image" src="https://github.com/user-attachments/assets/61aa8168-3bd5-4195-92b4-7fb49b23a9ee" />
+<img width="1396" height="942" alt="image" src="https://github.com/user-attachments/assets/16b07053-202b-40ad-ae1e-257246cd8415" />
+<img width="1274" height="1020" alt="image" src="https://github.com/user-attachments/assets/09f2e65e-9e6f-447e-8d5a-35b7890d3962" />
+<img width="1224" height="1030" alt="image" src="https://github.com/user-attachments/assets/f6d65faa-fd38-4a65-aeca-ab4b6d8f582d" />
+<img width="1522" height="1036" alt="image" src="https://github.com/user-attachments/assets/ec5ca262-2be1-4fd2-b8bd-871a96e79732" />
+<img width="1312" height="954" alt="image" src="https://github.com/user-attachments/assets/ec0d6465-971c-48ac-a915-50abf9af7d0b" />
+<img width="1498" height="760" alt="image" src="https://github.com/user-attachments/assets/a257cd55-cd8b-469f-b8eb-66c180035b10" />
+<img width="1672" height="836" alt="image" src="https://github.com/user-attachments/assets/2e9ca8c3-2398-45d4-851e-f25a57658f3b" />
+<img width="1350" height="1068" alt="image" src="https://github.com/user-attachments/assets/7b7aaed5-21b7-42ea-a6ab-3484a93b7780" />
+<img width="1172" height="942" alt="image" src="https://github.com/user-attachments/assets/978a841b-3911-4494-9450-53328af7f3bf" />
+<img width="1522" height="1100" alt="image" src="https://github.com/user-attachments/assets/c03ef7bb-29cf-4525-84e7-5eabb32958b5" />
+<img width="1660" height="1078" alt="image" src="https://github.com/user-attachments/assets/3d6a014a-0341-49ba-ba4a-923ae7ecb643" />
