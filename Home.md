@@ -103,6 +103,8 @@
 
 [Python File Write](https://github.com/igheyas/PythonTutorial/wiki/Python-File-Write)
 
+[Python Delete File](https://github.com/igheyas/PythonTutorial/wiki/Python-Delete-File)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
