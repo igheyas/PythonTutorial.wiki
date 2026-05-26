@@ -15,6 +15,8 @@
 
 [Queues with Python](https://github.com/igheyas/PythonTutorial/wiki/Queues-with-Python)
 
+[Linked Lists with Python](https://github.com/igheyas/PythonTutorial/wiki/Linked-Lists-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
