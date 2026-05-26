@@ -53,3 +53,37 @@ traverseAndPrint(node1)
 <img width="1278" height="1020" alt="image" src="https://github.com/user-attachments/assets/986791b7-4f80-4a92-8660-06e9f3b15f34" />
 <img width="934" height="546" alt="image" src="https://github.com/user-attachments/assets/09f0f00b-8901-4fd7-9d1f-b16724fcddb7" />
 <img width="1090" height="830" alt="image" src="https://github.com/user-attachments/assets/3133f0fe-478c-428f-b343-7c38fe40392e" />
+
+# Fire Door Replacement Appointment
+<img width="2196" height="762" alt="image" src="https://github.com/user-attachments/assets/f9f702a3-595d-41bf-829a-b1c039f82b37" />
+
+```python
+class Node:
+  def __init__(self, data):
+    self.data = data
+    self.next = None
+
+def findLowestValue(head):
+  minValue = head.data
+  currentNode = head.next
+  while currentNode:
+    if currentNode.data < minValue:
+      minValue = currentNode.data
+    currentNode = currentNode.next
+  return minValue
+
+node1 = Node(7)
+node2 = Node(11)
+node3 = Node(3)
+node4 = Node(2)
+node5 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node5
+
+print("The lowest value in the linked list is:", findLowestValue(node1))
+
+```
+<img width="1872" height="894" alt="image" src="https://github.com/user-attachments/assets/ede2a009-e323-4ae2-a299-8c5e636d04d2" />
