@@ -101,6 +101,8 @@
 
 [Python File Open](https://github.com/igheyas/PythonTutorial/wiki/Python-File-Open)
 
+[Python File Write](https://github.com/igheyas/PythonTutorial/wiki/Python-File-Write)
+
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
