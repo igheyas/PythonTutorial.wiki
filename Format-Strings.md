@@ -49,3 +49,118 @@ print(txt)
 ```
 <img width="1680" height="188" alt="image" src="https://github.com/user-attachments/assets/e7ea880c-a01f-4d59-ba0d-72c960286be9" />
 
+# Operator:>
+
+```python
+#To demonstrate, we insert the number 8 to set the available space for the value to 8 characters.
+
+#Use ">" to right-align the value:
+
+txt = f"We have {49:>8} chickens."
+print(txt)
+
+```
+<img width="1768" height="392" alt="image" src="https://github.com/user-attachments/assets/5bdbfd1a-e09b-4ebe-8f39-4657c92c4dba" />
+
+# Operator:^
+
+```python
+#To demonstrate, we insert the number 8 to set the available space for the value to 8 characters.
+
+#Use "^" to center-align the value:
+
+txt = f"We have {49:^8} chickens."
+print(txt)
+
+```
+<img width="1786" height="474" alt="image" src="https://github.com/user-attachments/assets/7a6b0187-158a-47eb-9f84-0b04061b14b9" />
+
+# Operator:=
+
+```python
+#To demonstrate, we insert the number 8 to specify the available space for the value.
+
+#Use "=" to place the plus/minus sign at the left most position:
+
+txt = f"The temperature is {-5:=8} degrees celsius."
+
+print(txt)
+```
+<img width="2034" height="474" alt="image" src="https://github.com/user-attachments/assets/09e175ba-577d-493c-b5fd-27e21d622ddf" />
+
+
+# Operator: +
+
+```python
+#Use "+" to always indicate if the number is positive or negative:
+
+txt = f"The temperature is between {-3:+} and {7:+} degrees celsius."
+
+print(txt)
+```
+<img width="2262" height="454" alt="image" src="https://github.com/user-attachments/assets/b6a7d8f9-7e17-4df2-814a-5e19aa46761c" />
+
+# Operator: -
+
+```python
+#Use "-" to always indicate if the number is negative (positive numbers are displayed without any sign):
+
+txt = f"The temperature is between {-3:-} and {7:-} degrees celsius."
+
+print(txt)
+
+```
+<img width="2236" height="382" alt="image" src="https://github.com/user-attachments/assets/ec64cdc9-4b77-4901-a224-a38b78337d4c" />
+
+# Operator:
+
+```python
+#Use " " (a space) to insert a space before positive numbers and a minus sign before negative numbers:
+
+txt = f"The temperature is between {-3: } and {7: } degrees celsius."
+
+print(txt)
+
+```
+<img width="2274" height="358" alt="image" src="https://github.com/user-attachments/assets/a0fbaa75-f2f5-4563-aec8-e7f7e2079f02" />
+
+# Operator: ","
+
+```python
+#Use "," to add a comma as a thousand separator:
+
+txt = f"The universe is {13800000000:,} years old."
+
+print(txt)
+```
+
+<img width="2110" height="366" alt="image" src="https://github.com/user-attachments/assets/2f541250-8ef0-4591-9296-0175587463bf" />
+
+# Operator: b
+
+```python
+#Use "b" to convert the number into binary format:
+
+txt = f"The binary version of 5 is {5:b}"
+
+print(txt)
+
+```
+<img width="1770" height="402" alt="image" src="https://github.com/user-attachments/assets/42618aa5-5317-412b-bc17-441b6ae7b9be" />
+<img width="1910" height="1174" alt="image" src="https://github.com/user-attachments/assets/0258d78b-a3db-446c-8548-d0a72f69388b" />
+<img width="1694" height="1222" alt="image" src="https://github.com/user-attachments/assets/0798a59c-9f9d-4aaa-953c-953440a77e7f" />
+<img width="1342" height="1042" alt="image" src="https://github.com/user-attachments/assets/89bc2feb-7aee-499e-9a05-5d23cf99e023" />
+<img width="1112" height="1314" alt="image" src="https://github.com/user-attachments/assets/3a6d0ae4-dfc7-4e93-a78d-94f8b7374c73" />
+<img width="836" height="282" alt="image" src="https://github.com/user-attachments/assets/30c50560-66d8-409c-a0b4-5da83c910d5c" />
+
+# Operator: e
+
+```python
+#Use "e" to convert a number into scientific number format (with a lower-case e):
+
+txt = f"We have {5:e} chickens."
+
+print(txt)
+
+```
+<img width="1776" height="386" alt="image" src="https://github.com/user-attachments/assets/cbbaef80-3b9f-48d6-ae53-d16a7e7dfdc1" />
