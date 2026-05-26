@@ -103,3 +103,68 @@ print("The lowest value in the linked list is:", findLowestValue(node1))
 <img width="1742" height="644" alt="image" src="https://github.com/user-attachments/assets/f1fef1b0-09f6-40d4-8a31-c8222a12f614" />
 <img width="1502" height="1020" alt="image" src="https://github.com/user-attachments/assets/e8bb00d7-3d31-4bd1-85cc-ba2464eca209" />
 # End of Delete linked list Node Explanation
+<img width="952" height="222" alt="image" src="https://github.com/user-attachments/assets/d828b592-84b4-49a7-a449-0920c1864167" />
+
+```python
+class Node:
+  def __init__(self, data):
+    self.data = data
+    self.next = None
+
+def traverseAndPrint(head):
+  currentNode = head
+  while currentNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.next
+  print("null")
+
+def deleteSpecificNode(head, nodeToDelete):
+  if head == nodeToDelete:
+    return head.next
+
+  currentNode = head
+  while currentNode.next and currentNode.next != nodeToDelete:
+    currentNode = currentNode.next
+
+  if currentNode.next is None:
+    return head
+
+  currentNode.next = currentNode.next.next
+
+  return head
+
+node1 = Node(7)
+node2 = Node(11)
+node3 = Node(3)
+node4 = Node(2)
+node5 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node5
+
+print("Before deletion:")
+traverseAndPrint(node1)
+
+# Delete node4
+node1 = deleteSpecificNode(node1, node4)
+
+print("\nAfter deletion:")
+traverseAndPrint(node1)
+```
+<img width="1890" height="144" alt="image" src="https://github.com/user-attachments/assets/c43e201d-3390-4c55-a680-03eae93e506e" />
+
+# Start of the explanation of the above code
+<img width="1664" height="986" alt="image" src="https://github.com/user-attachments/assets/67c7ca60-d732-4b17-a531-8c127a14239d" />
+<img width="1162" height="332" alt="image" src="https://github.com/user-attachments/assets/7fd784e1-a1eb-4901-981f-6c68075a5050" />
+<img width="1266" height="1256" alt="image" src="https://github.com/user-attachments/assets/d2993fb0-1128-4aec-8dfe-52cdcb5b1789" />
+<img width="1640" height="1130" alt="image" src="https://github.com/user-attachments/assets/37c7eb6d-b840-4186-91eb-713da5a62475" />
+<img width="1382" height="954" alt="image" src="https://github.com/user-attachments/assets/136f9ce2-67dd-42a7-89ef-fb29255c2a58" />
+<img width="1844" height="1228" alt="image" src="https://github.com/user-attachments/assets/36d1876a-fd9f-4bda-ac4e-3caa96abd42a" />
+<img width="1226" height="748" alt="image" src="https://github.com/user-attachments/assets/244e3e81-9603-470a-88e8-7553a83c3d71" />
+<img width="1416" height="1022" alt="image" src="https://github.com/user-attachments/assets/dfb2b503-17c1-4972-8c0c-2666c79f6932" />
+<img width="1322" height="1078" alt="image" src="https://github.com/user-attachments/assets/601aa0b1-10c6-4b45-9286-160b5fe4350b" />
+<img width="1278" height="772" alt="image" src="https://github.com/user-attachments/assets/4ec03d89-e383-47b0-bb02-e306446e9765" />
+<img width="1298" height="996" alt="image" src="https://github.com/user-attachments/assets/a448d36d-26c8-4d44-8901-e7752a39084b" />
+# End of the above code: Teacher: CP
