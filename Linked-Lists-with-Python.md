@@ -188,3 +188,137 @@ traverseAndPrint(node1)
 <img width="1600" height="872" alt="image" src="https://github.com/user-attachments/assets/acd27aa3-3de6-43f6-9af3-dfbb1b7de8ce" />
 
 # End of the above code explanation
+
+# Insert a Node in a Linked List
+<img width="1990" height="1028" alt="image" src="https://github.com/user-attachments/assets/8ca3875c-30a8-4d04-8632-975c7062b7a5" />
+
+```python
+class Node:
+  def __init__(self, data):
+    self.data = data
+    self.next = None
+
+def traverseAndPrint(head):
+  currentNode = head
+  while currentNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.next
+  print("null")
+
+def insertNodeAtPosition(head, newNode, position):
+  if position == 1:
+    newNode.next = head
+    return newNode
+
+  currentNode = head
+  for _ in range(position - 2):
+    if currentNode.next is None:
+      break
+    currentNode = currentNode.next
+
+  newNode.next = currentNode.next
+  currentNode.next = newNode
+  return head
+
+node1 = Node(7)
+node2 = Node(3)
+node3 = Node(2)
+node4 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+
+print("Original list:")
+traverseAndPrint(node1)
+
+# Insert a new node with value 97 at position 2
+newNode = Node(97)
+node1 = insertNodeAtPosition(node1, newNode, 2)
+
+print("\nAfter insertion:")
+traverseAndPrint(node1)
+
+```
+<img width="676" height="274" alt="image" src="https://github.com/user-attachments/assets/353c8ffd-bec9-4fb0-a764-6bfc76e0fab7" />
+<img width="1854" height="126" alt="image" src="https://github.com/user-attachments/assets/bafa38c9-2e29-4307-93e5-4beff6d039c9" />
+
+# Explanation of the above code: Teacher: CP
+
+<img width="1622" height="674" alt="image" src="https://github.com/user-attachments/assets/a2652214-51a0-422f-97a4-5564683729bc" />
+<img width="1276" height="622" alt="image" src="https://github.com/user-attachments/assets/dd320600-29ea-4dcb-bf40-fa2f2e792f03" />
+<img width="1236" height="856" alt="image" src="https://github.com/user-attachments/assets/edfe8239-32d9-4603-9534-0b19bb099112" />
+<img width="1250" height="842" alt="image" src="https://github.com/user-attachments/assets/f731c715-790f-426d-9d0a-bce388ae3ea0" />
+<img width="1458" height="818" alt="image" src="https://github.com/user-attachments/assets/c5c038ce-9bc0-4a49-9c04-19c43ac51701" />
+<img width="1650" height="868" alt="image" src="https://github.com/user-attachments/assets/ab4f49b7-9323-4bde-b66b-2f52546a3743" />
+<img width="1318" height="766" alt="image" src="https://github.com/user-attachments/assets/cf6843f1-d7ee-468d-9a6f-225ea9bfd8a1" />
+<img width="1344" height="1050" alt="image" src="https://github.com/user-attachments/assets/b3da4282-d8cd-445a-8df2-b95a6441309f" />
+<img width="1276" height="1054" alt="image" src="https://github.com/user-attachments/assets/bac21ef3-deba-48e5-b4b8-560fbd211f46" />
+<img width="1156" height="820" alt="image" src="https://github.com/user-attachments/assets/327b54a1-a8cb-4430-ad31-50acd69d7e73" />
+<img width="1284" height="1032" alt="image" src="https://github.com/user-attachments/assets/9edac398-6cf6-41ff-ab48-7eb8bb79b3d2" />
+<img width="1328" height="658" alt="image" src="https://github.com/user-attachments/assets/36656e90-59f1-4500-9212-5eed5d2a8eb0" />
+<img width="1002" height="720" alt="image" src="https://github.com/user-attachments/assets/775649b6-7e03-496b-95d8-906bec111ba5" />
+<img width="890" height="394" alt="image" src="https://github.com/user-attachments/assets/1a968bb6-0163-4ea6-8cb4-d108070fa761" />
+
+# Explanation of the Code: G
+<img width="1680" height="908" alt="image" src="https://github.com/user-attachments/assets/dce4dc44-5993-4a88-8fd3-13c7efdaa3c6" />
+<img width="1650" height="678" alt="image" src="https://github.com/user-attachments/assets/3ee8340f-01ce-4e32-a6d9-6124df4cc356" />
+<img width="1630" height="818" alt="image" src="https://github.com/user-attachments/assets/eaad79ec-5a17-45f9-902d-0ab5ba758ee2" />
+<img width="1698" height="904" alt="image" src="https://github.com/user-attachments/assets/a8047943-e587-4835-b638-212ea70e3ec9" />
+<img width="1706" height="1098" alt="image" src="https://github.com/user-attachments/assets/ca7e78e2-fede-41b7-8ab1-43315e94791b" />
+<img width="1748" height="1088" alt="image" src="https://github.com/user-attachments/assets/cd2e3f05-eec2-40ad-9b2e-3bee6af39279" />
+<img width="1632" height="522" alt="image" src="https://github.com/user-attachments/assets/a78ef2a3-c122-422d-86cf-210e955d6d77" />
+# Teacher: CH
+<img width="1690" height="1042" alt="image" src="https://github.com/user-attachments/assets/bd3d8802-bb85-46a9-bdc1-b27608907bf8" />
+<img width="1390" height="1212" alt="image" src="https://github.com/user-attachments/assets/d7f43b16-6bb9-434e-9de2-0b3b6d2c63bb" />
+<img width="1424" height="1030" alt="image" src="https://github.com/user-attachments/assets/ba23fd11-a734-40f5-bca0-8f4a5b93b0fa" />
+
+<img width="1250" height="1120" alt="image" src="https://github.com/user-attachments/assets/8f4d553b-577e-405e-b314-ec77bed797d5" />
+<img width="1312" height="760" alt="image" src="https://github.com/user-attachments/assets/035fb428-3674-4e8a-ad8b-160081902b6a" />
+<img width="1210" height="1118" alt="image" src="https://github.com/user-attachments/assets/dc666b3b-4b0e-48d7-8290-9775142776c4" />
+<img width="1396" height="1134" alt="image" src="https://github.com/user-attachments/assets/b342d229-f361-4309-8bcf-9b4be9cac850" />
+<img width="1330" height="880" alt="image" src="https://github.com/user-attachments/assets/adc74c91-b6cc-4f32-8b72-2a6833f2b24e" />
+<img width="1354" height="600" alt="image" src="https://github.com/user-attachments/assets/935fa037-9e29-4eef-81ba-e8e418cfaf9b" />
+<img width="1830" height="1158" alt="image" src="https://github.com/user-attachments/assets/2816ef44-33b9-4d28-8a20-42aa6e076b45" />
+<img width="1468" height="690" alt="image" src="https://github.com/user-attachments/assets/37f530fe-befa-4ea7-bd1c-2843ed2097ef" />
+<img width="1512" height="1044" alt="image" src="https://github.com/user-attachments/assets/85d18f52-8282-40bb-904b-ac9aeb181f75" />
+<img width="1264" height="1018" alt="image" src="https://github.com/user-attachments/assets/3b8eb568-b639-4aa1-ba41-495622e8d585" />
+<img width="1398" height="1188" alt="image" src="https://github.com/user-attachments/assets/e8e89c88-48f2-491f-b734-9330c2de949d" />
+<img width="1488" height="848" alt="image" src="https://github.com/user-attachments/assets/02bbc614-2d9c-4ca0-8a9a-8373e37c4677" />
+<img width="1252" height="670" alt="image" src="https://github.com/user-attachments/assets/3e0875a6-9b48-478c-a7f3-668605f88c50" />
+<img width="1448" height="1080" alt="image" src="https://github.com/user-attachments/assets/75f6f857-01a6-4fe3-a26c-a0e3cb9c7f5f" />
+<img width="1426" height="1076" alt="image" src="https://github.com/user-attachments/assets/0c215de1-2f30-4d81-9e79-88ce8dfc988c" />
+<img width="1060" height="1024" alt="image" src="https://github.com/user-attachments/assets/034b7eb1-aea0-4981-81cd-0f1d78e334fa" />
+<img width="1204" height="1082" alt="image" src="https://github.com/user-attachments/assets/21f7ff87-19df-4a43-8355-9928bcac67a2" />
+<img width="1488" height="1166" alt="image" src="https://github.com/user-attachments/assets/575affdc-d45e-44fc-ab79-a9289be744d4" />
+<img width="1472" height="438" alt="image" src="https://github.com/user-attachments/assets/563eb4c7-c3b9-4584-a3a1-b927e73f2d86" />
+<img width="1342" height="858" alt="image" src="https://github.com/user-attachments/assets/c2acad01-5fa6-4e87-b87b-fc2782d40057" />
+<img width="984" height="692" alt="image" src="https://github.com/user-attachments/assets/5f2169e8-bf6e-4e4f-a9be-8be68ad970b1" />
+<img width="1042" height="1054" alt="image" src="https://github.com/user-attachments/assets/03f52a37-4a2a-4679-b435-e5b17916cb49" />
+```python
+
+do NOT store raw data.
+
+They store:
+# references/pointers to node objects
+
+---
+
+# 25. Node Structure
+
+Each node contains:
+
+| Part | Meaning |
+|---|---|
+| `data` | actual value |
+| `next` | reference to next node |
+
+---
+
+# 26. Visual Summary
+
+Conceptually:
+
+```python id="
+```
+<img width="682" height="400" alt="image" src="https://github.com/user-attachments/assets/4678b4c0-d0af-4d10-95ee-b4475d0a3d61" />
