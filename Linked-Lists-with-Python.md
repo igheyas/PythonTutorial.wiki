@@ -180,3 +180,4 @@ traverseAndPrint(node1)
 <img width="1878" height="826" alt="image" src="https://github.com/user-attachments/assets/7f1b21bd-da83-4e10-b5c7-8f2359d99fad" />
 <img width="1854" height="750" alt="image" src="https://github.com/user-attachments/assets/8bfb51d5-a40b-4922-9f78-654df94b42b3" />
 <img width="1770" height="934" alt="image" src="https://github.com/user-attachments/assets/69bf2427-5ef2-48ee-942e-aa116c8e1fa8" />
+# End of the above code explanation
