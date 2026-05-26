@@ -164,3 +164,8 @@ print(txt)
 
 ```
 <img width="1776" height="386" alt="image" src="https://github.com/user-attachments/assets/cbbaef80-3b9f-48d6-ae53-d16a7e7dfdc1" />
+<img width="1792" height="1190" alt="image" src="https://github.com/user-attachments/assets/4437533c-a95e-4b37-9104-453e3acf5e47" />
+<img width="1352" height="1196" alt="image" src="https://github.com/user-attachments/assets/deb99263-fa3e-45f3-bbda-668e29d9fed8" />
+<img width="1278" height="1192" alt="image" src="https://github.com/user-attachments/assets/569550eb-24e9-4b6e-b100-e25c5bc2fd2e" />
+<img width="1420" height="846" alt="image" src="https://github.com/user-attachments/assets/eb15079c-45a6-403a-9973-498f598b5a8f" />
+<img width="1586" height="822" alt="image" src="https://github.com/user-attachments/assets/6dc311f1-4c2f-480e-ba81-d27c542b99b5" />
