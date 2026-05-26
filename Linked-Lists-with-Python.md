@@ -168,3 +168,15 @@ traverseAndPrint(node1)
 <img width="1278" height="772" alt="image" src="https://github.com/user-attachments/assets/4ec03d89-e383-47b0-bb02-e306446e9765" />
 <img width="1298" height="996" alt="image" src="https://github.com/user-attachments/assets/a448d36d-26c8-4d44-8901-e7752a39084b" />
 # End of the above code: Teacher: CP
+#Explaining Deleting Linked List Node: Teacher: G
+<img width="1820" height="800" alt="image" src="https://github.com/user-attachments/assets/4ce685ec-ade7-4fb5-810a-fbcbf01c7c67" />
+<img width="1668" height="794" alt="image" src="https://github.com/user-attachments/assets/9c445fa7-8721-42ee-9102-de2f10b93a5c" />
+<img width="1658" height="512" alt="image" src="https://github.com/user-attachments/assets/523bdde5-dd14-481e-b93b-d9d6bcbcbff2" />
+
+<img width="1576" height="694" alt="image" src="https://github.com/user-attachments/assets/60c26651-8f5a-4c14-97df-9c72af7e6351" />
+<img width="1718" height="530" alt="image" src="https://github.com/user-attachments/assets/0203d390-b23d-499a-b699-88d443c83453" />
+
+<img width="1634" height="724" alt="image" src="https://github.com/user-attachments/assets/edec1767-fd33-4e55-9fa2-b5760c6e3087" />
+<img width="1878" height="826" alt="image" src="https://github.com/user-attachments/assets/7f1b21bd-da83-4e10-b5c7-8f2359d99fad" />
+<img width="1854" height="750" alt="image" src="https://github.com/user-attachments/assets/8bfb51d5-a40b-4922-9f78-654df94b42b3" />
+<img width="1770" height="934" alt="image" src="https://github.com/user-attachments/assets/69bf2427-5ef2-48ee-942e-aa116c8e1fa8" />
