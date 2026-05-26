@@ -226,3 +226,45 @@ print(txt)
 <img width="1172" height="942" alt="image" src="https://github.com/user-attachments/assets/978a841b-3911-4494-9450-53328af7f3bf" />
 <img width="1522" height="1100" alt="image" src="https://github.com/user-attachments/assets/c03ef7bb-29cf-4525-84e7-5eabb32958b5" />
 <img width="1660" height="1078" alt="image" src="https://github.com/user-attachments/assets/3d6a014a-0341-49ba-ba4a-923ae7ecb643" />
+
+# Operator: O
+```python
+#Use "o" to convert the number into octal format:
+
+txt = f"The octal version of 10 is {10:o}"
+
+print(txt)
+
+```
+
+<img width="1790" height="286" alt="image" src="https://github.com/user-attachments/assets/b08017b5-1c43-4afa-82be-343eccfd6284" />
+
+<img width="1892" height="664" alt="image" src="https://github.com/user-attachments/assets/0b27f59a-0c76-4289-9784-486b349d8236" />
+
+<img width="1120" height="568" alt="image" src="https://github.com/user-attachments/assets/c41ca1a1-532e-4077-9198-1cd0bf1f4c69" />
+
+<img width="1600" height="888" alt="image" src="https://github.com/user-attachments/assets/7ac91d4b-371d-4a11-9e4d-0c868425cc0b" />
+
+<img width="1278" height="584" alt="image" src="https://github.com/user-attachments/assets/993d0c20-5a5b-4306-baaf-577418acd12c" />
+
+<img width="1048" height="402" alt="image" src="https://github.com/user-attachments/assets/b832b72f-81cf-4829-a84a-9f1d7fe70048" />
+<img width="1392" height="806" alt="image" src="https://github.com/user-attachments/assets/33e6520a-e139-4cee-bb16-55b3277050d5" />
+<img width="1028" height="708" alt="image" src="https://github.com/user-attachments/assets/10c9d6b5-66fa-41fa-80c6-513cc6cf28de" />
+
+# Operator: x
+
+```python
+#Use "x" to convert the number into Hex format:
+
+txt = f"The Hexadecimal version of 255 is {255:x}"
+
+print(txt)
+```
+<img width="1950" height="314" alt="image" src="https://github.com/user-attachments/assets/b610be1a-8811-4bc2-800a-8bc6d42fd47c" />
+<img width="1784" height="1192" alt="image" src="https://github.com/user-attachments/assets/ee8d05a4-ccb5-4a2f-a65d-f1feca4def1e" />
+<img width="1284" height="606" alt="image" src="https://github.com/user-attachments/assets/49db40f2-8e06-4431-841c-1ae8ac09c20d" />
+<img width="1084" height="832" alt="image" src="https://github.com/user-attachments/assets/b0cf1dfc-6829-417a-96c0-54a4a6f36bbc" />
+<img width="1300" height="1108" alt="image" src="https://github.com/user-attachments/assets/8214ba02-8b88-4e56-859f-2ea5fd9ead58" />
+<img width="1218" height="976" alt="image" src="https://github.com/user-attachments/assets/54b60549-386c-4511-a9ca-b3de8ba5cd16" />
+<img width="1554" height="670" alt="image" src="https://github.com/user-attachments/assets/40fa9d99-b550-4e39-8ca1-ab618d58af98" />
+<img width="1070" height="774" alt="image" src="https://github.com/user-attachments/assets/8251dc10-9450-423f-ac7e-2c439cc86cf6" />
