@@ -295,3 +295,68 @@ txt = f"You scored {0.25:.0%}"
 print(txt)
 ```
 <img width="1790" height="524" alt="image" src="https://github.com/user-attachments/assets/6c912c90-90e7-4972-a7b4-4aaa52814b4d" />
+
+# String Format
+<img width="1908" height="824" alt="image" src="https://github.com/user-attachments/assets/f6e26526-6d2b-470f-a082-d9f42d8b1861" />
+<img width="1908" height="824" alt="image" src="https://github.com/user-attachments/assets/f6e26526-6d2b-470f-a082-d9f42d8b1861" />
+
+```python
+price = 49
+txt = "The price is {} dollars"
+print(txt.format(price))
+```
+<img width="1696" height="302" alt="image" src="https://github.com/user-attachments/assets/01c52101-3a9b-4621-a441-ba1d6e1e3583" />
+<img width="1466" height="502" alt="image" src="https://github.com/user-attachments/assets/336c0fda-b619-454d-a09d-187e60998e8c" />
+
+```python
+price = 49
+txt = "The price is {:.2f} dollars"
+print(txt.format(price))
+
+```
+<img width="1684" height="268" alt="image" src="https://github.com/user-attachments/assets/e6083b12-a3c4-438e-9fd1-15c5451fc4ca" />
+<img width="1608" height="656" alt="image" src="https://github.com/user-attachments/assets/249ca0c2-92ed-4e91-a304-c492db9dc2a3" />
+<img width="790" height="270" alt="image" src="https://github.com/user-attachments/assets/7bc621ae-0e67-4d98-9ef3-c13dbdab23a9" />
+
+```python
+quantity = 3
+itemno = 567
+price = 49
+myorder = "I want {} pieces of item number {} for {:.2f} dollars."
+print(myorder.format(quantity, itemno, price))
+
+```
+<img width="2294" height="436" alt="image" src="https://github.com/user-attachments/assets/d3603ebf-5337-4795-9d79-350a3ea14fba" />
+
+# Index Numbers
+<img width="1980" height="782" alt="image" src="https://github.com/user-attachments/assets/fdb53b8e-9929-4bf2-a7e1-b19d58f233c0" />
+
+```python
+quantity = 3
+itemno = 567
+price = 49
+myorder = "I want {0} pieces of item number {1} for {2:.2f} dollars."
+print(myorder.format(quantity, itemno, price))
+```
+<img width="2234" height="360" alt="image" src="https://github.com/user-attachments/assets/6a0c2468-25df-475e-a120-1632e696e620" />
+
+<img width="1608" height="304" alt="image" src="https://github.com/user-attachments/assets/27b83166-0187-4c2f-8065-4f25439fcd70" />
+
+```python
+age = 36
+name = "John"
+txt = "His name is {1}. {1} is {0} years old."
+print(txt.format(age, name))
+```
+<img width="2056" height="292" alt="image" src="https://github.com/user-attachments/assets/f5fe8726-7d4b-4780-a8af-3b00b9aa88de" />
+
+# Named Indexes
+<img width="1958" height="618" alt="image" src="https://github.com/user-attachments/assets/a3bc74c6-f47c-4d97-b03a-468f064c7caf" />
+
+```python
+myorder = "I have a {carname}, it is a {model}."
+print(myorder.format(carname = "Ford", model = "Mustang"))
+
+```
+<img width="1974" height="286" alt="image" src="https://github.com/user-attachments/assets/6e8e061d-3fe1-433b-a47e-7f6d3866cafe" />
+<img width="1974" height="286" alt="image" src="https://github.com/user-attachments/assets/6e8e061d-3fe1-433b-a47e-7f6d3866cafe" />
