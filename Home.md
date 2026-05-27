@@ -19,6 +19,8 @@
 
 [Hash Tables with Python](https://github.com/igheyas/PythonTutorial/wiki/Hash-Tables-with-Python)
 
+[Trees](https://github.com/igheyas/PythonTutorial/wiki/Python-Trees)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
