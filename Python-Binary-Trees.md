@@ -42,6 +42,7 @@ print("root.right.left.data:", root.right.left.data)
 
 # Explanation: Start of Binary Tree Types
 
+
 <img width="1592" height="1050" alt="image" src="https://github.com/user-attachments/assets/9439a0fe-e081-4b95-add6-1b2990068bb2" />
 <img width="1408" height="814" alt="image" src="https://github.com/user-attachments/assets/9673a5a8-5a7f-4301-955d-a5454b361508" />
 <img width="1354" height="392" alt="image" src="https://github.com/user-attachments/assets/8dba3953-9184-4b58-9e67-7f77861fa348" />
@@ -50,3 +51,4 @@ print("root.right.left.data:", root.right.left.data)
 <img width="1466" height="650" alt="image" src="https://github.com/user-attachments/assets/d14e9537-0086-4be3-9e6d-b5d06f730c9c" />
 
 # Explanation: End of Binary Tree Types
+<img width="1914" height="1060" alt="image" src="https://github.com/user-attachments/assets/fadb8db3-8311-42fd-b907-31bd96ae463c" />
