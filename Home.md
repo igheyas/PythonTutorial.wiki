@@ -17,6 +17,8 @@
 
 [Linked Lists with Python](https://github.com/igheyas/PythonTutorial/wiki/Linked-Lists-with-Python)
 
+[Hash Tables with Python](https://github.com/igheyas/PythonTutorial/wiki/Hash-Tables-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
