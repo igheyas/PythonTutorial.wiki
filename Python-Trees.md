@@ -7,6 +7,9 @@ Source: https://www.w3schools.com/python/python_dsa_trees.asp
 <img width="1690" height="1256" alt="image" src="https://github.com/user-attachments/assets/e516ba28-70d2-42d3-ad60-267c8aedcd90" />
 <img width="1376" height="824" alt="image" src="https://github.com/user-attachments/assets/150e710f-0c54-4370-a657-d909f988d03f" />
 <img width="1590" height="924" alt="image" src="https://github.com/user-attachments/assets/68731514-bdcd-473e-a492-aa91ce7585dc" />
+<img width="966" height="620" alt="image" src="https://github.com/user-attachments/assets/d1dd235a-dfa9-45ad-9ce2-148c6dba9afb" />
+<img width="1016" height="558" alt="image" src="https://github.com/user-attachments/assets/4caacaa3-17ed-4223-b00d-c0b138dcbd07" />
 
 # End of Explanation: Types of Trees
 
+<img width="1988" height="564" alt="image" src="https://github.com/user-attachments/assets/9ba5fd42-27b1-42d5-a901-0efcfb1d8220" />
