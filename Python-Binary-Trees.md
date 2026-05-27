@@ -64,6 +64,23 @@ print("root.right.left.data:", root.right.left.data)
 <img width="1778" height="1086" alt="image" src="https://github.com/user-attachments/assets/95baeac4-a8c1-4686-bc97-93c18ea3c588" />
 <img width="1382" height="762" alt="image" src="https://github.com/user-attachments/assets/64d5dfba-5778-40ec-97a5-cc7fcab0c2e5" />
 <img width="1244" height="762" alt="image" src="https://github.com/user-attachments/assets/a60e7976-7223-4da5-b760-12f22e787e86" />
-<img width="1180" height="642" alt="image" src="https://github.com/user-attachments/assets/46676225-ebfc-4bbe-84df-18c6398453a5" />
 
 # Explanation: End: Pre-order Traversal of Binary Trees
+
+<img width="1180" height="642" alt="image" src="https://github.com/user-attachments/assets/46676225-ebfc-4bbe-84df-18c6398453a5" />
+<img width="1994" height="1194" alt="image" src="https://github.com/user-attachments/assets/01b71608-5aa9-48fb-ab4d-17fd12fa4089" />
+<img width="1950" height="652" alt="image" src="https://github.com/user-attachments/assets/58d0449f-65cb-48dd-907e-06dcb48ae759" />
+# Explanation of the above code: pre-order Binary Search (Start)
+<img width="1602" height="524" alt="image" src="https://github.com/user-attachments/assets/f51e284f-8473-46d4-b730-a597450b7cde" />
+<img width="1256" height="658" alt="image" src="https://github.com/user-attachments/assets/da076e35-37f3-4b45-b1c9-11a8f6d7857c" />
+<img width="1594" height="998" alt="image" src="https://github.com/user-attachments/assets/9b3f0ea3-41da-420a-baa7-6b2ea67df2bd" />
+<img width="1252" height="734" alt="image" src="https://github.com/user-attachments/assets/bf3cca57-b1ae-4b23-ae3d-03c4e17858f0" />
+<img width="1432" height="984" alt="image" src="https://github.com/user-attachments/assets/2ea82836-1bfd-4d37-a55d-a06d3bd2161c" />
+<img width="1018" height="974" alt="image" src="https://github.com/user-attachments/assets/f9969dc3-7f70-486e-abf3-7979efb49f10" />
+<img width="896" height="796" alt="image" src="https://github.com/user-attachments/assets/cbc7bca7-2608-4d0d-a241-26d765676221" />
+<img width="1496" height="288" alt="image" src="https://github.com/user-attachments/assets/37a2015a-8891-46b7-a05f-a80a9b0a5f4a" />
+<img width="1370" height="954" alt="image" src="https://github.com/user-attachments/assets/d454feec-5def-4d79-8cf6-b08e1bd5798e" />
+<img width="1210" height="986" alt="image" src="https://github.com/user-attachments/assets/4baf5564-09ee-423a-8d39-395b90d96da6" />
+<img width="1394" height="728" alt="image" src="https://github.com/user-attachments/assets/178729cc-93ec-4f29-a514-8fac40beff16" />
+
+# Explanation of the above code: pre-order Binary Search (End)
