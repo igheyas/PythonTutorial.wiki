@@ -36,3 +36,21 @@ print("'Bob' has hash code:", hash_function('Bob'))
 <img width="1400" height="350" alt="image" src="https://github.com/user-attachments/assets/70cc7f8b-3dbd-4d72-ade5-90285c1b4390" />
 
 # End of the above code
+
+<img width="2014" height="884" alt="image" src="https://github.com/user-attachments/assets/5a47bced-2f53-4dd6-a9c6-262c8ec082c0" />
+
+# Step 3: Inserting an Element
+<img width="1086" height="444" alt="image" src="https://github.com/user-attachments/assets/bad3b89f-344f-4797-a3fd-fb3d304b36dc" />
+
+```python
+def add(name):
+  index = hash_function(name)
+  my_list[index] = name
+
+add('Bob')
+print(my_list)
+```
+<img width="2302" height="732" alt="image" src="https://github.com/user-attachments/assets/3137a1ee-8bf9-485d-abff-011a04bc3e48" />
+<img width="1848" height="1032" alt="image" src="https://github.com/user-attachments/assets/21732b01-825b-4a07-9e77-6bdf0d096de0" />
+<img width="2382" height="872" alt="image" src="https://github.com/user-attachments/assets/e3da029c-319e-4a6e-af66-7e10148bbdb7" />
+<img width="1480" height="416" alt="image" src="https://github.com/user-attachments/assets/3570372b-e829-4164-b7f9-506c6f08c599" />
