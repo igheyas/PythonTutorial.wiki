@@ -67,3 +67,49 @@ print("'Pete' is in the Hash Table:", contains('Pete'))
 ```
 <img width="1870" height="820" alt="image" src="https://github.com/user-attachments/assets/dad8528f-22d3-4d46-a3fa-e965ffc9be82" />
 <img width="2000" height="202" alt="image" src="https://github.com/user-attachments/assets/20bbf7a9-c1e7-44ad-9e14-eec3221c793c" />
+
+# Step 5: Handling collisions
+<img width="2038" height="1214" alt="image" src="https://github.com/user-attachments/assets/3e967596-be51-4353-b199-41a4d5ed1d1f" />
+<img width="1156" height="248" alt="image" src="https://github.com/user-attachments/assets/fd3675bd-86b0-420b-972b-a0b920d7c850" />
+<img width="1120" height="544" alt="image" src="https://github.com/user-attachments/assets/13c6991d-2d14-4a21-afe4-e768e1207524" />
+
+```python
+my_list = [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+]
+
+def hash_function(value):
+  sum_of_chars = 0
+  for char in value:
+    sum_of_chars += ord(char)
+
+  return sum_of_chars % 10
+
+def add(name):
+  index = hash_function(name)
+  my_list[index].append(name)
+
+def contains(name):
+  index = hash_function(name)
+  return my_list[index] == name
+
+add('Bob')
+add('Pete')
+add('Jones')
+add('Lisa')
+add('Siri')
+add('Stuart')
+print(my_list)
+```
+<img width="2408" height="1162" alt="image" src="https://github.com/user-attachments/assets/feb29f87-97dc-4801-9e97-f5655daccb97" />
+<img width="1984" height="938" alt="image" src="https://github.com/user-attachments/assets/ef3d57da-ccd6-460b-833e-59b3e6c1a445" />
+<img width="1890" height="972" alt="image" src="https://github.com/user-attachments/assets/fa9a73a0-3310-4903-9a90-925524471f2f" />
