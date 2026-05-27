@@ -54,3 +54,16 @@ print(my_list)
 <img width="1848" height="1032" alt="image" src="https://github.com/user-attachments/assets/21732b01-825b-4a07-9e77-6bdf0d096de0" />
 <img width="2382" height="872" alt="image" src="https://github.com/user-attachments/assets/e3da029c-319e-4a6e-af66-7e10148bbdb7" />
 <img width="1480" height="416" alt="image" src="https://github.com/user-attachments/assets/3570372b-e829-4164-b7f9-506c6f08c599" />
+
+# Step 4: Looking up a name
+<img width="2062" height="406" alt="image" src="https://github.com/user-attachments/assets/6e7332e6-944c-456a-8c31-8052421a3641" />
+
+```python
+def contains(name):
+  index = hash_function(name)
+  return my_list[index] == name
+
+print("'Pete' is in the Hash Table:", contains('Pete'))
+```
+<img width="1870" height="820" alt="image" src="https://github.com/user-attachments/assets/dad8528f-22d3-4d46-a3fa-e965ffc9be82" />
+<img width="2000" height="202" alt="image" src="https://github.com/user-attachments/assets/20bbf7a9-c1e7-44ad-9e14-eec3221c793c" />
