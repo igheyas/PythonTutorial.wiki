@@ -52,3 +52,18 @@ print("root.right.left.data:", root.right.left.data)
 
 # Explanation: End of Binary Tree Types
 <img width="1914" height="1060" alt="image" src="https://github.com/user-attachments/assets/fadb8db3-8311-42fd-b907-31bd96ae463c" />
+
+# Pre-order Traversal of Binary Trees
+<img width="1996" height="564" alt="image" src="https://github.com/user-attachments/assets/b088d1bd-0a42-4672-8ce6-1efaa3a84ac6" />
+
+# Explanation: start: Pre-order Traversal of Binary trees
+<img width="1638" height="892" alt="image" src="https://github.com/user-attachments/assets/d78f287d-a3ec-4340-a5b0-2ec90d8562b0" />
+<img width="1174" height="976" alt="image" src="https://github.com/user-attachments/assets/c6535f99-a3cf-4930-b675-d0b97aeae288" />
+<img width="1384" height="534" alt="image" src="https://github.com/user-attachments/assets/04bc81da-7fa3-464c-8eed-f0282f792929" />
+<img width="1758" height="1022" alt="image" src="https://github.com/user-attachments/assets/66b9d235-7da6-4976-a71d-bec388ec95ee" />
+<img width="1778" height="1086" alt="image" src="https://github.com/user-attachments/assets/95baeac4-a8c1-4686-bc97-93c18ea3c588" />
+<img width="1382" height="762" alt="image" src="https://github.com/user-attachments/assets/64d5dfba-5778-40ec-97a5-cc7fcab0c2e5" />
+<img width="1244" height="762" alt="image" src="https://github.com/user-attachments/assets/a60e7976-7223-4da5-b760-12f22e787e86" />
+<img width="1180" height="642" alt="image" src="https://github.com/user-attachments/assets/46676225-ebfc-4bbe-84df-18c6398453a5" />
+
+# Explanation: End: Pre-order Traversal of Binary Trees
