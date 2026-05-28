@@ -55,3 +55,56 @@ node19.left = node18
 inOrderTraversal(root)
 ```
 <img width="2016" height="1312" alt="image" src="https://github.com/user-attachments/assets/9d932e26-c353-46ef-8da0-ffb518236a54" />
+<img width="1946" height="264" alt="image" src="https://github.com/user-attachments/assets/8e23d58f-6ce5-40c1-951f-c25ff3f3ebf4" />
+
+# Search for a Value in a BST
+<img width="2014" height="1112" alt="image" src="https://github.com/user-attachments/assets/a5733dc2-fc80-407b-a0f8-f465925c7e77" />
+
+<img width="1020" height="242" alt="image" src="https://github.com/user-attachments/assets/b4fc6116-1091-4858-8840-ba688e52c6c5" />
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+
+def search(node, target):
+  if node is None:
+    return None
+  elif node.data == target:
+    return node
+  elif target < node.data:
+    return search(node.left, target)
+  else:
+    return search(node.right, target)
+
+root = TreeNode(13)
+node7 = TreeNode(7)
+node15 = TreeNode(15)
+node3 = TreeNode(3)
+node8 = TreeNode(8)
+node14 = TreeNode(14)
+node19 = TreeNode(19)
+node18 = TreeNode(18)
+
+root.left = node7
+root.right = node15
+
+node7.left = node3
+node7.right = node8
+
+node15.left = node14
+node15.right = node19
+
+node19.left = node18
+
+# Search for a value
+result = search(root, 13)
+if result:
+  print(f"Found the node with value: {result.data}")
+else:
+  print("Value not found in the BST.")
+
+```
+<img width="1790" height="1374" alt="image" src="https://github.com/user-attachments/assets/3cc2bf14-acb8-4827-93a7-f3688886e2a8" />
