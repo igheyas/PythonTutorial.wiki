@@ -278,5 +278,11 @@ postOrderTraversal(root)
 <img width="914" height="728" alt="image" src="https://github.com/user-attachments/assets/13dbf717-9aa9-43d8-8942-6fbb77f082f3" />
 <img width="720" height="592" alt="image" src="https://github.com/user-attachments/assets/1673d9ca-f67f-4edc-a75d-4a0e61537e6e" />
 <img width="976" height="1032" alt="image" src="https://github.com/user-attachments/assets/d739eafc-69f1-4445-a116-c032175141d4" />
+<img width="922" height="1110" alt="image" src="https://github.com/user-attachments/assets/4505bd50-9d2e-47b3-a182-686b47e3962a" />
+<img width="1000" height="894" alt="image" src="https://github.com/user-attachments/assets/594314ef-ea79-4b9b-b206-0450ae07a2cc" />
+<img width="838" height="1062" alt="image" src="https://github.com/user-attachments/assets/5a690ac0-4fd8-4a2a-a2b8-c401eb40b4ed" />
+<img width="1170" height="1174" alt="image" src="https://github.com/user-attachments/assets/0e833592-56a8-4a26-8c47-c6a64f9afb47" />
+<img width="1474" height="1048" alt="image" src="https://github.com/user-attachments/assets/d6810611-66d4-45e0-b08f-bce65c688db0" />
+<img width="1672" height="482" alt="image" src="https://github.com/user-attachments/assets/7a05f078-ad17-47eb-b77a-0d0bcc87c8a3" />
 
 # End of explanation of the above code
