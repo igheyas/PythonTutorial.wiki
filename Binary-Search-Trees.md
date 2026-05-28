@@ -14,3 +14,44 @@ Source: https://www.w3schools.com/python/python_dsa_binarysearchtrees.asp
 <img width="1714" height="930" alt="image" src="https://github.com/user-attachments/assets/9cb55bdc-d08d-45b2-b622-17c3270b0c0c" />
 
 # End of Binary Tree vs Binary Search Tree
+
+<img width="986" height="230" alt="image" src="https://github.com/user-attachments/assets/a640d220-24f5-4d79-9d09-a4cf4f07c315" />
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+
+root = TreeNode(13)
+node7 = TreeNode(7)
+node15 = TreeNode(15)
+node3 = TreeNode(3)
+node8 = TreeNode(8)
+node14 = TreeNode(14)
+node19 = TreeNode(19)
+node18 = TreeNode(18)
+
+root.left = node7
+root.right = node15
+
+node7.left = node3
+node7.right = node8
+
+node15.left = node14
+node15.right = node19
+
+node19.left = node18
+
+# Traverse
+inOrderTraversal(root)
+```
+<img width="2016" height="1312" alt="image" src="https://github.com/user-attachments/assets/9d932e26-c353-46ef-8da0-ffb518236a54" />
