@@ -82,6 +82,10 @@ print("root.right.left.data:", root.right.left.data)
 <img width="1370" height="954" alt="image" src="https://github.com/user-attachments/assets/d454feec-5def-4d79-8cf6-b08e1bd5798e" />
 <img width="1210" height="986" alt="image" src="https://github.com/user-attachments/assets/4baf5564-09ee-423a-8d39-395b90d96da6" />
 <img width="1394" height="728" alt="image" src="https://github.com/user-attachments/assets/178729cc-93ec-4f29-a514-8fac40beff16" />
+<img width="1452" height="982" alt="image" src="https://github.com/user-attachments/assets/c45bfbe8-f22d-4f5e-836e-df9d21265ed9" />
+<img width="960" height="808" alt="image" src="https://github.com/user-attachments/assets/2aaf287d-e13c-4c9d-b2e9-eecdd965e63b" />
+<img width="1372" height="1028" alt="image" src="https://github.com/user-attachments/assets/e39b2a86-fb69-4ac1-8de6-078aafd31200" />
+<img width="1000" height="742" alt="image" src="https://github.com/user-attachments/assets/8d065ec8-67d1-4109-aa77-422ca2031e22" />
 
 # Explanation of the above code: pre-order Binary Search (End)
 
@@ -124,3 +128,14 @@ preOrderTraversal(root)
 
 
 ```
+
+# Explanation of the above code
+
+<img width="1378" height="1114" alt="image" src="https://github.com/user-attachments/assets/2cc2e865-e369-4251-882e-50daeb4d613c" />
+<img width="2016" height="1126" alt="image" src="https://github.com/user-attachments/assets/30ec89bf-a528-4b21-bcd9-d132e4c80a1d" />
+<img width="1304" height="760" alt="image" src="https://github.com/user-attachments/assets/3dda73eb-1ac5-4f20-bc1e-52488451cff5" />
+<img width="1044" height="698" alt="image" src="https://github.com/user-attachments/assets/f32fbcb2-6ca7-417d-a979-1682cdca1754" />
+
+
+<img width="1484" height="1306" alt="image" src="https://github.com/user-attachments/assets/133819a2-bcfd-4196-8283-7a6b198f3e43" />
+End of Explanation of the Above Code
