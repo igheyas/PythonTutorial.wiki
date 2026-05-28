@@ -145,4 +145,15 @@ preOrderTraversal(root)
 <img width="1270" height="762" alt="image" src="https://github.com/user-attachments/assets/83ee8295-b653-4cd5-a932-f600a67b7afb" />
 <img width="1102" height="930" alt="image" src="https://github.com/user-attachments/assets/5249e123-b851-40e9-9274-1a04be8a045f" />
 
-End of Explanation of the Above Code
+# End of Explanation of the Above Code
+# In-Order Traversal of Binary Node vs Pre-order Traversal of Binary Tree
+<img width="1794" height="674" alt="image" src="https://github.com/user-attachments/assets/58e3844b-84b1-4346-98ec-7b32a8161f6c" />
+<img width="1732" height="602" alt="image" src="https://github.com/user-attachments/assets/e1a18b7a-c435-4f65-95ed-eb0cc018208c" />
+<img width="1704" height="684" alt="image" src="https://github.com/user-attachments/assets/49296128-7c49-42de-aad5-f9dcc76abdf6" />
+<img width="1276" height="656" alt="image" src="https://github.com/user-attachments/assets/b2dcfafd-5688-46b3-924c-c660f8e94191" />
+<img width="1606" height="848" alt="image" src="https://github.com/user-attachments/assets/975333db-6236-44b7-8228-5651dec3442a" />
+<img width="1734" height="920" alt="image" src="https://github.com/user-attachments/assets/b77885b6-8ecb-4daf-8bf2-70a89e921f3a" />
+<img width="1334" height="712" alt="image" src="https://github.com/user-attachments/assets/b07e5741-6b5d-4dc7-932e-04b03fe98010" />
+<img width="1380" height="672" alt="image" src="https://github.com/user-attachments/assets/d82e7aec-5c0d-46a9-9d60-43ed4d7a9a1c" />
+<img width="1354" height="556" alt="image" src="https://github.com/user-attachments/assets/0c43a2bc-0a8b-4dd6-b294-ed612243c1f9" />
+<img width="1636" height="642" alt="image" src="https://github.com/user-attachments/assets/7ee49729-d68f-4eac-a214-e7a6da644ff3" />
