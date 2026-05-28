@@ -226,3 +226,57 @@ inOrderTraversal(root)
 <img width="832" height="1042" alt="image" src="https://github.com/user-attachments/assets/44bf11bc-64a1-4438-b429-bd477a26d833" />
 <img width="1050" height="1088" alt="image" src="https://github.com/user-attachments/assets/048e134c-d2d4-44bf-86cc-c6aae790156b" />
 <img width="938" height="694" alt="image" src="https://github.com/user-attachments/assets/69669342-b330-4d0c-84a3-e710d2fce635" />
+
+# Post order Traversal of Binary Tree
+<img width="1972" height="1218" alt="image" src="https://github.com/user-attachments/assets/8e6fe4dc-d308-4254-952f-aa0d3fe2ca50" />
+<img width="1894" height="582" alt="image" src="https://github.com/user-attachments/assets/3b3b957f-80a4-47e9-96ee-1d9c67247b16" />
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+
+def postOrderTraversal(node):
+  if node is None:
+    return
+  postOrderTraversal(node.left)
+  postOrderTraversal(node.right)
+  print(node.data, end=", ")
+    
+root = TreeNode('R')
+nodeA = TreeNode('A')
+nodeB = TreeNode('B')
+nodeC = TreeNode('C')
+nodeD = TreeNode('D')
+nodeE = TreeNode('E')
+nodeF = TreeNode('F')
+nodeG = TreeNode('G')
+
+root.left = nodeA
+root.right = nodeB
+
+nodeA.left = nodeC
+nodeA.right = nodeD
+
+nodeB.left = nodeE
+nodeB.right = nodeF
+
+nodeF.left = nodeG
+
+# Traverse
+postOrderTraversal(root)
+
+```
+<img width="1858" height="1382" alt="image" src="https://github.com/user-attachments/assets/a420ac68-7c5f-4821-a1ee-a6439eee53fa" />
+
+# Explanation of the above code
+<img width="1352" height="788" alt="image" src="https://github.com/user-attachments/assets/cffce6da-9eba-4848-8585-f806df915db5" />
+<img width="1142" height="1130" alt="image" src="https://github.com/user-attachments/assets/8bf8e72c-037b-43ed-bcb1-3abbc728f7a7" />
+<img width="1498" height="674" alt="image" src="https://github.com/user-attachments/assets/56b977ae-9ddb-4034-b851-416f2e6dd1c4" />
+<img width="914" height="728" alt="image" src="https://github.com/user-attachments/assets/13dbf717-9aa9-43d8-8942-6fbb77f082f3" />
+<img width="720" height="592" alt="image" src="https://github.com/user-attachments/assets/1673d9ca-f67f-4edc-a75d-4a0e61537e6e" />
+<img width="976" height="1032" alt="image" src="https://github.com/user-attachments/assets/d739eafc-69f1-4445-a116-c032175141d4" />
+
+# End of explanation of the above code
