@@ -157,3 +157,60 @@ preOrderTraversal(root)
 <img width="1380" height="672" alt="image" src="https://github.com/user-attachments/assets/d82e7aec-5c0d-46a9-9d60-43ed4d7a9a1c" />
 <img width="1354" height="556" alt="image" src="https://github.com/user-attachments/assets/0c43a2bc-0a8b-4dd6-b294-ed612243c1f9" />
 <img width="1636" height="642" alt="image" src="https://github.com/user-attachments/assets/7ee49729-d68f-4eac-a214-e7a6da644ff3" />
+
+# In-Order Traversal of Binary Search
+<img width="1986" height="814" alt="image" src="https://github.com/user-attachments/assets/d517f224-89bd-4d74-a722-9e75ed4272e4" />
+
+```python
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+```
+<img width="1952" height="616" alt="image" src="https://github.com/user-attachments/assets/3d69bff7-678f-44d6-9ae9-074a7e113811" />
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+    
+root = TreeNode('R')
+nodeA = TreeNode('A')
+nodeB = TreeNode('B')
+nodeC = TreeNode('C')
+nodeD = TreeNode('D')
+nodeE = TreeNode('E')
+nodeF = TreeNode('F')
+nodeG = TreeNode('G')
+
+root.left = nodeA
+root.right = nodeB
+
+nodeA.left = nodeC
+nodeA.right = nodeD
+
+nodeB.left = nodeE
+nodeB.right = nodeF
+
+nodeF.left = nodeG
+
+# Traverse
+inOrderTraversal(root)
+
+```
+<img width="1972" height="1324" alt="image" src="https://github.com/user-attachments/assets/553a18a2-5f08-4cea-979a-29e59982403f" />
+<img width="1970" height="1052" alt="image" src="https://github.com/user-attachments/assets/c22b1c56-f9c1-41d7-9682-242a2270acf9" />
+<img width="1596" height="842" alt="image" src="https://github.com/user-attachments/assets/1597e9e7-c8ef-49af-9315-81352689b0c5" />
+<img width="1654" height="1042" alt="image" src="https://github.com/user-attachments/assets/8f406f43-1929-43b6-a549-b44ae089bee4" />
+<img width="1014" height="652" alt="image" src="https://github.com/user-attachments/assets/f33a2c93-2b20-4c1a-acb6-bae24dafeb7a" />
