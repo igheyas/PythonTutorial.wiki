@@ -189,3 +189,59 @@ else:
 # End of the code explanation
 <img width="2012" height="1092" alt="image" src="https://github.com/user-attachments/assets/09bfd221-213a-4d21-85b7-db732fe71b77" />
 <img width="1990" height="336" alt="image" src="https://github.com/user-attachments/assets/a18ba55b-bc33-47bf-ac74-dcd509d0382c" />
+
+# Insert a node in a BST
+<img width="2016" height="1200" alt="image" src="https://github.com/user-attachments/assets/e3db6ded-f8b3-494c-abf1-031d029119ea" />
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+
+def insert(node, data):
+  if node is None:
+    return TreeNode(data)
+  else:
+    if data < node.data:
+      node.left = insert(node.left, data)
+    elif data > node.data:
+      node.right = insert(node.right, data)
+    return node
+
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+
+root = TreeNode(13)
+node7 = TreeNode(7)
+node15 = TreeNode(15)
+node3 = TreeNode(3)
+node8 = TreeNode(8)
+node14 = TreeNode(14)
+node19 = TreeNode(19)
+node18 = TreeNode(18)
+
+root.left = node7
+root.right = node15
+
+node7.left = node3
+node7.right = node8
+
+node15.left = node14
+node15.right = node19
+
+node19.left = node18
+
+# Inserting new value into the BST
+insert(root, 10)
+
+# Traverse
+inOrderTraversal(root)
+
+```
+<img width="1936" height="1388" alt="image" src="https://github.com/user-attachments/assets/57d590c5-62db-4019-a1ec-34ec2e3a1ae2" />
