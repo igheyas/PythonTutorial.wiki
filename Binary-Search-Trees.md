@@ -185,3 +185,7 @@ else:
 <img width="1298" height="1036" alt="image" src="https://github.com/user-attachments/assets/779a2453-db19-488d-8988-df5aa2318828" />
 <img width="1430" height="940" alt="image" src="https://github.com/user-attachments/assets/7fbad81c-e9a1-4d7b-84e7-b9c7a43c4747" />
 <img width="1264" height="808" alt="image" src="https://github.com/user-attachments/assets/f0205df7-da8b-4117-97e7-baa6409abf55" />
+
+# End of the code explanation
+<img width="2012" height="1092" alt="image" src="https://github.com/user-attachments/assets/09bfd221-213a-4d21-85b7-db732fe71b77" />
+<img width="1990" height="336" alt="image" src="https://github.com/user-attachments/assets/a18ba55b-bc33-47bf-ac74-dcd509d0382c" />
