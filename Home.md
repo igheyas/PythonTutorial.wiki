@@ -23,6 +23,8 @@
 
 [Python Binary Trees](https://github.com/igheyas/PythonTutorial/wiki/Python-Binary-Trees)
 
+[Binary Search Trees](https://github.com/igheyas/PythonTutorial/wiki/Binary-Search-Trees)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
