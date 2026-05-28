@@ -138,4 +138,11 @@ preOrderTraversal(root)
 
 
 <img width="1484" height="1306" alt="image" src="https://github.com/user-attachments/assets/133819a2-bcfd-4196-8283-7a6b198f3e43" />
+<img width="1166" height="948" alt="image" src="https://github.com/user-attachments/assets/3eb1141d-f726-4d08-94f9-c52e61214b4a" />
+<img width="1256" height="1104" alt="image" src="https://github.com/user-attachments/assets/d407ba01-c4d9-46eb-94bf-c0ecd13918e5" />
+<img width="1260" height="954" alt="image" src="https://github.com/user-attachments/assets/39b3620b-5944-48f8-aae6-9c1face4ee73" />
+<img width="1150" height="1070" alt="image" src="https://github.com/user-attachments/assets/b974582c-17a6-4478-943b-564d6fa02011" />
+<img width="1270" height="762" alt="image" src="https://github.com/user-attachments/assets/83ee8295-b653-4cd5-a932-f600a67b7afb" />
+<img width="1102" height="930" alt="image" src="https://github.com/user-attachments/assets/5249e123-b851-40e9-9274-1a04be8a045f" />
+
 End of Explanation of the Above Code
