@@ -21,6 +21,8 @@
 
 [Trees](https://github.com/igheyas/PythonTutorial/wiki/Python-Trees)
 
+[Python Binary Trees](https://github.com/igheyas/PythonTutorial/wiki/Python-Binary-Trees)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
