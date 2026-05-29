@@ -50,5 +50,7 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 <img width="1402" height="646" alt="image" src="https://github.com/user-attachments/assets/d88ec16e-3df2-462d-966b-aef1ada976fc" />
 <img width="1002" height="764" alt="image" src="https://github.com/user-attachments/assets/0c34629a-7a9c-46fd-9b8c-493685f71df7" />
 <img width="1066" height="658" alt="image" src="https://github.com/user-attachments/assets/51775f9b-a674-4114-af19-67087786e996" />
+<img width="1594" height="1218" alt="image" src="https://github.com/user-attachments/assets/476e5bd2-0d36-4251-abff-ffdaffe575a4" />
+<img width="1668" height="1106" alt="image" src="https://github.com/user-attachments/assets/6fefed2e-8b44-445e-8916-65a63cdeb089" />
 
 # Explanation: End
