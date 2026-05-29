@@ -67,5 +67,20 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 <img width="1538" height="558" alt="image" src="https://github.com/user-attachments/assets/565ed5e3-fe00-467f-9c02-8972f864d43a" />
 #STEP 5 — RR Rotation (Right–Right Rotation)
 <img width="1380" height="872" alt="image" src="https://github.com/user-attachments/assets/8b9fd6f4-a751-40df-8339-1d0fbb7d2e28" />
+<img width="1378" height="926" alt="image" src="https://github.com/user-attachments/assets/8dcb1dc5-1ef3-4faa-a83a-e042cc43b1e1" />
+<img width="1346" height="788" alt="image" src="https://github.com/user-attachments/assets/7a68127a-d456-4c95-bef5-5d6830530fa8" />
+<img width="1378" height="1150" alt="image" src="https://github.com/user-attachments/assets/6ef134bf-91bc-4274-8f87-66c2b2e7a7fd" />
+<img width="1146" height="1046" alt="image" src="https://github.com/user-attachments/assets/add69482-7aec-4cf8-9f74-e23fab079924" />
+<img width="1692" height="1164" alt="image" src="https://github.com/user-attachments/assets/572cfea4-f37c-4a38-be29-95024c3281c5" />
+
+### STEP 5 — RR Rotation (Right–Right Case)
+<img width="1578" height="958" alt="image" src="https://github.com/user-attachments/assets/725d8e27-e2ea-4e6e-9430-2b58c536228d" />
+<img width="1240" height="952" alt="image" src="https://github.com/user-attachments/assets/b2dbb8e3-124b-4051-b68a-69afc2eb7d9b" />
+<img width="1350" height="688" alt="image" src="https://github.com/user-attachments/assets/7e02e6ac-7b76-489a-b6cf-bd71af0bd0d0" />
+<img width="1642" height="1116" alt="image" src="https://github.com/user-attachments/assets/70a2ae63-8055-469e-8317-9056238a7f53" />
+<img width="890" height="380" alt="image" src="https://github.com/user-attachments/assets/ed8ff1e3-92f8-49a7-97bc-d246276c7699" />
+<img width="1424" height="922" alt="image" src="https://github.com/user-attachments/assets/b69b9b1b-9aed-42ac-b4d4-a72a903d46b4" />
+<img width="1052" height="626" alt="image" src="https://github.com/user-attachments/assets/1869925b-8a32-4202-a68d-685cf3f22737" />
+<img width="1640" height="628" alt="image" src="https://github.com/user-attachments/assets/2e0cb32e-b22f-4bf8-955d-5a5b115a704b" />
 
 # Explanation: End
