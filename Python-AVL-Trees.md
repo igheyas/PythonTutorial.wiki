@@ -46,5 +46,9 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 <img width="1474" height="1078" alt="image" src="https://github.com/user-attachments/assets/1cd349e0-a9e8-4002-8da5-feef215fbd80" />
 <img width="1378" height="654" alt="image" src="https://github.com/user-attachments/assets/bfbd748c-24fa-4e5d-851e-4c80ae0d972d" />
 <img width="1312" height="1216" alt="image" src="https://github.com/user-attachments/assets/0cd08acb-6e5d-49ad-963e-1ece576d6e69" />
+### Step3
+<img width="1402" height="646" alt="image" src="https://github.com/user-attachments/assets/d88ec16e-3df2-462d-966b-aef1ada976fc" />
+<img width="1002" height="764" alt="image" src="https://github.com/user-attachments/assets/0c34629a-7a9c-46fd-9b8c-493685f71df7" />
+<img width="1066" height="658" alt="image" src="https://github.com/user-attachments/assets/51775f9b-a674-4114-af19-67087786e996" />
 
 # Explanation: End
