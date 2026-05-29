@@ -593,5 +593,12 @@ inOrderTraversal(root)
 <img width="1760" height="624" alt="image" src="https://github.com/user-attachments/assets/e6eb7597-a949-485d-934d-841552c40dbd" />
 <img width="2060" height="1002" alt="image" src="https://github.com/user-attachments/assets/b7ddf02e-246c-405a-976c-bd7474d3a194" />
 <img width="1480" height="818" alt="image" src="https://github.com/user-attachments/assets/16a4b065-b065-42f9-ae1c-1407196630bf" />
+<img width="1318" height="936" alt="image" src="https://github.com/user-attachments/assets/658487b5-ef97-4982-b8f2-1bad132cc077" />
+<img width="1122" height="688" alt="image" src="https://github.com/user-attachments/assets/41774c9e-702e-4448-af41-2fa2750f8122" />
+<img width="1572" height="962" alt="image" src="https://github.com/user-attachments/assets/21353805-f595-4d47-b2d0-4a189c7bf736" />
+<img width="1626" height="1042" alt="image" src="https://github.com/user-attachments/assets/7f2874bc-390e-4d85-bb50-f0ba53dc7811" />
+<img width="1662" height="1022" alt="image" src="https://github.com/user-attachments/assets/cf5068a3-7550-49c0-9190-97f4c34897d2" />
+<img width="1696" height="1198" alt="image" src="https://github.com/user-attachments/assets/5794934d-82de-41aa-942d-f47ff6b75aef" />
+<img width="1572" height="816" alt="image" src="https://github.com/user-attachments/assets/f3dbb4dd-63ee-43ea-a336-aff0681ae4a6" />
 
 # Step-by-step Explanation of Deletion code: End
