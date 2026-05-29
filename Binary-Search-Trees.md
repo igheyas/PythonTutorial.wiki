@@ -563,4 +563,11 @@ inOrderTraversal(root)
 <img width="1564" height="494" alt="image" src="https://github.com/user-attachments/assets/5d312e9e-5fd6-469a-b7b8-e1c31799d8a7" />
 <img width="1142" height="946" alt="image" src="https://github.com/user-attachments/assets/0ef209e6-72d7-4adb-98ff-e22ffb6ae0d2" />
 
+### Step 3
+<img width="1724" height="898" alt="image" src="https://github.com/user-attachments/assets/f4aa4c09-2f74-4dc0-805a-cca19342c4aa" />
+<img width="1582" height="988" alt="image" src="https://github.com/user-attachments/assets/b1e112b4-883f-4644-b1b2-9243103081ad" />
+<img width="1656" height="952" alt="image" src="https://github.com/user-attachments/assets/ae3976f4-5237-4ed4-a9c2-a6609eb25250" />
+<img width="1376" height="1216" alt="image" src="https://github.com/user-attachments/assets/21ad20aa-5184-45c3-8f32-6e9b8c171cf3" />
+
+
 # Step-by-step Explanation of Deletion code: End
