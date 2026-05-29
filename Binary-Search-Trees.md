@@ -638,5 +638,10 @@ inOrderTraversal(root)
 <img width="1884" height="1198" alt="image" src="https://github.com/user-attachments/assets/a9974aea-9acf-4784-a95c-82e27d18dc68" />
 <img width="1646" height="732" alt="image" src="https://github.com/user-attachments/assets/14c7308d-78b3-45f6-ad2a-46c57cb97e1e" />
 <img width="1006" height="836" alt="image" src="https://github.com/user-attachments/assets/4462886b-ba2c-4979-a85b-32b7ac3306e5" />
+<img width="1068" height="610" alt="image" src="https://github.com/user-attachments/assets/5102a362-66a1-4bf7-a55f-6699d72756a3" />
+<img width="1182" height="678" alt="image" src="https://github.com/user-attachments/assets/108b7d46-ad5e-4145-9489-2d34dde7d8e2" />
+<img width="1154" height="810" alt="image" src="https://github.com/user-attachments/assets/3f2698dd-f445-4b9f-9f88-64ea35367b2b" />
+<img width="1384" height="1120" alt="image" src="https://github.com/user-attachments/assets/c37d8e4e-9cdd-4923-97f1-fe441ff7e070" />
+<img width="1522" height="864" alt="image" src="https://github.com/user-attachments/assets/e834af84-ea20-44bc-b863-a56f84136754" />
 
 # Step-by-step Explanation of Deletion code: End
