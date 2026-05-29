@@ -601,4 +601,37 @@ inOrderTraversal(root)
 <img width="1696" height="1198" alt="image" src="https://github.com/user-attachments/assets/5794934d-82de-41aa-942d-f47ff6b75aef" />
 <img width="1572" height="816" alt="image" src="https://github.com/user-attachments/assets/f3dbb4dd-63ee-43ea-a336-aff0681ae4a6" />
 
+### Step 6
+<img width="1850" height="922" alt="image" src="https://github.com/user-attachments/assets/554514a4-d5eb-462b-8e68-478125bcd872" />
+<img width="1638" height="886" alt="image" src="https://github.com/user-attachments/assets/154b1091-afe6-4f31-88a5-52c8e406d31e" />
+<img width="1544" height="798" alt="image" src="https://github.com/user-attachments/assets/7c5fb3e7-a4ee-4abc-9dfe-616c13d43128" />
+<img width="1340" height="818" alt="image" src="https://github.com/user-attachments/assets/f9c46760-e69f-44cf-869b-3f53e2096682" />
+<img width="1168" height="596" alt="image" src="https://github.com/user-attachments/assets/e27231ec-68bc-4f18-beb6-52a1aea6b2aa" />
+<img width="1652" height="1230" alt="image" src="https://github.com/user-attachments/assets/ea1ec4d1-65ab-44a6-bfc0-cb6e34fe013a" />
+<img width="1554" height="892" alt="image" src="https://github.com/user-attachments/assets/4dfd679f-93ec-4b84-b5d7-c0358044ae24" />
+<img width="1364" height="750" alt="image" src="https://github.com/user-attachments/assets/a948889e-7bf6-45db-8458-957281bb3075" />
+<img width="1276" height="648" alt="image" src="https://github.com/user-attachments/assets/1e315627-19cf-4415-9ba3-85eb0c3310d6" />
+<img width="1550" height="768" alt="image" src="https://github.com/user-attachments/assets/f7ff4edd-b9d1-4ef8-905e-3f1ab155c425" />
+<img width="1764" height="890" alt="image" src="https://github.com/user-attachments/assets/1b4e6383-f3ab-461b-b59f-2da62e21bc1b" />
+<img width="1566" height="1180" alt="image" src="https://github.com/user-attachments/assets/6860b9d0-25e1-4caa-bd76-caf30e8da180" />
+<img width="1532" height="1004" alt="image" src="https://github.com/user-attachments/assets/42f0add4-d8c9-45f3-b2bc-9c4fd35916ab" />
+<img width="1426" height="1036" alt="image" src="https://github.com/user-attachments/assets/2f8d2ce3-5ebc-409e-8d80-b2a124aa95a1" />
+<img width="1246" height="1142" alt="image" src="https://github.com/user-attachments/assets/0f22672a-c960-435a-88bc-b939817e7842" />
+<img width="1160" height="1096" alt="image" src="https://github.com/user-attachments/assets/ea3dc14e-aed4-4a25-9cf5-f6f0d77e0275" />
+<img width="1142" height="868" alt="image" src="https://github.com/user-attachments/assets/1f23d62c-0462-45d4-8485-cc296e27cf25" />
+<img width="1540" height="1180" alt="image" src="https://github.com/user-attachments/assets/667c9ddc-492a-4781-a9e2-52ec7862b1ad" />
+<img width="1474" height="1020" alt="image" src="https://github.com/user-attachments/assets/b1e37b34-8866-47cb-87fe-4e5df26a0e23" />
+<img width="1170" height="448" alt="image" src="https://github.com/user-attachments/assets/afdbaa1d-2e9f-4a5d-a7fe-8f3ba5f79642" />
+<img width="1726" height="1182" alt="image" src="https://github.com/user-attachments/assets/2b4bb8c1-5372-4786-89ef-22100af3026e" />
+<img width="1354" height="848" alt="image" src="https://github.com/user-attachments/assets/3571d877-563d-494a-b7db-dcb130718759" />
+<img width="1292" height="786" alt="image" src="https://github.com/user-attachments/assets/c3c5e125-c984-4c9d-97e6-6e1004ff07ea" />
+<img width="1436" height="1150" alt="image" src="https://github.com/user-attachments/assets/2609a81f-b08d-4550-a5dd-792917a2f22c" />
+<img width="1454" height="1056" alt="image" src="https://github.com/user-attachments/assets/680bd128-e9bf-45b7-86b1-d286b67492c9" />
+<img width="1420" height="1168" alt="image" src="https://github.com/user-attachments/assets/cc68ca4f-dce6-4016-9780-24f07e3576f5" />
+<img width="1336" height="978" alt="image" src="https://github.com/user-attachments/assets/39c51e86-3b97-434c-b1e7-6af0e166152e" />
+<img width="1364" height="766" alt="image" src="https://github.com/user-attachments/assets/bcf85495-040c-45ad-8b58-18a8dd38580b" />
+<img width="1362" height="838" alt="image" src="https://github.com/user-attachments/assets/ee376f1e-1ceb-4239-873c-d69a11e2035a" />
+<img width="1058" height="950" alt="image" src="https://github.com/user-attachments/assets/2507aa2e-7ae8-4815-8c4b-fe0f2164c331" />
+<img width="1140" height="320" alt="image" src="https://github.com/user-attachments/assets/a128358c-3173-4d3f-ae2d-01216b517ea8" />
+
 # Step-by-step Explanation of Deletion code: End
