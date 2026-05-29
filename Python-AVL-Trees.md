@@ -40,5 +40,11 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 # Explanation: Start: Teacher CP
 <img width="1608" height="1134" alt="image" src="https://github.com/user-attachments/assets/f6edd313-124e-48c4-8d3f-7522ea31b568" />
 <img width="1574" height="1102" alt="image" src="https://github.com/user-attachments/assets/18a7ab2a-2079-4f0c-a219-ee2386c0b733" />
+<img width="1606" height="714" alt="image" src="https://github.com/user-attachments/assets/738f5676-70aa-4410-b2e7-0ce24d66e8d3" />
+<img width="1686" height="1044" alt="image" src="https://github.com/user-attachments/assets/6566642f-1e62-48fc-9ff0-4d5548337842" />
+<img width="1700" height="918" alt="image" src="https://github.com/user-attachments/assets/30ae069e-3a2e-485a-aba7-1ad8344ab491" />
+<img width="1474" height="1078" alt="image" src="https://github.com/user-attachments/assets/1cd349e0-a9e8-4002-8da5-feef215fbd80" />
+<img width="1378" height="654" alt="image" src="https://github.com/user-attachments/assets/bfbd748c-24fa-4e5d-851e-4c80ae0d972d" />
+<img width="1312" height="1216" alt="image" src="https://github.com/user-attachments/assets/0cd08acb-6e5d-49ad-963e-1ece576d6e69" />
 
 # Explanation: End
