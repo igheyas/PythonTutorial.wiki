@@ -83,4 +83,14 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 <img width="1052" height="626" alt="image" src="https://github.com/user-attachments/assets/1869925b-8a32-4202-a68d-685cf3f22737" />
 <img width="1640" height="628" alt="image" src="https://github.com/user-attachments/assets/2e0cb32e-b22f-4bf8-955d-5a5b115a704b" />
 
+### Step6
+<img width="1700" height="960" alt="image" src="https://github.com/user-attachments/assets/267b0444-5d21-4c27-9f74-3242e98cec9f" />
+<img width="1212" height="960" alt="image" src="https://github.com/user-attachments/assets/04280d82-f6d9-423a-8b2a-ebefd7f03340" />
+<img width="1078" height="630" alt="image" src="https://github.com/user-attachments/assets/9b34a4b6-833c-4a4f-b527-616187823c9d" />
+<img width="1304" height="1078" alt="image" src="https://github.com/user-attachments/assets/8859442d-04cd-4562-a0cb-1cecddc15652" />
+<img width="1292" height="1142" alt="image" src="https://github.com/user-attachments/assets/1d143f63-390d-4b2c-b462-b222d2d80433" />
+<img width="1108" height="534" alt="image" src="https://github.com/user-attachments/assets/bc53dec4-3da7-4535-98f6-1475b1b9792a" />
+<img width="1360" height="1198" alt="image" src="https://github.com/user-attachments/assets/e3bde771-c0a6-4ca2-89d2-93dd409c22b5" />
+<img width="1360" height="1198" alt="image" src="https://github.com/user-attachments/assets/6b3c2e01-f998-4729-a219-2403195898a8" />
+
 # Explanation: End
