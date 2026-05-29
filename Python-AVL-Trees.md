@@ -16,4 +16,10 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 
 # The Balance Factor
 <img width="2084" height="1188" alt="image" src="https://github.com/user-attachments/assets/a828ab20-52bf-4bb0-a408-1f2d17baa13c" />
- 
+
+# The Four "out-of-balance" Cases
+<img width="2002" height="1006" alt="image" src="https://github.com/user-attachments/assets/f64a1335-f301-4062-8c1d-6afc3e3a311e" />
+
+# The Left-Left (LL) Case
+<img width="1642" height="926" alt="image" src="https://github.com/user-attachments/assets/e9750a02-288a-4351-9e70-30d783bb6ea8" />
+<img width="2030" height="680" alt="image" src="https://github.com/user-attachments/assets/46f13a36-35e4-4e47-a0ad-096236d1a1a7" />
