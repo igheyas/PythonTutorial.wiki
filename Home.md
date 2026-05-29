@@ -25,7 +25,7 @@
 
 [Binary Search Trees](https://github.com/igheyas/PythonTutorial/wiki/Binary-Search-Trees)
 
-[Python AVL Trees](https://www.w3schools.com/python/python_dsa_avltrees.asp)
+[Python AVL Trees](https://github.com/igheyas/PythonTutorial/wiki/Python-AVL-Trees)
 
 # Python Operator
 
