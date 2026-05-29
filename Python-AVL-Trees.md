@@ -23,3 +23,21 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 # The Left-Left (LL) Case
 <img width="1642" height="926" alt="image" src="https://github.com/user-attachments/assets/e9750a02-288a-4351-9e70-30d783bb6ea8" />
 <img width="2030" height="680" alt="image" src="https://github.com/user-attachments/assets/46f13a36-35e4-4e47-a0ad-096236d1a1a7" />
+
+# The Right-Right (RR) Case
+<img width="1496" height="702" alt="image" src="https://github.com/user-attachments/assets/018dc7b9-1a3b-45c8-b967-d7cb48d9cee6" />
+<img width="1868" height="254" alt="image" src="https://github.com/user-attachments/assets/66a3249d-8150-436a-b912-ebcfc0479105" />
+
+# The Left-Right (LR) Case
+<img width="1962" height="1050" alt="image" src="https://github.com/user-attachments/assets/6e703182-f710-4e29-99ff-5b6e0b49bbcf" />
+
+# The Right-Left (RL) Case
+<img width="1916" height="1020" alt="image" src="https://github.com/user-attachments/assets/caa7d3b6-2dce-4148-9a6e-bd6bc4a7b8aa" />
+# Retracing in AVL Trees
+<img width="1976" height="1248" alt="image" src="https://github.com/user-attachments/assets/9c8d7d21-d574-4f98-a7ac-bf1f0c5e6b4e" />
+<img width="1998" height="292" alt="image" src="https://github.com/user-attachments/assets/25745691-e23a-4351-adaf-39f477f261db" />
+
+# Explanation: Start: Teacher CP
+<img width="1608" height="1134" alt="image" src="https://github.com/user-attachments/assets/f6edd313-124e-48c4-8d3f-7522ea31b568" />
+
+# Explanation: End
