@@ -590,5 +590,6 @@ inOrderTraversal(root)
 <img width="1632" height="934" alt="image" src="https://github.com/user-attachments/assets/45f9dc0e-62bd-4f4a-813b-dfe990a5ec9f" />
 <img width="1440" height="1070" alt="image" src="https://github.com/user-attachments/assets/cb552175-3b6a-475b-8658-632c1c92fae7" />
 <img width="1720" height="1166" alt="image" src="https://github.com/user-attachments/assets/ef9c7c0e-4c59-4263-b0c8-c73976c11a33" />
+<img width="1760" height="624" alt="image" src="https://github.com/user-attachments/assets/e6eb7597-a949-485d-934d-841552c40dbd" />
 
 # Step-by-step Explanation of Deletion code: End
