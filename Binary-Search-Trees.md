@@ -645,3 +645,14 @@ inOrderTraversal(root)
 <img width="1522" height="864" alt="image" src="https://github.com/user-attachments/assets/e834af84-ea20-44bc-b863-a56f84136754" />
 
 # Step-by-step Explanation of Deletion code: End
+#BST Compared to Other Data Structures
+<img width="1784" height="710" alt="image" src="https://github.com/user-attachments/assets/e74f75fb-6994-40a9-8a4f-5d8f08b5f595" />
+
+# Explanation: BST compared to other data structures--start
+<img width="1806" height="608" alt="image" src="https://github.com/user-attachments/assets/8dea8971-49ed-4f03-934a-c1652d5822a5" />
+<img width="1642" height="824" alt="image" src="https://github.com/user-attachments/assets/5a37fb34-6277-4b84-adb6-60af09063564" />
+<img width="1746" height="546" alt="image" src="https://github.com/user-attachments/assets/29c14c79-3fd4-4ffd-b061-7d6175dc2e1b" />
+<img width="1626" height="650" alt="image" src="https://github.com/user-attachments/assets/8f11ebb1-7ec9-4ef6-9bd8-0534bd3d8dc2" />
+<img width="1930" height="606" alt="image" src="https://github.com/user-attachments/assets/7213b413-e1e4-422e-b993-ddcaf52266f2" />
+
+# Explanation: BST compared to other data structures--END
