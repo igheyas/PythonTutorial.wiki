@@ -391,6 +391,7 @@ inOrderTraversal(root)
 print("\nLowest value:",minValueNode(root).data)
 
 ```
+# Explanation of the above Code: Finding the Lowest Value in a BST
 <img width="1968" height="1466" alt="image" src="https://github.com/user-attachments/assets/1d660e5d-1d85-465e-99c3-7352d919277d" />
 <img width="1714" height="634" alt="image" src="https://github.com/user-attachments/assets/240bcfb5-e5d8-4995-8ab6-f46d56752a02" />
 <img width="1368" height="802" alt="image" src="https://github.com/user-attachments/assets/0d18fd01-0536-49a6-9c37-b0ee5bd8dadc" />
@@ -403,3 +404,148 @@ print("\nLowest value:",minValueNode(root).data)
 <img width="1444" height="824" alt="image" src="https://github.com/user-attachments/assets/e23a5d08-c1a4-4596-bae7-ea85a076e89d" />
 <img width="1530" height="1162" alt="image" src="https://github.com/user-attachments/assets/6eb334a9-a20e-4c50-93a5-fd7b54fefed1" />
 <img width="1328" height="846" alt="image" src="https://github.com/user-attachments/assets/740f0e7a-629a-47c2-8a8a-870ce1f62791" />
+#Explanation of the above Code: Finding the Lowest Value in a BST: End
+
+# Delete a Node in a BST
+<img width="2044" height="1122" alt="image" src="https://github.com/user-attachments/assets/0c790af3-d56a-44b7-bf16-ddb3e433c315" />
+
+```python
+def delete(node, data):
+  if not node:
+    return None
+
+  if data < node.data:
+    node.left = delete(node.left, data)
+  elif data > node.data:
+    node.right = delete(node.right, data)
+  else:
+    # Node with only one child or no child
+    if not node.left:
+      temp = node.right
+      node = None
+      return temp
+    elif not node.right:
+      temp = node.left
+      node = None
+      return temp
+
+    # Node with two children, get the in-order successor
+    node.data = minValueNode(node.right).data
+    node.right = delete(node.right, node.data)
+
+  return node
+
+# Delete node 15
+delete(root,15)
+
+```
+<img width="2064" height="684" alt="image" src="https://github.com/user-attachments/assets/911fd032-7703-4363-ae1b-3219a023c408" />
+
+# Full Code: Deletion
+
+```python
+
+class TreeNode:
+    def __init__(self, data):
+        self.data = data
+        self.left = None
+        self.right = None
+
+def inOrderTraversal(node):
+    if node is None:
+        return
+    inOrderTraversal(node.left)
+    print(node.data, end=", ")
+    inOrderTraversal(node.right)
+
+def minValueNode(node):
+    current = node
+    while current.left is not None:
+        current = current.left
+    return current
+
+def delete(node, data):
+    if not node:
+        return None
+
+    if data < node.data:
+        node.left = delete(node.left, data)
+    elif data > node.data:
+        node.right = delete(node.right, data)
+    else:
+        # Node with only one child or no child
+        if not node.left:
+            temp = node.right
+            node = None
+            return temp
+        elif not node.right:
+            temp = node.left
+            node = None
+            return temp
+
+        # Node with two children, get the in-order successor
+        node.data = minValueNode(node.right).data
+        node.right = delete(node.right, node.data)
+
+    return node
+
+root = TreeNode(13)
+node7 = TreeNode(7)
+node15 = TreeNode(15)
+node3 = TreeNode(3)
+node8 = TreeNode(8)
+node14 = TreeNode(14)
+node19 = TreeNode(19)
+node18 = TreeNode(18)
+
+root.left = node7
+root.right = node15
+
+node7.left = node3
+node7.right = node8
+
+node15.left = node14
+node15.right = node19
+
+node19.left = node18
+
+# Traverse
+inOrderTraversal(root)
+
+# Delete node 15
+delete(root,15)
+
+# Traverse
+print() # Creates a new line
+inOrderTraversal(root)
+
+```
+<img width="718" height="256" alt="image" src="https://github.com/user-attachments/assets/f30ddbc4-73b8-470e-9930-ab2371924dcc" />
+
+# Explanation of the Deletion Code: Start
+<img width="1812" height="822" alt="image" src="https://github.com/user-attachments/assets/da4dc199-add8-4d24-934a-07c7e9c4846c" />
+
+<img width="1730" height="1056" alt="image" src="https://github.com/user-attachments/assets/7b39cb74-5443-4a69-9cb4-9bdbc242967a" />
+<img width="984" height="270" alt="image" src="https://github.com/user-attachments/assets/85478fa1-cec9-4393-9525-fb0a7bd0c633" />
+<img width="1670" height="1246" alt="image" src="https://github.com/user-attachments/assets/89f134af-457b-4666-82c2-9bca749d6d4a" />
+<img width="1474" height="912" alt="image" src="https://github.com/user-attachments/assets/baf81911-91c4-495b-84a0-7185d1d1408e" />
+<img width="1382" height="1104" alt="image" src="https://github.com/user-attachments/assets/eec34cc3-ac5b-4df5-8f2e-cb1042b563ea" />
+<img width="1064" height="846" alt="image" src="https://github.com/user-attachments/assets/4dfb5ec9-31f7-494e-bd59-3db0e1ecea05" />
+<img width="1220" height="846" alt="image" src="https://github.com/user-attachments/assets/846a3074-17b9-4804-a356-18fa77317380" />
+<img width="1126" height="698" alt="image" src="https://github.com/user-attachments/assets/3982144c-cefd-4510-a64c-ad2a41763c7e" />
+<img width="1754" height="1144" alt="image" src="https://github.com/user-attachments/assets/810b2f38-74e5-467d-97af-01a911630cce" />
+<img width="1250" height="736" alt="image" src="https://github.com/user-attachments/assets/1d91ee10-7dc9-437f-92c0-523048808879" />
+<img width="1470" height="950" alt="image" src="https://github.com/user-attachments/assets/67f1f233-2b45-4787-91ab-dfa2877db7e7" />
+<img width="1116" height="1122" alt="image" src="https://github.com/user-attachments/assets/b15e3efa-4bdd-4c21-93c5-01d18e5b6df5" />
+<img width="1044" height="838" alt="image" src="https://github.com/user-attachments/assets/d21e5e4d-2ed3-46c1-9ee2-99c34217c0a3" />
+<img width="1134" height="900" alt="image" src="https://github.com/user-attachments/assets/de1f5e4d-8a31-417a-8596-618bf87cc841" />
+
+# Explanation of the Deletion Code: End
+
+# Step-by-step Explanation of Deletion code: Start
+<img width="1656" height="712" alt="image" src="https://github.com/user-attachments/assets/0f19b6b5-4998-47aa-98f1-6b807d11fd34" />
+<img width="1154" height="1114" alt="image" src="https://github.com/user-attachments/assets/d49e4e66-8120-4bb1-88f3-c412b8939489" />
+<img width="1462" height="1124" alt="image" src="https://github.com/user-attachments/assets/c2d5069d-52da-4c1b-abd6-cd3ed8c1dd2a" />
+
+
+# Step-by-step Explanation of Deletion code: End
