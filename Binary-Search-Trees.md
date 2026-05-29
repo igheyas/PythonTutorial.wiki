@@ -339,3 +339,67 @@ inOrderTraversal(root)
 <img width="1288" height="852" alt="image" src="https://github.com/user-attachments/assets/18e679b3-865b-466f-a490-5afb8e01899a" />
 
 # End: explanation of the Node Insert Code
+
+# Find The Lowest Value in a BST Subtree
+<img width="2044" height="938" alt="image" src="https://github.com/user-attachments/assets/25bf8852-81a7-4f8f-b0b6-a158596d0f74" />
+<img width="1902" height="628" alt="image" src="https://github.com/user-attachments/assets/49359759-d331-4504-aaf0-63824082e1ee" />
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+
+def minValueNode(node):
+  current = node
+  while current.left is not None:
+    current = current.left
+  return current
+
+root = TreeNode(13)
+node7 = TreeNode(7)
+node15 = TreeNode(15)
+node3 = TreeNode(3)
+node8 = TreeNode(8)
+node14 = TreeNode(14)
+node19 = TreeNode(19)
+node18 = TreeNode(18)
+
+root.left = node7
+root.right = node15
+
+node7.left = node3
+node7.right = node8
+
+node15.left = node14
+node15.right = node19
+
+node19.left = node18
+
+# Traverse
+inOrderTraversal(root)
+
+# Find Lowest
+print("\nLowest value:",minValueNode(root).data)
+
+```
+<img width="1968" height="1466" alt="image" src="https://github.com/user-attachments/assets/1d660e5d-1d85-465e-99c3-7352d919277d" />
+<img width="1714" height="634" alt="image" src="https://github.com/user-attachments/assets/240bcfb5-e5d8-4995-8ab6-f46d56752a02" />
+<img width="1368" height="802" alt="image" src="https://github.com/user-attachments/assets/0d18fd01-0536-49a6-9c37-b0ee5bd8dadc" />
+<img width="1340" height="698" alt="image" src="https://github.com/user-attachments/assets/a33eca04-29cc-4c0a-a628-29def4da176d" />
+<img width="1270" height="1138" alt="image" src="https://github.com/user-attachments/assets/ef64eff0-853b-4a4d-89e2-139c3f082836" />
+<img width="1306" height="1000" alt="image" src="https://github.com/user-attachments/assets/6fbe889e-63c4-4341-a6cc-7005156e58cd" />
+<img width="1182" height="892" alt="image" src="https://github.com/user-attachments/assets/559d78ed-8b30-4938-a0c9-a6b3f0efeaf0" />
+<img width="1248" height="1140" alt="image" src="https://github.com/user-attachments/assets/225eb670-e2f1-49ad-961e-4670694f8353" />
+<img width="1242" height="684" alt="image" src="https://github.com/user-attachments/assets/faef5a4c-e4bc-4a76-8830-e5b99b925fd9" />
+<img width="1444" height="824" alt="image" src="https://github.com/user-attachments/assets/e23a5d08-c1a4-4596-bae7-ea85a076e89d" />
+<img width="1530" height="1162" alt="image" src="https://github.com/user-attachments/assets/6eb334a9-a20e-4c50-93a5-fd7b54fefed1" />
+<img width="1328" height="846" alt="image" src="https://github.com/user-attachments/assets/740f0e7a-629a-47c2-8a8a-870ce1f62791" />
