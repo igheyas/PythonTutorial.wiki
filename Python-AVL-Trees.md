@@ -56,5 +56,10 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 <img width="1522" height="920" alt="image" src="https://github.com/user-attachments/assets/fe403bf3-86c8-432b-b0a9-6fc0d65bdafe" />
 <img width="1774" height="1210" alt="image" src="https://github.com/user-attachments/assets/dfb77293-6fa8-4837-8d22-cabc06c4ab2a" />
 <img width="1654" height="838" alt="image" src="https://github.com/user-attachments/assets/a591299f-290a-4f4a-968f-081959104a74" />
+### 4th Step
+<img width="1538" height="400" alt="image" src="https://github.com/user-attachments/assets/6bae1ab0-868a-405e-b52b-2ad8b1e64997" />
+<img width="1412" height="942" alt="image" src="https://github.com/user-attachments/assets/dae7ab74-3d10-43d4-a25b-7882fbf4d0bd" />
+<img width="1414" height="1198" alt="image" src="https://github.com/user-attachments/assets/b223581a-e9fd-4d14-96a1-571d408caab3" />
+<img width="1172" height="1050" alt="image" src="https://github.com/user-attachments/assets/fb7072d2-29ef-46fe-9d7c-2d1019062693" />
 
 # Explanation: End
