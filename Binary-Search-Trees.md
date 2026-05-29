@@ -656,3 +656,12 @@ inOrderTraversal(root)
 <img width="1930" height="606" alt="image" src="https://github.com/user-attachments/assets/7213b413-e1e4-422e-b993-ddcaf52266f2" />
 
 # Explanation: BST compared to other data structures--END
+
+# BST Balance and Time Complexity
+BST Balance and Time Complexity
+<img width="2012" height="972" alt="image" src="https://github.com/user-attachments/assets/6dda6803-ec18-4a6c-b6b4-7a8f74621c3f" />
+<img width="2012" height="972" alt="image" src="https://github.com/user-attachments/assets/6dda6803-ec18-4a6c-b6b4-7a8f74621c3f" />
+<img width="1960" height="474" alt="image" src="https://github.com/user-attachments/assets/b9518636-9b02-40c9-bc23-2c28e8cf0a31" />
+<img width="1960" height="474" alt="image" src="https://github.com/user-attachments/assets/b9518636-9b02-40c9-bc23-2c28e8cf0a31" />
+<img width="1786" height="1066" alt="image" src="https://github.com/user-attachments/assets/8b9c95a8-198b-48c2-9185-a8ee89d958ef" />
+<img width="1786" height="1066" alt="image" src="https://github.com/user-attachments/assets/8b9c95a8-198b-48c2-9185-a8ee89d958ef" />
