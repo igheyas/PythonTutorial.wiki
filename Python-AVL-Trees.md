@@ -39,5 +39,6 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 
 # Explanation: Start: Teacher CP
 <img width="1608" height="1134" alt="image" src="https://github.com/user-attachments/assets/f6edd313-124e-48c4-8d3f-7522ea31b568" />
+<img width="1574" height="1102" alt="image" src="https://github.com/user-attachments/assets/18a7ab2a-2079-4f0c-a219-ee2386c0b733" />
 
 # Explanation: End
