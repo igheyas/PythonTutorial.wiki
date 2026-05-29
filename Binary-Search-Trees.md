@@ -244,4 +244,98 @@ insert(root, 10)
 inOrderTraversal(root)
 
 ```
-<img width="1936" height="1388" alt="image" src="https://github.com/user-attachments/assets/57d590c5-62db-4019-a1ec-34ec2e3a1ae2" />
+<img width="1772" height="1450" alt="image" src="https://github.com/user-attachments/assets/c07cf341-72ce-4f48-9e01-41dbb6aaacb2" />
+
+# Explanation of the above Insert Code
+<img width="1632" height="558" alt="image" src="https://github.com/user-attachments/assets/40abd64f-0252-4725-a473-8bf5086e0953" />
+<img width="1308" height="980" alt="image" src="https://github.com/user-attachments/assets/793d8d05-7282-43a6-89c7-9ec483a8c239" />
+<img width="1590" height="892" alt="image" src="https://github.com/user-attachments/assets/2865b659-bf97-4f4f-8f33-96ca3743ae22" />
+<img width="1596" height="824" alt="image" src="https://github.com/user-attachments/assets/7320df65-7f56-42ee-82e6-a561f1d1b491" />
+<img width="1418" height="390" alt="image" src="https://github.com/user-attachments/assets/7c8bccf4-5d9f-4009-9475-4ab72f4970fb" />
+<img width="1226" height="1144" alt="image" src="https://github.com/user-attachments/assets/c9f76b15-6666-4af8-a55d-bc706332fd9d" />
+<img width="1104" height="592" alt="image" src="https://github.com/user-attachments/assets/54c275bd-4dd2-4ed8-968d-c47976915d16" />
+<img width="1582" height="832" alt="image" src="https://github.com/user-attachments/assets/c1073d4c-87d1-44ec-9285-ae5f7fd2098c" />
+<img width="1558" height="856" alt="image" src="https://github.com/user-attachments/assets/d5fff1ae-f510-4773-96f2-2fc9c18be3fd" />
+<img width="1264" height="962" alt="image" src="https://github.com/user-attachments/assets/7543535f-d9ab-4f14-89c1-6bbb8bd7f0f2" />
+<img width="960" height="748" alt="image" src="https://github.com/user-attachments/assets/95651904-eecb-4fb7-a964-02c71abfe714" />
+<img width="1260" height="1066" alt="image" src="https://github.com/user-attachments/assets/550b38b8-4cb3-42ed-8c7e-9cf30a6c8633" />
+<img width="1362" height="328" alt="image" src="https://github.com/user-attachments/assets/975980d6-2efd-491b-ac58-0fa651e38364" />
+<img width="1844" height="776" alt="image" src="https://github.com/user-attachments/assets/3cfa6b70-dd21-4f37-ab6c-482da141c80b" />
+<img width="1670" height="876" alt="image" src="https://github.com/user-attachments/assets/9a65f15c-b1cb-4fbb-b0a9-1e29e2727048" />
+<img width="1352" height="846" alt="image" src="https://github.com/user-attachments/assets/8533c4fd-9686-4afb-91f6-be723e39bf99" />
+<img width="1254" height="700" alt="image" src="https://github.com/user-attachments/assets/47b0dc24-d11c-4590-95b1-c081a225ee53" />
+<img width="1104" height="590" alt="image" src="https://github.com/user-attachments/assets/33c8e9e7-358a-4aa8-a9a8-622d78f6e201" />
+<img width="1482" height="646" alt="image" src="https://github.com/user-attachments/assets/9ad2831d-c39f-4e23-894a-040ce43b5249" />
+<img width="1690" height="928" alt="image" src="https://github.com/user-attachments/assets/04709c54-a8cb-4c36-89af-31e2f0a25b0b" />
+<img width="1206" height="916" alt="image" src="https://github.com/user-attachments/assets/93793db6-3a62-486a-a8ff-2c025b8b5f81" />
+<img width="1754" height="582" alt="image" src="https://github.com/user-attachments/assets/41ce6108-5816-4c4f-a782-fc8d63a69453" />
+<img width="1878" height="814" alt="image" src="https://github.com/user-attachments/assets/f1173c27-2dce-4ed7-8787-f44e0179d28c" />
+<img width="1394" height="870" alt="image" src="https://github.com/user-attachments/assets/31e13477-a621-45b5-83cc-247a8c1cb340" />
+<img width="1366" height="1058" alt="image" src="https://github.com/user-attachments/assets/28790201-bfe8-4b2b-809d-7cd3ac11e41a" />
+<img width="1080" height="174" alt="image" src="https://github.com/user-attachments/assets/fe1746a5-f0c4-4c52-b9da-39607d1e957a" />
+
+```python
+class TreeNode:
+    def __init__(self, data):
+        self.data = data
+        self.left = None
+        self.right = None
+
+def inOrderTraversal(node):
+    if node is None:
+        return
+    inOrderTraversal(node.left)
+    print(node.data, end=", ")
+    inOrderTraversal(node.right)
+
+# Build the exact tree
+root = TreeNode(13)
+node7 = TreeNode(7)
+node15 = TreeNode(15)
+node3 = TreeNode(3)
+node8 = TreeNode(8)
+node14 = TreeNode(14)
+node19 = TreeNode(19)
+node10 = TreeNode(10)
+node18 = TreeNode(18)
+
+root.left = node7
+root.right = node15
+
+node7.left = node3
+node7.right = node8
+
+node8.right = node10
+node10.right = node18
+
+node15.left = node14
+node15.right = node19
+
+print("In-order traversal:")
+inOrderTraversal(root)
+
+
+```
+
+<img width="1388" height="476" alt="image" src="https://github.com/user-attachments/assets/aa8c86fb-f054-4678-83c5-e93240d961a4" />
+
+<img width="1350" height="786" alt="image" src="https://github.com/user-attachments/assets/184d8223-dffb-40de-9835-5a200fba2bc8" />
+<img width="1190" height="890" alt="image" src="https://github.com/user-attachments/assets/d8ac1d20-5b3e-4603-aa35-8f17e28d6792" />
+
+<img width="1210" height="1014" alt="image" src="https://github.com/user-attachments/assets/3c2b1c3a-1b12-4789-92aa-3f23b0e62a99" />
+<img width="1434" height="1148" alt="image" src="https://github.com/user-attachments/assets/e0fad604-a7f9-4d18-81fb-b1aacc479568" />
+<img width="1412" height="1144" alt="image" src="https://github.com/user-attachments/assets/912f986b-dec6-4072-83b6-bc33f9f685fc" />
+<img width="1250" height="1072" alt="image" src="https://github.com/user-attachments/assets/cc541193-79ff-4729-9dee-3623e7d83946" />
+<img width="1214" height="1088" alt="image" src="https://github.com/user-attachments/assets/ff46ec54-8750-4ec3-935f-5a98769a0b90" />
+<img width="1286" height="632" alt="image" src="https://github.com/user-attachments/assets/4a87d71a-5c25-4030-afb5-a36f06485ed1" />
+
+<img width="1318" height="1010" alt="image" src="https://github.com/user-attachments/assets/cac79fd3-1f4e-490c-992e-04d4b2ab783f" />
+<img width="1608" height="934" alt="image" src="https://github.com/user-attachments/assets/53b663d8-2ace-4b36-8c57-f0d96cb159fd" />
+<img width="1770" height="946" alt="image" src="https://github.com/user-attachments/assets/421c50df-72e7-4831-b4c8-85100bb3fdd4" />
+
+<img width="1244" height="834" alt="image" src="https://github.com/user-attachments/assets/296cb065-7444-470e-bcad-c3c6c1051ec4" />
+<img width="1604" height="714" alt="image" src="https://github.com/user-attachments/assets/8aa90be6-5919-408b-9e68-0d4ddf3b2db6" />
+<img width="1714" height="1238" alt="image" src="https://github.com/user-attachments/assets/83ac35f1-0492-4ea5-b75e-f504fdd7b217" />
+<img width="1288" height="852" alt="image" src="https://github.com/user-attachments/assets/18e679b3-865b-466f-a490-5afb8e01899a" />
+
+# End: explanation of the Node Insert Code
