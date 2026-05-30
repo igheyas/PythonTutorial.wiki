@@ -93,10 +93,16 @@ Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
 <img width="1360" height="1198" alt="image" src="https://github.com/user-attachments/assets/e3bde771-c0a6-4ca2-89d2-93dd409c22b5" />
 <img width="1360" height="1198" alt="image" src="https://github.com/user-attachments/assets/6b3c2e01-f998-4729-a219-2403195898a8" />
 ### Step 7
-<img width="1610" height="600" alt="image" src="https://github.com/user-attachments/assets/f700576c-2a91-48f6-b9e6-6b2d3c4e001a" />
-<img width="1518" height="820" alt="image" src="https://github.com/user-attachments/assets/1fc5b4d8-5492-45c1-a314-1e095b4e9c61" />
-<img width="1018" height="610" alt="image" src="https://github.com/user-attachments/assets/df8fac35-e48d-4fd6-b677-bb470cc03c38" />
-<img width="1188" height="708" alt="image" src="https://github.com/user-attachments/assets/67ddfc34-5e9e-4001-8c40-f72735302057" />
-<img width="1344" height="660" alt="image" src="https://github.com/user-attachments/assets/f2460f84-d50c-4029-a5f7-38b0510876f3" />
+<img width="1682" height="612" alt="image" src="https://github.com/user-attachments/assets/42f6993b-fa3c-4be2-bcb3-a30a42b7eb21" />
+<img width="1656" height="824" alt="image" src="https://github.com/user-attachments/assets/b6a1e3a7-e4fe-4686-9a6c-2d7bca734df6" />
+<img width="1424" height="604" alt="image" src="https://github.com/user-attachments/assets/e92a6e8b-dcb5-4aeb-bf30-884eb5e8967d" />
+<img width="1052" height="636" alt="image" src="https://github.com/user-attachments/assets/94364b5c-627f-4405-bba0-87d54a4d74de" />
+<img width="1112" height="662" alt="image" src="https://github.com/user-attachments/assets/7db6ce0f-8560-47d2-9956-c998ae082d90" />
+<img width="878" height="478" alt="image" src="https://github.com/user-attachments/assets/ee7ad33e-0bdc-4018-b9d7-ff1ae0ad5b57" />
+<img width="1458" height="680" alt="image" src="https://github.com/user-attachments/assets/8beb1784-81ea-43f3-96e2-078da7de6f4c" />
+<img width="1378" height="1186" alt="image" src="https://github.com/user-attachments/assets/16f67ec2-c5f4-4f5c-8758-ae8f73675f86" />
+<img width="1204" height="526" alt="image" src="https://github.com/user-attachments/assets/f130b43c-85b7-4a7b-82c7-b9044451b41c" />
+<img width="930" height="556" alt="image" src="https://github.com/user-attachments/assets/af23f034-2ac5-4182-b1a5-096916aec7f2" />
+<img width="1158" height="916" alt="image" src="https://github.com/user-attachments/assets/7ee8b0ca-a8ba-457a-a2ef-f379bb033c56" />
 
 # Explanation: End
