@@ -261,5 +261,18 @@ inOrderTraversal(root)
 <img width="998" height="1182" alt="image" src="https://github.com/user-attachments/assets/eb589509-65ea-4c2b-9e1e-bfd8a1e7c9fb" />
 <img width="798" height="1178" alt="image" src="https://github.com/user-attachments/assets/5ffc76b0-0fb1-4be8-aed2-947a9b0e09ba" />
 <img width="1194" height="1282" alt="image" src="https://github.com/user-attachments/assets/a062601f-143e-4d04-81f2-be1f15ac8083" />
+<img width="1274" height="888" alt="image" src="https://github.com/user-attachments/assets/82b1182d-5774-46a5-b44c-34478b377c55" />
+<img width="962" height="664" alt="image" src="https://github.com/user-attachments/assets/a771bf93-52a4-4eda-ab58-600d3e424404" />
+<img width="1176" height="1248" alt="image" src="https://github.com/user-attachments/assets/f89dc1d3-866f-427d-9d1f-5c6bfb8d4564" />
+<img width="1712" height="942" alt="image" src="https://github.com/user-attachments/assets/f2102379-d791-4595-b1d6-475cc979d9b6" />
+
+### Step7
+<img width="1548" height="836" alt="image" src="https://github.com/user-attachments/assets/8e620ace-8ae8-4c55-910a-03ec3c4b303b" />
+<img width="1668" height="436" alt="image" src="https://github.com/user-attachments/assets/eaa66ad1-204b-40ec-831c-46984d503642" />
+<img width="1650" height="1044" alt="image" src="https://github.com/user-attachments/assets/4c59d839-b8cd-4f46-ad7e-1a68abf8123c" />
+<img width="1618" height="1148" alt="image" src="https://github.com/user-attachments/assets/19e3f864-f122-42ea-ab1d-cbb07cc10165" />
+<img width="1676" height="1154" alt="image" src="https://github.com/user-attachments/assets/94979945-274c-496e-bd57-75259783b42f" />
+<img width="1524" height="1088" alt="image" src="https://github.com/user-attachments/assets/4df51a44-66a5-4d9d-ba20-215e4daa074a" />
+<img width="1428" height="586" alt="image" src="https://github.com/user-attachments/assets/e44c9a82-3531-4941-a666-4815fb190d03" />
 
 # Explanation of the above Code: End
