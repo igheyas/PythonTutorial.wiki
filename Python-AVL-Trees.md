@@ -235,6 +235,12 @@ inOrderTraversal(root)
 <img width="1124" height="838" alt="image" src="https://github.com/user-attachments/assets/6cd50303-14d8-41f5-ba9c-077432280086" />
 <img width="1550" height="588" alt="image" src="https://github.com/user-attachments/assets/17f5e34f-3fd8-44ca-8126-a3c23ff114d7" />
 <img width="1452" height="834" alt="image" src="https://github.com/user-attachments/assets/1135f30b-5cc1-4303-af76-c32aed34a9d7" />
+<img width="1698" height="1036" alt="image" src="https://github.com/user-attachments/assets/e4967258-f4ac-4b07-9d29-3c7c0b0c3930" />
+<img width="1316" height="926" alt="image" src="https://github.com/user-attachments/assets/35b3a374-ef18-4d11-883a-045778e1e5eb" />
+<img width="1460" height="746" alt="image" src="https://github.com/user-attachments/assets/9b86974a-9da0-4902-9ffe-4f7dee4b62b9" />
+<img width="1436" height="986" alt="image" src="https://github.com/user-attachments/assets/93086776-d4c4-4c1b-a55a-bd3e949d8fd5" />
+<img width="1562" height="638" alt="image" src="https://github.com/user-attachments/assets/1abb5451-f3f0-4a1d-ada5-ce444c121d1b" />
+<img width="1710" height="850" alt="image" src="https://github.com/user-attachments/assets/045785d2-e190-48ab-8e6d-5d25cda87246" />
 
 
 # Explanation of the above Code: End
