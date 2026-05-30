@@ -241,6 +241,25 @@ inOrderTraversal(root)
 <img width="1436" height="986" alt="image" src="https://github.com/user-attachments/assets/93086776-d4c4-4c1b-a55a-bd3e949d8fd5" />
 <img width="1562" height="638" alt="image" src="https://github.com/user-attachments/assets/1abb5451-f3f0-4a1d-ada5-ce444c121d1b" />
 <img width="1710" height="850" alt="image" src="https://github.com/user-attachments/assets/045785d2-e190-48ab-8e6d-5d25cda87246" />
+<img width="1658" height="652" alt="image" src="https://github.com/user-attachments/assets/a2bb0b5c-a21a-4fc6-9fab-0d4bbcc87e72" />
 
+<img width="1726" height="996" alt="image" src="https://github.com/user-attachments/assets/03e25e72-caef-4672-bc65-466804b75da0" />
+<img width="1532" height="972" alt="image" src="https://github.com/user-attachments/assets/b98f5c59-7e67-4e72-95b7-9329844c497e" />
+<img width="1568" height="1058" alt="image" src="https://github.com/user-attachments/assets/f79a3fb8-49e8-4164-a464-b3ee216aaac9" />
+<img width="1574" height="1200" alt="image" src="https://github.com/user-attachments/assets/e40d3616-5b1c-4b63-8464-5958879eab87" />
+<img width="1510" height="904" alt="image" src="https://github.com/user-attachments/assets/a92482bd-2274-43bd-aea8-cbb078e7abb6" />
+<img width="1582" height="986" alt="image" src="https://github.com/user-attachments/assets/ff00333e-2990-4579-858d-1c2e18bc68e5" />
+<img width="1498" height="1236" alt="image" src="https://github.com/user-attachments/assets/29723d65-d32c-4e15-9ae2-3655062c3e05" />
+<img width="1146" height="912" alt="image" src="https://github.com/user-attachments/assets/bcedfe0b-41b7-404d-805b-25d6f6118e84" />
+### Step6
+<img width="1630" height="802" alt="image" src="https://github.com/user-attachments/assets/dade63a1-74ea-403c-9d2f-6a4762db81fd" />
+<img width="1434" height="554" alt="image" src="https://github.com/user-attachments/assets/901bd2ba-c6cd-41c7-9e1a-0848687340b1" />
+<img width="852" height="592" alt="image" src="https://github.com/user-attachments/assets/e824eaa2-5baf-4918-8927-cd0baa0e5e9e" />
+<img width="1108" height="920" alt="image" src="https://github.com/user-attachments/assets/3431e05b-a38d-4436-9840-57a99de84245" />
+<img width="932" height="1068" alt="image" src="https://github.com/user-attachments/assets/78c22b42-44af-4b41-afe9-50c3e44d173b" />
+<img width="970" height="632" alt="image" src="https://github.com/user-attachments/assets/665502f1-a8c1-4541-bb0b-8b10561f1a40" />
+<img width="998" height="1182" alt="image" src="https://github.com/user-attachments/assets/eb589509-65ea-4c2b-9e1e-bfd8a1e7c9fb" />
+<img width="798" height="1178" alt="image" src="https://github.com/user-attachments/assets/5ffc76b0-0fb1-4be8-aed2-947a9b0e09ba" />
+<img width="1194" height="1282" alt="image" src="https://github.com/user-attachments/assets/a062601f-143e-4d04-81f2-be1f15ac8083" />
 
 # Explanation of the above Code: End
