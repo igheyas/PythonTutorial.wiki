@@ -29,6 +29,8 @@
 
 [Graphs](https://github.com/igheyas/PythonTutorial/wiki/Graphs)
 
+[Linear Search Python](https://github.com/igheyas/PythonTutorial/wiki/Linear-Search-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
