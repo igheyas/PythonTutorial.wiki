@@ -48,3 +48,7 @@ else:
 <img width="1558" height="298" alt="image" src="https://github.com/user-attachments/assets/2ca9971a-d94e-4ff3-8694-f12f646e422e" />
 
 # Explanation of Binary Search Code--End
+
+# Binary Search Time Complexity
+<img width="2062" height="810" alt="image" src="https://github.com/user-attachments/assets/6d729b4b-86f2-44d9-8a11-445db28ecfb7" />
+<img width="1248" height="798" alt="image" src="https://github.com/user-attachments/assets/dcb11c1b-a1e7-4d01-9849-a4aa478a0f70" />
