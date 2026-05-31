@@ -36,6 +36,27 @@ print("root.right.left.data:", root.right.left.data)
 ```
 <img width="804" height="236" alt="image" src="https://github.com/user-attachments/assets/f4f7f602-bcbd-4e96-b50c-b570bbc51230" />
 
+# Explanation of Binary Tree implementation Code: Start
+<img width="1800" height="934" alt="image" src="https://github.com/user-attachments/assets/9ee949a5-6ca0-4c76-ab94-7cae8f171b5a" />
+<img width="1540" height="900" alt="image" src="https://github.com/user-attachments/assets/71578e67-1a02-4207-a5f2-ff54bd66feb4" />
+<img width="1330" height="998" alt="image" src="https://github.com/user-attachments/assets/45ccc4f6-1619-401d-8f6a-65a83dd13038" />
+<img width="1518" height="898" alt="image" src="https://github.com/user-attachments/assets/1b458be1-4ecf-4414-8b3a-bad4ba54d3fc" />
+<img width="932" height="568" alt="image" src="https://github.com/user-attachments/assets/6135c10d-e430-4f85-86c7-f31f59a925e1" />
+<img width="1342" height="1176" alt="image" src="https://github.com/user-attachments/assets/9371d2c7-95c5-4a25-a329-de79a1bf9683" />
+<img width="1326" height="1206" alt="image" src="https://github.com/user-attachments/assets/aa0a2b67-1849-49fb-b381-2c556cb306cf" />
+<img width="1086" height="1142" alt="image" src="https://github.com/user-attachments/assets/47b80911-93e9-4db2-ac28-b0cf4ff8d76a" />
+<img width="1190" height="562" alt="image" src="https://github.com/user-attachments/assets/2126422e-c69c-44a0-a3bc-a51cd19ffbc4" />
+<img width="1108" height="1074" alt="image" src="https://github.com/user-attachments/assets/9ec11b78-00de-407a-bcb2-75acb247a332" />
+<img width="1918" height="1022" alt="image" src="https://github.com/user-attachments/assets/8efb235e-40a2-47fc-b917-d2a4910ff34e" />
+<img width="1562" height="1066" alt="image" src="https://github.com/user-attachments/assets/28f67e42-833a-4203-b8bd-4d9f6e962dc2" />
+<img width="1746" height="1148" alt="image" src="https://github.com/user-attachments/assets/fabb6a8a-cd89-4eef-bd28-51d40557f061" />
+<img width="1058" height="580" alt="image" src="https://github.com/user-attachments/assets/bc308306-880d-4ba4-bbad-be03228f3b73" />
+<img width="1512" height="1040" alt="image" src="https://github.com/user-attachments/assets/b3aed4c3-7525-475e-907a-d1640084e11b" />
+<img width="1536" height="780" alt="image" src="https://github.com/user-attachments/assets/8915cea9-2e18-47c1-84d6-76b2567bae76" />
+<img width="1264" height="426" alt="image" src="https://github.com/user-attachments/assets/a1a58f54-eaf6-491e-89f2-b6510d0aeab9" />
+
+# Explanation of Binary Tree implementation Code:End
+
 # Types of Binary Trees
 <img width="1992" height="926" alt="image" src="https://github.com/user-attachments/assets/21fde546-1220-4e92-a4db-d59cbb69d7d6" />
 
