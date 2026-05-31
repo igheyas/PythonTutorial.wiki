@@ -451,5 +451,17 @@ inOrderTraversal(root)
 <img width="1362" height="578" alt="image" src="https://github.com/user-attachments/assets/85061a79-f0fb-4043-9a33-acbe1441dc83" />
 <img width="1190" height="742" alt="image" src="https://github.com/user-attachments/assets/6449d2f8-a694-4a75-904f-3a743c4cae19" />
 <img width="1498" height="1030" alt="image" src="https://github.com/user-attachments/assets/eb825756-b92a-498b-a48b-d1afb2da8a45" />
+<img width="968" height="720" alt="image" src="https://github.com/user-attachments/assets/ff112380-9ec2-41bc-bb74-3847e657a8c1" />
+<img width="1290" height="690" alt="image" src="https://github.com/user-attachments/assets/c346fe56-c35e-4642-ac9a-9ec5bdac7aee" />
+<img width="1738" height="622" alt="image" src="https://github.com/user-attachments/assets/552955bf-ee9b-48de-8d68-45fdad38ec37" />
+<img width="1710" height="712" alt="image" src="https://github.com/user-attachments/assets/c3d8ee4c-f666-4803-9afc-b3f730064dae" />
+<img width="872" height="500" alt="image" src="https://github.com/user-attachments/assets/a93c2c83-8efc-4ad3-a606-14efbe31c0de" />
+<img width="1432" height="632" alt="image" src="https://github.com/user-attachments/assets/59fdf0d9-5e9d-4ab2-84c7-4604072e7dfa" />
+<img width="1466" height="1110" alt="image" src="https://github.com/user-attachments/assets/fd0f00af-47e7-436a-9329-3b12a4444936" />
+<img width="1088" height="706" alt="image" src="https://github.com/user-attachments/assets/5f758f78-02a7-4a0c-bf78-cb1c66e620fd" />
+<img width="1522" height="942" alt="image" src="https://github.com/user-attachments/assets/c8fb6f0c-18c1-4e95-9d7a-a7c188870831" />
+<img width="1178" height="542" alt="image" src="https://github.com/user-attachments/assets/aa5f2c84-4b1e-453a-8dd3-d02d891cf7ed" />
+<img width="1330" height="1154" alt="image" src="https://github.com/user-attachments/assets/066719f8-3ad9-439f-a021-95f14818e2d5" />
+<img width="1344" height="658" alt="image" src="https://github.com/user-attachments/assets/70a54830-4d10-41d7-b3c9-ce898e147e68" />
 
 # Explanation of the Deletion Code: End
