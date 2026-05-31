@@ -29,8 +29,7 @@ nodeA.right = nodeD
 nodeB.left = nodeE
 nodeB.right = nodeF
 
-nodeF.left = nodeGhttps://www.w3schools.com/
-
+nodeF.left = nodeG
 # Test
 print("root.right.left.data:", root.right.left.data)
 
