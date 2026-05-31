@@ -48,3 +48,5 @@ else:
 <img width="1828" height="886" alt="image" src="https://github.com/user-attachments/assets/66f245e1-477b-4d89-8c74-bb844788508c" />
 
 # Explanation of the Code: End
+<img width="1828" height="416" alt="image" src="https://github.com/user-attachments/assets/52f681bb-732a-439e-8765-7030944e5d51" />
+<img width="2064" height="968" alt="image" src="https://github.com/user-attachments/assets/5743e61c-93ec-453b-89d2-de6d13e96c5f" />
