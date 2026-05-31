@@ -27,6 +27,8 @@
 
 [Python AVL Trees](https://github.com/igheyas/PythonTutorial/wiki/Python-AVL-Trees)
 
+[Graphs](https://github.com/igheyas/PythonTutorial/wiki/Graphs)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
