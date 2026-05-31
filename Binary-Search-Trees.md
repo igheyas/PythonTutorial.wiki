@@ -87,6 +87,30 @@ My note: Here inOrderTraversal(node) is a function. Inside the function it calls
 <img width="1640" height="824" alt="image" src="https://github.com/user-attachments/assets/356b24ba-9144-4bd0-884b-ea256b8b43e7" />
 <img width="1652" height="912" alt="image" src="https://github.com/user-attachments/assets/4cc75a68-0cc8-426e-9834-b5d116e3f873" />
 <img width="1592" height="1022" alt="image" src="https://github.com/user-attachments/assets/2fa50fba-24b9-4fb5-bfb4-df709f3a1c8e" />
+<img width="1314" height="1132" alt="image" src="https://github.com/user-attachments/assets/8be63520-5f01-4c71-9dc8-d980b8cb1496" />
+<img width="1350" height="918" alt="image" src="https://github.com/user-attachments/assets/73a2fb8f-cc6e-4910-a45d-7cecc498e1d8" />
+<img width="1676" height="1128" alt="image" src="https://github.com/user-attachments/assets/a18e7146-c8b6-45c4-9d4b-e66ddb848540" />
+<img width="1058" height="964" alt="image" src="https://github.com/user-attachments/assets/6110322e-79c3-43fe-a22f-c405f8ae57da" />
+<img width="1600" height="1102" alt="image" src="https://github.com/user-attachments/assets/cc4ab90f-cbaf-4d26-82da-fdfc6d9c0f3d" />
+<img width="1560" height="690" alt="image" src="https://github.com/user-attachments/assets/4be76a9e-44b9-4c01-8fb0-61d572f1a91f" />
+<img width="1532" height="790" alt="image" src="https://github.com/user-attachments/assets/11fd3cd6-72b9-4a9d-a7d5-b5254946b804" />
+<img width="1426" height="808" alt="image" src="https://github.com/user-attachments/assets/4f4a0f39-2a4a-4241-b1a1-56a55f308b6b" />
+<img width="1398" height="790" alt="image" src="https://github.com/user-attachments/assets/98b84409-1459-49a5-9f22-e8523c0abe96" />
+<img width="1478" height="832" alt="image" src="https://github.com/user-attachments/assets/7e6ccea7-01dc-425f-92e4-8a6fa711277c" />
+<img width="1518" height="824" alt="image" src="https://github.com/user-attachments/assets/2fe6566a-cf8d-47c6-90ad-28b7ae922223" />
+<img width="1098" height="1020" alt="image" src="https://github.com/user-attachments/assets/308b76f7-8562-42aa-9cf5-41116f5fffb9" />
+<img width="1110" height="702" alt="image" src="https://github.com/user-attachments/assets/f63cf138-c6ff-45c2-a24d-e3cdd6e24cce" />
+<img width="1748" height="802" alt="image" src="https://github.com/user-attachments/assets/6d144a72-d7b9-4ff0-843d-2b8fae3ff10c" />
+<img width="1716" height="1086" alt="image" src="https://github.com/user-attachments/assets/45f973fe-9607-4b19-bfb4-dbe8ae0d708c" />
+<img width="1834" height="862" alt="image" src="https://github.com/user-attachments/assets/9d225574-38d2-41c3-aee4-28033fede0ca" />
+<img width="1424" height="656" alt="image" src="https://github.com/user-attachments/assets/6cc34c39-3505-4d88-9d05-33682503159c" />
+<img width="1610" height="918" alt="image" src="https://github.com/user-attachments/assets/a922f4f2-37b2-442c-9d46-8e7f5acd7199" />
+<img width="1242" height="866" alt="image" src="https://github.com/user-attachments/assets/985bc06b-a317-4edf-af2c-55557b245108" />
+<img width="1760" height="882" alt="image" src="https://github.com/user-attachments/assets/bde6cca9-cf9f-47e7-93a7-a2c058bfa2a0" />
+<img width="1244" height="1126" alt="image" src="https://github.com/user-attachments/assets/0fb6b3de-febb-4898-984b-d46dc5db8599" />
+<img width="1156" height="594" alt="image" src="https://github.com/user-attachments/assets/c339a356-571a-45b4-b965-c3d02b155b8e" />
+<img width="1384" height="1110" alt="image" src="https://github.com/user-attachments/assets/84ebe211-83c6-41c8-aacc-723be98cfada" />
+<img width="838" height="240" alt="image" src="https://github.com/user-attachments/assets/f75cf40d-f0aa-41a7-9ce4-6b49e9da00e0" />
 
 # Explanation of the above code: end
 
