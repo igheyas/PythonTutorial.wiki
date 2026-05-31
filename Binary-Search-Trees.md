@@ -57,6 +57,39 @@ inOrderTraversal(root)
 <img width="2016" height="1312" alt="image" src="https://github.com/user-attachments/assets/9d932e26-c353-46ef-8da0-ffb518236a54" />
 <img width="1946" height="264" alt="image" src="https://github.com/user-attachments/assets/8e23d58f-6ce5-40c1-951f-c25ff3f3ebf4" />
 
+# Explanation of the above code: Start
+```python
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+
+```
+
+My note: Here inOrderTraversal(node) is a function. Inside the function it calls the same function twice. First for all left nodes. The n it says to print the current node. Then it travels all right nodes by calling the function again. Every time the function is called, the node inside the function becomes the current node and it prints the current node. After printing left node, it prints the root node. Then it prints right nodes.
+
+## Teacher: CL
+<img width="1568" height="714" alt="image" src="https://github.com/user-attachments/assets/1363f47d-d830-496f-bb11-1b2887bd1338" />
+<img width="1120" height="422" alt="image" src="https://github.com/user-attachments/assets/a9873875-1fe4-492f-b3ff-035e73d24f06" />
+<img width="1452" height="930" alt="image" src="https://github.com/user-attachments/assets/f4995b96-f894-4f87-8f62-da94c2f6950a" />
+<img width="1410" height="966" alt="image" src="https://github.com/user-attachments/assets/d5ae0930-bf66-41b3-895b-e7eb5dd7b862" />
+<img width="1298" height="340" alt="image" src="https://github.com/user-attachments/assets/d1983dcd-5efb-429c-b941-ddffe328d792" />
+
+<img width="1662" height="920" alt="image" src="https://github.com/user-attachments/assets/190d352b-986c-4c84-a37d-4f3b409a9d16" />
+<img width="1556" height="1016" alt="image" src="https://github.com/user-attachments/assets/1489cf91-cb7b-41e5-b508-b1c2d3e245c8" />
+
+## Teacher CP
+<img width="1690" height="760" alt="image" src="https://github.com/user-attachments/assets/ef3e7054-6229-41b6-848f-d988afa5a4ce" />
+<img width="1726" height="1058" alt="image" src="https://github.com/user-attachments/assets/61f5cfe3-91b3-49e8-96ba-3e747130809e" />
+<img width="1712" height="898" alt="image" src="https://github.com/user-attachments/assets/4fb6a7da-2fba-45bb-81ae-7a77709399f5" />
+<img width="1640" height="824" alt="image" src="https://github.com/user-attachments/assets/356b24ba-9144-4bd0-884b-ea256b8b43e7" />
+<img width="1652" height="912" alt="image" src="https://github.com/user-attachments/assets/4cc75a68-0cc8-426e-9834-b5d116e3f873" />
+<img width="1592" height="1022" alt="image" src="https://github.com/user-attachments/assets/2fa50fba-24b9-4fb5-bfb4-df709f3a1c8e" />
+
+# Explanation of the above code: end
+
 # Search for a Value in a BST
 <img width="2014" height="1112" alt="image" src="https://github.com/user-attachments/assets/a5733dc2-fc80-407b-a0f8-f465925c7e77" />
 
