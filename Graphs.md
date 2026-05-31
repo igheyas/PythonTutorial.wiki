@@ -10,3 +10,5 @@ Source: https://www.w3schools.com/python/python_dsa_graphs.asp
 <img width="2024" height="1074" alt="image" src="https://github.com/user-attachments/assets/e951e285-f977-4222-83cc-57fd68c2c4d7" />
 
 # Adjacency List Graph Representation
+<img width="2004" height="1040" alt="image" src="https://github.com/user-attachments/assets/33106d3f-a5bf-4806-a1f2-c9778ea4a686" />
+<img width="1992" height="890" alt="image" src="https://github.com/user-attachments/assets/ea12f1ad-45d2-4483-9f2f-6818f8c60672" />
