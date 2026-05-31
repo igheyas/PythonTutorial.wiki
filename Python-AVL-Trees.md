@@ -439,6 +439,9 @@ inOrderTraversal(root)
 <img width="1584" height="534" alt="image" src="https://github.com/user-attachments/assets/6728ae7e-5d2d-4be0-a238-e38d46098cb1" />
 <img width="1236" height="864" alt="image" src="https://github.com/user-attachments/assets/dc3af022-673b-418f-8bb9-9699cbd3416d" />
 <img width="1656" height="922" alt="image" src="https://github.com/user-attachments/assets/b16cfa0a-b929-4bb8-94a3-20e6ff532c56" />
+<img width="1176" height="966" alt="image" src="https://github.com/user-attachments/assets/74f3b584-4c74-4826-9830-f67cdb5512ed" />
+<img width="1242" height="910" alt="image" src="https://github.com/user-attachments/assets/a706f3e0-95ab-4c69-ab8e-f0a6cc3f62d8" />
+<img width="1700" height="954" alt="image" src="https://github.com/user-attachments/assets/72962775-631e-43c4-befe-bb627a2131e0" />
 
 
 # Explanation of the Deletion Code: End
