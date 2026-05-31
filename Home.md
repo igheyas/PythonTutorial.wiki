@@ -31,6 +31,8 @@
 
 [Linear Search Python](https://github.com/igheyas/PythonTutorial/wiki/Linear-Search-with-Python)
 
+[Binary Search](https://github.com/igheyas/PythonTutorial/wiki/Binary-Search)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
