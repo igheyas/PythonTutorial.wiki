@@ -1,1 +1,32 @@
 Source: https://www.w3schools.com/python/python_dsa_radixsort.asp
+<img width="1830" height="1146" alt="image" src="https://github.com/user-attachments/assets/e1baf97d-a433-486d-a6fe-a6138267029b" />
+<img width="2094" height="846" alt="image" src="https://github.com/user-attachments/assets/0e9f67ad-f6d9-414c-95bd-44af42cd854e" />
+
+# Explanation: Teacher CP
+
+<img width="1562" height="750" alt="image" src="https://github.com/user-attachments/assets/20439bcf-a7c0-4aec-ac17-ad14ce6a3444" />
+<img width="978" height="714" alt="image" src="https://github.com/user-attachments/assets/f3c30a83-5057-4f14-92cb-fc98842d8ce5" />
+<img width="1326" height="906" alt="image" src="https://github.com/user-attachments/assets/f537a567-9144-4309-bf25-8ebf2729614f" />
+<img width="1642" height="236" alt="image" src="https://github.com/user-attachments/assets/21df3bb0-67a7-4dca-99ea-3ddb9460aa14" />
+<img width="1830" height="992" alt="image" src="https://github.com/user-attachments/assets/2e27166b-ef07-4ae1-8ebe-d30601ecd3af" />
+<img width="804" height="628" alt="image" src="https://github.com/user-attachments/assets/4c10494a-f3c1-48d3-9f0b-0da4478b4205" />
+<img width="1576" height="462" alt="image" src="https://github.com/user-attachments/assets/744f9387-6dff-4343-956e-749e393ee19d" />
+<img width="1722" height="1008" alt="image" src="https://github.com/user-attachments/assets/ee377d6d-d834-4d00-b310-c55a4bc81c4d" />
+<img width="966" height="708" alt="image" src="https://github.com/user-attachments/assets/48a1253d-2f53-43eb-ac0b-137d030fd3be" />
+<img width="1740" height="422" alt="image" src="https://github.com/user-attachments/assets/22b6230e-ea2b-4c02-a731-233c4cad73d4" />
+<img width="1502" height="906" alt="image" src="https://github.com/user-attachments/assets/cf290d21-b8e8-4c34-8ccb-a5ccf331db0e" />
+<img width="1232" height="838" alt="image" src="https://github.com/user-attachments/assets/764d8fa2-844d-45aa-a654-2d5921dce475" />
+<img width="1276" height="534" alt="image" src="https://github.com/user-attachments/assets/4cba05ad-7644-433f-be2b-a173e42cddbf" />
+<img width="1396" height="1364" alt="image" src="https://github.com/user-attachments/assets/d4ea6128-fd93-4289-8b50-4a599441fac9" />
+<img width="1682" height="748" alt="image" src="https://github.com/user-attachments/assets/e1dbf8f5-ddd5-4edc-b862-14e566e080eb" />
+<img width="1596" height="1186" alt="image" src="https://github.com/user-attachments/assets/5512d527-3c24-4b80-958f-15caeb1b8925" />
+<img width="1694" height="902" alt="image" src="https://github.com/user-attachments/assets/dafc2764-b126-4d92-9cec-1d733a1d3cce" />
+<img width="1842" height="1242" alt="image" src="https://github.com/user-attachments/assets/d458021b-9a34-4823-b4c2-af7b9d565eaf" />
+<img width="1182" height="484" alt="image" src="https://github.com/user-attachments/assets/97f59f2e-8afe-417d-bcde-4a4817c83068" />
+<img width="1668" height="1088" alt="image" src="https://github.com/user-attachments/assets/6e646fa4-09db-4408-9cc9-eaee29b5d300" />
+<img width="1488" height="686" alt="image" src="https://github.com/user-attachments/assets/a445fa3a-0256-406b-80e5-fd469596b35b" />
+<img width="1860" height="1012" alt="image" src="https://github.com/user-attachments/assets/c461371a-4a7b-4b74-970f-290da59c7b01" />
+<img width="1488" height="768" alt="image" src="https://github.com/user-attachments/assets/fca3c11c-2b72-4af7-9af8-453649caa145" />
+<img width="1626" height="920" alt="image" src="https://github.com/user-attachments/assets/f2841c0c-fbc9-4c3d-8f33-d869f2859320" />
+
+# Explanation: End
