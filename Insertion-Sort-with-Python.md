@@ -56,5 +56,6 @@ print(mylist)
 <img width="1762" height="722" alt="image" src="https://github.com/user-attachments/assets/5ff945e2-8706-4699-94e4-bce548518c21" />
 <img width="1928" height="1054" alt="image" src="https://github.com/user-attachments/assets/6f97d1cf-824a-4068-91df-223adafdfaaa" />
 <img width="1734" height="890" alt="image" src="https://github.com/user-attachments/assets/b7f9f45f-9ea4-4f3a-9591-3e428900349b" />
+<img width="1658" height="666" alt="image" src="https://github.com/user-attachments/assets/04189505-ac1f-4d96-8559-dd3e1b603b54" />
 
 # Explanation of the above code: end
