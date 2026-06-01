@@ -44,5 +44,17 @@ print(mylist)
 <img width="1748" height="1206" alt="image" src="https://github.com/user-attachments/assets/91f79bfd-65a9-449d-b121-6e61a4f50c69" />
 <img width="1716" height="1052" alt="image" src="https://github.com/user-attachments/assets/6b5a5e04-82b0-43c4-a600-be03e7b3cbd2" />
 <img width="1698" height="1116" alt="image" src="https://github.com/user-attachments/assets/4fe61455-576e-4994-bc5e-f9c3abe92451" />
+<img width="1594" height="900" alt="image" src="https://github.com/user-attachments/assets/c009531c-81f5-4597-9c90-5f49c2b0d398" />
+<img width="1790" height="730" alt="image" src="https://github.com/user-attachments/assets/e8b39300-6d9b-48b3-9957-91829b7e8ad7" />
+<img width="1986" height="1188" alt="image" src="https://github.com/user-attachments/assets/046f1640-36d2-4552-be9d-3b3a703e2ca1" />
+<img width="1594" height="998" alt="image" src="https://github.com/user-attachments/assets/b9dead8b-6a10-42d7-8b31-db16e6079d1a" />
+<img width="1650" height="1004" alt="image" src="https://github.com/user-attachments/assets/e46721a1-5e44-401a-a7f4-fc9c060af163" />
+<img width="1888" height="664" alt="image" src="https://github.com/user-attachments/assets/e2535e53-9e86-4d86-893c-25a5ee425019" />
+<img width="1362" height="770" alt="image" src="https://github.com/user-attachments/assets/2bcb05c5-c1d8-4e8d-86f4-36864d847324" />
+<img width="1766" height="964" alt="image" src="https://github.com/user-attachments/assets/fb1735b0-8bf4-463d-a5ac-178b7295507d" />
+<img width="1684" height="352" alt="image" src="https://github.com/user-attachments/assets/a0c6da4d-6c5b-46f1-bf17-78e2e239deff" />
+<img width="1762" height="722" alt="image" src="https://github.com/user-attachments/assets/5ff945e2-8706-4699-94e4-bce548518c21" />
+<img width="1928" height="1054" alt="image" src="https://github.com/user-attachments/assets/6f97d1cf-824a-4068-91df-223adafdfaaa" />
+<img width="1734" height="890" alt="image" src="https://github.com/user-attachments/assets/b7f9f45f-9ea4-4f3a-9591-3e428900349b" />
 
 # Explanation of the above code: end
