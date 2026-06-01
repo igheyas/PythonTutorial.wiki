@@ -65,3 +65,37 @@ print(mylist)
 <img width="2130" height="720" alt="image" src="https://github.com/user-attachments/assets/45eedcc3-27ff-494a-90d1-dfb85b5141a5" />
 
 # Improved Solution
+<img width="2034" height="1056" alt="image" src="https://github.com/user-attachments/assets/086b4f8d-873b-4890-9a34-36b6cf567bdd" />
+
+```python
+mylist = [64, 34, 25, 12, 22, 11, 90, 5]
+
+n = len(mylist)
+for i in range(1,n):
+  insert_index = i
+  current_value = mylist[i]
+  for j in range(i-1, -1, -1):
+     if mylist[j] > current_value:
+       mylist[j+1] = mylist[j]
+       insert_index = j
+     else:
+       break
+  mylist[insert_index] = current_value
+
+print(mylist)
+```
+<img width="1788" height="656" alt="image" src="https://github.com/user-attachments/assets/36eaf653-fa3e-4106-a7b0-e05e1385ad22" />
+
+# Explanation of the above code: Start
+<img width="1850" height="998" alt="image" src="https://github.com/user-attachments/assets/1009d541-fce3-433b-bf32-a8e777848f12" />
+<img width="2106" height="818" alt="image" src="https://github.com/user-attachments/assets/bc72c44b-367e-4cf0-b8e5-2ce76bb7f8de" />
+<img width="1700" height="884" alt="image" src="https://github.com/user-attachments/assets/dddfbc28-04d2-4a51-81c6-1e2520718e03" />
+<img width="1830" height="822" alt="image" src="https://github.com/user-attachments/assets/e9234567-1097-4fb4-a552-f872c6154e08" />
+<img width="1132" height="394" alt="image" src="https://github.com/user-attachments/assets/3d445b53-ab0b-42c6-93d7-a583a6d1b718" />
+
+<img width="1654" height="806" alt="image" src="https://github.com/user-attachments/assets/031bec31-9b2a-4fdb-ac23-21dd10b7c4e7" />
+<img width="1866" height="888" alt="image" src="https://github.com/user-attachments/assets/9eb191db-9ead-4087-a273-6955c398cb22" />
+<img width="1672" height="716" alt="image" src="https://github.com/user-attachments/assets/bd070ef4-8307-43eb-a83c-8d3ccdd4cfa4" />
+<img width="1650" height="490" alt="image" src="https://github.com/user-attachments/assets/6594efcf-1f08-4d11-8ba5-f13fa3b174ae" />
+
+# Explanation of the above code: End
