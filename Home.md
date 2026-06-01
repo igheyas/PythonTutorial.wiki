@@ -41,6 +41,8 @@
 
 [DSA Quicksort with Python](https://github.com/igheyas/PythonTutorial/wiki/DSA-Quicksort-with-Python)
 
+[DSA Counting Sort with Python](https://github.com/igheyas/PythonTutorial/wiki/DSA-Counting-Sort-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
