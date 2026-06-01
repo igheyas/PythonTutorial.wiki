@@ -108,3 +108,6 @@ print(mylist)
 <img width="1546" height="814" alt="image" src="https://github.com/user-attachments/assets/10f13216-e138-4625-8b1b-436edf794451" />
 
 # Explanation of the Bubble Sort Improvement Code: End
+
+# Bubble Sort Time Complexity
+<img width="2048" height="1222" alt="image" src="https://github.com/user-attachments/assets/c62db04d-654d-47ed-b011-af488fe0eaaf" />
