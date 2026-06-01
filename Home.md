@@ -35,6 +35,8 @@
 
 [Bubble Sort with Python](https://github.com/igheyas/PythonTutorial/wiki/Bubble-Sort-with-Python)
 
+[Selection Sort with Python](https://github.com/igheyas/PythonTutorial/wiki/Selection-Sort-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
