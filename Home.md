@@ -33,6 +33,8 @@
 
 [Binary Search](https://github.com/igheyas/PythonTutorial/wiki/Binary-Search)
 
+[Bubble Sort with Python](https://github.com/igheyas/PythonTutorial/wiki/Bubble-Sort-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
