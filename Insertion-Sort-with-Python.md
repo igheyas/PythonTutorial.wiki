@@ -1,0 +1,48 @@
+Source: https://www.w3schools.com/python/python_dsa_insertionsort.asp
+<img width="1996" height="1056" alt="image" src="https://github.com/user-attachments/assets/c9b7eb36-a84f-4c56-9075-fc94a1ca1140" />
+<img width="1460" height="354" alt="image" src="https://github.com/user-attachments/assets/49bf84e4-252c-4825-9d0b-7d03040fb375" />
+
+# Manual Run Through
+<img width="2064" height="1156" alt="image" src="https://github.com/user-attachments/assets/d0bc18d7-09f8-4cd3-bbe5-d8423217d373" />
+<img width="1938" height="1292" alt="image" src="https://github.com/user-attachments/assets/a57bc2fd-5b31-41a7-9244-915cccc4b33a" />
+<img width="780" height="268" alt="image" src="https://github.com/user-attachments/assets/876e5040-6036-478c-b60b-d989b55c550b" />
+
+# Implement Insertion Sort in Python
+<img width="2018" height="704" alt="image" src="https://github.com/user-attachments/assets/432721f6-9a92-4040-8864-0e8b48af4eb1" />
+
+```python
+mylist = [64, 34, 25, 12, 22, 11, 90, 5]
+
+n = len(mylist)
+for i in range(1,n):
+  insert_index = i
+  current_value = mylist.pop(i)
+  for j in range(i-1, -1, -1):
+    if mylist[j] > current_value:
+      insert_index = j
+  mylist.insert(insert_index, current_value)
+
+print(mylist)
+
+```
+<img width="1782" height="428" alt="image" src="https://github.com/user-attachments/assets/1ff9179a-cefd-456d-b7cf-158e5229f4dc" />
+
+# Explanation of the above code: start
+<img width="1740" height="876" alt="image" src="https://github.com/user-attachments/assets/784e8dbd-735e-4ebb-ac35-c36a49002654" />
+
+<img width="1728" height="652" alt="image" src="https://github.com/user-attachments/assets/9019c643-e203-487d-9284-fe2aeb689eae" />
+<img width="1728" height="1180" alt="image" src="https://github.com/user-attachments/assets/3e1129b8-f692-43f0-ae29-c55655e5ab37" />
+<img width="1670" height="832" alt="image" src="https://github.com/user-attachments/assets/8e39a3a4-54c4-4399-8b2c-90308eac3552" />
+<img width="1794" height="882" alt="image" src="https://github.com/user-attachments/assets/7aad785c-0594-4905-95e0-8ad74561699e" />
+<img width="1778" height="1146" alt="image" src="https://github.com/user-attachments/assets/89155af2-501d-466f-96b7-1c6800cd2902" />
+<img width="1694" height="504" alt="image" src="https://github.com/user-attachments/assets/75a78683-af87-4e23-9a52-409da02d76ac" />
+<img width="1900" height="998" alt="image" src="https://github.com/user-attachments/assets/16754341-7a85-45dc-a20e-77ada16845fd" />
+<img width="1896" height="1124" alt="image" src="https://github.com/user-attachments/assets/9b6c8bda-c0a7-4417-a351-3548d34e0120" />
+<img width="1670" height="974" alt="image" src="https://github.com/user-attachments/assets/a6919048-a5b3-4738-88fe-777e1eccdc6f" />
+<img width="1646" height="554" alt="image" src="https://github.com/user-attachments/assets/e984a39f-4c8e-4c40-80ea-87f1fbc5ce28" />
+<img width="1680" height="644" alt="image" src="https://github.com/user-attachments/assets/26c1e10b-0ad4-4852-8ed0-06eb5a83d992" />
+<img width="1748" height="1206" alt="image" src="https://github.com/user-attachments/assets/91f79bfd-65a9-449d-b121-6e61a4f50c69" />
+<img width="1716" height="1052" alt="image" src="https://github.com/user-attachments/assets/6b5a5e04-82b0-43c4-a600-be03e7b3cbd2" />
+<img width="1698" height="1116" alt="image" src="https://github.com/user-attachments/assets/4fe61455-576e-4994-bc5e-f9c3abe92451" />
+
+# Explanation of the above code: end
