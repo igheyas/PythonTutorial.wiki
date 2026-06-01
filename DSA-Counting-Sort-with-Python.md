@@ -15,3 +15,5 @@ Source: https://www.w3schools.com/python/python_dsa_countingsort.asp
 # Manual Run Through
 <img width="1900" height="922" alt="image" src="https://github.com/user-attachments/assets/62a1d740-8374-4160-9477-4cbe10c9e585" />
 <img width="2096" height="994" alt="image" src="https://github.com/user-attachments/assets/750fc509-8f3b-4853-a1f4-b06969d17e3f" />
+<img width="2098" height="1002" alt="image" src="https://github.com/user-attachments/assets/b457df32-b71d-4cb6-95ce-8857d897df99" />
+<img width="1166" height="432" alt="image" src="https://github.com/user-attachments/assets/2be09a2d-47e7-4822-8f9e-83e1b7227739" />
