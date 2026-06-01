@@ -36,3 +36,10 @@ print(mylist)
 
 ```
 <img width="2224" height="888" alt="image" src="https://github.com/user-attachments/assets/627b150d-a6d7-4777-8a60-1a0f4d2c993f" />
+
+# Explanation of the above code: Start
+<img width="1614" height="886" alt="image" src="https://github.com/user-attachments/assets/b8b3e2e4-3f00-4dbd-8430-73530d091df4" />
+<img width="1604" height="894" alt="image" src="https://github.com/user-attachments/assets/683b9d1d-6841-41ac-9aed-7ffd352bed70" />
+
+
+# Explanation of the above code: End
