@@ -57,5 +57,13 @@ print(mylist)
 <img width="1826" height="1340" alt="image" src="https://github.com/user-attachments/assets/eef3fe7c-0f7f-449d-bb38-1244fd61af77" />
 <img width="1690" height="994" alt="image" src="https://github.com/user-attachments/assets/e5bc3f4e-a733-47ae-9e14-e2d0ef05664e" />
 <img width="1628" height="698" alt="image" src="https://github.com/user-attachments/assets/54ced068-a73e-4966-91b5-1aa1b30430cb" />
+<img width="1882" height="1032" alt="image" src="https://github.com/user-attachments/assets/41528e66-7b93-4b1b-9622-c9f37b67b1db" />
+<img width="1748" height="960" alt="image" src="https://github.com/user-attachments/assets/e5401a00-f41d-4db4-8752-5b34111b7bbe" />
+<img width="1686" height="860" alt="image" src="https://github.com/user-attachments/assets/ae2cb251-923c-4438-a324-2b7f1d4fe864" />
+<img width="1772" height="374" alt="image" src="https://github.com/user-attachments/assets/5d65d0e8-475e-463e-80dc-ca684c0a3e02" />
 
 # Explanation of the above code: End
+
+# Quicksort Time Complexity
+<img width="2054" height="1118" alt="image" src="https://github.com/user-attachments/assets/60910662-a6ba-43cb-ad20-73eff3120ab7" />
+<img width="1972" height="206" alt="image" src="https://github.com/user-attachments/assets/c8ecddad-f6ef-4de0-a66f-e620cfa8150f" />
