@@ -40,6 +40,7 @@ print(mylist)
 # Explanation of the above code: Start
 <img width="1614" height="886" alt="image" src="https://github.com/user-attachments/assets/b8b3e2e4-3f00-4dbd-8430-73530d091df4" />
 <img width="1604" height="894" alt="image" src="https://github.com/user-attachments/assets/683b9d1d-6841-41ac-9aed-7ffd352bed70" />
+<img width="1798" height="702" alt="image" src="https://github.com/user-attachments/assets/ed4b7749-3a89-40a3-ab30-44d655e32d36" />
 
 
 # Explanation of the above code: End
