@@ -37,6 +37,8 @@
 
 [Selection Sort with Python](https://github.com/igheyas/PythonTutorial/wiki/Selection-Sort-with-Python)
 
+[Insertion Sort with Python](https://github.com/igheyas/PythonTutorial/wiki/Insertion-Sort-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
