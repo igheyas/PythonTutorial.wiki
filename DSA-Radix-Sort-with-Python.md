@@ -34,3 +34,9 @@ Source: https://www.w3schools.com/python/python_dsa_radixsort.asp
 # Stable Sorting
 <img width="2064" height="894" alt="image" src="https://github.com/user-attachments/assets/40e15df8-1d6c-46c5-ace4-022d8c0798c4" />
 <img width="1066" height="746" alt="image" src="https://github.com/user-attachments/assets/9126deba-10b8-4a6c-9a97-ffa74d1627c4" />
+
+# Manual Run Through
+<img width="1998" height="818" alt="image" src="https://github.com/user-attachments/assets/1d2bda5b-4b17-4945-9f5f-a6ed754d89ef" />
+<img width="2042" height="614" alt="image" src="https://github.com/user-attachments/assets/d5084ee1-372e-45c3-a917-56999f818674" />
+<img width="1950" height="568" alt="image" src="https://github.com/user-attachments/assets/a5949a24-58ac-461c-a9bc-073e56d63cd9" />
+<img width="1418" height="672" alt="image" src="https://github.com/user-attachments/assets/bc1c0cc7-da36-41a4-b5c9-792714930f50" />
