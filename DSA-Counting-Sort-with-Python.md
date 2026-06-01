@@ -17,3 +17,28 @@ Source: https://www.w3schools.com/python/python_dsa_countingsort.asp
 <img width="2096" height="994" alt="image" src="https://github.com/user-attachments/assets/750fc509-8f3b-4853-a1f4-b06969d17e3f" />
 <img width="2098" height="1002" alt="image" src="https://github.com/user-attachments/assets/b457df32-b71d-4cb6-95ce-8857d897df99" />
 <img width="1166" height="432" alt="image" src="https://github.com/user-attachments/assets/2be09a2d-47e7-4822-8f9e-83e1b7227739" />
+
+# Implement Counting Sort in Python
+<img width="2034" height="878" alt="image" src="https://github.com/user-attachments/assets/16148c97-b88f-4a94-987f-4d9624b8b589" />
+
+```python
+def countingSort(arr):
+  max_val = max(arr)
+  count = [0] * (max_val + 1)
+
+  while len(arr) > 0:
+    num = arr.pop(0)
+    count[num] += 1
+
+  for i in range(len(count)):
+    while count[i] > 0:
+      arr.append(i)
+      count[i] -= 1
+
+  return arr
+
+mylist = [4, 2, 2, 6, 3, 3, 1, 6, 5, 2, 3]
+mysortedlist = countingSort(mylist)
+print(mysortedlist)
+```
+<img width="1818" height="806" alt="image" src="https://github.com/user-attachments/assets/76eaa210-83da-4c23-b3c2-4ff4ce9bd5c6" />
