@@ -99,3 +99,8 @@ print(mylist)
 <img width="1650" height="490" alt="image" src="https://github.com/user-attachments/assets/6594efcf-1f08-4d11-8ba5-f13fa3b174ae" />
 
 # Explanation of the above code: End
+<img width="1968" height="214" alt="image" src="https://github.com/user-attachments/assets/c89ecfd1-ce8c-4465-a0bf-b955b28e493d" />
+
+#Insertion Sort Time Complexity
+<img width="1616" height="1104" alt="image" src="https://github.com/user-attachments/assets/e4cc1da6-bd13-4bb5-acd2-09a7e95578b4" />
+<img width="1270" height="192" alt="image" src="https://github.com/user-attachments/assets/af17ab5e-4f5c-4226-b838-e596e1911507" />
