@@ -52,3 +52,26 @@ print(mylist)
 <img width="908" height="600" alt="image" src="https://github.com/user-attachments/assets/f9f2e95c-2e62-48da-be89-7e8410c70253" />
 
 # Explanation of the above code: End
+
+# Bubble Sort Improvement
+<img width="2066" height="928" alt="image" src="https://github.com/user-attachments/assets/4176bb70-42bb-4de6-b297-66b29d6636b8" />
+
+```python
+mylist = [7, 3, 9, 12, 11]
+
+n = len(mylist)
+for i in range(n-1):
+  swapped = False
+  for j in range(n-i-1):
+    if mylist[j] > mylist[j+1]:
+      mylist[j], mylist[j+1] = mylist[j+1], mylist[j]
+      swapped = True
+  if not swapped:
+    break
+
+print(mylist)
+
+```
+<img width="1568" height="552" alt="image" src="https://github.com/user-attachments/assets/e1d62bf8-0c98-47b3-9dd8-0ddab6878e26" />
+
+[My note: inner loop complete one iteration of swapping each overlapping adjacent pairs and outer loop for multiple iterations. 
