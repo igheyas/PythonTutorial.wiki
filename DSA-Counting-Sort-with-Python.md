@@ -42,3 +42,24 @@ mysortedlist = countingSort(mylist)
 print(mysortedlist)
 ```
 <img width="1818" height="806" alt="image" src="https://github.com/user-attachments/assets/76eaa210-83da-4c23-b3c2-4ff4ce9bd5c6" />
+
+# Explanation of the above code: start
+<img width="1562" height="884" alt="image" src="https://github.com/user-attachments/assets/cd8e9624-071d-4b54-a023-12b944c917e2" />
+
+<img width="1568" height="438" alt="image" src="https://github.com/user-attachments/assets/da351578-c83e-4ca2-8df2-68eed32d4ae8" />
+<img width="1258" height="674" alt="image" src="https://github.com/user-attachments/assets/847b349a-00dd-46d6-ab12-0e128113099e" />
+<img width="1630" height="840" alt="image" src="https://github.com/user-attachments/assets/036e0d7f-91e8-4a24-953f-5c4e4b10a7f2" />
+<img width="1852" height="1134" alt="image" src="https://github.com/user-attachments/assets/e9790ba3-a0e2-4ef4-9fb8-4e3e8850597d" />
+<img width="1354" height="682" alt="image" src="https://github.com/user-attachments/assets/54571b22-ffd6-4ccc-9834-675656d25d9b" />
+<img width="1124" height="902" alt="image" src="https://github.com/user-attachments/assets/31f3cf94-7ac3-4878-a71e-c36fe5016341" />
+<img width="1634" height="844" alt="image" src="https://github.com/user-attachments/assets/0a627318-fe40-404a-b487-39eeb7aa4f4e" />
+<img width="1144" height="798" alt="image" src="https://github.com/user-attachments/assets/4fe3ed92-4bb6-463e-b5ac-9483e46b0968" />
+<img width="1420" height="502" alt="image" src="https://github.com/user-attachments/assets/63f1a9a3-7677-490e-86fd-60bb927e50c1" />
+<img width="1278" height="696" alt="image" src="https://github.com/user-attachments/assets/918fbed2-c71b-45f2-a2f3-0500d77ba3b2" />
+<img width="1234" height="676" alt="image" src="https://github.com/user-attachments/assets/ba3ad9a7-2167-4129-b61f-ebb11209bd22" />
+
+# Explanation of the above code: End
+<img width="2062" height="644" alt="image" src="https://github.com/user-attachments/assets/4e1b8305-1e91-41c9-96bc-a0ef8ef53317" />
+<img width="2058" height="1090" alt="image" src="https://github.com/user-attachments/assets/c7d1d363-8a4e-4cf0-a4b3-94ffe8eb4bf3" />
+
+# Counting Sort Time Complexity
