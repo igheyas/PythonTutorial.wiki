@@ -43,5 +43,12 @@ print(mylist)
 <img width="1784" height="654" alt="image" src="https://github.com/user-attachments/assets/bdecb4a3-e9f6-4c5d-83d8-0ee6e021d02e" />
 <img width="1928" height="1022" alt="image" src="https://github.com/user-attachments/assets/56d1ec80-aa36-4ba4-8694-a54eb5719660" />
 <img width="1740" height="742" alt="image" src="https://github.com/user-attachments/assets/9cfa564f-b19b-4101-8f1a-e93fb5e5817a" />
+<img width="1252" height="966" alt="image" src="https://github.com/user-attachments/assets/17e95512-392f-4250-a7dc-5cf6d8b93a48" />
+<img width="1400" height="810" alt="image" src="https://github.com/user-attachments/assets/0ea53edb-3772-4467-95c9-8a774ea7678f" />
+<img width="1166" height="1036" alt="image" src="https://github.com/user-attachments/assets/4e0b52fd-76af-4c5d-b945-9d38f24764e5" />
+<img width="1438" height="900" alt="image" src="https://github.com/user-attachments/assets/424486ed-ad43-45dd-a118-e8308d105913" />
+<img width="1182" height="1250" alt="image" src="https://github.com/user-attachments/assets/f08b5ec1-31aa-4b35-86e6-42e54e1acea8" />
+<img width="1822" height="994" alt="image" src="https://github.com/user-attachments/assets/1b7357c5-9542-41d1-91ab-52079e861f3a" />
+<img width="908" height="600" alt="image" src="https://github.com/user-attachments/assets/f9f2e95c-2e62-48da-be89-7e8410c70253" />
 
 # Explanation of the above code: End
