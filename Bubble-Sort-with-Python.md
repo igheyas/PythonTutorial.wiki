@@ -74,4 +74,37 @@ print(mylist)
 ```
 <img width="1568" height="552" alt="image" src="https://github.com/user-attachments/assets/e1d62bf8-0c98-47b3-9dd8-0ddab6878e26" />
 
-[My note: inner loop complete one iteration of swapping each overlapping adjacent pairs and outer loop for multiple iterations. 
+# Explanation of the Bubble Sort Improvement Code: Start
+
+[My note: inner loop complete one iteration of swapping each overlapping adjacent pairs and outer loop for multiple iterations.]
+<img width="1818" height="1102" alt="image" src="https://github.com/user-attachments/assets/9fb33c4b-3256-4417-b910-ebdd783c61a0" />
+ 
+<img width="1516" height="1010" alt="image" src="https://github.com/user-attachments/assets/3e480e6d-844b-423d-95ed-2a5d44243c6b" />
+<img width="1156" height="924" alt="image" src="https://github.com/user-attachments/assets/f7c0f34a-e694-4c4b-9317-95427e17c838" />
+
+<img width="1426" height="834" alt="image" src="https://github.com/user-attachments/assets/339b4e80-eff4-4a99-a1bf-329b28c6c73b" />
+<img width="1482" height="690" alt="image" src="https://github.com/user-attachments/assets/cbe2c7e8-fb56-4fd9-b047-5de32c3c8c99" />
+<img width="1534" height="678" alt="image" src="https://github.com/user-attachments/assets/f580721a-269b-489c-973e-3b8beb02d318" />
+<img width="1508" height="872" alt="image" src="https://github.com/user-attachments/assets/a5788af3-b8b1-44fe-8e8d-196fce7fb8ed" />
+<img width="1612" height="700" alt="image" src="https://github.com/user-attachments/assets/36c66cd5-1c03-48c5-af1b-8adc40b7d4f7" />
+<img width="1476" height="620" alt="image" src="https://github.com/user-attachments/assets/94f196f7-dc78-4a88-a88d-4e03a9d2ed63" />
+<img width="1356" height="838" alt="image" src="https://github.com/user-attachments/assets/1b40f2b1-153d-4c15-99f2-309ffc554f7b" />
+<img width="1324" height="924" alt="image" src="https://github.com/user-attachments/assets/61b6887f-d429-4909-b69c-18d7424ede65" />
+<img width="1192" height="712" alt="image" src="https://github.com/user-attachments/assets/81d8281e-0e52-48b1-83bb-b5a8e77a0dc1" />
+<img width="1234" height="690" alt="image" src="https://github.com/user-attachments/assets/e4ced5e2-3380-4b70-aafe-2bd934482277" />
+<img width="1212" height="1066" alt="image" src="https://github.com/user-attachments/assets/457510e2-c6fe-4861-b0d2-92b5708dae30" />
+<img width="1238" height="902" alt="image" src="https://github.com/user-attachments/assets/ec27ec5d-a23f-491c-9b9b-0ceb3bf80a1c" />
+<img width="1634" height="716" alt="image" src="https://github.com/user-attachments/assets/b7ac4d72-6eb9-439e-af34-4f4170a57dc1" />
+<img width="1354" height="454" alt="image" src="https://github.com/user-attachments/assets/e17e154d-7c92-4b27-bead-deaff45f06de" />
+<img width="1742" height="680" alt="image" src="https://github.com/user-attachments/assets/166106dc-0fa8-48a7-8e50-f03ffd89412d" />
+<img width="1514" height="906" alt="image" src="https://github.com/user-attachments/assets/33b59d44-8ceb-46ef-839c-f95cdcf01ca5" />
+<img width="1530" height="454" alt="image" src="https://github.com/user-attachments/assets/57bc199a-4eb0-4807-b8a6-5be55364f50d" />
+<img width="1396" height="708" alt="image" src="https://github.com/user-attachments/assets/aa88198a-7406-43b4-8258-0923c184e656" />
+<img width="1752" height="936" alt="image" src="https://github.com/user-attachments/assets/7a9d74f1-6270-4c59-8450-112e31d69c3b" />
+<img width="1794" height="896" alt="image" src="https://github.com/user-attachments/assets/f18a757f-e897-4f06-b0b3-793774127ffd" />
+<img width="1448" height="708" alt="image" src="https://github.com/user-attachments/assets/9c8f13e5-2264-4da7-bba5-69a2e768c21d" />
+<img width="1596" height="534" alt="image" src="https://github.com/user-attachments/assets/0266ef0a-fb48-420f-b106-bd8a5d856bc5" />
+<img width="1286" height="878" alt="image" src="https://github.com/user-attachments/assets/a9345af7-cacc-4f90-be75-5b4c3d3c16c3" />
+<img width="1546" height="814" alt="image" src="https://github.com/user-attachments/assets/10f13216-e138-4625-8b1b-436edf794451" />
+
+# Explanation of the Bubble Sort Improvement Code: End
