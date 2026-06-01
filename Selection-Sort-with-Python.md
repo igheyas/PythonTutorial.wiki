@@ -74,3 +74,6 @@ print(mylist)
 <img width="1858" height="1092" alt="image" src="https://github.com/user-attachments/assets/7519e1a9-2220-428c-b5ea-95d5ff15810c" />
 
 # Explanation: Improved Selection Sort Code: End
+
+# Selection Sort Time Complexity
+<img width="1850" height="1192" alt="image" src="https://github.com/user-attachments/assets/faf8a118-e8ee-414f-991a-bad85143e617" />
