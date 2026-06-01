@@ -39,6 +39,8 @@
 
 [Insertion Sort with Python](https://github.com/igheyas/PythonTutorial/wiki/Insertion-Sort-with-Python)
 
+[DSA Quicksort with Python](https://github.com/igheyas/PythonTutorial/wiki/DSA-Quicksort-with-Python)
+
 # Python Operator
 
 [Python Arithmetic Operator](https://github.com/igheyas/PythonTutorial/wiki/Python-Arithmetic-Operators)
