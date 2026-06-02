@@ -40,3 +40,37 @@ Source: https://www.w3schools.com/python/python_dsa_radixsort.asp
 <img width="2042" height="614" alt="image" src="https://github.com/user-attachments/assets/d5084ee1-372e-45c3-a917-56999f818674" />
 <img width="1950" height="568" alt="image" src="https://github.com/user-attachments/assets/a5949a24-58ac-461c-a9bc-073e56d63cd9" />
 <img width="1418" height="672" alt="image" src="https://github.com/user-attachments/assets/bc1c0cc7-da36-41a4-b5c9-792714930f50" />
+
+# Implement Radix Sort in Python
+<img width="1874" height="748" alt="image" src="https://github.com/user-attachments/assets/f0b543f2-b9f4-497b-bfd6-d19325732e24" />
+<img width="1874" height="748" alt="image" src="https://github.com/user-attachments/assets/f0b543f2-b9f4-497b-bfd6-d19325732e24" />
+
+```python
+mylist = [170, 45, 75, 90, 802, 24, 2, 66]
+print("Original array:", mylist)
+radixArray = [[], [], [], [], [], [], [], [], [], []]
+maxVal = max(mylist)
+exp = 1
+
+while maxVal // exp > 0:
+
+  while len(mylist) > 0:
+    val = mylist.pop()
+    radixIndex = (val // exp) % 10
+    radixArray[radixIndex].append(val)
+
+  for bucket in radixArray:
+    while len(bucket) > 0:
+      val = bucket.pop()
+      mylist.append(val)
+
+  exp *= 10
+
+print(mylist)
+```
+<img width="2246" height="786" alt="image" src="https://github.com/user-attachments/assets/aa89e5ab-7cef-4aa0-96c8-01af206e7c96" />
+
+# Explanation of the above code: start
+## Teacher: CP
+
+# Explanation of the above code: end
