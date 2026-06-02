@@ -69,6 +69,7 @@ while maxVal // exp > 0:
 print(mylist)
 ```
 <img width="2246" height="786" alt="image" src="https://github.com/user-attachments/assets/aa89e5ab-7cef-4aa0-96c8-01af206e7c96" />
+<img width="2076" height="416" alt="image" src="https://github.com/user-attachments/assets/54622a3b-c973-477f-93b2-118950d90776" />
 
 # Explanation of the above code: start
 ## Teacher: CP
@@ -86,3 +87,44 @@ print(mylist)
 <img width="1194" height="684" alt="image" src="https://github.com/user-attachments/assets/96d00d79-595c-46ba-8f7a-54ce6e996f25" />
 
 # Explanation of the above code: end
+
+# Radix Sort Using Other Sorting Algorithms
+<img width="2016" height="538" alt="image" src="https://github.com/user-attachments/assets/f47654ae-558f-4710-ba81-00702c041b23" />
+
+```python
+def bubbleSort(arr):
+  n = len(arr)
+  for i in range(n):
+    for j in range(0, n - i - 1):
+      if arr[j] > arr[j + 1]:
+        arr[j], arr[j + 1] = arr[j + 1], arr[j]
+
+def radixSortWithBubbleSort(arr):
+  max_val = max(arr)
+  exp = 1
+
+  while max_val // exp > 0:
+    radixList = [[],[],[],[],[],[],[],[],[],[]]
+
+    for num in arr:
+      radixIndex = (num // exp) % 10
+      radixList[radixIndex].append(num)
+
+    for bucket in radixList:
+      bubbleSort(bucket)
+
+    i = 0
+    for bucket in radixList:
+      for num in bucket:
+        arr[i] = num
+        i += 1
+
+    exp *= 10
+
+mylist = [170, 45, 75, 90, 802, 24, 2, 66]
+
+radixSortWithBubbleSort(mylist)
+
+print(mylist)
+```
+<img width="2138" height="1212" alt="image" src="https://github.com/user-attachments/assets/70aea617-86b1-474f-bcdd-26d42f07881d" />
