@@ -53,3 +53,16 @@ print(animal.colour)
 <img width="1314" height="688" alt="image" src="https://github.com/user-attachments/assets/3d67c28f-c2e6-4e34-8a98-2f5fe8582fe1" />
 
 # Explanation of the above Code: End
+
+```python
+class animal:
+    def __init__(self, colour):
+        self.colour = colour
+
+    def specification(self):
+        return self.colour
+
+a = animal("yellow")
+print(a.specification())
+```
+<img width="880" height="408" alt="image" src="https://github.com/user-attachments/assets/5192a4c1-4c8a-4fed-9725-02e0517e7b06" />
