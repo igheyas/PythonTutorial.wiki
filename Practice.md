@@ -66,3 +66,51 @@ a = animal("yellow")
 print(a.specification())
 ```
 <img width="880" height="408" alt="image" src="https://github.com/user-attachments/assets/5192a4c1-4c8a-4fed-9725-02e0517e7b06" />
+# Inheritance
+<img width="1144" height="1116" alt="image" src="https://github.com/user-attachments/assets/e9cb970c-bd9c-403f-b24d-11784465276f" />
+<img width="1242" height="332" alt="image" src="https://github.com/user-attachments/assets/96ca519e-b2d9-4989-849f-7e50c3069306" />
+
+```python
+class animal:
+    def __init__(self, respiration, reproduction,food):
+        self.respiration = respiration
+        self.reproduction = reproduction
+        self.food = food
+
+    def get_respiration(self):
+        return self.respiration
+    
+    def get_reproduction(self):
+        return self.reproduction
+    
+    def get_food(self):
+        return self.food
+
+
+class cow(animal):
+    def __init__(self,respiration, reproduction, food, size, num_legs, colour):
+        super().__init__(respiration, reproduction, food)
+        self.size = size
+        self.num_legs = num_legs
+        self.colour = colour
+
+    def get_size(self):
+        return self.size
+    
+    def get_num_legs(self):
+        return self.num_legs
+    
+    def get_colour(self):
+        return self.colour
+
+cow1=cow('air', 'egg', 'grass', 'big', 4, 'brown')
+p1=cow1.get_respiration()
+p2=cow1.get_reproduction()
+p3=cow1.get_food()
+p4=cow1.get_size()
+p5=cow1.get_num_legs()
+p6=cow1.get_colour()
+print(p1,p2,p3,p4,p5,p6)
+```
+# Output
+<img width="404" height="80" alt="image" src="https://github.com/user-attachments/assets/2f42d631-a698-4be9-8578-23c28934e0ce" />
