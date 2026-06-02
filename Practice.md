@@ -43,3 +43,13 @@ print(animal.colour)
 # without init method object cannot take new attribute values
 
 <img width="1038" height="520" alt="image" src="https://github.com/user-attachments/assets/0320ac20-7eb7-440f-97cb-a8ae11e99c6e" />
+
+# Explanation of the above Code: Start
+<img width="1766" height="1086" alt="image" src="https://github.com/user-attachments/assets/51eecdbd-a48e-45b6-b15f-bea9ab907a51" />
+<img width="1358" height="786" alt="image" src="https://github.com/user-attachments/assets/be7b256c-c4be-4d99-88b8-9550cb784605" />
+<img width="1584" height="826" alt="image" src="https://github.com/user-attachments/assets/8d20fe70-eaa0-4e81-9074-3b5ddd15e56a" />
+<img width="1616" height="810" alt="image" src="https://github.com/user-attachments/assets/9e290d42-84a6-48ba-b5c1-d3c48d2e7684" />
+<img width="1548" height="736" alt="image" src="https://github.com/user-attachments/assets/c1e23379-e027-469d-b916-65b43cb161ef" />
+<img width="1314" height="688" alt="image" src="https://github.com/user-attachments/assets/3d67c28f-c2e6-4e34-8a98-2f5fe8582fe1" />
+
+# Explanation of the above Code: End
