@@ -114,3 +114,4 @@ print(p1,p2,p3,p4,p5,p6)
 ```
 # Output
 <img width="404" height="80" alt="image" src="https://github.com/user-attachments/assets/2f42d631-a698-4be9-8578-23c28934e0ce" />
+<img width="1202" height="1042" alt="image" src="https://github.com/user-attachments/assets/e1df3809-536b-482b-8ffb-74c8d18dcdf4" />
