@@ -80,6 +80,7 @@ class Student(Person):
   def welcome(self):
     print("Welcome", self.firstname, self.lastname, "to the class of", self.graduationyear)
 ```
+llllllllllllllllllllllllllllll
 <img width="1980" height="822" alt="image" src="https://github.com/user-attachments/assets/eac6da53-4c22-4d7d-9da8-c9c5fa578de5" />
 <img width="1866" height="198" alt="image" src="https://github.com/user-attachments/assets/5d33aa31-1b2e-4898-a020-cac946aa6a0f" />
 <img width="1586" height="510" alt="image" src="https://github.com/user-attachments/assets/f9120346-b993-4d04-91f2-08376ca1201a" />
