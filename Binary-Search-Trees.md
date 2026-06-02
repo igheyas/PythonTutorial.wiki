@@ -859,3 +859,20 @@ else:
 <img width="1868" height="1064" alt="image" src="https://github.com/user-attachments/assets/f739364f-23fb-4213-8876-89ad155a6057" />
 <img width="1760" height="1084" alt="image" src="https://github.com/user-attachments/assets/da200596-6ab5-4b4a-80c4-cf375225b376" />
 <img width="1470" height="900" alt="image" src="https://github.com/user-attachments/assets/c67669a8-2f3f-49e7-bb2a-2971b5feb6a4" />
+
+# Practice: Start
+```python
+
+def search():
+  path="root"
+  path=path+"->left"
+  path=path+"->right"
+  return path
+  #print(path)
+search()
+```
+<img width="756" height="394" alt="image" src="https://github.com/user-attachments/assets/07883ff7-45ea-4f0d-9f17-c28188a5e415" />
+<img width="748" height="380" alt="image" src="https://github.com/user-attachments/assets/7d726cbf-f38a-4eb7-a0da-840040c0adaf" />
+
+
+# Practice: End
