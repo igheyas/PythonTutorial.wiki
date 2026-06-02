@@ -72,5 +72,17 @@ print(mylist)
 
 # Explanation of the above code: start
 ## Teacher: CP
+<img width="1492" height="288" alt="image" src="https://github.com/user-attachments/assets/fb7aac13-640e-4e61-bade-c69efce30530" />
+<img width="1492" height="1024" alt="image" src="https://github.com/user-attachments/assets/fb0bc84e-a5e4-4dec-868f-2d2c12dbf43d" />
+<img width="1786" height="1032" alt="image" src="https://github.com/user-attachments/assets/b7974859-dcce-4e7d-a29e-956f105f2649" />
+<img width="1752" height="1124" alt="image" src="https://github.com/user-attachments/assets/a3c64809-a14f-4fbe-8252-aee184669855" />
+<img width="1854" height="1046" alt="image" src="https://github.com/user-attachments/assets/0ea54b4d-db6c-4674-94d1-3487adf8f3d6" />
+<img width="886" height="752" alt="image" src="https://github.com/user-attachments/assets/601fe7d6-e404-43f3-b4d8-8e4407b6a1fc" />
+<img width="712" height="620" alt="image" src="https://github.com/user-attachments/assets/32c0cebb-5e46-4b5e-a2b5-a0deb11f9220" />
+<img width="1726" height="1046" alt="image" src="https://github.com/user-attachments/assets/f9046e65-5e72-4aed-8e69-a6b89a5b3934" />
+<img width="1816" height="620" alt="image" src="https://github.com/user-attachments/assets/4b442a65-dff4-45e0-bf7b-397e1e31db1c" />
+<img width="1678" height="536" alt="image" src="https://github.com/user-attachments/assets/caf21418-2cfa-43b4-9825-ad0320d3bb28" />
+<img width="1342" height="568" alt="image" src="https://github.com/user-attachments/assets/a4a29432-1539-41d4-8740-ce240689ad3e" />
+<img width="1194" height="684" alt="image" src="https://github.com/user-attachments/assets/96d00d79-595c-46ba-8f7a-54ce6e996f25" />
 
 # Explanation of the above code: end
