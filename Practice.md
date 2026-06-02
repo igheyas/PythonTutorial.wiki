@@ -41,3 +41,5 @@ print(animal.colour)
 <img width="1350" height="628" alt="image" src="https://github.com/user-attachments/assets/29f54716-4602-40f9-b389-ba8e09875c10" />
 
 # without init method object cannot take new attribute values
+
+<img width="1038" height="520" alt="image" src="https://github.com/user-attachments/assets/0320ac20-7eb7-440f-97cb-a8ae11e99c6e" />
