@@ -722,3 +722,131 @@ BST Balance and Time Complexity
 <img width="1960" height="474" alt="image" src="https://github.com/user-attachments/assets/b9518636-9b02-40c9-bc23-2c28e8cf0a31" />
 <img width="1786" height="1066" alt="image" src="https://github.com/user-attachments/assets/8b9c95a8-198b-48c2-9185-a8ee89d958ef" />
 <img width="1786" height="1066" alt="image" src="https://github.com/user-attachments/assets/8b9c95a8-198b-48c2-9185-a8ee89d958ef" />
+
+
+QQQQQQQQQQQQQQQQQQUUUUUUUUUUUUUUUUUUUUUUUUUUUUU
+```python
+class TreeNode:
+    def __init__(self, data):
+        self.data = data
+        self.left = None
+        self.right = None
+
+def search(node, target, path="Root"):
+    if node is None:
+        print(f"{target} not found in the tree.")
+        print(f"Path taken: {path}")
+        return None, path
+
+    print(f"Checking {path} node with value: {node.data}")
+
+    if node.data == target:
+        print(f"✅ Found {target} at {path} node.")
+        return node, path
+
+    elif target < node.data:
+        return search(node.left, target, path + " -> Left")
+
+    else:
+        return search(node.right, target, path + " -> Right")
+
+
+# Build the BST
+root = TreeNode(13)
+node7 = TreeNode(7)
+node15 = TreeNode(15)
+node3 = TreeNode(3)
+node8 = TreeNode(8)
+node14 = TreeNode(14)
+node19 = TreeNode(19)
+node18 = TreeNode(18)
+
+root.left = node7
+root.right = node15
+
+node7.left = node3
+node7.right = node8
+
+node15.left = node14
+node15.right = node19
+
+node19.left = node18
+
+# Search for a value
+result, path = search(root, 18)
+
+if result:
+    print(f"\nFound the node with value: {result.data}")
+    print(f"Full path: {path}")
+else:
+    print("\nValue not found in the BST.")
+    print(f"Path taken: {path}")
+
+
+```
+<img width="1686" height="1072" alt="image" src="https://github.com/user-attachments/assets/5c390696-2d93-483e-a76a-20ac19115ae9" />
+<img width="1700" height="934" alt="image" src="https://github.com/user-attachments/assets/69fccab4-5457-4369-ac31-f798e2609ed4" />
+<img width="1534" height="1128" alt="image" src="https://github.com/user-attachments/assets/254390e0-81d9-4d95-92e8-801cd687bb3e" />
+<img width="1602" height="180" alt="image" src="https://github.com/user-attachments/assets/6a646811-1caf-4b20-ba04-1db15225c19c" />
+
+```python
+class TreeNode:
+    def __init__(self, data):
+        self.data = data
+        self.left = None
+        self.right = None
+
+def search(node, target, path="Root"):
+    if node is None:
+        print(f"{target} not found in the tree.")
+        print(f"Path taken: {path}")
+        return None, path
+
+    print(f"Checking {path} node with value: {node.data}")
+
+    if node.data == target:
+        print(f"✅ Found {target} at {path} node.")
+        return node, path
+
+    elif target < node.data:
+        return search(node.left, target, path + " -> Left")
+
+    else:
+        return search(node.right, target, path + " -> Right")
+
+
+# Build the BST
+root = TreeNode(13)
+node7 = TreeNode(7)
+node15 = TreeNode(15)
+node3 = TreeNode(3)
+node8 = TreeNode(8)
+node14 = TreeNode(14)
+node19 = TreeNode(19)
+node18 = TreeNode(18)
+
+root.left = node7
+root.right = node15
+
+node7.left = node3
+node7.right = node8
+
+node15.left = node14
+node15.right = node19
+
+node19.left = node18
+
+# Search for a value
+result, path = search(root, 18)
+
+if result:
+    print(f"\nFound the node with value: {result.data}")
+    print(f"Full path: {path}")
+else:
+    print("\nValue not found in the BST.")
+    print(f"Path taken: {path}")
+```
+<img width="1298" height="304" alt="image" src="https://github.com/user-attachments/assets/02c35513-6987-4ae0-89fd-8a11924dfd94" />
+
+<img width="1688" height="1140" alt="image" src="https://github.com/user-attachments/assets/cd4f9cbe-3692-4bb3-839f-07a2f4f31fc2" />
+<img width="1692" height="1096" alt="image" src="https://github.com/user-attachments/assets/cf76d54d-91b5-420e-8e91-41403c22e4fa" />
