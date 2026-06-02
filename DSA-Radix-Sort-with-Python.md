@@ -128,3 +128,26 @@ radixSortWithBubbleSort(mylist)
 print(mylist)
 ```
 <img width="2138" height="1212" alt="image" src="https://github.com/user-attachments/assets/70aea617-86b1-474f-bcdd-26d42f07881d" />
+
+# Explanation with the above code: start
+<img width="1676" height="292" alt="image" src="https://github.com/user-attachments/assets/7c9e98c3-de5b-4b27-bf8a-c3c8fa547a32" />
+<img width="1434" height="984" alt="image" src="https://github.com/user-attachments/assets/86078f6c-2096-4c2a-979f-9777d33486ee" />
+<img width="1138" height="590" alt="image" src="https://github.com/user-attachments/assets/116099c4-b799-4ede-95ee-8b8d1692c7b9" />
+
+<img width="1424" height="638" alt="image" src="https://github.com/user-attachments/assets/d4d22940-422d-4ef4-a7d4-253def2f7c00" />
+<img width="1616" height="630" alt="image" src="https://github.com/user-attachments/assets/79519574-4905-4d26-a1d5-579aabcac13f" />
+<img width="1776" height="918" alt="image" src="https://github.com/user-attachments/assets/7da1ca05-082e-4785-969d-6e2354fc03de" />
+<img width="1716" height="1060" alt="image" src="https://github.com/user-attachments/assets/56264890-fcb9-4ada-8b17-9b7c69c3cad6" />
+<img width="1192" height="1104" alt="image" src="https://github.com/user-attachments/assets/50acae4f-736a-4e6e-b38c-0ba34f45fed7" />
+<img width="1978" height="1096" alt="image" src="https://github.com/user-attachments/assets/7a8157e2-8331-4258-ac89-d7d93b434447" />
+<img width="1886" height="1102" alt="image" src="https://github.com/user-attachments/assets/825565b1-c8d8-49d0-b612-a46dd623f0f4" />
+<img width="1562" height="702" alt="image" src="https://github.com/user-attachments/assets/1f62a54d-287b-4359-87de-8e6c7dff497a" />
+<img width="1656" height="1198" alt="image" src="https://github.com/user-attachments/assets/b8305878-9052-4bdd-997a-8f1e06e6ba8d" />
+<img width="1262" height="1004" alt="image" src="https://github.com/user-attachments/assets/5926a12b-6d7e-42c6-911c-9b6c4049bab0" />
+
+
+# Explanation with the above code:End
+
+# Radix Sort Time Complexity
+<img width="2022" height="760" alt="image" src="https://github.com/user-attachments/assets/9644a0b9-5837-4e96-9e9d-a1e0e155c5cd" />
+<img width="1274" height="850" alt="image" src="https://github.com/user-attachments/assets/65e526f4-4c52-46cf-b9eb-dbd6c1699294" />
