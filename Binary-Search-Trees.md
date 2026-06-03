@@ -971,5 +971,13 @@ inOrderTraversal(root)
 <img width="1540" height="724" alt="image" src="https://github.com/user-attachments/assets/c1e96f0e-9c82-4876-b860-ed24044df12f" />
 <img width="2068" height="848" alt="image" src="https://github.com/user-attachments/assets/dcc8a989-750f-423d-8cc6-9bd9ccf93716" />
 <img width="1166" height="170" alt="image" src="https://github.com/user-attachments/assets/11483cb2-ccc6-479f-a347-0baed0b4a43e" />
+<img width="1776" height="616" alt="image" src="https://github.com/user-attachments/assets/e06bfd7f-30ff-483a-8975-3fec6848eab2" />
+<img width="1576" height="832" alt="image" src="https://github.com/user-attachments/assets/e015f740-f789-4635-b5f1-4a37d8eefe68" />
+<img width="1562" height="708" alt="image" src="https://github.com/user-attachments/assets/0458c6be-ed20-440c-9a91-ece6f8151a52" />
+<img width="1190" height="536" alt="image" src="https://github.com/user-attachments/assets/b92ac107-3cb1-4436-9c8b-8d285cb35fb5" />
+<img width="1640" height="734" alt="image" src="https://github.com/user-attachments/assets/f8165313-6996-4dc6-8b2a-8bef7aa585fe" />
+<img width="1826" height="926" alt="image" src="https://github.com/user-attachments/assets/9109efc5-9a9c-4848-a4b6-6b5effba5974" />
+<img width="1394" height="624" alt="image" src="https://github.com/user-attachments/assets/5745eba8-ff59-4916-9666-2c28df01b09e" />
+<img width="1524" height="538" alt="image" src="https://github.com/user-attachments/assets/365c7e19-9fc5-4ea4-82bb-fcc84bc716a3" />
 
 # Explanation of the Deletion Code: Teacher: CL: End
