@@ -959,5 +959,17 @@ inOrderTraversal(root)
 <img width="1618" height="954" alt="image" src="https://github.com/user-attachments/assets/73a1df91-60be-4318-be47-71a842caddd7" />
 <img width="1404" height="460" alt="image" src="https://github.com/user-attachments/assets/ac1fb475-305d-4cc8-9295-b398a79733e3" />
 <img width="1720" height="1140" alt="image" src="https://github.com/user-attachments/assets/613f10c2-e049-41a1-ade3-2e0324f824bd" />
+<img width="1784" height="914" alt="image" src="https://github.com/user-attachments/assets/49e460e5-8aef-4f6e-9865-ddd752c14c54" />
+<img width="1706" height="664" alt="image" src="https://github.com/user-attachments/assets/8bff8662-66eb-4c3e-afc8-025972d268f7" />
+<img width="1598" height="950" alt="image" src="https://github.com/user-attachments/assets/a5f7c8f9-37ea-46a3-869b-7defc132d6e9" />
+<img width="1576" height="418" alt="image" src="https://github.com/user-attachments/assets/e6b46ae4-dbfb-469b-b92d-53dc17f6125d" />
+<img width="1530" height="932" alt="image" src="https://github.com/user-attachments/assets/fae20127-07ed-40cc-91f8-9fc1bd1622ad" />
+<img width="1562" height="670" alt="image" src="https://github.com/user-attachments/assets/67dd034f-2968-4800-a31f-96978a15d5a3" />
+<img width="1736" height="846" alt="image" src="https://github.com/user-attachments/assets/b05f378d-753b-4d49-bf54-8aa018ba922d" />
+<img width="1006" height="518" alt="image" src="https://github.com/user-attachments/assets/de562641-91cc-495f-9d7c-e791122ba134" />
+<img width="1632" height="996" alt="image" src="https://github.com/user-attachments/assets/8f56d681-78c7-4802-a515-91ce06199895" />
+<img width="1540" height="724" alt="image" src="https://github.com/user-attachments/assets/c1e96f0e-9c82-4876-b860-ed24044df12f" />
+<img width="2068" height="848" alt="image" src="https://github.com/user-attachments/assets/dcc8a989-750f-423d-8cc6-9bd9ccf93716" />
+<img width="1166" height="170" alt="image" src="https://github.com/user-attachments/assets/11483cb2-ccc6-479f-a347-0baed0b4a43e" />
 
 # Explanation of the Deletion Code: Teacher: CL: End
