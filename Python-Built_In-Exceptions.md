@@ -34,5 +34,44 @@ except:
 <img width="1758" height="1046" alt="image" src="https://github.com/user-attachments/assets/c21b175a-a2c7-4c58-ba7c-1cd50d086c9e" />
 <img width="1470" height="978" alt="image" src="https://github.com/user-attachments/assets/fe4d19d8-52c2-4dd8-924e-34f26f232e78" />
 <img width="1374" height="946" alt="image" src="https://github.com/user-attachments/assets/a31a63f7-30e7-46ef-a38f-d70ef885994f" />
+<img width="1498" height="498" alt="image" src="https://github.com/user-attachments/assets/4238a05f-3a44-4e84-82be-926af1c1d6e9" />
+<img width="1128" height="590" alt="image" src="https://github.com/user-attachments/assets/546cb3ce-733c-4b29-822a-15ad0ba877fc" />
+<img width="1666" height="828" alt="image" src="https://github.com/user-attachments/assets/a67b859f-02dd-42fa-81a4-23995eaf6427" />
+<img width="1568" height="844" alt="image" src="https://github.com/user-attachments/assets/548a5094-8e59-4059-9af4-ca076616a189" />
+<img width="1652" height="974" alt="image" src="https://github.com/user-attachments/assets/d27be26e-f7a8-405d-ae34-cce960323d4f" />
+<img width="1672" height="760" alt="image" src="https://github.com/user-attachments/assets/78066e1e-32d2-4da7-b51b-4f6d9f81da34" />
+<img width="1346" height="582" alt="image" src="https://github.com/user-attachments/assets/63036b3b-a0ec-49d1-a5bc-f1a284111996" />
+<img width="1118" height="622" alt="image" src="https://github.com/user-attachments/assets/8ccf3feb-bd95-40e7-8be4-33a3727edb35" />
+<img width="1710" height="786" alt="image" src="https://github.com/user-attachments/assets/31a61c36-d18c-4dfb-9be3-77a5ee2d5a03" />
+<img width="1600" height="812" alt="image" src="https://github.com/user-attachments/assets/acde6b74-4e80-4f6f-8f6e-3e0d94b4f3b4" />
+<img width="1694" height="946" alt="image" src="https://github.com/user-attachments/assets/63ac44d8-058e-44b8-9199-cff4bfe8107d" />
+<img width="1608" height="616" alt="image" src="https://github.com/user-attachments/assets/c897a135-f0ee-48fe-b382-dab5483f2376" />
+<img width="1220" height="496" alt="image" src="https://github.com/user-attachments/assets/3d561abc-9808-4c41-8746-5a2809266c52" />
+<img width="1184" height="974" alt="image" src="https://github.com/user-attachments/assets/9f419ca1-e118-4b46-9398-af4d96751ef4" />
+<img width="1604" height="900" alt="image" src="https://github.com/user-attachments/assets/b57e7596-e661-4f33-94bb-3a20452a6384" />
+<img width="1480" height="520" alt="image" src="https://github.com/user-attachments/assets/618842cc-2c10-4543-903d-d3b0d8033f13" />
 
 # Explanation: %: End
+<img width="2052" height="372" alt="image" src="https://github.com/user-attachments/assets/42b2386f-ea0b-4032-8f2d-d8092e209fc4" />
+<img width="1116" height="352" alt="image" src="https://github.com/user-attachments/assets/b54df07f-5b9b-453d-9a0c-93cf1d1c6a25" />
+
+```python
+try:
+  print(10 / 0)
+except ZeroDivisionError:
+  print("Error in calculation")
+except:
+  print("Something else went wrong")
+```
+<img width="1858" height="634" alt="image" src="https://github.com/user-attachments/assets/e64f231d-5662-452f-9378-f2c0122c4459" />
+<img width="1134" height="386" alt="image" src="https://github.com/user-attachments/assets/49f2b67c-29e4-402e-a0a6-2d1b339cd432" />
+
+```python
+try:
+  print(10 / 0)
+except ArithmeticError:
+  print("Error in calculation")
+except:
+  print("Something else went wrong")
+```
+<img width="1616" height="464" alt="image" src="https://github.com/user-attachments/assets/47426365-5e5c-42f9-b1bc-afaeaa75593a" />
