@@ -81,5 +81,79 @@ except:
 # Explanation: Start
 ## Teacher: CP
 <img width="1454" height="638" alt="image" src="https://github.com/user-attachments/assets/6aadbc8b-bc70-4512-9f01-e25276138932" />
+<img width="1402" height="1138" alt="image" src="https://github.com/user-attachments/assets/e08b364d-dd63-4515-875d-6c3b9c256557" />
+<img width="1576" height="810" alt="image" src="https://github.com/user-attachments/assets/62374a11-85f1-4555-a51e-5b8323b11862" />
+<img width="1586" height="850" alt="image" src="https://github.com/user-attachments/assets/b01580cd-721b-48fc-92f3-dc779e9180c8" />
+
+<img width="1784" height="938" alt="image" src="https://github.com/user-attachments/assets/f99eb5e5-814d-4f44-ba9e-6bacc8757e27" />
+
+<img width="1506" height="166" alt="image" src="https://github.com/user-attachments/assets/e3bed3bf-261d-4418-95a6-e6d80445a051" />
+
+```python
+def divide(a, b):
+    assert b != 0, "b cannot be zero"
+    return a / b
+
+divide(10, 0)
+
+```
+<img width="1396" height="862" alt="image" src="https://github.com/user-attachments/assets/d13bc600-ef84-48e2-b808-e6061e227534" />
+<img width="1498" height="368" alt="image" src="https://github.com/user-attachments/assets/3a0089e8-995b-4d10-8f3a-96309ec12c20" />
+
+<img width="1690" height="790" alt="image" src="https://github.com/user-attachments/assets/9cc0d724-d963-463e-a2a8-221af4452fb6" />
+<img width="1642" height="668" alt="image" src="https://github.com/user-attachments/assets/da7254a1-962e-46bf-b0ff-30f88744156d" />
+<img width="1558" height="964" alt="image" src="https://github.com/user-attachments/assets/f8bb37eb-a602-49fd-be9c-c67a07409d2c" />
 
 # Explanation: End
+<img width="1630" height="524" alt="image" src="https://github.com/user-attachments/assets/f7ab284f-51ae-4d6b-b2ea-9ede69176382" />
+
+```python
+x = "hello"
+
+#if condition returns True, then nothing happens:
+assert x == "hello"
+
+#if condition returns False, AssertionError is raised:
+assert x == "goodbye"
+```
+<img width="2168" height="452" alt="image" src="https://github.com/user-attachments/assets/7d9ea982-2556-45fb-a977-8555cc693f3f" />
+<img width="1852" height="494" alt="image" src="https://github.com/user-attachments/assets/82ab3c7f-a966-4aef-af0d-871025ef2bfa" />
+<img width="1390" height="406" alt="image" src="https://github.com/user-attachments/assets/748d788d-d819-4b91-b3b4-9aeab35319bd" />
+<img width="1000" height="342" alt="image" src="https://github.com/user-attachments/assets/76b7b7cc-556f-4fe5-b5fa-1a0a3b008f6b" />
+
+```python
+x = "hello"
+try:
+  assert x == "goodbye"
+except AssertionError:
+  print("Error in assert statement")
+except:
+  print("Something else went wrong")
+
+```
+<img width="1776" height="462" alt="image" src="https://github.com/user-attachments/assets/329d42b3-627f-4be4-ba26-24a44d2669c2" />
+
+# Python assert Keyword
+
+<img width="1314" height="500" alt="image" src="https://github.com/user-attachments/assets/9b9d1d2a-9b16-4b14-a3c0-d73084cfbefb" />
+
+```python
+x = "hello"
+
+#if condition returns True, then nothing happens:
+assert x == "hello"
+
+#if condition returns False, AssertionError is raised:
+assert x == "goodbye"
+
+```
+<img width="2272" height="382" alt="image" src="https://github.com/user-attachments/assets/b98b7b86-3076-4b33-811e-9d9ce019f050" />
+<img width="1968" height="678" alt="image" src="https://github.com/user-attachments/assets/9d1028aa-0c7d-492c-bb59-e38a324e53e7" />
+
+```python
+x = "welcome"
+
+#if condition returns False, AssertionError is raised:
+assert x != "welcome", "x should not be 'welcome'"
+```
+<img width="2294" height="388" alt="image" src="https://github.com/user-attachments/assets/5961cfed-db77-4ddb-b564-4a10572c3d72" />
