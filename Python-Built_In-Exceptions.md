@@ -180,3 +180,27 @@ except:
  print("Something else went wrong")
 ```
 <img width="2102" height="448" alt="image" src="https://github.com/user-attachments/assets/93efd3f1-2d62-4f08-9b23-91bbe5d0946c" />
+
+#Python ImportError Exception
+<img width="1500" height="774" alt="image" src="https://github.com/user-attachments/assets/d962cd2b-092e-44c3-8ec6-9aff8273ce9b" />
+
+<img width="2432" height="270" alt="image" src="https://github.com/user-attachments/assets/66656b09-a45e-4a9f-b3db-2fa1322278f0" />
+<img width="1334" height="264" alt="image" src="https://github.com/user-attachments/assets/c595dbca-264a-4d99-8a78-29bb3813f358" />
+
+# Python IndentationError Exception
+<img width="1280" height="476" alt="image" src="https://github.com/user-attachments/assets/d6bcef98-cb97-4d5c-add3-6fac69523859" />
+
+```python
+if 5 > 2:
+print("Five is greater than two!")
+```
+
+<img width="2370" height="330" alt="image" src="https://github.com/user-attachments/assets/8b3cb812-be4e-4e69-814e-5c0d4eb61440" />
+<img width="1658" height="690" alt="image" src="https://github.com/user-attachments/assets/d893dc35-2bb6-4f3a-97a2-bf8c0691ed3d" />
+
+```python
+if 5 > 2:
+  print("Five is greater than two!")
+   print("Makes sence!")
+```
+<img width="1946" height="386" alt="image" src="https://github.com/user-attachments/assets/510828d0-1ba9-43f0-8949-432d6234fc31" />
