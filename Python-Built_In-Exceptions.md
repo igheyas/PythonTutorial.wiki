@@ -204,3 +204,25 @@ if 5 > 2:
    print("Makes sence!")
 ```
 <img width="1946" height="386" alt="image" src="https://github.com/user-attachments/assets/510828d0-1ba9-43f0-8949-432d6234fc31" />
+
+# Python IndexError Exception
+
+<img width="1426" height="518" alt="image" src="https://github.com/user-attachments/assets/612cdc14-053c-4a6a-93d6-4c4e13ed7b9e" />
+
+```python
+x = ["apple", "banana", "cherry"]
+print(x[5])
+```
+<img width="1894" height="358" alt="image" src="https://github.com/user-attachments/assets/2791af2d-6a20-4634-94ba-6a7790c92f63" />
+<img width="1814" height="690" alt="image" src="https://github.com/user-attachments/assets/b708a529-7d1c-4deb-b125-f91842b4d87a" />
+
+```python
+x = ["apple", "banana", "cherry"]
+try:
+  print(x[5])
+except IndexError:
+  print("You are trying to access an item that does not exist!")
+except:
+  print("Something else went wrong")
+```
+<img width="2114" height="368" alt="image" src="https://github.com/user-attachments/assets/dd931a62-cd13-4d06-9e33-608192cd04a0" />
