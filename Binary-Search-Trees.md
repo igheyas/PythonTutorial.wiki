@@ -958,5 +958,6 @@ inOrderTraversal(root)
 # Explanation of the Deletion Code: Teacher: CL: Start
 <img width="1618" height="954" alt="image" src="https://github.com/user-attachments/assets/73a1df91-60be-4318-be47-71a842caddd7" />
 <img width="1404" height="460" alt="image" src="https://github.com/user-attachments/assets/ac1fb475-305d-4cc8-9295-b398a79733e3" />
+<img width="1720" height="1140" alt="image" src="https://github.com/user-attachments/assets/613f10c2-e049-41a1-ade3-2e0324f824bd" />
 
 # Explanation of the Deletion Code: Teacher: CL: End
