@@ -75,3 +75,11 @@ except:
   print("Something else went wrong")
 ```
 <img width="1616" height="464" alt="image" src="https://github.com/user-attachments/assets/47426365-5e5c-42f9-b1bc-afaeaa75593a" />
+
+# Python Assertion Error Exception
+
+# Explanation: Start
+## Teacher: CP
+<img width="1454" height="638" alt="image" src="https://github.com/user-attachments/assets/6aadbc8b-bc70-4512-9f01-e25276138932" />
+
+# Explanation: End
