@@ -248,3 +248,19 @@ except:
   print("Something else went wrong")
 ```
 <img width="2292" height="406" alt="image" src="https://github.com/user-attachments/assets/ffeb8106-9996-44d2-8782-95188df7e490" />
+
+# Python NameError Exception
+<img width="1456" height="670" alt="image" src="https://github.com/user-attachments/assets/eded1828-e045-4660-8fb5-f8424a88b336" />
+<img width="1980" height="308" alt="image" src="https://github.com/user-attachments/assets/fa34a2ce-92fb-44fc-9583-f469e28c0502" />
+<img width="1522" height="690" alt="image" src="https://github.com/user-attachments/assets/e68c5cbb-eeef-4163-b47f-4c915a489544" />
+
+```python
+try:
+  print(x)
+except NameError:
+ print("Variable x is not defined")
+except:
+ print("Something else went wrong")
+```
+<img width="1736" height="504" alt="image" src="https://github.com/user-attachments/assets/378476d3-5937-48a3-a915-018e902a4b10" />
+
