@@ -285,3 +285,40 @@ except:
   print("Something else went wrong")
 ```
 <img width="2000" height="408" alt="image" src="https://github.com/user-attachments/assets/44093e39-2111-42bf-9fda-d3b191d30cce" />
+
+# Python TypeError Exception
+
+<img width="1228" height="528" alt="image" src="https://github.com/user-attachments/assets/e399cd9e-cca2-4a93-b7d0-e3f295444614" />
+
+```python
+x = "hello"
+y = 15
+print(x + y)
+```
+<img width="2150" height="246" alt="image" src="https://github.com/user-attachments/assets/2ba5b65b-e8fc-43dc-952b-84f527fdeb2b" />
+<img width="1664" height="706" alt="image" src="https://github.com/user-attachments/assets/592c1231-e2ad-454a-a5a8-05d9ecadd5f2" />
+
+```python
+try:
+  x = "hello" + 15
+except TypeError:
+  print("Please convert to string before concatenate")
+except:
+  print("Something else went wrong")
+```
+<img width="2120" height="450" alt="image" src="https://github.com/user-attachments/assets/4c600130-f942-4386-9062-117fea625b71" />
+
+# Python ValueError Exception
+<img width="1464" height="748" alt="image" src="https://github.com/user-attachments/assets/7cf41ad0-e1f9-41df-81ad-14d19c7c2d68" />
+<img width="2136" height="396" alt="image" src="https://github.com/user-attachments/assets/84a8f05a-3e25-4496-8cc8-0bf72bede3f4" />
+<img width="1542" height="726" alt="image" src="https://github.com/user-attachments/assets/810a4af8-2fb9-43be-8871-70026b1f5b23" />
+
+```python
+try:
+  x = float("hello")
+except ValueError:
+  print("The value has wrong format")
+except:
+  print("Something else went wrong")
+```
+<img width="2006" height="428" alt="image" src="https://github.com/user-attachments/assets/6f067279-ea24-4395-8328-eecb519990ec" />
