@@ -322,3 +322,18 @@ except:
   print("Something else went wrong")
 ```
 <img width="2006" height="428" alt="image" src="https://github.com/user-attachments/assets/6f067279-ea24-4395-8328-eecb519990ec" />
+
+# Explanation: TypeError Vs ValueError: start
+## Teacher: CP
+<img width="2012" height="1040" alt="image" src="https://github.com/user-attachments/assets/bdccfd78-7671-4ae7-9d82-4cb8174fe65c" />
+<img width="1546" height="836" alt="image" src="https://github.com/user-attachments/assets/9579a4f9-e295-454b-9471-3abe8d3714a5" />
+<img width="1640" height="784" alt="image" src="https://github.com/user-attachments/assets/00210a3e-7fdd-42fa-bd35-e6ca0631da5a" />
+<img width="1496" height="348" alt="image" src="https://github.com/user-attachments/assets/1e6055a0-0322-42b4-9588-d9e85147e61d" />
+<img width="1822" height="916" alt="image" src="https://github.com/user-attachments/assets/b7c75cc8-6c6d-4a4c-b98d-43e27a9d447b" />
+<img width="1710" height="756" alt="image" src="https://github.com/user-attachments/assets/fc2e11bd-0616-4429-ba9d-709684e0507d" />
+<img width="1626" height="770" alt="image" src="https://github.com/user-attachments/assets/87a29917-e725-4656-933e-2c67c146ab2e" />
+<img width="1626" height="770" alt="image" src="https://github.com/user-attachments/assets/44b9ddb5-0441-43d3-a9e2-cb5b0031deb5" />
+<img width="1814" height="784" alt="image" src="https://github.com/user-attachments/assets/baa9faf5-7cd3-4816-b510-1623771f3f6d" />
+<img width="1298" height="766" alt="image" src="https://github.com/user-attachments/assets/927d4376-c870-493c-bfb7-c10f33d7b6e2" />
+
+# Ezplanation: TypeError Vs ValueError: End
