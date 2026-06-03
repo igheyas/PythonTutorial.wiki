@@ -226,3 +226,25 @@ except:
   print("Something else went wrong")
 ```
 <img width="2114" height="368" alt="image" src="https://github.com/user-attachments/assets/dd931a62-cd13-4d06-9e33-608192cd04a0" />
+
+# Python KeyError Exception
+
+<img width="1162" height="576" alt="image" src="https://github.com/user-attachments/assets/12735b98-1386-4332-a299-c02b004217e8" />
+
+```python
+fruit = {"name": "apple", "color": "red"}
+print(fruit["price"])
+```
+<img width="1926" height="364" alt="image" src="https://github.com/user-attachments/assets/88a1ed23-b4ff-44c3-9d42-0a034b69cc02" />
+<img width="1686" height="698" alt="image" src="https://github.com/user-attachments/assets/aa4d8a65-6987-42a4-9577-7a69d0fece88" />
+
+```python
+fruit = {"name": "apple", "color": "red"}
+try:
+  print(fruit["price"])
+except KeyError:
+  print("You are trying to access a dictionary item that does not exist!")
+except:
+  print("Something else went wrong")
+```
+<img width="2292" height="406" alt="image" src="https://github.com/user-attachments/assets/ffeb8106-9996-44d2-8782-95188df7e490" />
