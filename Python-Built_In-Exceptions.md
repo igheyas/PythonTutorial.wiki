@@ -157,3 +157,26 @@ x = "welcome"
 assert x != "welcome", "x should not be 'welcome'"
 ```
 <img width="2294" height="388" alt="image" src="https://github.com/user-attachments/assets/5961cfed-db77-4ddb-b564-4a10572c3d72" />
+
+# Python AttributeError Exception
+
+<img width="1408" height="524" alt="image" src="https://github.com/user-attachments/assets/141787f4-a24a-4b36-b502-22b0fd1df2b9" />
+
+```python
+x = "Hello"
+print(x.toUpperCase())
+```
+
+<img width="2198" height="360" alt="image" src="https://github.com/user-attachments/assets/360db58a-229e-491a-bc5c-aaec8dd5b394" />
+<img width="1856" height="662" alt="image" src="https://github.com/user-attachments/assets/e7e7b324-8279-49b7-8863-42af1f739d77" />
+
+```python
+x = "Hello"
+try:
+  print(x.toUpperCase())
+except AttributeError:
+ print("Oops! Strings do not have a toUpperCase method!")
+except:
+ print("Something else went wrong")
+```
+<img width="2102" height="448" alt="image" src="https://github.com/user-attachments/assets/93efd3f1-2d62-4f08-9b23-91bbe5d0946c" />
