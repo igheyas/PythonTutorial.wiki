@@ -264,3 +264,24 @@ except:
 ```
 <img width="1736" height="504" alt="image" src="https://github.com/user-attachments/assets/378476d3-5937-48a3-a915-018e902a4b10" />
 
+# Python OverflowError Exception
+
+<img width="1474" height="524" alt="image" src="https://github.com/user-attachments/assets/cf076bf3-3fd5-48cc-a647-5d30080fb027" />
+
+```python
+import math
+print(math.exp(999))
+```
+<img width="1968" height="338" alt="image" src="https://github.com/user-attachments/assets/c1ea2225-064e-4c7b-90be-0652d628a1f8" />
+<img width="1580" height="756" alt="image" src="https://github.com/user-attachments/assets/891ce63d-db53-405c-a1aa-541b0989fc3e" />
+
+```python
+import math
+try:
+  print(math.exp(999))
+except OverflowError:
+  print("The number is too high")
+except:
+  print("Something else went wrong")
+```
+<img width="2000" height="408" alt="image" src="https://github.com/user-attachments/assets/44093e39-2111-42bf-9fda-d3b191d30cce" />
