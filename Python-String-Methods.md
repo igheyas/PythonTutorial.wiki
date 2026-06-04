@@ -1,5 +1,37 @@
 Source: https://www.w3schools.com/python/python_ref_string.asp
 
+# Python String capitalize() Method
+<img width="1298" height="438" alt="image" src="https://github.com/user-attachments/assets/b001f0b0-f877-4c78-8b78-1ff19c3cefb9" />
+
+```python
+txt = "hello, and welcome to my world."
+
+x = txt.capitalize()
+
+print (x)
+```
+<img width="1834" height="324" alt="image" src="https://github.com/user-attachments/assets/d971d8af-4222-4845-867f-2edeeec08735" />
+<img width="1482" height="904" alt="image" src="https://github.com/user-attachments/assets/d9cbe48a-ff57-4edb-935d-5ea8a0c949b9" />
+
+```python
+txt = "python is FUN!"
+
+x = txt.capitalize()
+
+print (x)
+```
+<img width="1592" height="234" alt="image" src="https://github.com/user-attachments/assets/2794bf15-7f6e-464d-b706-06dbab5c5798" />
+<img width="782" height="190" alt="image" src="https://github.com/user-attachments/assets/8275d8ff-45e0-4c5c-9b6f-388f3a60a9c9" />
+
+```python
+txt = "36 is my age."
+
+x = txt.capitalize()
+
+print (x)
+```
+<img width="1836" height="440" alt="image" src="https://github.com/user-attachments/assets/699d63ca-2794-4066-9ab3-5ed9e5c7bc34" />
+
 # Python String Methods
 # Python String split() Method
 <img width="1394" height="504" alt="image" src="https://github.com/user-attachments/assets/8eb82efe-36ee-484f-b9cd-1be44b22f664" />
