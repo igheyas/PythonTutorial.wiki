@@ -531,6 +531,85 @@ def rightRotate(y):
 
 <img width="1640" height="734" alt="image" src="https://github.com/user-attachments/assets/5fa17a5e-8b18-4b3b-8287-422a52e218c5" />
 <img width="1254" height="778" alt="image" src="https://github.com/user-attachments/assets/fac3b635-091f-4671-81d2-06ffbca05fda" />
+<img width="1514" height="920" alt="image" src="https://github.com/user-attachments/assets/721549c8-e88a-4677-923e-51f5f9aa2711" />
+<img width="1654" height="856" alt="image" src="https://github.com/user-attachments/assets/42aa0d4d-55e3-4a20-a125-070f573e5f48" />
+<img width="1770" height="434" alt="image" src="https://github.com/user-attachments/assets/4b5931a6-233b-47bd-a70c-a8fcb8b39802" />
+
+```python
+def leftRotate(x):
+    print('Rotate left on node', x.data)
+    T2 = x.right
+    y = T2.left
+    T2.left = x
+    x.right = y
+    x.height = 1 + max(getHeight(x.left), getHeight(x.right))
+    T2.height = 1 + max(getHeight(T2.left), getHeight(T2.right))
+    return T2
+
+def rightRotate(y):
+    print('Rotate right on node', y.data)
+    x = y.left
+    T2 = x.right
+    x.right = y
+    y.left = T2
+    y.height = 1 + max(getHeight(y.left), getHeight(y.right))
+    x.height = 1 + max(getHeight(x.left), getHeight(x.right))
+    return x
+```
+<img width="1046" height="964" alt="image" src="https://github.com/user-attachments/assets/c53832a0-97b8-4810-82b3-93ca18c0aaff" />
+<img width="1168" height="734" alt="image" src="https://github.com/user-attachments/assets/a562df65-ed86-497a-958d-c9e03f8d9eb3" />
+<img width="1688" height="890" alt="image" src="https://github.com/user-attachments/assets/bbdc3581-9029-460a-9464-cbdf1a065be6" />
+<img width="2068" height="882" alt="image" src="https://github.com/user-attachments/assets/2acd7eaa-5e28-47fd-a1eb-d75aeca4f71c" />
+<img width="1654" height="1094" alt="image" src="https://github.com/user-attachments/assets/950877c5-5190-4fa5-b111-f575fdbb9460" />
+<img width="1630" height="792" alt="image" src="https://github.com/user-attachments/assets/f90a4964-89fa-425f-80ac-b800c66a65c3" />
+<img width="1806" height="638" alt="image" src="https://github.com/user-attachments/assets/167ecea8-c6ea-4fc1-ba71-bba57972b998" />
+<img width="1760" height="998" alt="image" src="https://github.com/user-attachments/assets/06ac3179-c19e-45c0-9bbf-948bc54f7fa4" />
+<img width="1614" height="666" alt="image" src="https://github.com/user-attachments/assets/2f28c2a3-6d4e-48af-ab5c-97b1dafe42c5" />
+
+```python
+class TreeNode:
+    def __init__(self, data=None):
+        self.data = data
+        self.height = 0
+        self.left = EmptyNode()   # never None!
+        self.right = EmptyNode()  # never None!
+
+class EmptyNode:
+    def __init__(self):
+        self.height = -1
+        self.left = None
+        self.right = None
+```
+<img width="1448" height="416" alt="image" src="https://github.com/user-attachments/assets/799846fe-de0e-4878-bbe0-a4df98c37c07" />
+<img width="1558" height="852" alt="image" src="https://github.com/user-attachments/assets/68f0e940-2f74-4ce9-a7bb-f4908e4e1d25" />
+<img width="1180" height="682" alt="image" src="https://github.com/user-attachments/assets/51f3ba09-ad29-4a22-a648-c3233096ab02" />
+<img width="1248" height="858" alt="image" src="https://github.com/user-attachments/assets/573599cd-74f9-4159-99a9-39263b426f8c" />
+<img width="1510" height="594" alt="image" src="https://github.com/user-attachments/assets/71235b94-223c-4583-a416-99f0b956b58d" />
+<img width="1916" height="980" alt="image" src="https://github.com/user-attachments/assets/0eef56dc-9cdf-4451-9182-4c1b382868a2" />
+<img width="1560" height="546" alt="image" src="https://github.com/user-attachments/assets/e5624b71-9205-4538-aa0c-98a843ae131e" />
+
+```python
+# Option 1: Use a flag
+class EmptyNode:
+    def __init__(self):
+        self.is_empty = True
+        self.height = 0    # honest value
+
+# Option 2: Use None check explicitly
+def getHeight(node):
+    if node is None or node.is_empty:
+        return 0
+
+# Option 3: Use float
+class EmptyNode:
+    def __init__(self):
+        self.height = float('-inf')  # clearly invalid
+```
+<img width="1348" height="430" alt="image" src="https://github.com/user-attachments/assets/ad05bf51-14c4-4881-b036-808abe491bfa" />
+<img width="1926" height="904" alt="image" src="https://github.com/user-attachments/assets/15b04f2c-f4f9-474f-b0ce-b912167c2265" />
+<img width="1398" height="1014" alt="image" src="https://github.com/user-attachments/assets/9dd73acd-1321-4b8b-aa46-af1cf586d5e7" />
+<img width="1224" height="646" alt="image" src="https://github.com/user-attachments/assets/dd052a07-5312-493e-8c25-78bee14cb215" />
+<img width="1578" height="784" alt="image" src="https://github.com/user-attachments/assets/0e9cf858-b02c-4fcf-a296-290b6d9c1c92" />
 
 ## Teacher CL: end
 # Explanation of the AVL code: end
