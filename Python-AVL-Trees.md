@@ -498,6 +498,11 @@ def rightRotate(y):
 <img width="1684" height="804" alt="image" src="https://github.com/user-attachments/assets/1342993d-6a89-4ebc-aa58-ca2173e38655" />
 <img width="1642" height="546" alt="image" src="https://github.com/user-attachments/assets/a242013d-dbef-4260-8657-47f0425b74af" />
 <img width="1696" height="994" alt="image" src="https://github.com/user-attachments/assets/faec872d-4ce7-4aef-a159-296a8cf789f0" />
+<img width="1612" height="704" alt="image" src="https://github.com/user-attachments/assets/d37ee68c-4f46-42aa-859a-cc693cd5ecdf" />
+<img width="1710" height="664" alt="image" src="https://github.com/user-attachments/assets/1746cb30-8924-4574-8179-87d7aa97ae5e" />
+<img width="1484" height="666" alt="image" src="https://github.com/user-attachments/assets/be918394-af47-4a65-bd79-023c9d028668" />
+<img width="1526" height="622" alt="image" src="https://github.com/user-attachments/assets/d988d5a8-8c58-4a5f-a694-e34a22b15013" />
+<img width="1452" height="892" alt="image" src="https://github.com/user-attachments/assets/60aab067-8b1b-47dc-abbb-1eac55c35bfe" />
 
 
 ## Teacher CL: end
