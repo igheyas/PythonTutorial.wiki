@@ -16,4 +16,13 @@ b = ["Ford", "BMW", "Volvo"]
 a.append(b)
 ```
 
+# Python List clear() Method
+<img width="1010" height="408" alt="image" src="https://github.com/user-attachments/assets/332604fe-2bba-46cb-af1f-ca8e49da403d" />
 
+```python
+fruits = ['apple', 'banana', 'cherry', 'orange']
+
+fruits.clear()
+```
+<img width="1754" height="382" alt="image" src="https://github.com/user-attachments/assets/269e0c46-db0b-46af-8059-f8c899a4b6b7" />
+<img width="1104" height="602" alt="image" src="https://github.com/user-attachments/assets/6b4e36f6-13a6-4153-92bb-c012e0e06833" />
