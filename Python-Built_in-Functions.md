@@ -228,3 +228,12 @@ delattr(Person, 'age')
 <img width="1658" height="670" alt="image" src="https://github.com/user-attachments/assets/cf96e2d9-3c64-40f5-9153-7b8cbe1db635" />
 
 # Explanation of delattr(): End
+
+# Python dict() Function
+<img width="1050" height="552" alt="image" src="https://github.com/user-attachments/assets/9eb9eb39-70e9-4160-85d5-2226b3de5730" />
+
+```python
+x = dict(name = "John", age = 36, country = "Norway")
+```
+<img width="1992" height="218" alt="image" src="https://github.com/user-attachments/assets/83512789-e261-4dab-a315-ba68ca44cee1" />
+<img width="1924" height="974" alt="image" src="https://github.com/user-attachments/assets/1ea558cc-90ab-4609-a352-f050e400e187" />
