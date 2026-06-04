@@ -463,5 +463,18 @@ inOrderTraversal(root)
 <img width="1178" height="542" alt="image" src="https://github.com/user-attachments/assets/aa5f2c84-4b1e-453a-8dd3-d02d891cf7ed" />
 <img width="1330" height="1154" alt="image" src="https://github.com/user-attachments/assets/066719f8-3ad9-439f-a021-95f14818e2d5" />
 <img width="1344" height="658" alt="image" src="https://github.com/user-attachments/assets/70a54830-4d10-41d7-b3c9-ce898e147e68" />
+sssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
 
+```python
+def rightRotate(y):
+  print('Rotate right on node',y.data)
+  x = y.left
+  T2 = x.right
+  x.right = y
+  y.left = T2
+  y.height = 1 + max(getHeight(y.left), getHeight(y.right))
+  x.height = 1 + max(getHeight(x.left), getHeight(x.right))
+  return x
+```
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
 # Explanation of the Deletion Code: End
