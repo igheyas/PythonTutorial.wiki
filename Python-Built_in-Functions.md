@@ -115,3 +115,12 @@ x = ascii("My name is Ståle")
 <img width="1590" height="764" alt="image" src="https://github.com/user-attachments/assets/dfd6b820-11d7-4f6d-b46c-fed65e6c7429" />
 
 ```Explanation: end
+
+# Python bin() Function
+<img width="896" height="552" alt="image" src="https://github.com/user-attachments/assets/f234c2c5-b6d3-48fe-9946-ba5fa772826e" />
+
+```python
+x = bin(36)
+```
+<img width="1486" height="322" alt="image" src="https://github.com/user-attachments/assets/1ddcc0c6-89d4-4237-afb9-34e3a075cda7" />
+<img width="1784" height="866" alt="image" src="https://github.com/user-attachments/assets/e1c09f5a-3511-456e-ad09-2b2ab881c6ca" />
