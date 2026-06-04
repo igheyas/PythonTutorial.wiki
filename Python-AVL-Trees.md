@@ -478,3 +478,28 @@ def rightRotate(y):
 ```
 ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
 # Explanation of the Deletion Code: End
+
+# Explanation: of the Implementation of AVL code: Start
+```python
+def rightRotate(y):
+  print('Rotate right on node',y.data)
+  x = y.left
+  T2 = x.right
+  x.right = y
+  y.left = T2
+  y.height = 1 + max(getHeight(y.left), getHeight(y.right))
+  x.height = 1 + max(getHeight(x.left), getHeight(x.right))
+  return x
+```
+## Teacher CL: start
+<img width="1964" height="700" alt="image" src="https://github.com/user-attachments/assets/0eb9c21c-8a3e-46ed-b433-608b9f5981d6" />
+<img width="1594" height="684" alt="image" src="https://github.com/user-attachments/assets/d660b03d-45ba-47f4-95f5-f40a7f7962c6" />
+<img width="1466" height="790" alt="image" src="https://github.com/user-attachments/assets/21cd1591-ea2f-4978-a35e-5ffdf7edd91d" />
+<img width="1684" height="804" alt="image" src="https://github.com/user-attachments/assets/1342993d-6a89-4ebc-aa58-ca2173e38655" />
+<img width="1642" height="546" alt="image" src="https://github.com/user-attachments/assets/a242013d-dbef-4260-8657-47f0425b74af" />
+<img width="1696" height="994" alt="image" src="https://github.com/user-attachments/assets/faec872d-4ce7-4aef-a159-296a8cf789f0" />
+
+
+## Teacher CL: end
+# Explanation of the AVL code: end
+
