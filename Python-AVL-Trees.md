@@ -517,6 +517,10 @@ def rightRotate(y):
 <img width="1526" height="780" alt="image" src="https://github.com/user-attachments/assets/8e114f3e-2f49-4138-b646-592efa917356" />
 <img width="1800" height="832" alt="image" src="https://github.com/user-attachments/assets/c40db689-b2d9-43ea-b949-fb9005ff697c" />
 <img width="1770" height="400" alt="image" src="https://github.com/user-attachments/assets/3b4c462b-d03d-4cdd-a853-6237ce7c972e" />
+<img width="1774" height="1006" alt="image" src="https://github.com/user-attachments/assets/eabb7b25-7eba-4876-be3a-9cb60ae2d0b4" />
+<img width="1566" height="934" alt="image" src="https://github.com/user-attachments/assets/0ba28f75-72ad-4998-9478-f2a26c6ed12b" />
+<img width="1586" height="836" alt="image" src="https://github.com/user-attachments/assets/b8373af0-883e-4aea-ac9f-264ea6fbf8a8" />
+<img width="1476" height="582" alt="image" src="https://github.com/user-attachments/assets/961487d2-ca3b-416d-bc10-3d7c9faa4139" />
 
 ## Teacher CL: end
 # Explanation of the AVL code: end
