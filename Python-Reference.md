@@ -2,6 +2,7 @@
 
 [Python Built-in Functions](https://github.com/igheyas/PythonTutorial/wiki/Python-Built_in-Functions)
 
+[Python String Methods](https://github.com/igheyas/PythonTutorial/wiki/Python-String-Methods)
 
 Source: https://www.w3schools.com/python/python_reference.asp
 <img width="1938" height="948" alt="image" src="https://github.com/user-attachments/assets/4b4aa72c-59ea-4c61-a215-805274dfdb27" />
