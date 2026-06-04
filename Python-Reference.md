@@ -16,3 +16,4 @@ Source: https://www.w3schools.com/python/python_ref_string.asp
 <img width="1690" height="1120" alt="image" src="https://github.com/user-attachments/assets/d32fcd68-2462-427f-a5cb-615bc8cd7503" />
 <img width="1492" height="1060" alt="image" src="https://github.com/user-attachments/assets/f8149dae-b8ef-48d5-9f92-312bfc2207c8" />
 <img width="1274" height="536" alt="image" src="https://github.com/user-attachments/assets/146839f7-968e-4b41-aaa2-966d8645298d" />
+
