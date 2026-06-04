@@ -1,5 +1,8 @@
 [Python Built-In Exception](https://github.com/igheyas/PythonTutorial/wiki/Python-Built_In-Exceptions)
 
+[Python Built-in Functions]()
+
+
 Source: https://www.w3schools.com/python/python_reference.asp
 <img width="1938" height="948" alt="image" src="https://github.com/user-attachments/assets/4b4aa72c-59ea-4c61-a215-805274dfdb27" />
 <img width="1808" height="410" alt="image" src="https://github.com/user-attachments/assets/c9362e64-3627-46a7-bf8a-eb1b00c20193" />
