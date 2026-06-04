@@ -54,3 +54,37 @@ x = all(mydict)
 ```
 <img width="1826" height="404" alt="image" src="https://github.com/user-attachments/assets/ff92bc94-ed7c-4ab3-81dc-c237e4eaf742" />
 <img width="1352" height="196" alt="image" src="https://github.com/user-attachments/assets/a3b66067-5ec6-4788-8d8e-b98095da0656" />
+
+# Python any() Function
+<img width="1288" height="540" alt="image" src="https://github.com/user-attachments/assets/0313fa77-c2be-45e5-a9b5-51e149ac7f4b" />
+
+```python
+mylist = [False, True, False]
+x = any(mylist)
+```
+<img width="1490" height="302" alt="image" src="https://github.com/user-attachments/assets/d40ca69b-ca6c-4ba5-b93a-ce0dddea4228" />
+<img width="1668" height="908" alt="image" src="https://github.com/user-attachments/assets/9c276f97-ad99-477f-b053-f3eb70a7141b" />
+
+<img width="776" height="338" alt="image" src="https://github.com/user-attachments/assets/7e406632-2054-413f-bfd0-d8114653aeef" />
+
+```python
+mytuple = (0, 1, False)
+x = any(mytuple)
+```
+<img width="1434" height="296" alt="image" src="https://github.com/user-attachments/assets/9ae56243-a3f8-4ccb-bca1-b3b0caf56c8f" />
+<img width="580" height="194" alt="image" src="https://github.com/user-attachments/assets/bc93552a-0919-43cc-9908-f37a571eeda8" />
+
+```python
+myset = {0, 1, 0}
+x = any(myset)
+```
+<img width="1312" height="312" alt="image" src="https://github.com/user-attachments/assets/241cc58c-19d4-44ac-94ca-60a240f6270a" />
+
+<img width="770" height="214" alt="image" src="https://github.com/user-attachments/assets/2273ddd7-350f-4064-94ce-67162e25e302" />
+
+```python
+mydict = {0 : "Apple", 1 : "Orange"}
+x = any(mydict)
+```
+<img width="1384" height="344" alt="image" src="https://github.com/user-attachments/assets/fd8a6999-c9db-45bf-adc2-55acde091e38" />
+<img width="1500" height="160" alt="image" src="https://github.com/user-attachments/assets/782932b5-ae0d-4b69-b5c8-3fed13262f40" />
