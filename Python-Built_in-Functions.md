@@ -124,3 +124,107 @@ x = bin(36)
 ```
 <img width="1486" height="322" alt="image" src="https://github.com/user-attachments/assets/1ddcc0c6-89d4-4237-afb9-34e3a075cda7" />
 <img width="1784" height="866" alt="image" src="https://github.com/user-attachments/assets/e1c09f5a-3511-456e-ad09-2b2ab881c6ca" />
+
+# Python bool() Function
+<img width="1192" height="508" alt="image" src="https://github.com/user-attachments/assets/95636be4-3fcc-40fd-86ee-66872bc1619a" />
+
+```python
+x = bool(1)
+```
+<img width="1394" height="350" alt="image" src="https://github.com/user-attachments/assets/de2e5ae6-83d2-4673-a604-e324df09d843" />
+
+<img width="1398" height="1134" alt="image" src="https://github.com/user-attachments/assets/f0264abb-ff82-4c57-8dbf-edaa8f109faa" />
+
+# Python bytearray() Function
+
+<img width="1368" height="524" alt="image" src="https://github.com/user-attachments/assets/c91dfb33-e7ce-46be-aaac-1edd4513b827" />
+
+```python
+x = bytearray(4)
+```
+<img width="1766" height="234" alt="image" src="https://github.com/user-attachments/assets/c9b4a3c0-11ae-44a8-b6be-b1b3eb005aff" />
+<img width="1910" height="902" alt="image" src="https://github.com/user-attachments/assets/d1ff73db-e9d2-473e-914d-e5eff95bc7e2" />
+
+# Python bytes() Function
+
+<img width="1276" height="528" alt="image" src="https://github.com/user-attachments/assets/130a8d37-b69c-4785-9d3f-53043f94cb74" />
+
+```python
+x = bytes(4)
+```
+<img width="1580" height="240" alt="image" src="https://github.com/user-attachments/assets/d20af6ba-7f4e-4083-9902-afa0f16fb9f3" />
+<img width="1928" height="658" alt="image" src="https://github.com/user-attachments/assets/33a78371-da65-4081-b4a2-5fc8ee4369bd" />
+<img width="2038" height="856" alt="image" src="https://github.com/user-attachments/assets/628aa285-fc71-418e-b1d2-7a781376c752" />
+
+# Python callable() Function
+
+<img width="1300" height="580" alt="image" src="https://github.com/user-attachments/assets/97b10b6d-38ee-42cb-abcc-23cdaf45fb64" />
+
+```python
+def x():
+  a = 5
+
+print(callable(x))
+```
+<img width="1628" height="374" alt="image" src="https://github.com/user-attachments/assets/a1f87da1-fb51-47fc-9371-91c2972810c7" />
+<img width="1838" height="1006" alt="image" src="https://github.com/user-attachments/assets/21aaaaf7-24ef-4b69-b3cd-4c12cd017a85" />
+<img width="978" height="202" alt="image" src="https://github.com/user-attachments/assets/7ac8555f-1c22-490d-911a-66d8c516dbe1" />
+
+```python
+x = 5
+
+print(callable(x))
+```
+<img width="1582" height="314" alt="image" src="https://github.com/user-attachments/assets/3ecb0166-f0eb-4ce8-9788-e6da819b3a16" />
+
+# Python chr() Function
+<img width="1200" height="478" alt="image" src="https://github.com/user-attachments/assets/53f88a93-e4ed-4a12-89b8-77ceb8dfedef" />
+
+```python
+x = chr(97)
+```
+<img width="1378" height="278" alt="image" src="https://github.com/user-attachments/assets/62fcdbc2-57d4-4598-bd9f-16abf4a87ed4" />
+<img width="2058" height="1000" alt="image" src="https://github.com/user-attachments/assets/82f2390b-7ff2-4db0-a5ec-95ae5bca4bda" />
+
+# Python complex() Function
+<img width="1256" height="500" alt="image" src="https://github.com/user-attachments/assets/ec69f9ca-31af-45ab-a12e-40694916e500" />
+
+```python
+x = complex(3, 5)
+```
+<img width="1420" height="260" alt="image" src="https://github.com/user-attachments/assets/7fb41141-631b-4469-9b8d-fe789c43c93d" />
+<img width="2020" height="896" alt="image" src="https://github.com/user-attachments/assets/9b9080fe-ae97-4597-99a5-0ee6d924387d" />
+<img width="792" height="342" alt="image" src="https://github.com/user-attachments/assets/eee9c46f-55b4-4d4e-ae07-3132468e8c8d" />
+
+```python
+x = complex('3+5j')
+```
+<img width="1626" height="340" alt="image" src="https://github.com/user-attachments/assets/fd961899-7276-4591-8ba8-33838a962bab" />
+
+# Python delattr() Function
+<img width="1270" height="512" alt="image" src="https://github.com/user-attachments/assets/836193e7-d79a-4ca6-a45b-3fff2b67338c" />
+
+```python
+class Person:
+  name = "John"
+  age = 36
+  country = "Norway"
+
+delattr(Person, 'age')
+```
+<img width="1710" height="520" alt="image" src="https://github.com/user-attachments/assets/7b0025f6-e3e2-49c1-9bd8-00ce786a65bd" />
+<img width="1738" height="842" alt="image" src="https://github.com/user-attachments/assets/9b5e4380-cc31-4197-b7ce-03b9fcf9bb1f" />
+
+# Explanation of delattr(): start
+<img width="1774" height="668" alt="image" src="https://github.com/user-attachments/assets/938c974c-a2d0-4af1-b25a-7a203258455b" />
+<img width="1752" height="1106" alt="image" src="https://github.com/user-attachments/assets/42557032-6920-4ebe-a83b-5755eeef81e6" />
+<img width="1594" height="842" alt="image" src="https://github.com/user-attachments/assets/520d2892-7841-4262-ab8c-ee51ff7ce4bf" />
+<img width="1518" height="676" alt="image" src="https://github.com/user-attachments/assets/67ae93b1-b03d-4a8a-9df9-973014e83b33" />
+<img width="1526" height="794" alt="image" src="https://github.com/user-attachments/assets/79b9ce7a-a20d-4480-a0ce-88ba138e0e0d" />
+<img width="1592" height="962" alt="image" src="https://github.com/user-attachments/assets/2cb452a8-747d-45cf-a184-cb54226e251a" />
+<img width="1870" height="1018" alt="image" src="https://github.com/user-attachments/assets/c780834a-7dc6-450d-8dd2-55938994104e" />
+<img width="1486" height="1026" alt="image" src="https://github.com/user-attachments/assets/6e8b016f-4e25-46f7-a7e1-a0a99f1e28b0" />
+<img width="772" height="476" alt="image" src="https://github.com/user-attachments/assets/f8167e25-7f3a-4ff5-9f23-2a59514904b5" />
+<img width="1658" height="670" alt="image" src="https://github.com/user-attachments/assets/cf96e2d9-3c64-40f5-9153-7b8cbe1db635" />
+
+# Explanation of delattr(): End
