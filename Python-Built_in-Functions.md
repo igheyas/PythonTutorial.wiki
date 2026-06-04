@@ -237,3 +237,17 @@ x = dict(name = "John", age = 36, country = "Norway")
 ```
 <img width="1992" height="218" alt="image" src="https://github.com/user-attachments/assets/83512789-e261-4dab-a315-ba68ca44cee1" />
 <img width="1924" height="974" alt="image" src="https://github.com/user-attachments/assets/1ea558cc-90ab-4609-a352-f050e400e187" />
+
+# Python dir() Function
+<img width="1238" height="502" alt="image" src="https://github.com/user-attachments/assets/5fda76f5-553b-4c69-8986-1207366e87dd" />
+
+```python
+class Person:
+  name = "John"
+  age = 36
+  country = "Norway"
+
+print(dir(Person))
+```
+<img width="2012" height="452" alt="image" src="https://github.com/user-attachments/assets/5f5ba8de-7f7f-4c41-9085-93bd536d7bd3" />
+<img width="1828" height="736" alt="image" src="https://github.com/user-attachments/assets/f4da0e1b-e67f-40b8-875c-8ac9e07be464" />
