@@ -6,6 +6,8 @@
 
 [Python List Methods](https://github.com/igheyas/PythonTutorial/wiki/Python-List-Array-Methods-Reference)
 
+[Python File Methods](https://github.com/igheyas/PythonTutorial/wiki/Python-File-Methods)
+
 [Python Keywords](https://github.com/igheyas/PythonTutorial/wiki/Python-Keywords)
 
 Source: https://www.w3schools.com/python/python_reference.asp
