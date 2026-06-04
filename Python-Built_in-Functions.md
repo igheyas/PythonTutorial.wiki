@@ -88,3 +88,30 @@ x = any(mydict)
 ```
 <img width="1384" height="344" alt="image" src="https://github.com/user-attachments/assets/fd8a6999-c9db-45bf-adc2-55acde091e38" />
 <img width="1500" height="160" alt="image" src="https://github.com/user-attachments/assets/782932b5-ae0d-4b69-b5c8-3fed13262f40" />
+
+# Python ascii() Function
+<img width="1146" height="550" alt="image" src="https://github.com/user-attachments/assets/5620b685-fbd5-4c29-9cf8-2b0e1c7aea97" />
+
+```python
+x = ascii("My name is Ståle")
+```
+<img width="1754" height="340" alt="image" src="https://github.com/user-attachments/assets/6c2859a5-a233-4ba4-b8f9-048021ab5e70" />
+<img width="1972" height="916" alt="image" src="https://github.com/user-attachments/assets/8127a10a-ed77-4efe-9cfe-1444489ce98f" />
+
+```Explanation: Start
+<img width="1844" height="482" alt="image" src="https://github.com/user-attachments/assets/071e3adb-269a-4daa-8f29-1a5d9e07244b" />
+<img width="1530" height="746" alt="image" src="https://github.com/user-attachments/assets/76c060ba-3093-4cd8-9efe-df6ea5164ec0" />
+<img width="1576" height="1042" alt="image" src="https://github.com/user-attachments/assets/e953f787-362b-4a07-923d-f67e2c699e60" />
+<img width="1392" height="896" alt="image" src="https://github.com/user-attachments/assets/a069de1d-4348-47c1-aecb-f59377fe5a93" />
+<img width="1402" height="822" alt="image" src="https://github.com/user-attachments/assets/b8aeb0fa-2136-40b3-aadd-9419f6e315fb" />
+<img width="1684" height="954" alt="image" src="https://github.com/user-attachments/assets/163931c3-c5a7-4177-867c-08b6b5b608f0" />
+<img width="1656" height="342" alt="image" src="https://github.com/user-attachments/assets/b43e1fd2-4249-443e-83ae-b234284f070c" />
+<img width="1788" height="694" alt="image" src="https://github.com/user-attachments/assets/d8e6994a-c9cf-4d3d-95b1-6737f42607c4" />
+<img width="1656" height="930" alt="image" src="https://github.com/user-attachments/assets/ebfc4685-f65e-4ff1-98b2-9b3dbed99ed9" />
+<img width="1188" height="818" alt="image" src="https://github.com/user-attachments/assets/d254b005-6bed-49ea-bdf4-83491153e4cc" />
+<img width="1150" height="464" alt="image" src="https://github.com/user-attachments/assets/b3fe1287-b03c-4216-a27c-46fe97bd526e" />
+<img width="1664" height="732" alt="image" src="https://github.com/user-attachments/assets/de2f831a-ecad-4596-b6b2-b0ee00dbe622" />
+<img width="1332" height="766" alt="image" src="https://github.com/user-attachments/assets/f59c9b84-128c-48a2-97fa-c1782c4b2079" />
+<img width="1590" height="764" alt="image" src="https://github.com/user-attachments/assets/dfd6b820-11d7-4f6d-b46c-fed65e6c7429" />
+
+```Explanation: end
