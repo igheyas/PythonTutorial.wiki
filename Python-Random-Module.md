@@ -109,3 +109,41 @@ print(mylist)
 <img width="1712" height="342" alt="image" src="https://github.com/user-attachments/assets/e5e73df1-84f7-428b-b5f3-867f2a70c144" />
 <img width="1850" height="714" alt="image" src="https://github.com/user-attachments/assets/d73837ce-b18c-4c3f-9f1a-be236cca266e" />
 <img width="1940" height="534" alt="image" src="https://github.com/user-attachments/assets/9c52ebde-f1eb-4a06-8d98-cf34042f4062" />
+
+# Python Random sample() Method
+<img width="1460" height="506" alt="image" src="https://github.com/user-attachments/assets/6d9da2ce-9bb2-4c3e-a4b8-9a5cf09a866f" />
+
+```python
+import random
+
+mylist = ["apple", "banana", "cherry"]
+
+print(random.sample(mylist, k=2))
+
+```
+<img width="1550" height="254" alt="image" src="https://github.com/user-attachments/assets/540d02c9-f8ef-460f-96c7-be87b10042cd" />
+<img width="1664" height="752" alt="image" src="https://github.com/user-attachments/assets/94d32234-fa5f-47b2-a7cb-ae70f183b7a7" />
+<img width="1678" height="376" alt="image" src="https://github.com/user-attachments/assets/da8f0a04-e64e-41ec-8c78-bc496f484655" />
+
+# Python Random random() Method
+<img width="1444" height="490" alt="image" src="https://github.com/user-attachments/assets/dfb6ba4f-32c7-45da-abfe-28dbf2b31523" />
+
+```python
+import random
+
+print(random.random())
+
+```
+<img width="1532" height="336" alt="image" src="https://github.com/user-attachments/assets/6c422e3b-c181-42bd-9e80-020717b723d7" />
+<img width="1714" height="688" alt="image" src="https://github.com/user-attachments/assets/560c2c8d-7ce3-462d-aa1d-0325ff23bd76" />
+
+# Python Random uniform() Method
+<img width="1330" height="546" alt="image" src="https://github.com/user-attachments/assets/ed603f29-b449-41d4-a08f-647351e0cbe7" />
+
+```python
+import random
+
+print(random.uniform(20, 60))
+```
+<img width="1870" height="338" alt="image" src="https://github.com/user-attachments/assets/1efb6719-a9f7-4766-9343-c7de4d2a8ecd" />
+<img width="1906" height="844" alt="image" src="https://github.com/user-attachments/assets/6204d13f-3f36-4b81-8569-90eabeb6c65f" />
