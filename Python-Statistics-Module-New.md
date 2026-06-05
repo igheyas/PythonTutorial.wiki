@@ -52,3 +52,39 @@ print(statistics.median([1, 3, 5, 7, 9, 11]))
 print(statistics.median([-11, 5.5, -3.4, 7.1, -9, 22]))
 ```
 <img width="1342" height="446" alt="image" src="https://github.com/user-attachments/assets/64c10f12-9505-4dc9-aa83-63071c80c9b8" />
+<img width="2040" height="802" alt="image" src="https://github.com/user-attachments/assets/6bfc9dfe-1ed8-45e0-8165-1146699f2996" />
+<img width="1828" height="652" alt="image" src="https://github.com/user-attachments/assets/67785732-ac7f-4d47-987a-aa18a3b5d8e4" />
+
+
+# Python statistics.median_high() Method
+<img width="1528" height="540" alt="image" src="https://github.com/user-attachments/assets/5b94a00f-920f-4b2c-8a1b-39deff668420" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate the high middle values
+print(statistics.median_high([1, 3, 5, 7, 9, 11, 13]))
+print(statistics.median_high([1, 3, 5, 7, 9, 11]))
+print(statistics.median_high([-11, 5.5, -3.4, 7.1, -9, 22]))
+```
+<img width="1588" height="588" alt="image" src="https://github.com/user-attachments/assets/79092d91-e2a8-4ff5-a7e7-fdb49fb0f1e4" />
+
+<img width="1992" height="650" alt="image" src="https://github.com/user-attachments/assets/4e7f4739-b272-4725-b342-7f2e7b231293" />
+<img width="1938" height="706" alt="image" src="https://github.com/user-attachments/assets/b42fe4d1-8623-4ab7-98a3-06ddeaf37216" />
+
+# Python statistics.median_low() Method
+<img width="1534" height="528" alt="image" src="https://github.com/user-attachments/assets/c2eede8c-fba5-4b5a-9f64-840f3d079264" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate the low middle values
+print(statistics.median_low([1, 3, 5, 7, 9, 11, 13]))
+print(statistics.median_low([1, 3, 5, 7, 9, 11]))
+print(statistics.median_low([-11, 5.5, -3.4, 7.1, -9, 22]))
+```
+<img width="1338" height="346" alt="image" src="https://github.com/user-attachments/assets/3e80b4a0-7933-4463-af42-4db42904956e" />
+<img width="2048" height="1028" alt="image" src="https://github.com/user-attachments/assets/2b3705f3-e327-4cd3-bdfa-47100fc44a1b" />
+<img width="1828" height="326" alt="image" src="https://github.com/user-attachments/assets/fd0aa525-27e2-47e4-a72e-e91b272db056" />
