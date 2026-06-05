@@ -154,3 +154,56 @@ print(statistics.pstdev([1, 30, 50, 100]))
 <img width="1958" height="910" alt="image" src="https://github.com/user-attachments/assets/83fba4f3-68f6-4b65-95b3-89e08a656446" />
 
 <img width="2008" height="840" alt="image" src="https://github.com/user-attachments/assets/0dd6795f-49c9-4c9c-abcd-6216eba852ef" />
+
+# Python statistics.stdev() Method
+
+<img width="1578" height="532" alt="image" src="https://github.com/user-attachments/assets/2bb80fab-054a-47da-842a-e616edf66fdf" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate the standard deviation from a sample of data
+print(statistics.stdev([1, 3, 5, 7, 9, 11]))
+print(statistics.stdev([2, 2.5, 1.25, 3.1, 1.75, 2.8]))
+print(statistics.stdev([-11, 5.5, -3.4, 7.1]))
+print(statistics.stdev([1, 30, 50, 100]))
+```
+<img width="1538" height="352" alt="image" src="https://github.com/user-attachments/assets/ff35212b-447b-48f5-b3c5-493e00834148" />
+<img width="1968" height="920" alt="image" src="https://github.com/user-attachments/assets/af28e6ff-f6b3-4fe2-86ce-ef469e68bdc8" />
+<img width="1968" height="738" alt="image" src="https://github.com/user-attachments/assets/37e11144-4c6a-4ca1-a74d-62c4f459b35d" />
+
+# Python statistics.pvariance() Method
+<img width="1474" height="514" alt="image" src="https://github.com/user-attachments/assets/b6fcf5bb-e217-4ff9-bdbc-6d2e53357e8d" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate the variance of an entire population
+print(statistics.pvariance([1, 3, 5, 7, 9, 11]))
+print(statistics.pvariance([2, 2.5, 1.25, 3.1, 1.75, 2.8]))
+print(statistics.pvariance([-11, 5.5, -3.4, 7.1]))
+print(statistics.pvariance([1, 30, 50, 100]))
+```
+<img width="1772" height="420" alt="image" src="https://github.com/user-attachments/assets/8d22cb1d-5fb9-4a80-93cc-b147ce1cc90b" />
+<img width="2010" height="1162" alt="image" src="https://github.com/user-attachments/assets/a2c23962-b0fb-464b-851a-50f9a01aa7a9" />
+<img width="1626" height="344" alt="image" src="https://github.com/user-attachments/assets/3bef89e5-72e9-464f-89e0-19e925cebe75" />
+
+# Python statistics.variance() Method
+<img width="1424" height="520" alt="image" src="https://github.com/user-attachments/assets/5d9887f8-fe4c-48fe-925d-317e6b581283" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate the variance from a sample of data
+print(statistics.variance([1, 3, 5, 7, 9, 11]))
+print(statistics.variance([2, 2.5, 1.25, 3.1, 1.75, 2.8]))
+print(statistics.variance([-11, 5.5, -3.4, 7.1]))
+print(statistics.variance([1, 30, 50, 100]))
+```
+<img width="1830" height="364" alt="image" src="https://github.com/user-attachments/assets/cfc94b66-ad39-4386-825a-d44baef3a499" />
+<img width="2086" height="1102" alt="image" src="https://github.com/user-attachments/assets/eb6ee3e9-3669-48e0-bfc4-ccc1d4f242d7" />
+<img width="1482" height="338" alt="image" src="https://github.com/user-attachments/assets/97d883db-c721-4e3f-ba96-4b1d983d6e19" />
+
