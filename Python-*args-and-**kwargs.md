@@ -152,3 +152,16 @@ my_function(**person) # Same as: my_function(fname="Emil", lname="Refsnes")
 
 <img width="1176" height="228" alt="image" src="https://github.com/user-attachments/assets/bb592d78-6d6e-4da3-9688-fb21b8e3f322" />
 <img width="1878" height="258" alt="image" src="https://github.com/user-attachments/assets/480ff981-ad32-4890-8442-885d6797c772" />
+# Practice
+
+```python
+def my_function(title, *args, **myvars):
+  print("Title:", title)
+  print("Positional arguments:", args)
+  print("Keyword arguments:", myvars)
+
+my_function("User Info", "Emil", "Tobias", age = 25, city = "Oslo")
+
+```
+<img width="1210" height="480" alt="image" src="https://github.com/user-attachments/assets/26c5052a-37f5-4868-9c71-1e8f036cccab" />
+<img width="1210" height="480" alt="image" src="https://github.com/user-attachments/assets/26c5052a-37f5-4868-9c71-1e8f036cccab" />
