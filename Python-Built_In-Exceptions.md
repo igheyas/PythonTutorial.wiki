@@ -337,3 +337,12 @@ except:
 <img width="1298" height="766" alt="image" src="https://github.com/user-attachments/assets/927d4376-c870-493c-bfb7-c10f33d7b6e2" />
 
 # Ezplanation: TypeError Vs ValueError: End
+
+# Python divmod() Function
+<img width="1090" height="524" alt="image" src="https://github.com/user-attachments/assets/a34e0197-78c2-4667-b4a2-7fc4ed18ce76" />
+
+```python
+x = divmod(5, 2)
+```
+<img width="1508" height="264" alt="image" src="https://github.com/user-attachments/assets/efaee038-e691-44e2-9f17-cd0c27d1cc92" />
+<img width="1974" height="860" alt="image" src="https://github.com/user-attachments/assets/461c60de-7366-4416-a0a8-7638256e1705" />
