@@ -55,6 +55,35 @@ print(statistics.median([-11, 5.5, -3.4, 7.1, -9, 22]))
 <img width="2040" height="802" alt="image" src="https://github.com/user-attachments/assets/6bfc9dfe-1ed8-45e0-8165-1146699f2996" />
 <img width="1828" height="652" alt="image" src="https://github.com/user-attachments/assets/67785732-ac7f-4d47-987a-aa18a3b5d8e4" />
 
+# Python statistics.median_grouped() Method
+
+<img width="1770" height="542" alt="image" src="https://github.com/user-attachments/assets/ad31d914-fd98-454f-868d-ca26de4a8849" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate the median of grouped continuous data
+print(statistics.median_grouped([1, 2, 3, 4]))
+print(statistics.median_grouped([1, 2, 3, 4, 5]))
+print(statistics.median_grouped([1, 2, 3, 4], 2))
+print(statistics.median_grouped([1, 2, 3, 4], 3))
+print(statistics.median_grouped([1, 2, 3, 4], 5))
+```
+<img width="1384" height="420" alt="image" src="https://github.com/user-attachments/assets/ef3a5fa1-3a83-4a35-a0ee-f1ddd4960089" />
+<img width="1992" height="688" alt="image" src="https://github.com/user-attachments/assets/9df2a146-4dba-4405-8a67-19478e108b8a" />
+<img width="2046" height="992" alt="image" src="https://github.com/user-attachments/assets/48046902-e93f-4e39-b200-746581b3bdfe" />
+
+# Explanation of grouped median: Start
+<img width="1546" height="420" alt="image" src="https://github.com/user-attachments/assets/c9fd02b2-ca8a-4b32-adf3-89dfb038e266" />
+<img width="1666" height="674" alt="image" src="https://github.com/user-attachments/assets/01a2eb46-b73b-4d44-82eb-7d1b35329ef9" />
+<img width="1710" height="1060" alt="image" src="https://github.com/user-attachments/assets/c34a8f0d-1c1f-424b-88a5-0a260823afae" />
+<img width="1406" height="856" alt="image" src="https://github.com/user-attachments/assets/77f664f3-91c2-4a4f-a5dc-618ea42fd7fa" />
+<img width="1102" height="700" alt="image" src="https://github.com/user-attachments/assets/2a7815ac-ac49-4e91-8a50-fcd57e712d70" />
+<img width="1596" height="852" alt="image" src="https://github.com/user-attachments/assets/05c00bce-3973-44e6-839d-d590d42dd1b0" />
+<img width="1524" height="744" alt="image" src="https://github.com/user-attachments/assets/401248f0-e128-4ea3-8578-42fc94edc01e" />
+
+# Explanation of grouped median: End
 
 # Python statistics.median_high() Method
 <img width="1528" height="540" alt="image" src="https://github.com/user-attachments/assets/5b94a00f-920f-4b2c-8a1b-39deff668420" />
