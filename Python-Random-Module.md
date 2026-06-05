@@ -43,3 +43,69 @@ print(random.randrange(3, 9))
 ```
 <img width="962" height="206" alt="image" src="https://github.com/user-attachments/assets/5ecb70a9-ec2d-4dd8-953d-7108f5bf801e" />
 <img width="2074" height="1072" alt="image" src="https://github.com/user-attachments/assets/560762a4-a84f-45ab-8659-5ab4db2b2b08" />
+
+# Python Random randint() Method
+<img width="1426" height="512" alt="image" src="https://github.com/user-attachments/assets/ba598938-9489-4173-844a-45f6d29d6cb0" />
+
+```python
+import random
+
+print(random.randint(3, 9))
+```
+<img width="1428" height="342" alt="image" src="https://github.com/user-attachments/assets/f153fa82-788c-4297-b2ad-3dc38ea51f95" />
+<img width="1940" height="1110" alt="image" src="https://github.com/user-attachments/assets/9d7d0aa2-a4f8-4dfb-9e9a-5d60130ce018" />
+
+# Python Random choice() Method
+
+<img width="1622" height="524" alt="image" src="https://github.com/user-attachments/assets/2acdabd4-2d63-4634-8c5d-1e47fb023b12" />
+
+```python
+import random
+
+mylist = ["apple", "banana", "cherry"]
+
+print(random.choice(mylist))
+
+```
+<img width="1472" height="354" alt="image" src="https://github.com/user-attachments/assets/6aa375fa-621b-4a7f-8ddf-fc79adc393c9" />
+<img width="1850" height="1132" alt="image" src="https://github.com/user-attachments/assets/27e8d16a-7957-4fff-b12a-df64751b34b2" />
+<img width="836" height="200" alt="image" src="https://github.com/user-attachments/assets/27f1a22c-0eec-4e84-acd0-c5214e5b0b7b" />
+
+```python
+import random
+
+x = "WELCOME"
+
+print(random.choice(x))
+```
+<img width="1648" height="406" alt="image" src="https://github.com/user-attachments/assets/e8522d2c-fce3-4e29-b5a2-66650f1cac95" />
+
+# Python Random choices() Method
+
+<img width="2070" height="592" alt="image" src="https://github.com/user-attachments/assets/fcf02526-7382-4cbd-be14-55671910b06f" />
+
+```python
+import random
+
+mylist = ["apple", "banana", "cherry"]
+
+print(random.choices(mylist, weights = [10, 1, 1], k = 14))
+```
+<img width="2482" height="520" alt="image" src="https://github.com/user-attachments/assets/e69128ff-372b-4269-a59a-29dec0ee9a1c" />
+<img width="1616" height="608" alt="image" src="https://github.com/user-attachments/assets/2a68928e-b4d4-4afa-a521-c75b2b468c31" />
+<img width="2070" height="666" alt="image" src="https://github.com/user-attachments/assets/36f421cb-b218-449a-9ae8-2b69b82d52f6" />
+
+# Python Random shuffle() Method
+<img width="1378" height="506" alt="image" src="https://github.com/user-attachments/assets/65ca5c40-e0e6-47cc-8cb9-e5c63a78e1d8" />
+
+```python
+import random
+
+mylist = ["apple", "banana", "cherry"]
+random.shuffle(mylist)
+
+print(mylist)
+```
+<img width="1712" height="342" alt="image" src="https://github.com/user-attachments/assets/e5e73df1-84f7-428b-b5f3-867f2a70c144" />
+<img width="1850" height="714" alt="image" src="https://github.com/user-attachments/assets/d73837ce-b18c-4c3f-9f1a-be236cca266e" />
+<img width="1940" height="534" alt="image" src="https://github.com/user-attachments/assets/9c52ebde-f1eb-4a06-8d98-cf34042f4062" />
