@@ -357,3 +357,62 @@ print(math.trunc(-99.29))
 ```
 <img width="1572" height="316" alt="image" src="https://github.com/user-attachments/assets/7a5c866b-6445-4145-a77e-d734ffadb48e" />
 <img width="2042" height="1174" alt="image" src="https://github.com/user-attachments/assets/938961f6-d4b0-478e-bbcd-faf026db3f7f" />
+
+# Python math.e Constant
+
+<img width="1362" height="544" alt="image" src="https://github.com/user-attachments/assets/bb87eaa7-99d4-4787-8de7-826d16e89693" />
+
+```python
+# Import math Library
+import math
+
+# Print the value of E
+print (math.e)
+```
+<img width="1582" height="476" alt="image" src="https://github.com/user-attachments/assets/f9e8d690-6142-41b4-90be-4833357dfdc4" />
+<img width="1840" height="804" alt="image" src="https://github.com/user-attachments/assets/709845fe-e0b3-4671-b47f-07a934b1832b" />
+
+# Python math.inf Constant
+
+<img width="1410" height="520" alt="image" src="https://github.com/user-attachments/assets/0c5a2eb5-1037-4aa6-bda5-600440dbb81d" />
+
+```python
+# Import math Library
+import math
+
+# Print the positive infinity
+print (math.inf)
+
+# Print the negative infinity
+print (-math.inf)
+```
+<img width="1348" height="432" alt="image" src="https://github.com/user-attachments/assets/6260222e-49b2-4146-9c1f-aaa6688591a4" />
+<img width="1520" height="934" alt="image" src="https://github.com/user-attachments/assets/455ae760-54e3-4f9f-b564-c918ea26e241" />
+
+# Python math.nan Constant
+
+<img width="1382" height="502" alt="image" src="https://github.com/user-attachments/assets/fe0ea598-9302-4b47-85f3-ec78337bc838" />
+
+```python
+# Import math Library
+import math
+
+# Print the value of nan
+print (math.nan)
+```
+<img width="1516" height="430" alt="image" src="https://github.com/user-attachments/assets/cf1f778e-bffc-47c6-8784-057559113fe6" />
+
+<img width="1814" height="876" alt="image" src="https://github.com/user-attachments/assets/8b06971e-d133-40b2-9cc4-8de139fc5ee5" />
+
+# Python math.pi Constant
+<img width="1192" height="502" alt="image" src="https://github.com/user-attachments/assets/9178e875-c6af-419a-a406-310e9a2c9f94" />
+
+```python
+# Import math Library
+import math
+
+# Print the value of pi
+print (math.pi)
+```
+<img width="1612" height="412" alt="image" src="https://github.com/user-attachments/assets/1720f2d4-c0b1-4d4d-8afa-0becff19317f" />
+<img width="1932" height="842" alt="image" src="https://github.com/user-attachments/assets/aa8ada58-4313-4d6c-b426-185ab99e19a4" />
