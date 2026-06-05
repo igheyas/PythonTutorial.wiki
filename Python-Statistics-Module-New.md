@@ -117,3 +117,40 @@ print(statistics.median_low([-11, 5.5, -3.4, 7.1, -9, 22]))
 <img width="1338" height="346" alt="image" src="https://github.com/user-attachments/assets/3e80b4a0-7933-4463-af42-4db42904956e" />
 <img width="2048" height="1028" alt="image" src="https://github.com/user-attachments/assets/2b3705f3-e327-4cd3-bdfa-47100fc44a1b" />
 <img width="1828" height="326" alt="image" src="https://github.com/user-attachments/assets/fd0aa525-27e2-47e4-a72e-e91b272db056" />
+
+# Python statistics.mode() Method
+
+<img width="1350" height="506" alt="image" src="https://github.com/user-attachments/assets/5fe98d24-de01-4c60-8f15-564fe3f4b1ef" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate the mode
+print(statistics.mode([1, 3, 3, 3, 5, 7, 7 9, 11]))
+print(statistics.mode([1, 1, 3, -5, 7, -9, 11]))
+print(statistics.mode(['red', 'green', 'blue', 'red']))
+```
+<img width="1386" height="414" alt="image" src="https://github.com/user-attachments/assets/0632eeb6-7754-4dc7-9657-e8a04b481bc9" />
+
+<img width="1836" height="868" alt="image" src="https://github.com/user-attachments/assets/6ec22c41-5914-4f01-98c4-b52608f8fa6a" />
+<img width="1854" height="448" alt="image" src="https://github.com/user-attachments/assets/631bec01-1a80-45df-842c-061659f6ccdc" />
+
+# Python statistics.pstdev() Method
+<img width="1458" height="536" alt="image" src="https://github.com/user-attachments/assets/6f0547c9-1d71-47e7-8d63-ee933063ab0f" />
+
+```python
+# Import statistics Library
+import statistics
+
+# Calculate the standard deviation from an entire population
+print(statistics.pstdev([1, 3, 5, 7, 9, 11]))
+print(statistics.pstdev([2, 2.5, 1.25, 3.1, 1.75, 2.8]))
+print(statistics.pstdev([-11, 5.5, -3.4, 7.1]))
+print(statistics.pstdev([1, 30, 50, 100]))
+```
+<img width="1802" height="494" alt="image" src="https://github.com/user-attachments/assets/8a623d59-59e1-438e-af3b-e0e9049eaed6" />
+
+<img width="1958" height="910" alt="image" src="https://github.com/user-attachments/assets/83fba4f3-68f6-4b65-95b3-89e08a656446" />
+
+<img width="2008" height="840" alt="image" src="https://github.com/user-attachments/assets/0dd6795f-49c9-4c9c-abcd-6216eba852ef" />
