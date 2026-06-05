@@ -1,6 +1,9 @@
 [Practice](https://github.com/igheyas/PythonTutorial/wiki/Practice)
 
 'Source: https://www.w3schools.com/python/python_file_handling.asp
+
+[Python Math Module-New](https://github.com/igheyas/PythonTutorial/wiki/Math-Module-New)
+
 # Machine Learning
 
 [Getting Started](https://github.com/igheyas/PythonTutorial/wiki/Machine-Learning)
