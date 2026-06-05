@@ -1,4 +1,6 @@
 Source: https://www.w3schools.com/python/python_dsa_avltrees.asp
+[AVL New](https://github.com/igheyas/PythonTutorial/wiki/AVL-NEW)
+
 <img width="2078" height="644" alt="image" src="https://github.com/user-attachments/assets/8bbc42ba-33ce-4d16-8999-3624f06d9fb6" />
 <img width="1886" height="1280" alt="image" src="https://github.com/user-attachments/assets/1322cf62-63bb-45b9-972a-086cef7c5475" />
 <img width="1938" height="280" alt="image" src="https://github.com/user-attachments/assets/d59528a0-e111-45a8-a75f-bc0b106edf44" />
