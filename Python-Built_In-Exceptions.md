@@ -346,3 +346,13 @@ x = divmod(5, 2)
 ```
 <img width="1508" height="264" alt="image" src="https://github.com/user-attachments/assets/efaee038-e691-44e2-9f17-cd0c27d1cc92" />
 <img width="1974" height="860" alt="image" src="https://github.com/user-attachments/assets/461c60de-7366-4416-a0a8-7638256e1705" />
+
+# Python enumerate() Function
+<img width="1292" height="508" alt="image" src="https://github.com/user-attachments/assets/18b999fb-189f-4895-b5ee-e24b48790325" />
+
+```python
+x = ('apple', 'banana', 'cherry')
+y = enumerate(x)
+```
+<img width="2236" height="278" alt="image" src="https://github.com/user-attachments/assets/190ec57a-5e28-4c38-8c17-9e46cb8583a6" />
+<img width="1920" height="934" alt="image" src="https://github.com/user-attachments/assets/42b11e99-6644-40cf-8cf9-f59bd5afb29a" />
