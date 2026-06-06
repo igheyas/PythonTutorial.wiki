@@ -82,3 +82,36 @@ points = (1, 4, 5, 9)
 fruits.extend(points)
 ```
 <img width="2068" height="514" alt="image" src="https://github.com/user-attachments/assets/adf4bda9-47ab-443e-b80d-cc081cd557bc" />
+
+# Python List index() Method
+
+<img width="1554" height="636" alt="image" src="https://github.com/user-attachments/assets/1a375597-7662-48bd-b3c9-0712cdbfe7c4" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+x = fruits.index("cherry")
+```
+
+<img width="1366" height="368" alt="image" src="https://github.com/user-attachments/assets/ec45331c-3495-46f9-a911-d2cea0a559ff" />
+
+<img width="1912" height="1150" alt="image" src="https://github.com/user-attachments/assets/f86f19bf-6aab-4c70-9ddc-db7e140fd2f8" />
+<img width="936" height="472" alt="image" src="https://github.com/user-attachments/assets/26142d9b-dbaf-47aa-8a5a-81d9c68bdf6f" />
+
+```python
+fruits = [4, 55, 64, 32, 16, 32]
+
+x = fruits.index(32)
+```
+<img width="1384" height="418" alt="image" src="https://github.com/user-attachments/assets/27541590-c2a9-4a78-a97a-ed8e12bfcea1" />
+
+<img width="1180" height="292" alt="image" src="https://github.com/user-attachments/assets/7b39f4f9-9d58-4b89-9b00-72a2b02462ec" />
+
+```python
+fruits = ['apple', 'banana', 'cherry', 'kiwi', 'mango', 'orange', 'cherry']
+x = fruits.index("cherry", 4)
+print(x)
+```
+<img width="1298" height="410" alt="image" src="https://github.com/user-attachments/assets/365eaeb9-2233-457f-b95e-aa4fdde7d51b" />
+
+<img width="1494" height="258" alt="image" src="https://github.com/user-attachments/assets/7b215a31-7d4e-4897-9031-fbd420c05f70" />
