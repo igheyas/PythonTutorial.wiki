@@ -26,3 +26,15 @@ fruits.clear()
 ```
 <img width="1754" height="382" alt="image" src="https://github.com/user-attachments/assets/269e0c46-db0b-46af-8059-f8c899a4b6b7" />
 <img width="1104" height="602" alt="image" src="https://github.com/user-attachments/assets/6b4e36f6-13a6-4153-92bb-c012e0e06833" />
+
+# Python List copy() Method
+
+<img width="1458" height="628" alt="image" src="https://github.com/user-attachments/assets/e8634df3-ed8d-48dc-b0d9-334af21eb9ea" />
+
+```python
+fruits = ['apple', 'banana', 'cherry', 'orange']
+
+x = fruits.copy()
+```
+<img width="1792" height="374" alt="image" src="https://github.com/user-attachments/assets/74317eea-5cf0-496d-9e7d-9800374b07c3" />
+<img width="1078" height="898" alt="image" src="https://github.com/user-attachments/assets/90f1be9f-6719-4a16-b4dd-aa6098026fd6" />
