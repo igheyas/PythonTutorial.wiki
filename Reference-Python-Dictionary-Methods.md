@@ -61,3 +61,69 @@ print(thisdict)
 ```
 
 <img width="1904" height="384" alt="image" src="https://github.com/user-attachments/assets/4b6f6a17-549c-4d24-8acb-77e35825576f" />
+
+# Python Dictionary get() Method
+
+<img width="1270" height="462" alt="image" src="https://github.com/user-attachments/assets/1cc9f14f-5083-457f-b758-635b47c64c32" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.get("model")
+
+print(x)
+```
+<img width="1458" height="486" alt="image" src="https://github.com/user-attachments/assets/b92f8b3f-46c5-408a-b03f-21ca4fb735f4" />
+
+<img width="1682" height="1252" alt="image" src="https://github.com/user-attachments/assets/b5cbbd2b-9568-4577-a25f-34b5c2784bdf" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.get("price", 15000)
+
+print(x)
+```
+<img width="1694" height="578" alt="image" src="https://github.com/user-attachments/assets/6544fb7b-c0fa-48e2-b7e6-34341bfb7804" />
+
+# Python Dictionary items() Method
+<img width="1360" height="538" alt="image" src="https://github.com/user-attachments/assets/4ba3c2ae-9974-4eeb-b05f-a4829e6295de" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.items()
+
+print(x)
+
+```
+<img width="2374" height="548" alt="image" src="https://github.com/user-attachments/assets/71c85890-08e6-4d26-8cd7-65d8c3bb73a2" />
+<img width="1992" height="1132" alt="image" src="https://github.com/user-attachments/assets/03ff0923-27ae-49f1-a88b-e2f147b2fac3" />
+
+```python
+
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.items()
+
+car["year"] = 2018
+
+print(x)
+```
+<img width="2308" height="748" alt="image" src="https://github.com/user-attachments/assets/c91da793-8e9f-45c1-bf63-42334aaba20e" />
