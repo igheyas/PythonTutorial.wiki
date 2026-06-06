@@ -1,5 +1,24 @@
 <img width="1826" height="932" alt="image" src="https://github.com/user-attachments/assets/98dd52e4-dfb1-4522-8faf-682b6384042a" />
 
+<img width="1340" height="1418" alt="image" src="https://github.com/user-attachments/assets/18f4f347-66c0-464f-9d14-a09ad9b328cf" />
+<img width="1604" height="710" alt="image" src="https://github.com/user-attachments/assets/e1f9f0ef-5749-46bd-ba2b-f49d2d7e5eb8" />
+<img width="1660" height="1320" alt="image" src="https://github.com/user-attachments/assets/d3edd711-ae56-4687-bc30-01a4af06322a" />
+<img width="2316" height="1388" alt="image" src="https://github.com/user-attachments/assets/5efc3281-7c3d-4793-80e0-fee3f0597f23" />
+<img width="1404" height="370" alt="image" src="https://github.com/user-attachments/assets/231dc4fa-1192-4032-801b-63f9fb7c1386" />
+<img width="2110" height="1294" alt="image" src="https://github.com/user-attachments/assets/60160562-4ffa-44ee-bf06-f8340627c1b0" />
+
+<img width="2158" height="1280" alt="image" src="https://github.com/user-attachments/assets/1af0e1c2-1bd3-4ead-a14e-ba37aac637cc" />
+<img width="2060" height="1092" alt="image" src="https://github.com/user-attachments/assets/a4865bb1-eb91-49dc-80e6-169ddb2facdf" />
+<img width="1564" height="1316" alt="image" src="https://github.com/user-attachments/assets/87e811c2-7612-4c24-8a4d-5a9bd3986fc3" />
+<img width="560" height="146" alt="image" src="https://github.com/user-attachments/assets/4a7c579f-6aa8-4f04-b2d0-649f2e3eda0a" />
+<img width="996" height="1042" alt="image" src="https://github.com/user-attachments/assets/31ecc889-8384-4c08-8fe6-6128ed3a9c91" />
+<img width="1730" height="470" alt="image" src="https://github.com/user-attachments/assets/e9e75c56-9cc4-4e55-935a-43cfd808c741" />
+<img width="2128" height="1332" alt="image" src="https://github.com/user-attachments/assets/54a4a12f-f405-487e-a696-939e840172ef" />
+<img width="1662" height="1038" alt="image" src="https://github.com/user-attachments/assets/811343e4-dce1-40ac-a16e-ad7683d2d7ac" />
+<img width="2034" height="1174" alt="image" src="https://github.com/user-attachments/assets/4d0aced1-6619-4f71-b87b-d17a9e0d855f" />
+<img width="1842" height="336" alt="image" src="https://github.com/user-attachments/assets/c82d6c9a-b4d5-427e-955d-9a37cca60813" />
+
+
 # AVL Tree Implementation in Python
 
 ```python
@@ -90,3 +109,23 @@ for letter in letters:
 inOrderTraversal(root)
 
 ```
+
+# Step-by-Step Explanation of the above code:
+
+<img width="1808" height="1150" alt="image" src="https://github.com/user-attachments/assets/264e9588-dea5-473b-a097-53bbcbece6a0" />
+<img width="2058" height="1350" alt="image" src="https://github.com/user-attachments/assets/b8f93b42-b655-44d6-b829-5e769d276ba1" />
+<img width="1332" height="470" alt="image" src="https://github.com/user-attachments/assets/9d3b4eef-a814-4a2c-bb2c-86465861d519" />
+
+```explanation by CP: Start
+<img width="1796" height="754" alt="image" src="https://github.com/user-attachments/assets/b5141873-a0a5-4c1a-975e-ccd92e756870" />
+<img width="1642" height="1012" alt="image" src="https://github.com/user-attachments/assets/f5d79d30-2c75-49c9-8b6a-0c3904bc4143" />
+<img width="1488" height="1078" alt="image" src="https://github.com/user-attachments/assets/77f46278-7dfd-4fa7-8464-896544e773ac" />
+<img width="1504" height="874" alt="image" src="https://github.com/user-attachments/assets/ab6d5ae4-b7fc-414f-b263-cde65dadaffb" />
+<img width="1686" height="750" alt="image" src="https://github.com/user-attachments/assets/802064b4-8271-4c35-9336-52dbfb4d10ef" />
+
+<img width="1636" height="918" alt="image" src="https://github.com/user-attachments/assets/aeb5d687-bdcf-466e-9e11-574e1eb8ef21" />
+<img width="1576" height="404" alt="image" src="https://github.com/user-attachments/assets/1f628c7d-c5c5-40f5-830e-d56b61b1d0b3" />
+
+```Explanation by CP: End
+
+
