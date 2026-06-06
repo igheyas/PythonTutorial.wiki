@@ -141,3 +141,101 @@ inOrderTraversal(root)
 <img width="1308" height="1046" alt="image" src="https://github.com/user-attachments/assets/3074dd76-9bba-452d-a31a-e2647abad2dc" />
 
 # Explanation: self.height=1 : End
+
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+    self.height = 1
+
+def getHeight(node):
+  if not node:
+    return 0
+  return node.height
+
+def getBalance(node):
+  if not node:
+    return 0
+  return getHeight(node.left) - getHeight(node.right)
+
+def rightRotate(y):
+  print('Rotate right on node',y.data)
+  x = y.left
+  T2 = x.right
+  x.right = y
+  y.left = T2
+  y.height = 1 + max(getHeight(y.left), getHeight(y.right))
+  x.height = 1 + max(getHeight(x.left), getHeight(x.right))
+  return x
+
+def leftRotate(x):
+  print('Rotate left on node',x.data)
+  y = x.right
+  T2 = y.left
+  y.left = x
+  x.right = T2
+  x.height = 1 + max(getHeight(x.left), getHeight(x.right))
+  y.height = 1 + max(getHeight(y.left), getHeight(y.right))
+  return y
+
+def insert(node, data):
+  if not node:
+    return TreeNode(data)
+
+  if data < node.data:
+    node.left = insert(node.left, data)
+  elif data > node.data:
+    node.right = insert(node.right, data)
+
+  # Update the balance factor and balance the tree
+  node.height = 1 + max(getHeight(node.left), getHeight(node.right))
+  balance = getBalance(node)
+
+  # Balancing the tree
+  # Left Left
+  if balance > 1 and getBalance(node.left) >= 0:
+    return rightRotate(node)
+
+  # Left Right
+  if balance > 1 and getBalance(node.left) < 0:
+    node.left = leftRotate(node.left)
+    return rightRotate(node)
+
+  # Right Right
+  if balance < -1 and getBalance(node.right) <= 0:
+    return leftRotate(node)
+
+  # Right Left
+  if balance < -1 and getBalance(node.right) > 0:
+    node.right = rightRotate(node.right)
+    return leftRotate(node)
+
+  return node
+
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+
+# Inserting nodes
+root = None
+letters = ['C', 'B', 'E', 'A', 'D', 'H', 'G', 'F']
+for letter in letters:
+  root = insert(root, letter)
+
+inOrderTraversal(root)
+```
+
+## GetHeight()--is the function outside the class: Start
+<img width="1866" height="656" alt="image" src="https://github.com/user-attachments/assets/8b96b6c6-fff4-451d-90a5-17e237d46b42" />
+<img width="1720" height="840" alt="image" src="https://github.com/user-attachments/assets/bdff12b4-71d3-4559-a2ec-b3430fbafde9" />
+<img width="1598" height="930" alt="image" src="https://github.com/user-attachments/assets/ba35c269-fd4b-40c3-9e1d-a6bb88c121d0" />
+<img width="1536" height="534" alt="image" src="https://github.com/user-attachments/assets/8f2b142d-2279-48ed-bf08-9937725193ae" />
+<img width="1710" height="916" alt="image" src="https://github.com/user-attachments/assets/042c3adc-b565-429b-9f7a-e109899d6f28" />
+<img width="1056" height="432" alt="image" src="https://github.com/user-attachments/assets/301067e1-42a5-457a-905b-7d41585142e9" />
+# ## GetHeight()--is the function outside the class: End
