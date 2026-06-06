@@ -284,3 +284,6 @@ inOrderTraversal(root)
 <img width="1988" height="944" alt="image" src="https://github.com/user-attachments/assets/1701fd49-6ed8-4dad-91b5-cd9b7d648555" />
 <img width="1880" height="1168" alt="image" src="https://github.com/user-attachments/assets/09fcc69f-f25b-4f2d-8c57-09987a716ee1" />
 <img width="2062" height="950" alt="image" src="https://github.com/user-attachments/assets/c859dfde-3132-456e-9556-3e7ce449c865" />
+<img width="1882" height="434" alt="image" src="https://github.com/user-attachments/assets/75ad45d9-29c6-4e76-a503-ba6d3149dd06" />
+<img width="1984" height="1026" alt="image" src="https://github.com/user-attachments/assets/f0140ed3-ea34-4f3d-be4a-2ae922d64913" />
+<img width="1536" height="434" alt="image" src="https://github.com/user-attachments/assets/c439fdeb-b770-4676-86cf-362e448d47cd" />
