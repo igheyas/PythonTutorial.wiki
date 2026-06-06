@@ -116,7 +116,7 @@ inOrderTraversal(root)
 <img width="2058" height="1350" alt="image" src="https://github.com/user-attachments/assets/b8f93b42-b655-44d6-b829-5e769d276ba1" />
 <img width="1332" height="470" alt="image" src="https://github.com/user-attachments/assets/9d3b4eef-a814-4a2c-bb2c-86465861d519" />
 
-```explanation by CP: Start
+## explanation by CP: Start
 <img width="1796" height="754" alt="image" src="https://github.com/user-attachments/assets/b5141873-a0a5-4c1a-975e-ccd92e756870" />
 <img width="1642" height="1012" alt="image" src="https://github.com/user-attachments/assets/f5d79d30-2c75-49c9-8b6a-0c3904bc4143" />
 <img width="1488" height="1078" alt="image" src="https://github.com/user-attachments/assets/77f46278-7dfd-4fa7-8464-896544e773ac" />
@@ -126,7 +126,7 @@ inOrderTraversal(root)
 <img width="1636" height="918" alt="image" src="https://github.com/user-attachments/assets/aeb5d687-bdcf-466e-9e11-574e1eb8ef21" />
 <img width="1576" height="404" alt="image" src="https://github.com/user-attachments/assets/1f628c7d-c5c5-40f5-830e-d56b61b1d0b3" />
 
-```Explanation by CP: End
+## Explanation by CP: End
 
 <img width="1868" height="436" alt="image" src="https://github.com/user-attachments/assets/1af362ce-28b5-44b9-8124-b4450738d40c" />
 <img width="766" height="310" alt="image" src="https://github.com/user-attachments/assets/39186faa-23cd-48ab-8002-3d5e53cbf665" />
