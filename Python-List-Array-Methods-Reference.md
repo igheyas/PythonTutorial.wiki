@@ -115,3 +115,48 @@ print(x)
 <img width="1298" height="410" alt="image" src="https://github.com/user-attachments/assets/365eaeb9-2233-457f-b95e-aa4fdde7d51b" />
 
 <img width="1494" height="258" alt="image" src="https://github.com/user-attachments/assets/7b215a31-7d4e-4897-9031-fbd420c05f70" />
+
+# Python List insert() Method
+
+<img width="1482" height="594" alt="image" src="https://github.com/user-attachments/assets/92fcf83e-cd12-44bf-9c41-6559460ce929" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+fruits.insert(1, "orange")
+```
+<img width="2100" height="336" alt="image" src="https://github.com/user-attachments/assets/cc8923d2-c070-4b45-96e6-5461130f49f0" />
+<img width="1964" height="1054" alt="image" src="https://github.com/user-attachments/assets/5007433b-3ae4-4b3a-8be1-fbaf44ea663d" />
+
+# Python List pop() Method
+<img width="1484" height="616" alt="image" src="https://github.com/user-attachments/assets/70a76f88-cbe8-4d5a-b0c2-ed13b59fe655" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+fruits.pop(1)
+```
+<img width="1658" height="342" alt="image" src="https://github.com/user-attachments/assets/d0f3d85e-2d0a-40dd-bcb3-35e73deeea7c" />
+
+<img width="1960" height="1000" alt="image" src="https://github.com/user-attachments/assets/ac300e9e-81c3-4486-9f4e-68767a0dbd75" />
+<img width="894" height="420" alt="image" src="https://github.com/user-attachments/assets/d18c9057-dda0-4319-9a0c-f2bc779c9ab5" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+x = fruits.pop(1)
+```
+<img width="1642" height="400" alt="image" src="https://github.com/user-attachments/assets/025d6ef1-b5c7-49a1-b2c1-f2dbe2709584" />
+<img width="974" height="244" alt="image" src="https://github.com/user-attachments/assets/c3a87a82-b563-4b00-82c2-d8d2bf6e091f" />
+
+#Python List remove() Method
+
+<img width="1400" height="634" alt="image" src="https://github.com/user-attachments/assets/01c79ae7-3b40-4e5e-989f-62ae7cb1d1e2" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+fruits.remove("banana")
+```
+<img width="1618" height="412" alt="image" src="https://github.com/user-attachments/assets/c59f4213-6f5c-49da-b382-abb04154a9c0" />
+<img width="1850" height="946" alt="image" src="https://github.com/user-attachments/assets/dcacfa4b-f812-4349-8bd2-08acc2fe3667" />
