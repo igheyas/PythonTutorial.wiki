@@ -58,3 +58,27 @@ points = [1, 4, 2, 9, 7, 8, 9, 3, 1]
 x = points.count(9)
 ```
 <img width="1342" height="510" alt="image" src="https://github.com/user-attachments/assets/7c658111-9d3e-428a-a1f6-9f69d141ec68" />
+
+# Python List extend() Method
+
+<img width="1348" height="586" alt="image" src="https://github.com/user-attachments/assets/c638e9d4-2e5d-4a0e-bb1b-a11d5cee7a1f" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+cars = ['Ford', 'BMW', 'Volvo']
+
+fruits.extend(cars)
+```
+<img width="2232" height="470" alt="image" src="https://github.com/user-attachments/assets/cb12138d-d545-403f-be6d-20fd52c45273" />
+<img width="1808" height="938" alt="image" src="https://github.com/user-attachments/assets/f7c97539-7e04-4e6e-a0ca-20273edfae1c" />
+<img width="1066" height="448" alt="image" src="https://github.com/user-attachments/assets/c937db9b-8714-4e92-b9f2-ec88b705bf12" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+points = (1, 4, 5, 9)
+
+fruits.extend(points)
+```
+<img width="2068" height="514" alt="image" src="https://github.com/user-attachments/assets/adf4bda9-47ab-443e-b80d-cc081cd557bc" />
