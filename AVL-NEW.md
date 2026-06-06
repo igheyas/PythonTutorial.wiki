@@ -251,3 +251,7 @@ inOrderTraversal(root)
 <img width="1608" height="1078" alt="image" src="https://github.com/user-attachments/assets/78abce88-46ba-4fa0-8f17-69165b0de86f" />
 
 # How getHeight return Height:End
+
+<img width="1910" height="890" alt="image" src="https://github.com/user-attachments/assets/e6afbeb2-ecde-432e-b197-0136551c7ac2" />
+
+<img width="1980" height="860" alt="image" src="https://github.com/user-attachments/assets/18f523f7-16fe-4c9f-bbf9-d3ba4d46b652" />
