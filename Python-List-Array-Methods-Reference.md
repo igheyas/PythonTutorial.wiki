@@ -1,5 +1,9 @@
 Source: https://www.w3schools.com/python/python_ref_list.asp
 
+<img width="1500" height="1270" alt="image" src="https://github.com/user-attachments/assets/7bdf0679-2019-41be-9b2a-15ba6cfc0d4e" />
+<img width="1490" height="232" alt="image" src="https://github.com/user-attachments/assets/500cf9d0-8b44-46c8-8eac-2384d4048cd8" />
+
+
 # Python List append() Method
 <img width="1248" height="466" alt="image" src="https://github.com/user-attachments/assets/d0dcb667-1d4c-4571-8093-fee5eaac2986" />
 
@@ -160,3 +164,86 @@ fruits.remove("banana")
 ```
 <img width="1618" height="412" alt="image" src="https://github.com/user-attachments/assets/c59f4213-6f5c-49da-b382-abb04154a9c0" />
 <img width="1850" height="946" alt="image" src="https://github.com/user-attachments/assets/dcacfa4b-f812-4349-8bd2-08acc2fe3667" />
+
+# Python List reverse() Method
+
+<img width="1404" height="642" alt="image" src="https://github.com/user-attachments/assets/c425f2ce-d52a-4f1d-807e-c4b721e678c7" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+fruits.reverse()
+```
+<img width="1796" height="404" alt="image" src="https://github.com/user-attachments/assets/fd024f75-a913-48f6-be8a-8595067b20cd" />
+
+<img width="1480" height="842" alt="image" src="https://github.com/user-attachments/assets/92f24873-bf0a-4534-a12a-0c5bc2c92d07" />
+
+# Python List sort() Method
+<img width="1390" height="636" alt="image" src="https://github.com/user-attachments/assets/dc4879a0-9d66-45f5-a3b8-0720fc7199af" />
+
+```python
+cars = ['Ford', 'BMW', 'Volvo']
+
+cars.sort()
+```
+<img width="1724" height="484" alt="image" src="https://github.com/user-attachments/assets/324f99d5-a2bf-4e41-af9c-f98d056837ad" />
+
+<img width="2004" height="1158" alt="image" src="https://github.com/user-attachments/assets/fba777b6-0fc8-4f12-a8f8-96a97b8cd11f" />
+<img width="800" height="426" alt="image" src="https://github.com/user-attachments/assets/362caf7a-b75c-475c-a245-e2f8a8365b47" />
+
+```python
+cars = ['Ford', 'BMW', 'Volvo']
+
+cars.sort(reverse=True)
+```
+<img width="1730" height="310" alt="image" src="https://github.com/user-attachments/assets/d62ffd6c-fa52-4fe2-b9f5-375a660ea848" />
+<img width="1098" height="236" alt="image" src="https://github.com/user-attachments/assets/fb15de32-2323-445a-a459-8aa2bea29beb" />
+
+```python
+# A function that returns the length of the value:
+def myFunc(e):
+  return len(e)
+
+cars = ['Ford', 'Mitsubishi', 'BMW', 'VW']
+
+cars.sort(key=myFunc)
+```
+<img width="1884" height="628" alt="image" src="https://github.com/user-attachments/assets/860b29bf-d85e-420e-8de3-7c64a349346e" />
+<img width="1418" height="268" alt="image" src="https://github.com/user-attachments/assets/1088c30d-8121-4d79-8758-88d486c087ef" />
+
+```python
+# A function that returns the 'year' value:
+def myFunc(e):
+  return e['year']
+
+cars = [
+  {'car': 'Ford', 'year': 2005},
+  {'car': 'Mitsubishi', 'year': 2000},
+  {'car': 'BMW', 'year': 2019},
+  {'car': 'VW', 'year': 2011}
+]
+
+cars.sort(key=myFunc)
+
+```
+<img width="2370" height="724" alt="image" src="https://github.com/user-attachments/assets/4bf96c6e-399a-4fc4-b7c8-2b07f1fc2a53" />
+
+## Explanation: Start
+<img width="1802" height="976" alt="image" src="https://github.com/user-attachments/assets/9ac01911-7e0a-4065-9879-a381a5a8c444" />
+<img width="1660" height="850" alt="image" src="https://github.com/user-attachments/assets/f46a786f-ee38-404e-b86a-f9b5efb51dbc" />
+<img width="1694" height="908" alt="image" src="https://github.com/user-attachments/assets/27f7cab9-4af4-49fb-ad6c-b78e460f0efe" />
+
+# Explanation: End 
+
+<img width="804" height="232" alt="image" src="https://github.com/user-attachments/assets/fdebf9a1-e08f-4450-beac-a0a910439038" />
+
+```python
+# A function that returns the length of the value:
+def myFunc(e):
+  return len(e)
+
+cars = ['Ford', 'Mitsubishi', 'BMW', 'VW']
+
+cars.sort(reverse=True, key=myFunc)
+```
+<img width="1916" height="566" alt="image" src="https://github.com/user-attachments/assets/9adb220e-c6fd-4cb5-bfce-8f11202999fb" />
