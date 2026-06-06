@@ -128,4 +128,16 @@ inOrderTraversal(root)
 
 ```Explanation by CP: End
 
+<img width="1868" height="436" alt="image" src="https://github.com/user-attachments/assets/1af362ce-28b5-44b9-8124-b4450738d40c" />
+<img width="766" height="310" alt="image" src="https://github.com/user-attachments/assets/39186faa-23cd-48ab-8002-3d5e53cbf665" />
 
+# Explanation: self.height=1 : Start
+<img width="1806" height="664" alt="image" src="https://github.com/user-attachments/assets/57949a3d-19a8-4bea-9f19-6ee3a1bf4da9" />
+<img width="1774" height="680" alt="image" src="https://github.com/user-attachments/assets/d1f81dba-b432-4824-872b-f727bebd4504" />
+<img width="1644" height="744" alt="image" src="https://github.com/user-attachments/assets/32a0d71b-a9b1-458b-a1e5-8f52f22d45ae" />
+<img width="1234" height="606" alt="image" src="https://github.com/user-attachments/assets/66ec9463-fe8c-4926-80af-7ff0c2b6d293" />
+<img width="1368" height="1064" alt="image" src="https://github.com/user-attachments/assets/ba7db499-d6fb-4b0f-b8e3-59eef3233ba5" />
+<img width="752" height="314" alt="image" src="https://github.com/user-attachments/assets/67dd5f87-4800-4220-a728-f49e4e54c4eb" />
+<img width="1308" height="1046" alt="image" src="https://github.com/user-attachments/assets/3074dd76-9bba-452d-a31a-e2647abad2dc" />
+
+# Explanation: self.height=1 : End
