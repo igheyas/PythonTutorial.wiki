@@ -38,3 +38,23 @@ x = fruits.copy()
 ```
 <img width="1792" height="374" alt="image" src="https://github.com/user-attachments/assets/74317eea-5cf0-496d-9e7d-9800374b07c3" />
 <img width="1078" height="898" alt="image" src="https://github.com/user-attachments/assets/90f1be9f-6719-4a16-b4dd-aa6098026fd6" />
+
+# Python List count() Method
+
+<img width="1358" height="646" alt="image" src="https://github.com/user-attachments/assets/6d1301d1-1c45-483f-bf94-49cc010e8664" />
+
+```python
+fruits = ['apple', 'banana', 'cherry']
+
+x = fruits.count("cherry")
+```
+<img width="1330" height="328" alt="image" src="https://github.com/user-attachments/assets/f0c7da0c-4d1d-431f-9e55-225e567bfe54" />
+<img width="1814" height="956" alt="image" src="https://github.com/user-attachments/assets/312ed603-b1a5-43ff-93db-74c798daccab" />
+<img width="1146" height="440" alt="image" src="https://github.com/user-attachments/assets/db8843a7-4a37-4fea-90e9-747fce2cd023" />
+
+```python
+points = [1, 4, 2, 9, 7, 8, 9, 3, 1]
+
+x = points.count(9)
+```
+<img width="1342" height="510" alt="image" src="https://github.com/user-attachments/assets/7c658111-9d3e-428a-a1f6-9f69d141ec68" />
