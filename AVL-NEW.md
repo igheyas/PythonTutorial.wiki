@@ -255,3 +255,7 @@ inOrderTraversal(root)
 <img width="1910" height="890" alt="image" src="https://github.com/user-attachments/assets/e6afbeb2-ecde-432e-b197-0136551c7ac2" />
 
 <img width="1980" height="860" alt="image" src="https://github.com/user-attachments/assets/18f523f7-16fe-4c9f-bbf9-d3ba4d46b652" />
+
+
+# BuildingBlock: getBalance function:
+<img width="1350" height="306" alt="image" src="https://github.com/user-attachments/assets/deb34196-c8a8-4ddd-b5fb-cdf14c6570ef" />
