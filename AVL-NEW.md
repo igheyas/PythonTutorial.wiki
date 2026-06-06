@@ -280,3 +280,5 @@ inOrderTraversal(root)
 # Insert function
 <img width="1594" height="746" alt="image" src="https://github.com/user-attachments/assets/fb442285-c4be-41a8-99c8-1eebc6a7756c" />
 <img width="1912" height="860" alt="image" src="https://github.com/user-attachments/assets/936a09b2-2d22-4f9b-bcf2-541891e5255c" />
+
+<img width="1988" height="944" alt="image" src="https://github.com/user-attachments/assets/1701fd49-6ed8-4dad-91b5-cd9b7d648555" />
