@@ -240,3 +240,14 @@ inOrderTraversal(root)
 <img width="1056" height="432" alt="image" src="https://github.com/user-attachments/assets/301067e1-42a5-457a-905b-7d41585142e9" />
 
 #GetHeight()--is the function outside the class: End
+
+# How getHeight return Height: Start
+<img width="2060" height="1024" alt="image" src="https://github.com/user-attachments/assets/36932e6f-6f0c-422e-bebf-f5a608ed105c" />
+<img width="1158" height="694" alt="image" src="https://github.com/user-attachments/assets/e5071894-d8e8-452a-82cf-241139771a3e" />
+<img width="1550" height="356" alt="image" src="https://github.com/user-attachments/assets/b5a8dbca-fea3-45f2-9255-84477ae1697d" />
+<img width="1676" height="1036" alt="image" src="https://github.com/user-attachments/assets/d14c3ff1-6bcd-4cb2-9b29-9e426f17524b" />
+<img width="1654" height="632" alt="image" src="https://github.com/user-attachments/assets/01d70e71-f6db-445b-99bb-68e12d4a0279" />
+<img width="1280" height="790" alt="image" src="https://github.com/user-attachments/assets/be58c4c7-59a7-44f1-8ff4-2ca82af1092f" />
+<img width="1608" height="1078" alt="image" src="https://github.com/user-attachments/assets/78abce88-46ba-4fa0-8f17-69165b0de86f" />
+
+# How getHeight return Height:End
