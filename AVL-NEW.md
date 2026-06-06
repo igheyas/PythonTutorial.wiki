@@ -238,4 +238,4 @@ inOrderTraversal(root)
 <img width="1536" height="534" alt="image" src="https://github.com/user-attachments/assets/8f2b142d-2279-48ed-bf08-9937725193ae" />
 <img width="1710" height="916" alt="image" src="https://github.com/user-attachments/assets/042c3adc-b565-429b-9f7a-e109899d6f28" />
 <img width="1056" height="432" alt="image" src="https://github.com/user-attachments/assets/301067e1-42a5-457a-905b-7d41585142e9" />
-# ## GetHeight()--is the function outside the class: End
+## GetHeight()--is the function outside the class: End
