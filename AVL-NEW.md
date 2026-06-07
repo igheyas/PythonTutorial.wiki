@@ -110,6 +110,9 @@ inOrderTraversal(root)
 
 ```
 
+
+
+
 # Step-by-Step Explanation of the above code:
 
 <img width="1808" height="1150" alt="image" src="https://github.com/user-attachments/assets/264e9588-dea5-473b-a097-53bbcbece6a0" />
@@ -291,3 +294,5 @@ inOrderTraversal(root)
 <img width="1882" height="854" alt="image" src="https://github.com/user-attachments/assets/50a0150a-03c2-4d2b-973f-27d34c17f761" />
 <img width="1958" height="1406" alt="image" src="https://github.com/user-attachments/assets/aeb062e6-94bd-4436-b6f3-d1ca30d25c01" />
 <img width="2036" height="1246" alt="image" src="https://github.com/user-attachments/assets/988f4c87-6f44-469d-a7af-190e50744e41" />
+
+<img width="2038" height="594" alt="image" src="https://github.com/user-attachments/assets/b5b6e91a-cddc-4e87-ac16-a7668be84650" />
