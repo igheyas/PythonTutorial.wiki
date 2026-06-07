@@ -196,4 +196,84 @@ print(x)
 ```
 <img width="1460" height="468" alt="image" src="https://github.com/user-attachments/assets/d6ad4203-cbe5-45bd-922c-52217865552e" />
 
+# Python Dictionary popitem() Method
+<img width="1434" height="514" alt="image" src="https://github.com/user-attachments/assets/20a24379-8c3b-4608-8e96-0ce3e857238e" />
 
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+car.popitem()
+
+print(car)
+
+```
+<img width="1872" height="458" alt="image" src="https://github.com/user-attachments/assets/4de5c805-80c8-4f85-97db-bd32498f8276" />
+<img width="2058" height="834" alt="image" src="https://github.com/user-attachments/assets/0c7df79b-fdd6-48af-a806-188997f9dd81" />
+<img width="1188" height="388" alt="image" src="https://github.com/user-attachments/assets/1155cda8-a575-4c85-baf0-1b8be619f71b" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.popitem()
+
+print(x)
+```
+<img width="1580" height="534" alt="image" src="https://github.com/user-attachments/assets/76cc8b06-a486-467f-adc8-d7c256c10bcd" />
+
+# Python Dictionary setdefault() Method
+<img width="1534" height="546" alt="image" src="https://github.com/user-attachments/assets/67a83625-51da-4dd7-afe8-177c12f0fa5e" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.setdefault("model", "Bronco")
+
+print(x)
+```
+<img width="1466" height="334" alt="image" src="https://github.com/user-attachments/assets/3e0ca198-fc75-436a-83e3-8d297f5ddb72" />
+<img width="1686" height="1036" alt="image" src="https://github.com/user-attachments/assets/12f4fde2-8ab7-478a-8227-91e520e89021" />
+<img width="1678" height="360" alt="image" src="https://github.com/user-attachments/assets/d3a88cad-dcdf-4ba3-b218-53bbe590625b" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.setdefault("color", "white")
+
+print(x)
+```
+<img width="1468" height="446" alt="image" src="https://github.com/user-attachments/assets/4076db84-2425-48e2-bcf6-2f7d9ddc540c" />
+
+# Python Dictionary update() Method
+
+<img width="1470" height="532" alt="image" src="https://github.com/user-attachments/assets/e9c24659-79d0-4386-8e69-b5638c3f7902" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+car.update({"color": "White"})
+
+print(car)
+
+```
+<img width="2330" height="630" alt="image" src="https://github.com/user-attachments/assets/9c8a6db4-87b2-4178-bb31-e82cf93a3eee" />
+<img width="1976" height="840" alt="image" src="https://github.com/user-attachments/assets/51942aca-8a43-4e58-8a88-20e2988a4718" />
