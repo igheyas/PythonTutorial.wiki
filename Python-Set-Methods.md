@@ -117,3 +117,57 @@ z = y.difference(x)
 print(z)
 ```
 <img width="2076" height="378" alt="image" src="https://github.com/user-attachments/assets/6c1efc15-5bda-4549-adea-c9f7086a4831" />
+
+# Python Set difference_update() Method
+<img width="1542" height="540" alt="image" src="https://github.com/user-attachments/assets/a82c27d8-5a12-40ca-b2fc-a1c20c01b888" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+x.difference_update(y)
+
+print(x)
+```
+<img width="1618" height="414" alt="image" src="https://github.com/user-attachments/assets/33f36312-55b1-48ba-a10b-2ca456d8f56f" />
+
+<img width="1988" height="432" alt="image" src="https://github.com/user-attachments/assets/659d6b18-ffdc-433c-89f9-99ab810c634f" />
+<img width="1688" height="932" alt="image" src="https://github.com/user-attachments/assets/34bf4b62-7d48-44f8-9da9-db5d778f0449" />
+<img width="1442" height="462" alt="image" src="https://github.com/user-attachments/assets/5492221a-6bfe-4c03-b814-f6c30c7721ed" />
+<img width="1066" height="372" alt="image" src="https://github.com/user-attachments/assets/4fea4d1b-572c-414a-ab8f-14f58fe242ef" />
+
+```python
+a = {"apple", "banana", "cherry"}
+b = {"google", "microsoft", "apple"}
+
+a -= b
+
+print(a)
+
+```
+<img width="1554" height="378" alt="image" src="https://github.com/user-attachments/assets/edb26a18-a0d6-491a-a0e8-095eaa5e5e20" />
+<img width="1042" height="208" alt="image" src="https://github.com/user-attachments/assets/d167b249-cd79-46e8-8578-b852b93b36f0" />
+
+```python
+a = {"apple", "banana", "cherry"}
+b = {"google", "microsoft", "apple"}
+c = {"cherry", "micra", "bluebird"}
+
+a.difference_update(b, c)
+
+print(a)
+
+```
+<img width="1470" height="368" alt="image" src="https://github.com/user-attachments/assets/ac00b355-283e-4c46-ac8f-cfa3efee3fe3" />
+<img width="888" height="228" alt="image" src="https://github.com/user-attachments/assets/c86d0dca-0e2a-4680-81aa-16c181666852" />
+
+```python
+a = {"apple", "banana", "cherry"}
+b = {"google", "microsoft", "apple"}
+c = {"cherry", "micra", "bluebird"}
+
+a -= b | c
+
+print(myset)
+```
+<img width="1508" height="340" alt="image" src="https://github.com/user-attachments/assets/c2f0c3dd-08ba-4b3f-b162-fef160bc519a" />
