@@ -277,3 +277,36 @@ print(car)
 ```
 <img width="2330" height="630" alt="image" src="https://github.com/user-attachments/assets/9c8a6db4-87b2-4178-bb31-e82cf93a3eee" />
 <img width="1976" height="840" alt="image" src="https://github.com/user-attachments/assets/51942aca-8a43-4e58-8a88-20e2988a4718" />
+
+# Python Dictionary values() Method
+<img width="1482" height="482" alt="image" src="https://github.com/user-attachments/assets/b972ca0c-0459-45f2-b0bc-a2fa9f1db028" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.values()
+
+print(x)
+```
+<img width="1950" height="566" alt="image" src="https://github.com/user-attachments/assets/9fed9dc9-dbc0-4c02-b102-08a7e5092b2f" />
+<img width="1802" height="1124" alt="image" src="https://github.com/user-attachments/assets/04b849b1-ff58-41de-a0d3-5df6e9bed0b9" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.values()
+
+car["year"] = 2018
+
+print(x)
+```
+<img width="1876" height="622" alt="image" src="https://github.com/user-attachments/assets/10d405ab-21fc-4bc2-a250-4dcc549b45f1" />
+
