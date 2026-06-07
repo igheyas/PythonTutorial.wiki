@@ -306,3 +306,35 @@ def minValueNode(node):
 ```
 
 <img width="1772" height="850" alt="image" src="https://github.com/user-attachments/assets/ff879046-4a28-44c3-9451-b138b9765182" />
+
+# delete function: Start
+
+```python
+def delete(node, data):
+  if not node:
+    return node
+
+  if data < node.data:
+    node.left = delete(node.left, data)
+  elif data > node.data:
+    node.right = delete(node.right, data)
+  else:
+    if node.left is None:
+      temp = node.right
+      node = None
+      return temp
+    elif node.right is None:
+      temp = node.left
+      node = None
+      return temp
+
+    temp = minValueNode(node.right)
+    node.data = temp.data
+    node.right = delete(node.right, temp.data)
+
+  return node
+```
+# Explanation of the delete node function: Start
+<img width="1824" height="806" alt="image" src="https://github.com/user-attachments/assets/1e52b7dc-19ed-498e-8c01-918cf15b8cf2" />
+
+# Explanation of the delete function: End
