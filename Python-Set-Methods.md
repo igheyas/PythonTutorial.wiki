@@ -53,3 +53,67 @@ print(x)
 ```
 <img width="1748" height="380" alt="image" src="https://github.com/user-attachments/assets/913debe4-3f7a-4f12-9358-aede064bbeb0" />
 <img width="890" height="684" alt="image" src="https://github.com/user-attachments/assets/141aa8e6-638f-44bd-b7e5-65e963220e84" />
+
+# Python Set difference() Method
+<img width="1294" height="514" alt="image" src="https://github.com/user-attachments/assets/54fc37c3-6cbd-4df2-a850-eb5129718c3b" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+z = x.difference(y)
+
+print(z)
+```
+<img width="1628" height="358" alt="image" src="https://github.com/user-attachments/assets/73aa85c7-11b1-4a69-ab4f-31cca6afadf4" />
+<img width="1316" height="406" alt="image" src="https://github.com/user-attachments/assets/85bbe9c4-177f-41ca-984d-afb070cd3ed9" />
+
+<img width="1568" height="982" alt="image" src="https://github.com/user-attachments/assets/2df5020c-11a5-4ac5-903d-c21cdf83fbbb" />
+<img width="1410" height="562" alt="image" src="https://github.com/user-attachments/assets/158bea4f-2b54-4751-9504-e89ee53b41bc" />
+<img width="794" height="342" alt="image" src="https://github.com/user-attachments/assets/325bc03b-e365-45be-810a-0489a9b38efb" />
+
+```python
+a = {"apple", "banana", "cherry"}
+b = {"google", "microsoft", "apple"}
+
+myset = a - b
+
+print(myset)
+
+```
+<img width="1612" height="314" alt="image" src="https://github.com/user-attachments/assets/73b56d4e-d7ce-42bd-a3d1-29c8be24d150" />
+<img width="702" height="194" alt="image" src="https://github.com/user-attachments/assets/e94e7a61-c41f-48b0-bac9-94cf50af94e0" />
+
+```python
+a = {"apple", "banana", "cherry"}
+b = {"google", "microsoft", "apple"}
+c = {"cherry", "micra", "bluebird"}
+
+myset = a.difference(b, c)
+
+print(myset)
+```
+<img width="1704" height="344" alt="image" src="https://github.com/user-attachments/assets/1179db4d-99a1-40c3-8c66-8845b42eca84" />
+<img width="844" height="202" alt="image" src="https://github.com/user-attachments/assets/1aecfb93-91bb-42ec-a362-cd6977a947e1" />
+
+```python
+a = {"apple", "banana", "cherry"}
+b = {"google", "microsoft", "apple"}
+c = {"cherry", "micra", "bluebird"}
+
+myset = a - b - c
+
+print(myset)
+```
+<img width="1490" height="372" alt="image" src="https://github.com/user-attachments/assets/57051294-daf7-4c24-99d9-6e965486cedd" />
+<img width="1954" height="200" alt="image" src="https://github.com/user-attachments/assets/7f8fe3e2-61e0-483e-b0d6-dfcfab2fef4a" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+z = y.difference(x)
+
+print(z)
+```
+<img width="2076" height="378" alt="image" src="https://github.com/user-attachments/assets/6c1efc15-5bda-4549-adea-c9f7086a4831" />
