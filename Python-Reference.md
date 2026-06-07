@@ -6,6 +6,8 @@
 
 [Python List Methods](https://github.com/igheyas/PythonTutorial/wiki/Python-List-Array-Methods-Reference)
 
+[Python Set Methods](https://github.com/igheyas/PythonTutorial/wiki/Python-Set-Methods)
+
 [Reference Python Dictionary Methods](https://github.com/igheyas/PythonTutorial/wiki/Reference-Python-Dictionary-Methods)
 
 [Python File Methods](https://github.com/igheyas/PythonTutorial/wiki/Python-File-Methods)
