@@ -296,3 +296,13 @@ inOrderTraversal(root)
 <img width="2036" height="1246" alt="image" src="https://github.com/user-attachments/assets/988f4c87-6f44-469d-a7af-190e50744e41" />
 
 <img width="2038" height="594" alt="image" src="https://github.com/user-attachments/assets/b5b6e91a-cddc-4e87-ac16-a7668be84650" />
+
+```python
+def minValueNode(node):
+  current = node
+  while current.left is not None:
+    current = current.left
+  return current
+```
+
+<img width="1772" height="850" alt="image" src="https://github.com/user-attachments/assets/ff879046-4a28-44c3-9451-b138b9765182" />
