@@ -342,5 +342,9 @@ def delete(node, data):
 <img width="1726" height="928" alt="image" src="https://github.com/user-attachments/assets/ef8a0d40-b790-4e95-ad0d-9db61582fe1b" />
 <img width="1872" height="912" alt="image" src="https://github.com/user-attachments/assets/c86720ea-023d-49fa-8fc8-b5d095f3ecc4" />
 
+<img width="1460" height="764" alt="image" src="https://github.com/user-attachments/assets/c35eb69d-abb5-4ba3-9534-ca72a0f0cc9b" />
+<img width="1628" height="958" alt="image" src="https://github.com/user-attachments/assets/306e2245-c2f0-4e76-8ca0-289bd3f1394f" />
+<img width="1504" height="864" alt="image" src="https://github.com/user-attachments/assets/8f9892aa-cb3f-478f-ac25-e174d2b1907a" />
+<img width="1754" height="694" alt="image" src="https://github.com/user-attachments/assets/7f242506-3d5b-490e-aa35-f08c404797d8" />
 
 # Explanation of the delete function: End
