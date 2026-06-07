@@ -364,5 +364,12 @@ temp = minValueNode(node.right)
 # The logic of the delete function: Start
 <img width="1678" height="874" alt="image" src="https://github.com/user-attachments/assets/87cfc4c9-0a56-473f-b9f3-5072c31075e4" />
 <img width="1570" height="800" alt="image" src="https://github.com/user-attachments/assets/d4488adb-b06a-49e7-b459-5c35005169e2" />
+<img width="1558" height="812" alt="image" src="https://github.com/user-attachments/assets/27847fbe-6620-4d73-a296-deba64aac409" />
+<img width="1188" height="372" alt="image" src="https://github.com/user-attachments/assets/743872a7-1506-475d-9971-dd638b91198e" />
+<img width="1614" height="830" alt="image" src="https://github.com/user-attachments/assets/37738701-132d-4771-a32b-fd286caa421c" />
+<img width="1702" height="862" alt="image" src="https://github.com/user-attachments/assets/860acf2a-09cf-4a42-9781-45643528628d" />
+<img width="1724" height="918" alt="image" src="https://github.com/user-attachments/assets/52adad90-eec8-41ee-a662-c22f7eeb9fc6" />
+<img width="1512" height="594" alt="image" src="https://github.com/user-attachments/assets/575d8fce-b72f-4a8d-a392-8f66a7d74cbf" />
+<img width="1712" height="444" alt="image" src="https://github.com/user-attachments/assets/dfc76a8d-9496-48d7-977d-362a91d2f68c" />
 
 # The logic of the delete function: End
