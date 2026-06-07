@@ -307,6 +307,9 @@ def minValueNode(node):
 
 <img width="1772" height="850" alt="image" src="https://github.com/user-attachments/assets/ff879046-4a28-44c3-9451-b138b9765182" />
 
+<img width="1630" height="238" alt="image" src="https://github.com/user-attachments/assets/892c0fe1-95fb-427b-bbcb-a45c53dfd5ce" />
+
+
 # delete function: Start
 
 ```python
