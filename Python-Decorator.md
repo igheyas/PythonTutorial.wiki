@@ -16,9 +16,23 @@ print(myfunction())
 
 ```
 <img width="554" height="310" alt="image" src="https://github.com/user-attachments/assets/d0f24429-1b4b-45c7-aa66-12a41779a139" />
-bbbbbbbbbbbbbbbb
+
 <img width="1962" height="272" alt="image" src="https://github.com/user-attachments/assets/29055f9b-6bfc-4a27-b086-56a89a785485" />
-aaaaaaaaaaaaaaaaaaaaaa
+
+# Explanation of the above code: Start
+<img width="1636" height="786" alt="image" src="https://github.com/user-attachments/assets/3618725c-bc71-4945-8408-02e555df6eb2" />
+<img width="1676" height="736" alt="image" src="https://github.com/user-attachments/assets/4758cb1d-2659-449d-864f-292539630f99" />
+<img width="1534" height="578" alt="image" src="https://github.com/user-attachments/assets/a0842ffa-bb45-45da-a051-5f5ec1ca63d7" />
+<img width="1614" height="906" alt="image" src="https://github.com/user-attachments/assets/7734318b-080b-4bee-8bee-35811a8fdd90" />
+<img width="1552" height="836" alt="image" src="https://github.com/user-attachments/assets/3276ac47-8a49-49e2-b317-f7f64d3926c8" />
+<img width="1892" height="714" alt="image" src="https://github.com/user-attachments/assets/739902bb-8b13-4e42-831c-de91ad4eaa7b" />
+<img width="1566" height="592" alt="image" src="https://github.com/user-attachments/assets/5d996434-76b7-42d5-9eea-5a6f628c6e35" />
+<img width="1568" height="724" alt="image" src="https://github.com/user-attachments/assets/605db001-a94d-4d68-b9e0-daf88bf353d1" />
+<img width="1622" height="704" alt="image" src="https://github.com/user-attachments/assets/74486b95-a601-439d-a368-dfeb191da0f9" />
+
+<img width="1430" height="308" alt="image" src="https://github.com/user-attachments/assets/05ecae6f-9027-4db0-baca-a225b7a3534e" />
+
+# Explanation of the above code: End
 
 # Multiple Decorator Calls
 <img width="1558" height="320" alt="image" src="https://github.com/user-attachments/assets/16f29bdb-4d4a-4baa-88bc-be88a5dbf073" />
