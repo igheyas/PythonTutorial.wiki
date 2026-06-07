@@ -127,3 +127,73 @@ car["year"] = 2018
 print(x)
 ```
 <img width="2308" height="748" alt="image" src="https://github.com/user-attachments/assets/c91da793-8e9f-45c1-bf63-42334aaba20e" />
+
+# Python Dictionary keys() Method
+<img width="1456" height="530" alt="image" src="https://github.com/user-attachments/assets/48c4c252-55f4-43a3-b2d8-3c80dcac26be" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.keys()
+
+print(x)
+```
+
+<img width="2094" height="456" alt="image" src="https://github.com/user-attachments/assets/78d66a3e-83e8-4e1b-986b-73d3c1e4a396" />
+
+<img width="1702" height="1128" alt="image" src="https://github.com/user-attachments/assets/02b4167c-4bd8-4594-ae18-756e83ad1c03" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.keys()
+
+car["color"] = "white"
+
+print(x)
+
+```
+<img width="2066" height="476" alt="image" src="https://github.com/user-attachments/assets/5d1703ab-3f23-463c-835e-edf21b1af2cc" />
+
+# Python Dictionary pop() Method
+<img width="1542" height="508" alt="image" src="https://github.com/user-attachments/assets/45ccdabe-4c02-4cd0-a0f2-e8185f8bf96f" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+car.pop("model")
+
+print(car)
+
+```
+<img width="1834" height="464" alt="image" src="https://github.com/user-attachments/assets/9f934363-a9ac-49df-a61a-9d92b666834b" />
+<img width="1920" height="1150" alt="image" src="https://github.com/user-attachments/assets/2b984836-56f5-4077-bc2d-8a04c68cc972" />
+<img width="1150" height="358" alt="image" src="https://github.com/user-attachments/assets/c287d882-13fa-4ade-9443-e44ab11944aa" />
+
+```python
+car = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+
+x = car.pop("model")
+
+print(x)
+
+```
+<img width="1460" height="468" alt="image" src="https://github.com/user-attachments/assets/d6ad4203-cbe5-45bd-922c-52217865552e" />
+
+
