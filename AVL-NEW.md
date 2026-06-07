@@ -350,4 +350,19 @@ def delete(node, data):
 <img width="1504" height="864" alt="image" src="https://github.com/user-attachments/assets/8f9892aa-cb3f-478f-ac25-e174d2b1907a" />
 <img width="1754" height="694" alt="image" src="https://github.com/user-attachments/assets/7f242506-3d5b-490e-aa35-f08c404797d8" />
 
+```python
+temp = minValueNode(node.right)
+    node.data = temp.data
+    node.right = delete(node.right, temp.data)
+```
+
+<img width="2016" height="1080" alt="image" src="https://github.com/user-attachments/assets/2b270687-d7af-4162-ad01-01ce53f02d2c" />
+<img width="1824" height="734" alt="image" src="https://github.com/user-attachments/assets/3ffb93fd-f8fb-45f0-80d7-7efa9f587dbc" />
+
 # Explanation of the delete function: End
+
+# The logic of the delete function: Start
+<img width="1678" height="874" alt="image" src="https://github.com/user-attachments/assets/87cfc4c9-0a56-473f-b9f3-5072c31075e4" />
+<img width="1570" height="800" alt="image" src="https://github.com/user-attachments/assets/d4488adb-b06a-49e7-b459-5c35005169e2" />
+
+# The logic of the delete function: End
