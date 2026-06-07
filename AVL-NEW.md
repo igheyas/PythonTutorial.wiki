@@ -336,5 +336,6 @@ def delete(node, data):
 ```
 # Explanation of the delete node function: Start
 <img width="1824" height="806" alt="image" src="https://github.com/user-attachments/assets/1e52b7dc-19ed-498e-8c01-918cf15b8cf2" />
+<img width="1988" height="798" alt="image" src="https://github.com/user-attachments/assets/d1486d2d-4de7-4702-b78b-a09926f18591" />
 
 # Explanation of the delete function: End
