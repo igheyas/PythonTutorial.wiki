@@ -88,3 +88,42 @@ newdf = df1.append(df2)
 <img width="1668" height="612" alt="image" src="https://github.com/user-attachments/assets/ae4ce80b-a997-41a0-b506-650f1c0e4ddf" />
 <img width="1658" height="798" alt="image" src="https://github.com/user-attachments/assets/75db6f5c-b161-4ac1-9837-881caa6041a6" />
 <img width="2016" height="666" alt="image" src="https://github.com/user-attachments/assets/86c5a76d-869d-4994-abdd-ac5baeffb187" />
+
+# Pandas DataFrame assign() Method
+
+<img width="1434" height="528" alt="image" src="https://github.com/user-attachments/assets/6830817f-b12d-4960-869c-4f7a51aa77a5" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [16, 14, 10],
+  "qualified": [True, True, True]
+}
+df = pd.DataFrame(data)
+
+newdf = df.assign(name = ["Emil", "Tobias", "Linus"])
+```
+<img width="1838" height="624" alt="image" src="https://github.com/user-attachments/assets/ff3ea343-340b-42e3-905b-63fcf92f169f" />
+<img width="1742" height="1194" alt="image" src="https://github.com/user-attachments/assets/0569f078-f615-4851-8057-762730a6d6b1" />
+
+# Pandas DataFrame astype() Method
+
+<img width="1426" height="530" alt="image" src="https://github.com/user-attachments/assets/a65fa7b8-266c-478d-9889-f39eb716c05f" />
+
+```python
+import pandas as pd
+
+data = {
+  "Duration": [50, 40, 45],
+  "Pulse": [109, 117, 110],
+  "Calories": [409.1, 479.5, 340.8]
+}
+
+df = pd.DataFrame(data)
+
+newdf = df.astype('int64')
+```
+<img width="1822" height="598" alt="image" src="https://github.com/user-attachments/assets/73e73fab-1e27-47b0-b041-b493343714c1" />
+<img width="1992" height="1026" alt="image" src="https://github.com/user-attachments/assets/4c69fbb8-d074-4678-85a9-2823691243e5" />
+<img width="2002" height="990" alt="image" src="https://github.com/user-attachments/assets/f64fb69c-93d7-4b80-955f-2cb992f050dc" />
