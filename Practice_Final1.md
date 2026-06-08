@@ -7,9 +7,12 @@ a1=np.array([[[2,3,4],[5,6,7]],[[8,9,10],[11,12,13]]])
 a2=np.array([[[14,15,16],[17,18,19]],[[20,21,22],[23,24,25]]])
 ax=np.stack((a1,a2),axis=2)
 print(ax)
+print("the shape of a1",np.shape(a1))
+print("the shape of a2",np.shape(a2))
+print("the shape of ax",np.shape(ax))
 
 ```
-<img width="1352" height="738" alt="image" src="https://github.com/user-attachments/assets/5a047b3b-4af6-4c7a-87d2-982e5a542955" />
+<img width="1282" height="910" alt="image" src="https://github.com/user-attachments/assets/b1b2cf45-73e3-4485-b81b-bc99d580725d" />
 
 
 ```python
