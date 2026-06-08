@@ -552,6 +552,7 @@ inOrderTraversal(root)
 # Search for a Value in a BST
 <img width="2002" height="1006" alt="image" src="https://github.com/user-attachments/assets/a95e0c3a-6918-46c1-99f7-4d82885c5545" />
 <img width="804" height="354" alt="image" src="https://github.com/user-attachments/assets/6586ebb2-b69f-4f7e-a1f3-350549152f4c" />
+
 ```python
 def search(node, target):
   if node is None:
