@@ -571,3 +571,4 @@ if result:
 else:
   print("Value not found in the BST.")
 ```
+<img width="506" height="144" alt="image" src="https://github.com/user-attachments/assets/b194d7f2-2879-476e-9641-e2ba502c795f" />
