@@ -33,3 +33,58 @@ print(df.add(15))
 <img width="1786" height="600" alt="image" src="https://github.com/user-attachments/assets/775ceedf-3c6e-4fb5-abf0-17cd96450852" />
 <img width="2034" height="1328" alt="image" src="https://github.com/user-attachments/assets/8654bde4-08cf-4a58-b0ed-d257f6a1e80d" />
 <img width="666" height="276" alt="image" src="https://github.com/user-attachments/assets/8ab51eba-b076-421f-8b21-1d1071778d2f" />
+
+# Pandas DataFrame all() Method
+<img width="1344" height="508" alt="image" src="https://github.com/user-attachments/assets/05d1b5e5-2986-425b-b65f-920469676eb9" />
+
+```python
+import pandas as pd
+
+data = [[True, False, True], [True, True, True]]
+df = pd.DataFrame(data)
+
+print(df.all())
+```
+<img width="1504" height="442" alt="image" src="https://github.com/user-attachments/assets/86f5a187-d0b5-412e-a3c0-0d57757dcfd3" />
+<img width="1892" height="814" alt="image" src="https://github.com/user-attachments/assets/e47adf37-6906-4d26-b36d-97d1059c2909" />
+<img width="2028" height="1082" alt="image" src="https://github.com/user-attachments/assets/a4d2ea65-3bec-4bed-a5b0-1f9037d63b2d" />
+
+# Pandas DataFrame any() Method
+<img width="1346" height="540" alt="image" src="https://github.com/user-attachments/assets/ef420622-903d-44fe-9c36-98881150d3eb" />
+
+```python
+import pandas as pd
+
+data = [[True, False, True], [True, False, False]]
+df = pd.DataFrame(data)
+
+print(df.any())
+```
+<img width="1558" height="432" alt="image" src="https://github.com/user-attachments/assets/020b774b-6ba3-48b0-9b47-4e84abf63eb5" />
+<img width="1572" height="790" alt="image" src="https://github.com/user-attachments/assets/10ea19e1-8c2c-499e-a4af-9aaa999f1f95" />
+<img width="1954" height="834" alt="image" src="https://github.com/user-attachments/assets/582f8b57-6997-4ede-ba7b-8c9e0013376d" />
+
+# Pandas DataFrame append() Method
+<img width="1558" height="516" alt="image" src="https://github.com/user-attachments/assets/cbc3a5b7-a56f-4111-a2ac-ad9460f28ea8" />
+
+```python
+import pandas as pd
+
+data1 = {
+  "age": [16, 14, 10],
+  "qualified": [True, True, True]
+}
+df1 = pd.DataFrame(data1)
+
+data2 = {
+  "age": [55, 40],
+  "qualified": [True, False]
+}
+df2 = pd.DataFrame(data2)
+
+newdf = df1.append(df2)
+
+```
+<img width="1668" height="612" alt="image" src="https://github.com/user-attachments/assets/ae4ce80b-a997-41a0-b506-650f1c0e4ddf" />
+<img width="1658" height="798" alt="image" src="https://github.com/user-attachments/assets/75db6f5c-b161-4ac1-9837-881caa6041a6" />
+<img width="2016" height="666" alt="image" src="https://github.com/user-attachments/assets/86c5a76d-869d-4994-abdd-ac5baeffb187" />
