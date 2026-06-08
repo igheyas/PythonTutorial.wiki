@@ -228,6 +228,59 @@ print(px)
 <img width="1326" height="400" alt="image" src="https://github.com/user-attachments/assets/5c72cff2-02ba-460e-83f0-159d010d2dbf" />
 
 # Split Array: 2D
+```python
+import numpy as np
+a=np.array([[4,5,7,2],[10,11,12,13]])
+print("Array Dimension:",np.ndim(a))
+px=np.array_split(a,2,axis=2)
+print(px)
+```
+<img width="1950" height="892" alt="image" src="https://github.com/user-attachments/assets/9fed6784-536d-4ae7-8372-421f26ed54cb" />
+
+```python
+import numpy as np
+a=np.array([[4,5,7,2],[10,11,12,13]])
+print("Array Dimension:",np.ndim(a))
+px=np.dsplit(a,2)
+print(px)
+```
+<img width="1752" height="900" alt="image" src="https://github.com/user-attachments/assets/579ea6a5-80e0-4fb4-ae5c-3140c6ab89d7" />
+
+```python
+import numpy as np
+a=np.array([[4,5,7,2],[10,11,12,13]])
+print("Array Dimension:",np.ndim(a))
+px=np.array_split(a,2,axis=1)
+print(px)
+```
+<img width="1012" height="408" alt="image" src="https://github.com/user-attachments/assets/7c6afea0-0629-41b0-9125-b3ea3bc42440" />
+
+```python
+import numpy as np
+a=np.array([[4,5,7,2],[10,11,12,13]])
+print("Array Dimension:",np.ndim(a))
+px=np.hsplit(a,2)
+print(px)
+```
+<img width="1040" height="436" alt="image" src="https://github.com/user-attachments/assets/3cd61b9d-f7ea-4090-9530-3dc929669dae" />
+
+```python
+import numpy as np
+a=np.array([[4,5,7,2],[10,11,12,13]])
+print("Array Dimension:",np.ndim(a))
+px=np.array_split(a,2,axis=0)
+print(px)
+```
+<img width="1156" height="354" alt="image" src="https://github.com/user-attachments/assets/4c09d2bb-489d-4ab6-9683-fa7f2ba47bcd" />
+
+```python
+import numpy as np
+a=np.array([[4,5,7,2],[10,11,12,13]])
+print("Array Dimension:",np.ndim(a))
+px=np.vsplit(a,2)
+print(px)
+```
+<img width="1168" height="342" alt="image" src="https://github.com/user-attachments/assets/04591b30-e883-422d-a0d9-b09a193370df" />
 
 # Split Array: 1D
 ```python
