@@ -171,3 +171,24 @@ ax=np.vstack((a1,a2))
 print(ax)
 ```
 <img width="694" height="390" alt="image" src="https://github.com/user-attachments/assets/41d0fe4f-5890-4cd8-b9c5-045643a378bb" />
+
+# Split Array:
+
+```python
+import numpy as np
+a=np.array([[[4,5,7,2],[8,9,10,18]],[[11,12,13,19],[14,15,16,17]]])
+print("Array Dimension:",np.ndim(a))
+px=np.array_split(a,2,axis=2)
+print(px)
+```
+<img width="1396" height="634" alt="image" src="https://github.com/user-attachments/assets/1a49ee86-0d21-42c4-b772-6c08c718f15c" />
+
+```python
+import numpy as np
+a=np.array([[[4,5,7,2],[8,9,10,18]],[[11,12,13,19],[14,15,16,17]]])
+print("Array Dimension:",np.ndim(a))
+px=np.dsplit(a,2)
+print(px)
+```
+<img width="1592" height="646" alt="image" src="https://github.com/user-attachments/assets/e66eecbc-c5bf-4a36-bf98-ac94285fb96e" />
+
