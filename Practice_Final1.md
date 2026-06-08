@@ -488,3 +488,6 @@ for letter in letters:
 inOrderTraversal(root)
 
 ```
+
+# Time Complexity for AVL Trees
+<img width="2014" height="376" alt="image" src="https://github.com/user-attachments/assets/8bff22c8-3d53-4fb8-a819-1953d20c2c42" />
