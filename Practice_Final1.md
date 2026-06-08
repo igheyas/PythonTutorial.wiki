@@ -172,8 +172,7 @@ print(ax)
 ```
 <img width="694" height="390" alt="image" src="https://github.com/user-attachments/assets/41d0fe4f-5890-4cd8-b9c5-045643a378bb" />
 
-# Split Array:
-
+# Split Array:3D
 ```python
 import numpy as np
 a=np.array([[[4,5,7,2],[8,9,10,18]],[[11,12,13,19],[14,15,16,17]]])
@@ -192,3 +191,40 @@ print(px)
 ```
 <img width="1592" height="646" alt="image" src="https://github.com/user-attachments/assets/e66eecbc-c5bf-4a36-bf98-ac94285fb96e" />
 
+```python
+import numpy as np
+a=np.array([[[4,5,7,2],[8,9,10,18]],[[11,12,13,19],[14,15,16,17]]])
+print("Array Dimension:",np.ndim(a))
+px=np.array_split(a,2,axis=1)
+print(px)
+```
+<img width="1340" height="510" alt="image" src="https://github.com/user-attachments/assets/a3cbfe38-124f-4e36-a67b-a27368687f16" />
+
+```python
+import numpy as np
+a=np.array([[[4,5,7,2],[8,9,10,18]],[[11,12,13,19],[14,15,16,17]]])
+print("Array Dimension:",np.ndim(a))
+px=np.hsplit(a,2)
+print(px)
+```
+<img width="1408" height="476" alt="image" src="https://github.com/user-attachments/assets/0220f087-92ee-4914-9473-95cc05156d2e" />
+
+```python
+import numpy as np
+a=np.array([[[4,5,7,2],[8,9,10,18]],[[11,12,13,19],[14,15,16,17]]])
+print("Array Dimension:",np.ndim(a))
+px=np.array_split(a,2,axis=0)
+print(px)
+```
+<img width="1410" height="434" alt="image" src="https://github.com/user-attachments/assets/6d934500-fed1-46cc-b866-e1d9f13596a7" />
+
+```python
+import numpy as np
+a=np.array([[[4,5,7,2],[8,9,10,18]],[[11,12,13,19],[14,15,16,17]]])
+print("Array Dimension:",np.ndim(a))
+px=np.vsplit(a,2)
+print(px)
+```
+<img width="1326" height="400" alt="image" src="https://github.com/user-attachments/assets/5c72cff2-02ba-460e-83f0-159d010d2dbf" />
+
+# Split Array: 2D
