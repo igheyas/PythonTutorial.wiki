@@ -548,3 +548,25 @@ node19.left = node18
 inOrderTraversal(root)
 ```
 <img width="812" height="272" alt="image" src="https://github.com/user-attachments/assets/81238554-b295-4c80-83ae-a72418dc3754" />
+
+# Search for a Value in a BST
+<img width="2002" height="1006" alt="image" src="https://github.com/user-attachments/assets/a95e0c3a-6918-46c1-99f7-4d82885c5545" />
+<img width="804" height="354" alt="image" src="https://github.com/user-attachments/assets/6586ebb2-b69f-4f7e-a1f3-350549152f4c" />
+```python
+def search(node, target):
+  if node is None:
+    return None
+  elif node.data == target:
+    return node
+  elif target < node.data:
+    return search(node.left, target)
+  else:
+    return search(node.right, target)
+
+# Search for a value
+result = search(root, 13)
+if result:
+  print(f"Found the node with value: {result.data}")
+else:
+  print("Value not found in the BST.")
+```
