@@ -440,3 +440,51 @@ inOrderTraversal(root)
 <img width="656" height="270" alt="image" src="https://github.com/user-attachments/assets/f499a6e9-d6c9-4416-8ca1-dfd6d53b6313" />
 
 # AVL Delete Node Implementation
+
+```python
+def minValueNode(node):
+  current = node
+  while current.left is not None:
+    current = current.left
+  return current
+
+def delete(node, data):
+  if not node:
+    return node
+
+  if data < node.data:
+    node.left = delete(node.left, data)
+  elif data > node.data:
+    node.right = delete(node.right, data)
+  else:
+    if node.left is None:
+      temp = node.right
+      node = None
+      return temp
+    elif node.right is None:
+      temp = node.left
+      node = None
+      return temp
+
+    temp = minValueNode(node.right)
+    node.data = temp.data
+    node.right = delete(node.right, temp.data)
+
+  return node
+
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+
+# Inserting nodes
+root = None
+letters = ['C', 'B', 'E', 'A', 'D', 'H', 'G', 'F']
+for letter in letters:
+  root = insert(root, letter)
+
+inOrderTraversal(root)
+
+```
