@@ -115,3 +115,59 @@ ax=np.vstack((a1,a2))
 print(ax)
 ```
 <img width="1014" height="438" alt="image" src="https://github.com/user-attachments/assets/ca893558-3018-426a-b1db-9baa7cfc6d5f" />
+
+# Stacking: 1D
+
+```python
+import numpy as np
+a1=np.array([2,3,4])
+a2=np.array([11,12,13])
+ax=np.stack((a1,a2),axis=2)
+print(ax)
+```
+<img width="1908" height="908" alt="image" src="https://github.com/user-attachments/assets/89f012e0-9386-4a48-86d7-2a825e8191ba" />
+
+```python
+import numpy as np
+a1=np.array([2,3,4])
+a2=np.array([11,12,13])
+ax=np.dstack((a1,a2))
+print(ax)
+```
+<img width="656" height="422" alt="image" src="https://github.com/user-attachments/assets/087f023c-478c-4130-bf27-d3721f87416a" />
+
+```python
+import numpy as np
+a1=np.array([2,3,4])
+a2=np.array([11,12,13])
+ax=np.stack((a1,a2),axis=1)
+print(ax)
+```
+<img width="738" height="418" alt="image" src="https://github.com/user-attachments/assets/10881cb4-97e5-4ef2-97a7-4d10fee279bd" />
+
+```python
+import numpy as np
+a1=np.array([2,3,4])
+a2=np.array([11,12,13])
+ax=np.hstack((a1,a2))
+print(ax)
+```
+<img width="766" height="364" alt="image" src="https://github.com/user-attachments/assets/c58a678b-c479-42a1-b98a-69648360d039" />
+
+```python
+import numpy as np
+a1=np.array([2,3,4])
+a2=np.array([11,12,13])
+ax=np.stack((a1,a2),axis=0)
+print(ax)
+```
+<img width="740" height="390" alt="image" src="https://github.com/user-attachments/assets/6c897615-eae8-4a13-9e6b-495431f142fc" />
+
+```python
+import numpy as np
+a1=np.array([2,3,4])
+a2=np.array([11,12,13])
+ax=np.vstack((a1,a2))
+print(ax)
+```
+<img width="694" height="390" alt="image" src="https://github.com/user-attachments/assets/41d0fe4f-5890-4cd8-b9c5-045643a378bb" />
