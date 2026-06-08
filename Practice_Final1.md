@@ -339,3 +339,104 @@ px=np.vsplit(a,2)
 print(px)
 ```
 <img width="1810" height="898" alt="image" src="https://github.com/user-attachments/assets/87e8e5b7-5f70-41a8-97cc-1af423452f7a" />
+
+# Python AVL Trees
+<img width="2098" height="698" alt="image" src="https://github.com/user-attachments/assets/828fe5ab-9460-4f50-b3c0-762efdf54a70" />
+<img width="2014" height="442" alt="image" src="https://github.com/user-attachments/assets/8b7ef436-d910-41a6-8d18-a89ecc6bfbc8" />
+<img width="2068" height="1028" alt="image" src="https://github.com/user-attachments/assets/f32145b4-7d34-41fb-aa51-3fcfefe8d5ee" />
+<img width="2028" height="1012" alt="image" src="https://github.com/user-attachments/assets/5ddd89db-2966-4fbb-a5b7-e93bd04f7070" />
+<img width="1966" height="410" alt="image" src="https://github.com/user-attachments/assets/d3d37c21-f9c9-4814-8fee-ea9700690329" />
+
+# AVL Tree Implementation in Python
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+    self.height = 1
+
+def getHeight(node):
+  if not node:
+    return 0
+  return node.height
+
+def getBalance(node):
+  if not node:
+    return 0
+  return getHeight(node.left) - getHeight(node.right)
+
+def rightRotate(y):
+  print('Rotate right on node',y.data)
+  x = y.left
+  T2 = x.right
+  x.right = y
+  y.left = T2
+  y.height = 1 + max(getHeight(y.left), getHeight(y.right))
+  x.height = 1 + max(getHeight(x.left), getHeight(x.right))
+  return x
+
+def leftRotate(x):
+  print('Rotate left on node',x.data)
+  y = x.right
+  T2 = y.left
+  y.left = x
+  x.right = T2
+  x.height = 1 + max(getHeight(x.left), getHeight(x.right))
+  y.height = 1 + max(getHeight(y.left), getHeight(y.right))
+  return y
+
+def insert(node, data):
+  if not node:
+    return TreeNode(data)
+
+  if data < node.data:
+    node.left = insert(node.left, data)
+  elif data > node.data:
+    node.right = insert(node.right, data)
+
+  # Update the balance factor and balance the tree
+  node.height = 1 + max(getHeight(node.left), getHeight(node.right))
+  balance = getBalance(node)
+
+  # Balancing the tree
+  # Left Left
+  if balance > 1 and getBalance(node.left) >= 0:
+    return rightRotate(node)
+
+  # Left Right
+  if balance > 1 and getBalance(node.left) < 0:
+    node.left = leftRotate(node.left)
+    return rightRotate(node)
+
+  # Right Right
+  if balance < -1 and getBalance(node.right) <= 0:
+    return leftRotate(node)
+
+  # Right Left
+  if balance < -1 and getBalance(node.right) > 0:
+    node.right = rightRotate(node.right)
+    return leftRotate(node)
+
+  return node
+
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+
+# Inserting nodes
+root = None
+letters = ['C', 'B', 'E', 'A', 'D', 'H', 'G', 'F']
+for letter in letters:
+  root = insert(root, letter)
+
+inOrderTraversal(root)
+
+```
+<img width="656" height="270" alt="image" src="https://github.com/user-attachments/assets/f499a6e9-d6c9-4416-8ca1-dfd6d53b6313" />
+
+# AVL Delete Node Implementation
