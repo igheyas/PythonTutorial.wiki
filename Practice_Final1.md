@@ -34,9 +34,12 @@ a1=np.array([[[2,3,4],[5,6,7]],[[8,9,10],[11,12,13]]])
 a2=np.array([[[14,15,16],[17,18,19]],[[20,21,22],[23,24,25]]])
 ax=np.stack((a1,a2),axis=1)
 print(ax)
-
+print("The shape of a1:",np.shape(a1))
+print("The shape of a2:",np.shape(a2))
+print("The shape of ax:",np.shape(ax))
 ```
-<img width="1328" height="728" alt="image" src="https://github.com/user-attachments/assets/6e6f76b8-f4d3-4373-8549-79edb23df34f" />
+<img width="1382" height="914" alt="image" src="https://github.com/user-attachments/assets/6ef616da-f08a-4aa8-b083-dd39238e3a86" />
+
 
 ```python
 import numpy as np
