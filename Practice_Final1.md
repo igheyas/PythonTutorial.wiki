@@ -633,3 +633,80 @@ else:
     print(f"Path taken: {path}")
 ```
 <img width="1172" height="324" alt="image" src="https://github.com/user-attachments/assets/75f82c8f-dec1-46ca-ae93-22aa99d9b4aa" />
+
+# Insert a Node in a BST
+<img width="1974" height="950" alt="image" src="https://github.com/user-attachments/assets/f4403b76-bf62-4f60-8f64-ca2344e214c7" />
+<img width="658" height="220" alt="image" src="https://github.com/user-attachments/assets/234d9224-163c-4aac-8ffe-171f63a06962" />
+
+```python
+def insert(node, data):
+  if node is None:
+    return TreeNode(data)
+  else:
+    if data < node.data:
+      node.left = insert(node.left, data)
+    elif data > node.data:
+      node.right = insert(node.right, data)
+  return node
+
+# Inserting new value into the BST
+insert(root, 10)
+```
+<img width="674" height="204" alt="image" src="https://github.com/user-attachments/assets/df74f1a9-4af3-476a-8388-1e591c967094" />
+
+# Find The Lowest Value in a BST Subtree
+<img width="2024" height="940" alt="image" src="https://github.com/user-attachments/assets/3045d58f-0213-4fe1-962a-4a24449a0d72" />
+
+```python
+def minValueNode(node):
+  current = node
+  while current.left is not None:
+    current = current.left
+  return current
+
+# Find Lowest
+print("\nLowest value:",minValueNode(root).data)
+```
+<img width="498" height="154" alt="image" src="https://github.com/user-attachments/assets/0b77d1d2-375d-4174-a7a3-70c71ec37b00" />
+<img width="1814" height="166" alt="image" src="https://github.com/user-attachments/assets/7bcde4da-f840-48aa-b4e0-d955fbfee48c" />
+
+# Delete a Node in a BST
+<img width="2028" height="1148" alt="image" src="https://github.com/user-attachments/assets/ffb7a498-bda2-4225-bd05-bcc3e1003cfe" />
+
+```python
+def delete(node, data):
+  if not node:
+    return None
+
+  if data < node.data:
+    node.left = delete(node.left, data)
+  elif data > node.data:
+    node.right = delete(node.right, data)
+  else:
+    # Node with only one child or no child
+    if not node.left:
+      temp = node.right
+      node = None
+      return temp
+    elif not node.right:
+      temp = node.left
+      node = None
+      return temp
+
+    # Node with two children, get the in-order successor
+    node.data = minValueNode(node.right).data
+    node.right = delete(node.right, node.data)
+
+  return node
+
+# Delete node 15
+delete(root,15)
+
+```
+<img width="566" height="174" alt="image" src="https://github.com/user-attachments/assets/2bf19aeb-49a2-4bd5-83ba-90fe29cee350" />
+
+# Complexity of BST
+<img width="1816" height="754" alt="image" src="https://github.com/user-attachments/assets/1c00babe-5992-45de-b686-34526dd7b6d0" />
+<img width="1978" height="374" alt="image" src="https://github.com/user-attachments/assets/2fb388af-2208-4c32-88e7-c05af012fbfd" />
+<img width="2004" height="494" alt="image" src="https://github.com/user-attachments/assets/7fa3ec33-cccf-42ee-b82c-9bb96795a853" />
+<img width="1726" height="202" alt="image" src="https://github.com/user-attachments/assets/c966eae1-a0a3-4fd2-86b4-eadda2b41f8a" />
