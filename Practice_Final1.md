@@ -21,8 +21,12 @@ a1=np.array([[[2,3,4],[5,6,7]],[[8,9,10],[11,12,13]]])
 a2=np.array([[[14,15,16],[17,18,19]],[[20,21,22],[23,24,25]]])
 ax=np.dstack((a1,a2))
 print(ax)
+print("The shape of a1:",np.shape(a1))
+print("The shape of a2:",np.shape(a2))
+print("The shape of ax:",np.shape(ax))
 ```
-<img width="1294" height="434" alt="image" src="https://github.com/user-attachments/assets/21a1884c-c6e5-4ea5-83ee-ac5e3356150d" />
+<img width="1228" height="654" alt="image" src="https://github.com/user-attachments/assets/d4f553ec-fc6c-49a2-baaa-d34b72547701" />
+
 
 ```python
 import numpy as np
