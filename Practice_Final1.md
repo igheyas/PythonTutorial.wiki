@@ -59,3 +59,59 @@ print(ax)
 ```
 <img width="1294" height="656" alt="image" src="https://github.com/user-attachments/assets/25874a79-0612-4599-b342-5ad38d4953cf" />
 
+# Stacking: 2D
+
+```python
+import numpy as np
+a1=np.array([[2,3,4],[7,5,6]])
+a2=np.array([[11,12,13],[14,15,16]])
+ax=np.stack((a1,a2),axis=2)
+print(ax)
+```
+<img width="858" height="550" alt="image" src="https://github.com/user-attachments/assets/2a466b83-955e-4d13-a7ac-856ffd037204" />
+
+```python
+import numpy as np
+a1=np.array([[2,3,4],[7,5,6]])
+a2=np.array([[11,12,13],[14,15,16]])
+ax=np.dstack((a1,a2))
+print(ax)
+```
+<img width="894" height="546" alt="image" src="https://github.com/user-attachments/assets/92673a78-522e-44a2-b9cd-9ad96e464a39" />
+
+```python
+import numpy as np
+a1=np.array([[2,3,4],[7,5,6]])
+a2=np.array([[11,12,13],[14,15,16]])
+ax=np.stack((a1,a2),axis=1)
+print(ax)
+```
+<img width="832" height="496" alt="image" src="https://github.com/user-attachments/assets/a10af986-54d0-44b4-b02b-aec0c46bb0f2" />
+
+```python
+import numpy as np
+a1=np.array([[2,3,4],[7,5,6]])
+a2=np.array([[11,12,13],[14,15,16]])
+ax=np.hstack((a1,a2))
+print(ax)
+```
+
+<img width="876" height="396" alt="image" src="https://github.com/user-attachments/assets/37fc3bba-4a66-413c-bf53-565b525f5014" />
+
+```python
+import numpy as np
+a1=np.array([[2,3,4],[7,5,6]])
+a2=np.array([[11,12,13],[14,15,16]])
+ax=np.stack((a1,a2),axis=0)
+print(ax)
+```
+<img width="1068" height="498" alt="image" src="https://github.com/user-attachments/assets/36d25ab9-60a7-4a3b-89f6-ff42f58d3a78" />
+
+```python
+import numpy as np
+a1=np.array([[2,3,4],[7,5,6]])
+a2=np.array([[11,12,13],[14,15,16]])
+ax=np.vstack((a1,a2))
+print(ax)
+```
+<img width="1014" height="438" alt="image" src="https://github.com/user-attachments/assets/ca893558-3018-426a-b1db-9baa7cfc6d5f" />
