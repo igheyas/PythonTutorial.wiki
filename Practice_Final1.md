@@ -750,3 +750,56 @@ print("root.right.left.data:", root.right.left.data)
 <img width="1198" height="1170" alt="image" src="https://github.com/user-attachments/assets/3e91de2d-8a01-4f77-bad3-969431dbbe7c" />
 <img width="1948" height="832" alt="image" src="https://github.com/user-attachments/assets/d4b631a3-bd8f-4150-aa35-b6bea95c2c82" />
 <img width="1974" height="1110" alt="image" src="https://github.com/user-attachments/assets/f655e224-2274-4c7a-9440-bec47a0e0581" />
+<img width="1968" height="992" alt="image" src="https://github.com/user-attachments/assets/6a8dd9e1-ffb4-4c95-8b49-91c8f7c23aa7" />
+<img width="2046" height="716" alt="image" src="https://github.com/user-attachments/assets/00ab8826-d2cd-4939-998a-3ad1c7268100" />
+
+```python
+def preOrderTraversal(node):
+  if node is None:
+    return
+  print(node.data, end=", ")
+  preOrderTraversal(node.left)
+  preOrderTraversal(node.right)
+```
+<img width="1830" height="1096" alt="image" src="https://github.com/user-attachments/assets/62495eca-e7b5-44d0-b9db-a8846b920481" />
+<img width="2014" height="1224" alt="image" src="https://github.com/user-attachments/assets/7f1df881-871f-44c0-896e-6f6cf5904cfd" />
+
+# Full Code: Pre-Order Traversal
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+
+def preOrderTraversal(node):
+  if node is None:
+    return
+  print(node.data, end=", ")
+  preOrderTraversal(node.left)
+  preOrderTraversal(node.right)
+
+root = TreeNode('R')
+nodeA = TreeNode('A')
+nodeB = TreeNode('B')
+nodeC = TreeNode('C')
+nodeD = TreeNode('D')
+nodeE = TreeNode('E')
+nodeF = TreeNode('F')
+nodeG = TreeNode('G')
+
+root.left = nodeA
+root.right = nodeB
+
+nodeA.left = nodeC
+nodeA.right = nodeD
+
+nodeB.left = nodeE
+nodeB.right = nodeF
+
+nodeF.left = nodeG
+
+# Traverse
+preOrderTraversal(root)
+
+```
