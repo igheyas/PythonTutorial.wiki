@@ -242,7 +242,21 @@ traverseAndPrint(node1)
 ```
 <img width="676" height="274" alt="image" src="https://github.com/user-attachments/assets/353c8ffd-bec9-4fb0-a764-6bfc76e0fab7" />
 <img width="1854" height="126" alt="image" src="https://github.com/user-attachments/assets/bafa38c9-2e29-4307-93e5-4beff6d039c9" />
+# Explanation: for _in range()-part: start
+<img width="1698" height="556" alt="image" src="https://github.com/user-attachments/assets/fda5c835-cdae-4a1e-9497-6027651a84dc" />
+<img width="1656" height="666" alt="image" src="https://github.com/user-attachments/assets/a78c8420-7ef4-49d9-abe9-99e837ac80bd" />
+<img width="1580" height="968" alt="image" src="https://github.com/user-attachments/assets/29133dbb-8b02-4aa9-b0b1-b27fbb46defa" />
+<img width="1814" height="788" alt="image" src="https://github.com/user-attachments/assets/ebd42fef-13a1-44cc-9200-23b6fc9e9ec4" />
+<img width="1654" height="1076" alt="image" src="https://github.com/user-attachments/assets/1bfdfde2-0ba8-42e8-bae1-df93fd788c78" />
+<img width="1594" height="972" alt="image" src="https://github.com/user-attachments/assets/123b892b-af60-4a8d-817c-693f3a5a45eb" />
+<img width="1612" height="890" alt="image" src="https://github.com/user-attachments/assets/23db14e5-a6d8-4930-9f3e-e38ea0aa5f0b" />
+<img width="1632" height="922" alt="image" src="https://github.com/user-attachments/assets/5421b31b-2871-4a4c-b9b2-93a2c0d4154e" />
+<img width="1660" height="746" alt="image" src="https://github.com/user-attachments/assets/726f8ebf-ae66-41d4-b212-c128f32c4c22" />
+<img width="1562" height="1126" alt="image" src="https://github.com/user-attachments/assets/6a35531f-f768-46cc-b655-bc2bb9b9e8c2" />
+<img width="1636" height="926" alt="image" src="https://github.com/user-attachments/assets/5bfd6479-4ac3-48ef-af31-6e7cd92ef935" />
+<img width="1654" height="730" alt="image" src="https://github.com/user-attachments/assets/dfc53181-511b-4c4d-90f6-577fdd531e65" />
 
+#Explanation: for _in range()-part: End
 # Explanation of the above code: Teacher: CP
 
 <img width="1622" height="674" alt="image" src="https://github.com/user-attachments/assets/a2652214-51a0-422f-97a4-5564683729bc" />
