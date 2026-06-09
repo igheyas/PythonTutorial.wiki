@@ -915,3 +915,52 @@ postOrderTraversal(root)
 <img width="1614" height="834" alt="image" src="https://github.com/user-attachments/assets/06329aa2-78e2-4465-8ba4-2d3a66e3ed5d" />
 <img width="1996" height="656" alt="image" src="https://github.com/user-attachments/assets/ec7cc485-bd67-42e1-90bd-391fb3f37ba8" />
 <img width="1958" height="570" alt="image" src="https://github.com/user-attachments/assets/3482e6d0-e322-430b-8b8e-64c0b1311afd" />
+
+# Python Lists and Arrays
+<img width="1634" height="1152" alt="image" src="https://github.com/user-attachments/assets/e45a7f12-0312-4ffd-828d-265fc6666fdf" />
+
+```python
+# Empty list
+x = []
+
+# List with initial values
+y = [1, 2, 3, 4, 5]
+
+# List with mixed types
+z = [1, "hello", 3.14, True]
+
+print(x)
+print(y)
+print(z)
+```
+<img width="1856" height="522" alt="image" src="https://github.com/user-attachments/assets/7bea1760-ba0a-4c8b-a5ab-a03da869bf9c" />
+
+# List Methods
+<img width="1868" height="396" alt="image" src="https://github.com/user-attachments/assets/c8b8475c-2ffa-4d7d-bcff-ca534d6ddb76" />
+
+```python
+x = [9, 12, 7, 4, 11]
+
+# Add element:
+x.append(8)
+
+# Sort list ascending:
+x.sort()
+
+print(x)
+```
+<img width="1950" height="402" alt="image" src="https://github.com/user-attachments/assets/81b3b604-2a89-465c-8af4-623f6dce27e8" />
+<img width="1428" height="580" alt="image" src="https://github.com/user-attachments/assets/cd3ae2bb-8263-430d-b3b4-40ab8083666f" />
+
+```python
+my_array = [7, 12, 9, 4, 11, 8]
+minVal = my_array[0]
+
+for i in my_array:
+  if i < minVal:
+    minVal = i
+
+print('Lowest value:', minVal)
+```
+<img width="1598" height="452" alt="image" src="https://github.com/user-attachments/assets/aec3a798-1b0b-497e-95ce-e4f854de6f78" />
+
