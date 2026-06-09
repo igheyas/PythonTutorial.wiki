@@ -1389,3 +1389,55 @@ traverseAndPrint(node1)
 <img width="1960" height="1022" alt="image" src="https://github.com/user-attachments/assets/057b271d-2d40-41b7-862f-2bfcd6f9295a" />
 
 <img width="1228" height="234" alt="image" src="https://github.com/user-attachments/assets/f51bd20c-c63b-4010-8dbe-bfdf2f857c23" />
+
+```python
+class Node:
+  def __init__(self, data):
+    self.data = data
+    self.next = None
+
+def traverseAndPrint(head):
+  currentNode = head
+  while currentNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.next
+  print("null")
+
+def insertNodeAtPosition(head, newNode, position):
+  if position == 1:
+    newNode.next = head
+    return newNode
+
+  currentNode = head
+  for _ in range(position - 2):
+    if currentNode.next is None:
+      break
+    currentNode = currentNode.next
+
+  newNode.next = currentNode.next
+  currentNode.next = newNode
+  return head
+
+node1 = Node(7)
+node2 = Node(3)
+node3 = Node(2)
+node4 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+
+print("Original list:")
+traverseAndPrint(node1)
+
+# Insert a new node with value 97 at position 2
+newNode = Node(97)
+node1 = insertNodeAtPosition(node1, newNode, 2)
+
+print("\nAfter insertion:")
+traverseAndPrint(node1)
+```
+<img width="850" height="410" alt="image" src="https://github.com/user-attachments/assets/f2bf1cae-0530-4ffd-a36f-69a8301a7ad6" />
+<img width="1976" height="202" alt="image" src="https://github.com/user-attachments/assets/8de8dcd1-6003-470a-9628-da096e9dccfd" />
+# Time Complexity of Linked Lists Operations
+<img width="1938" height="970" alt="image" src="https://github.com/user-attachments/assets/0244ae47-ef44-47fd-b951-dda48da4e85b" />
