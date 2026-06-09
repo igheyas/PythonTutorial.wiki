@@ -870,6 +870,7 @@ def postOrderTraversal(node):
 <img width="1870" height="1034" alt="image" src="https://github.com/user-attachments/assets/c35d2da8-952d-4095-8b9f-d45eb839e5b8" />
 <img width="1676" height="1168" alt="image" src="https://github.com/user-attachments/assets/689d23d3-a3d5-4526-a92b-54c87e7a65ca" />
 # Full code: Post Order Traversal
+
 ```python
 class TreeNode:
   def __init__(self, data):
