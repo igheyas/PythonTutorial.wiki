@@ -378,6 +378,20 @@ This distinction is absolutely central to understanding linked lists and DSA.
 
 # End of node insertion code
 
+# Explanation of last two lines: start
+<img width="1694" height="932" alt="image" src="https://github.com/user-attachments/assets/1b0efb6a-5e57-4b83-9900-ba3d7538f7e8" />
+<img width="1560" height="1100" alt="image" src="https://github.com/user-attachments/assets/ce3feb1d-73e9-4a3d-91ce-c9b79da06f41" />
+<img width="1514" height="1020" alt="image" src="https://github.com/user-attachments/assets/589c912b-1497-4fa9-9db1-383c8b67cf69" />
+<img width="1586" height="964" alt="image" src="https://github.com/user-attachments/assets/15424dc5-d8a8-4c90-9691-a6eb9b5d60d3" />
+<img width="1394" height="1096" alt="image" src="https://github.com/user-attachments/assets/6c25c5f5-477d-408e-8905-9c7f3524192e" />
+<img width="1592" height="686" alt="image" src="https://github.com/user-attachments/assets/22f1964a-38e2-47ce-ad71-b19ee0969056" />
+<img width="1532" height="1030" alt="image" src="https://github.com/user-attachments/assets/dadc3a70-df1c-4d9f-a543-1d7a92f6d26e" />
+<img width="1662" height="778" alt="image" src="https://github.com/user-attachments/assets/913468a7-8aaf-4530-bd80-3f0c09440d01" />
+<img width="1520" height="968" alt="image" src="https://github.com/user-attachments/assets/20a324e7-d5ec-4b1e-9732-4a4b19fe6efa" />
+<img width="1680" height="1080" alt="image" src="https://github.com/user-attachments/assets/97ca32e4-71a8-4958-8d9b-bc5acc9a8b2c" />
+
+# Explanation of last two lines: End
+
 # Time Complexity of Linked Lists Operations
 
 <img width="1924" height="816" alt="image" src="https://github.com/user-attachments/assets/de12c952-5ee3-49b6-9584-9ac85830e3c1" />
