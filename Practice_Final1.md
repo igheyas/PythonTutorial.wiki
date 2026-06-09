@@ -1333,5 +1333,58 @@ print("The lowest value in the linked list is:", findLowestValue(node1))
 <img width="1238" height="256" alt="image" src="https://github.com/user-attachments/assets/cdf0dabd-0ea5-457e-a6e9-bc0e14fa15b1" />
 
 ```python
+class Node:
+  def __init__(self, data):
+    self.data = data
+    self.next = None
+
+def traverseAndPrint(head):
+  currentNode = head
+  while currentNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.next
+  print("null")
+
+def deleteSpecificNode(head, nodeToDelete):
+  if head == nodeToDelete:
+    return head.next
+
+  currentNode = head
+  while currentNode.next and currentNode.next != nodeToDelete:
+    currentNode = currentNode.next
+
+  if currentNode.next is None:
+    return head
+
+  currentNode.next = currentNode.next.next
+
+  return head
+
+node1 = Node(7)
+node2 = Node(11)
+node3 = Node(3)
+node4 = Node(2)
+node5 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node5
+
+print("Before deletion:")
+traverseAndPrint(node1)
+
+# Delete node4
+node1 = deleteSpecificNode(node1, node4)
+
+print("\nAfter deletion:")
+traverseAndPrint(node1)
 
 ```
+<img width="996" height="408" alt="image" src="https://github.com/user-attachments/assets/65ec585c-9b29-4091-b09d-7cc4812d9f66" />
+
+<img width="1916" height="186" alt="image" src="https://github.com/user-attachments/assets/3e397893-4ee9-4305-b072-2b57df31ad50" />
+
+# Insert a Node in a Linked List
+<img width="1960" height="1022" alt="image" src="https://github.com/user-attachments/assets/057b271d-2d40-41b7-862f-2bfcd6f9295a" />
+
