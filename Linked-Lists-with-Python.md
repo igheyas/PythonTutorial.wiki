@@ -391,7 +391,18 @@ This distinction is absolutely central to understanding linked lists and DSA.
 <img width="1680" height="1080" alt="image" src="https://github.com/user-attachments/assets/97ca32e4-71a8-4958-8d9b-bc5acc9a8b2c" />
 
 # Explanation of last two lines: End
+# Explanation of not returning whole linked list: start
+<img width="1794" height="598" alt="image" src="https://github.com/user-attachments/assets/f7e7442f-cc55-433a-abdc-7ce33d6a33f2" />
+<img width="1814" height="1092" alt="image" src="https://github.com/user-attachments/assets/69ef63cb-c709-497c-a0d1-2b05fd2223f9" />
+<img width="1836" height="1078" alt="image" src="https://github.com/user-attachments/assets/14b8e175-e1d5-4f80-ba2c-585dd088f0b0" />
+<img width="1720" height="434" alt="image" src="https://github.com/user-attachments/assets/f468dbf4-549c-436b-96ae-3a9aff67c979" />
+<img width="1674" height="1202" alt="image" src="https://github.com/user-attachments/assets/eb24ca07-063c-408f-8ab7-488455b53419" />
+<img width="1430" height="486" alt="image" src="https://github.com/user-attachments/assets/0641eb58-9317-4b9c-8e19-d439ca91fd1a" />
+<img width="1760" height="762" alt="image" src="https://github.com/user-attachments/assets/a1510075-abd3-44d7-8253-35df446e6469" />
+<img width="1674" height="774" alt="image" src="https://github.com/user-attachments/assets/f445042e-b63d-4f96-ab88-ee2233e8bb31" />
+<img width="1644" height="1174" alt="image" src="https://github.com/user-attachments/assets/5d10e327-5bc9-4d9a-a45b-8396c77f6db7" />
 
+# Explanation of not returning whole linked list: end
 # Time Complexity of Linked Lists Operations
 
 <img width="1924" height="816" alt="image" src="https://github.com/user-attachments/assets/de12c952-5ee3-49b6-9584-9ac85830e3c1" />
