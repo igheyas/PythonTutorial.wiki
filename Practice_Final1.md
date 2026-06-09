@@ -1264,3 +1264,33 @@ print("Size: ", myQueue.size())
 <img width="1916" height="410" alt="image" src="https://github.com/user-attachments/assets/ae1f1d44-28e4-49ef-9607-fdb0692c4402" />
 <img width="1978" height="1204" alt="image" src="https://github.com/user-attachments/assets/219e97fe-fccf-4690-9dc8-fe7553f8fcf0" />
 <img width="1334" height="532" alt="image" src="https://github.com/user-attachments/assets/20b970e5-2afa-473f-a793-0c329ba7abbf" />
+# Traversal of a Linked List
+<img width="2056" height="746" alt="image" src="https://github.com/user-attachments/assets/add1c442-8cdf-4cca-a0d7-e75ef50047e6" />
+
+```python
+class Node:
+  def __init__(self, data):
+    self.data = data
+    self.next = None
+
+def traverseAndPrint(head):
+  currentNode = head
+  while currentNode:
+    print(currentNode.data, end=" -> ")
+    currentNode = currentNode.next
+  print("null")
+
+node1 = Node(7)
+node2 = Node(11)
+node3 = Node(3)
+node4 = Node(2)
+node5 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node5
+
+traverseAndPrint(node1)
+```
+<img width="2064" height="902" alt="image" src="https://github.com/user-attachments/assets/203356b6-da68-4745-8c0f-fe7a08c8e7d2" />
