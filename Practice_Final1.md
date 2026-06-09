@@ -1294,3 +1294,44 @@ node4.next = node5
 traverseAndPrint(node1)
 ```
 <img width="2064" height="902" alt="image" src="https://github.com/user-attachments/assets/203356b6-da68-4745-8c0f-fe7a08c8e7d2" />
+
+# Find The Lowest Value in a Linked List
+<img width="2032" height="794" alt="image" src="https://github.com/user-attachments/assets/9a932f15-10f5-4536-976d-a0980107437e" />
+
+```python
+class Node:
+  def __init__(self, data):
+    self.data = data
+    self.next = None
+
+def findLowestValue(head):
+  minValue = head.data
+  currentNode = head.next
+  while currentNode:
+    if currentNode.data < minValue:
+      minValue = currentNode.data
+    currentNode = currentNode.next
+  return minValue
+
+node1 = Node(7)
+node2 = Node(11)
+node3 = Node(3)
+node4 = Node(2)
+node5 = Node(9)
+
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node5
+
+print("The lowest value in the linked list is:", findLowestValue(node1))
+```
+<img width="2064" height="1010" alt="image" src="https://github.com/user-attachments/assets/d718a7ac-29b9-4e70-a2ed-1f5117e81359" />
+
+# Delete a Node in a Linked List
+<img width="1962" height="1142" alt="image" src="https://github.com/user-attachments/assets/c8aafb21-f31c-4174-ba72-c1a574b6aabc" />
+<img width="1238" height="256" alt="image" src="https://github.com/user-attachments/assets/cdf0dabd-0ea5-457e-a6e9-bc0e14fa15b1" />
+
+```python
+
+```
