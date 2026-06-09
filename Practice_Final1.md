@@ -1105,3 +1105,148 @@ print("Size: ", myStack.stackSize())
 
 <img width="1602" height="816" alt="image" src="https://github.com/user-attachments/assets/7cb28f3b-8dd9-4c90-8b98-efa74782781d" />
 
+#Queues with Python
+<img width="1420" height="470" alt="image" src="https://github.com/user-attachments/assets/c205b674-8764-4608-adef-0d61c0a01f9f" />
+<img width="1996" height="904" alt="image" src="https://github.com/user-attachments/assets/b3c666b9-ba16-4297-a6aa-607fbee61ab3" />
+<img width="1996" height="808" alt="image" src="https://github.com/user-attachments/assets/d4a60156-3ee9-4ed6-8cca-db5e6ea3e1be" />
+
+```python
+queue = []
+
+# Enqueue
+queue.append('A')
+queue.append('B')
+queue.append('C')
+print("Queue: ", queue)
+
+# Peek
+frontElement = queue[0]
+print("Peek: ", frontElement)
+
+# Dequeue
+poppedElement = queue.pop(0)
+print("Dequeue: ", poppedElement)
+
+print("Queue after Dequeue: ", queue)
+
+# isEmpty
+isEmpty = not bool(queue)
+print("isEmpty: ", isEmpty)
+
+# Size
+print("Size: ", len(queue))
+
+```
+<img width="1776" height="868" alt="image" src="https://github.com/user-attachments/assets/2baf8cce-f78e-45fc-8a76-36939fb03bcc" />
+
+<img width="1938" height="260" alt="image" src="https://github.com/user-attachments/assets/b859a200-6868-4a6f-9b19-744437978969" />
+<img width="1060" height="432" alt="image" src="https://github.com/user-attachments/assets/c0456a3c-5ca2-47f1-9a2a-b8e2133b3121" />
+
+```python
+class Queue:
+  def __init__(self):
+    self.queue = []
+    
+  def enqueue(self, element):
+    self.queue.append(element)
+
+  def dequeue(self):
+    if self.isEmpty():
+      return "Queue is empty"
+    return self.queue.pop(0)
+
+  def peek(self):
+    if self.isEmpty():
+      return "Queue is empty"
+    return self.queue[0]
+
+  def isEmpty(self):
+    return len(self.queue) == 0
+
+  def size(self):
+    return len(self.queue)
+
+# Create a queue
+myQueue = Queue()
+
+myQueue.enqueue('A')
+myQueue.enqueue('B')
+myQueue.enqueue('C')
+
+print("Queue: ", myQueue.queue)
+print("Peek: ", myQueue.peek())
+print("Dequeue: ", myQueue.dequeue())
+print("Queue after Dequeue: ", myQueue.queue)
+print("isEmpty: ", myQueue.isEmpty())
+print("Size: ", myQueue.size())
+```
+<img width="1802" height="1218" alt="image" src="https://github.com/user-attachments/assets/a166a130-fdfb-4fbc-b881-e20afe5fdfde" />
+
+<img width="2074" height="1054" alt="image" src="https://github.com/user-attachments/assets/a9aad324-144f-4733-855a-3d8e77b5b470" />
+
+```python
+class Node:
+  def __init__(self, data):
+    self.data = data
+    self.next = None
+
+class Queue:
+  def __init__(self):
+    self.front = None
+    self.rear = None
+    self.length = 0
+
+  def enqueue(self, element):
+    new_node = Node(element)
+    if self.rear is None:
+      self.front = self.rear = new_node
+      self.length += 1
+      return
+    self.rear.next = new_node
+    self.rear = new_node
+    self.length += 1
+
+  def dequeue(self):
+    if self.isEmpty():
+      return "Queue is empty"
+    temp = self.front
+    self.front = temp.next
+    self.length -= 1
+    if self.front is None:
+      self.rear = None
+    return temp.data
+
+  def peek(self):
+    if self.isEmpty():
+      return "Queue is empty"
+    return self.front.data
+
+  def isEmpty(self):
+    return self.length == 0
+
+  def size(self):
+    return self.length
+
+  def printQueue(self):
+    temp = self.front
+    while temp:
+      print(temp.data, end=" -> ")
+      temp = temp.next
+    print()
+
+# Create a queue
+myQueue = Queue()
+
+myQueue.enqueue('A')
+myQueue.enqueue('B')
+myQueue.enqueue('C')
+
+print("Queue: ", end="")
+myQueue.printQueue()
+print("Peek: ", myQueue.peek())
+print("Dequeue: ", myQueue.dequeue())
+print("Queue after Dequeue: ", end="")
+myQueue.printQueue()
+print("isEmpty: ", myQueue.isEmpty())
+print("Size: ", myQueue.size())
+```
