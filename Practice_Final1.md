@@ -964,3 +964,144 @@ print('Lowest value:', minVal)
 ```
 <img width="1598" height="452" alt="image" src="https://github.com/user-attachments/assets/aec3a798-1b0b-497e-95ce-e4f854de6f78" />
 
+# Stacks with Python
+<img width="1426" height="488" alt="image" src="https://github.com/user-attachments/assets/4a0f5919-4ac4-4570-b4ca-06bd153d6791" />
+<img width="2074" height="936" alt="image" src="https://github.com/user-attachments/assets/c1cec966-a420-418c-8a49-806054b23d00" />
+<img width="2012" height="746" alt="image" src="https://github.com/user-attachments/assets/e2242c53-dd9d-4897-85be-d91872231f0e" />
+
+```python
+stack = []
+
+# Push
+stack.append('A')
+stack.append('B')
+stack.append('C')
+print("Stack: ", stack)
+
+# Peek
+topElement = stack[-1]
+print("Peek: ", topElement)
+
+# Pop
+poppedElement = stack.pop()
+print("Pop: ", poppedElement)
+
+# Stack after Pop
+print("Stack after Pop: ", stack)
+
+# isEmpty
+isEmpty = not bool(stack)
+print("isEmpty: ", isEmpty)
+
+# Size
+print("Size: ",len(stack))
+```
+<img width="1250" height="1250" alt="image" src="https://github.com/user-attachments/assets/57e0c65a-0f4c-412d-aaf2-379a6653f3e5" />
+<img width="1840" height="312" alt="image" src="https://github.com/user-attachments/assets/4ddb03f5-b596-4a0b-8c32-76608f703efa" />
+
+```python
+class Stack:
+  def __init__(self):
+    self.stack = []
+
+  def push(self, element):
+    self.stack.append(element)
+
+  def pop(self):
+    if self.isEmpty():
+      return "Stack is empty"
+    return self.stack.pop()
+
+  def peek(self):
+    if self.isEmpty():
+      return "Stack is empty"
+    return self.stack[-1]
+
+  def isEmpty(self):
+    return len(self.stack) == 0
+
+  def size(self):
+    return len(self.stack)
+
+# Create a stack
+myStack = Stack()
+
+myStack.push('A')
+myStack.push('B')
+myStack.push('C')
+
+print("Stack: ", myStack.stack)
+print("Pop: ", myStack.pop())
+print("Stack after Pop: ", myStack.stack)
+print("Peek: ", myStack.peek())
+print("isEmpty: ", myStack.isEmpty())
+print("Size: ", myStack.size())
+```
+<img width="2220" height="1222" alt="image" src="https://github.com/user-attachments/assets/9ef9126a-2979-4d55-b5fb-535957b80447" />
+<img width="1970" height="514" alt="image" src="https://github.com/user-attachments/assets/6478d3b7-5957-4113-871e-2e9b56c26375" />
+# Stack Implementation using Linked Lists
+<img width="2058" height="996" alt="image" src="https://github.com/user-attachments/assets/c6b6fdea-a93e-42d4-baf7-6760a8185654" />
+
+```python
+class Node:
+  def __init__(self, value):
+    self.value = value
+    self.next = None
+
+class Stack:
+  def __init__(self):
+    self.head = None
+    self.size = 0
+
+  def push(self, value):
+    new_node = Node(value)
+    if self.head:
+      new_node.next = self.head
+    self.head = new_node
+    self.size += 1
+
+  def pop(self):
+    if self.isEmpty():
+      return "Stack is empty"
+    popped_node = self.head
+    self.head = self.head.next
+    self.size -= 1
+    return popped_node.value
+
+  def peek(self):
+    if self.isEmpty():
+      return "Stack is empty"
+    return self.head.value
+
+  def isEmpty(self):
+    return self.size == 0
+
+  def stackSize(self):
+    return self.size
+
+  def traverseAndPrint(self):
+    currentNode = self.head
+    while currentNode:
+      print(currentNode.value, end=" -> ")
+      currentNode = currentNode.next
+    print()
+
+myStack = Stack()
+myStack.push('A')
+myStack.push('B')
+myStack.push('C')
+
+print("LinkedList: ", end="")
+myStack.traverseAndPrint()
+print("Peek: ", myStack.peek())
+print("Pop: ", myStack.pop())
+print("LinkedList after Pop: ", end="")
+myStack.traverseAndPrint()
+print("isEmpty: ", myStack.isEmpty())
+print("Size: ", myStack.stackSize())
+```
+# Output:
+<img width="984" height="264" alt="image" src="https://github.com/user-attachments/assets/c9813450-86a3-4325-94b4-f1ff3fa76eaa" />
+
+<img width="1602" height="816" alt="image" src="https://github.com/user-attachments/assets/7cb28f3b-8dd9-4c90-8b98-efa74782781d" />
+
