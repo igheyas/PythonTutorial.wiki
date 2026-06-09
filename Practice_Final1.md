@@ -1250,3 +1250,17 @@ myQueue.printQueue()
 print("isEmpty: ", myQueue.isEmpty())
 print("Size: ", myQueue.size())
 ```
+<img width="864" height="348" alt="image" src="https://github.com/user-attachments/assets/a7a6c569-4708-4c2c-a95d-1f0260e9d54b" />
+<img width="1852" height="470" alt="image" src="https://github.com/user-attachments/assets/4dacc592-afe0-4d90-b8a6-09209f0ae275" />
+<img width="1024" height="412" alt="image" src="https://github.com/user-attachments/assets/76ec98f1-cb02-4159-8edd-0d40e9f0909a" />
+
+# Linked List
+<img width="2060" height="996" alt="image" src="https://github.com/user-attachments/assets/4b7eef44-228b-4ea1-8a9e-62acf69d278b" />
+<img width="1812" height="694" alt="image" src="https://github.com/user-attachments/assets/71b62a68-62e2-40b9-a3d0-2a44d6cfabe6" />
+<img width="1942" height="756" alt="image" src="https://github.com/user-attachments/assets/3d21ecb9-761b-465a-9d9d-586836640fd2" />
+<img width="2014" height="622" alt="image" src="https://github.com/user-attachments/assets/b37f4f32-e884-4d41-9a49-c73e44b69559" />
+# Types of Linked Lists
+<img width="1998" height="778" alt="image" src="https://github.com/user-attachments/assets/2f176ebb-2e66-486f-909b-8ac05b22cf27" />
+<img width="1916" height="410" alt="image" src="https://github.com/user-attachments/assets/ae1f1d44-28e4-49ef-9607-fdb0692c4402" />
+<img width="1978" height="1204" alt="image" src="https://github.com/user-attachments/assets/219e97fe-fccf-4690-9dc8-fe7553f8fcf0" />
+<img width="1334" height="532" alt="image" src="https://github.com/user-attachments/assets/20b970e5-2afa-473f-a793-0c329ba7abbf" />
