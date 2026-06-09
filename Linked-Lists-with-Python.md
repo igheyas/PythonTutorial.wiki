@@ -255,8 +255,10 @@ traverseAndPrint(node1)
 <img width="1562" height="1126" alt="image" src="https://github.com/user-attachments/assets/6a35531f-f768-46cc-b655-bc2bb9b9e8c2" />
 <img width="1636" height="926" alt="image" src="https://github.com/user-attachments/assets/5bfd6479-4ac3-48ef-af31-6e7cd92ef935" />
 <img width="1654" height="730" alt="image" src="https://github.com/user-attachments/assets/dfc53181-511b-4c4d-90f6-577fdd531e65" />
+<img width="1218" height="824" alt="image" src="https://github.com/user-attachments/assets/cb48e21e-572e-4d0a-8327-64d73e74553d" />
+<img width="1582" height="1138" alt="image" src="https://github.com/user-attachments/assets/d156970a-9ebc-47df-8c7e-3c0721c1918a" />
 
-#Explanation: for _in range()-part: End
+# Explanation: for _in range()-part: End
 # Explanation of the above code: Teacher: CP
 
 <img width="1622" height="674" alt="image" src="https://github.com/user-attachments/assets/a2652214-51a0-422f-97a4-5564683729bc" />
