@@ -803,3 +803,56 @@ nodeF.left = nodeG
 preOrderTraversal(root)
 
 ```
+
+# In-order Traversal of Binary Trees
+<img width="1986" height="768" alt="image" src="https://github.com/user-attachments/assets/cb58b0d1-b9b2-470f-9f58-95f0ce31a57b" />
+```python
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+```
+<img width="1890" height="1068" alt="image" src="https://github.com/user-attachments/assets/4d7d580e-803a-4735-877f-44ec33a19019" />
+<img width="1916" height="1204" alt="image" src="https://github.com/user-attachments/assets/90d2ed0a-0cdf-44f6-8822-fab5e4dac8ed" />
+
+# Full code: in-order traversal
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+
+def inOrderTraversal(node):
+  if node is None:
+    return
+  inOrderTraversal(node.left)
+  print(node.data, end=", ")
+  inOrderTraversal(node.right)
+    
+root = TreeNode('R')
+nodeA = TreeNode('A')
+nodeB = TreeNode('B')
+nodeC = TreeNode('C')
+nodeD = TreeNode('D')
+nodeE = TreeNode('E')
+nodeF = TreeNode('F')
+nodeG = TreeNode('G')
+
+root.left = nodeA
+root.right = nodeB
+
+nodeA.left = nodeC
+nodeA.right = nodeD
+
+nodeB.left = nodeE
+nodeB.right = nodeF
+
+nodeF.left = nodeG
+
+# Traverse
+inOrderTraversal(root)
+```
