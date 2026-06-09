@@ -147,4 +147,16 @@ print("Size: ", myQueue.size())
 
 ```
 <img width="754" height="456" alt="image" src="https://github.com/user-attachments/assets/f149680f-8913-4f8f-a974-ab280247e9f9" />
+# Explanation of the above code: start
+<img width="1626" height="802" alt="image" src="https://github.com/user-attachments/assets/003a232d-82dd-485a-a74f-3e323295b87e" />
+<img width="1766" height="996" alt="image" src="https://github.com/user-attachments/assets/df8e3dbf-1e03-45bc-b4ce-6fe353e6c16a" />
+<img width="1546" height="334" alt="image" src="https://github.com/user-attachments/assets/fd789937-5985-4394-8f0b-28d7a2735412" />
+<img width="1644" height="1088" alt="image" src="https://github.com/user-attachments/assets/40284ff1-e831-47ef-9c78-5f326fb72209" />
+<img width="1738" height="878" alt="image" src="https://github.com/user-attachments/assets/b3a6ce11-4db6-4376-a10d-ff79198f42c3" />
+<img width="1564" height="1022" alt="image" src="https://github.com/user-attachments/assets/7e897595-411b-4e5d-af2f-5cc7e402a0a1" />
+<img width="1604" height="722" alt="image" src="https://github.com/user-attachments/assets/5b109f4c-9e47-45c6-ba1c-df88906413a3" />
+<img width="1530" height="778" alt="image" src="https://github.com/user-attachments/assets/1f442287-7ae0-4d9b-9c89-6541bea58961" />
+<img width="1542" height="714" alt="image" src="https://github.com/user-attachments/assets/c58ac6bf-75f3-496f-acdb-07fe9e0f7934" />
+
+# Explanation of the above code: End
 <img width="1902" height="618" alt="image" src="https://github.com/user-attachments/assets/c6b1a6a9-8b07-4187-b0e6-f5fa3265cb98" />
