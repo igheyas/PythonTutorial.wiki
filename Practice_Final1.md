@@ -1388,3 +1388,4 @@ traverseAndPrint(node1)
 # Insert a Node in a Linked List
 <img width="1960" height="1022" alt="image" src="https://github.com/user-attachments/assets/057b271d-2d40-41b7-862f-2bfcd6f9295a" />
 
+<img width="1228" height="234" alt="image" src="https://github.com/user-attachments/assets/f51bd20c-c63b-4010-8dbe-bfdf2f857c23" />
