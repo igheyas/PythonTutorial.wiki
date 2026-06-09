@@ -38,7 +38,8 @@ print("The shape of a1:",np.shape(a1))
 print("The shape of a2:",np.shape(a2))
 print("The shape of ax:",np.shape(ax))
 ```
-<img width="1274" height="816" alt="image" src="https://github.com/user-attachments/assets/3f9857a8-08f6-44db-8f74-357a78acb459" />
+<img width="1318" height="894" alt="image" src="https://github.com/user-attachments/assets/08f756ac-c1b0-4b49-82f5-26d04f3e9a6e" />
+
 
 
 
