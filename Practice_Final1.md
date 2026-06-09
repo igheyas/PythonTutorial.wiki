@@ -15,6 +15,7 @@ print("the shape of ax",np.shape(ax))
 <img width="1282" height="910" alt="image" src="https://github.com/user-attachments/assets/b1b2cf45-73e3-4485-b81b-bc99d580725d" />
 
 
+
 ```python
 import numpy as np
 a1=np.array([[[2,3,4],[5,6,7]],[[8,9,10],[11,12,13]]])
@@ -908,3 +909,9 @@ nodeF.left = nodeG
 # Traverse
 postOrderTraversal(root)
 ```
+
+# Python Trees
+<img width="2000" height="898" alt="image" src="https://github.com/user-attachments/assets/5062d3e1-57a6-43d1-9732-26ba21202fc3" />
+<img width="1614" height="834" alt="image" src="https://github.com/user-attachments/assets/06329aa2-78e2-4465-8ba4-2d3a66e3ed5d" />
+<img width="1996" height="656" alt="image" src="https://github.com/user-attachments/assets/ec7cc485-bd67-42e1-90bd-391fb3f37ba8" />
+<img width="1958" height="570" alt="image" src="https://github.com/user-attachments/assets/3482e6d0-e322-430b-8b8e-64c0b1311afd" />
