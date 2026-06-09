@@ -711,3 +711,42 @@ delete(root,15)
 <img width="1978" height="374" alt="image" src="https://github.com/user-attachments/assets/2fb388af-2208-4c32-88e7-c05af012fbfd" />
 <img width="2004" height="494" alt="image" src="https://github.com/user-attachments/assets/7fa3ec33-cccf-42ee-b82c-9bb96795a853" />
 <img width="1726" height="202" alt="image" src="https://github.com/user-attachments/assets/c966eae1-a0a3-4fd2-86b4-eadda2b41f8a" />
+
+# Python Binary Trees
+<img width="2002" height="1012" alt="image" src="https://github.com/user-attachments/assets/d0c20e00-6edc-4bc5-96b1-fd5c0d537157" />
+# Binary Tree Implementation
+<img width="2052" height="358" alt="image" src="https://github.com/user-attachments/assets/6aa9d749-1b8f-4f0f-83b7-a5f78f40fda1" />
+
+```python
+class TreeNode:
+  def __init__(self, data):
+    self.data = data
+    self.left = None
+    self.right = None
+
+root = TreeNode('R')
+nodeA = TreeNode('A')
+nodeB = TreeNode('B')
+nodeC = TreeNode('C')
+nodeD = TreeNode('D')
+nodeE = TreeNode('E')
+nodeF = TreeNode('F')
+nodeG = TreeNode('G')
+
+root.left = nodeA
+root.right = nodeB
+
+nodeA.left = nodeC
+nodeA.right = nodeD
+
+nodeB.left = nodeE
+nodeB.right = nodeF
+
+nodeF.left = nodeG
+
+# Test
+print("root.right.left.data:", root.right.left.data)
+```
+<img width="1198" height="1170" alt="image" src="https://github.com/user-attachments/assets/3e91de2d-8a01-4f77-bad3-969431dbbe7c" />
+<img width="1948" height="832" alt="image" src="https://github.com/user-attachments/assets/d4b631a3-bd8f-4150-aa35-b6bea95c2c82" />
+<img width="1974" height="1110" alt="image" src="https://github.com/user-attachments/assets/f655e224-2274-4c7a-9440-bec47a0e0581" />
