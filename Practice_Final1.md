@@ -1982,3 +1982,14 @@ print("Global:", x)
 
 ```
 <img width="1698" height="610" alt="image" src="https://github.com/user-attachments/assets/17f6aaf5-dee5-4d8f-872c-4648d41e9009" />
+
+# Graphs
+<img width="1854" height="986" alt="image" src="https://github.com/user-attachments/assets/c2d35979-dc24-419f-acf1-49fe50dd65f6" />
+<img width="1878" height="602" alt="image" src="https://github.com/user-attachments/assets/779777c8-19b1-42ab-8daa-7d952696e42c" />
+<img width="1874" height="1098" alt="image" src="https://github.com/user-attachments/assets/79682345-f772-4f0d-b413-98c7b866b8f4" />
+<img width="1908" height="1150" alt="image" src="https://github.com/user-attachments/assets/8faabc05-74bf-47c5-b98d-07fd89c1ed6d" />
+<img width="1910" height="1042" alt="image" src="https://github.com/user-attachments/assets/ea6676ef-6ea7-4c0f-b813-a7a66b10d05d" />
+<img width="1872" height="350" alt="image" src="https://github.com/user-attachments/assets/ced29b64-3992-471f-9a55-52806704b2a1" />
+<img width="1906" height="1274" alt="image" src="https://github.com/user-attachments/assets/d25ff8d2-dd69-4411-bfc1-d6751445dfb6" />
+<img width="1888" height="1114" alt="image" src="https://github.com/user-attachments/assets/3195c913-12cf-4e82-9a7f-fa478a8adc17" />
+<img width="1828" height="176" alt="image" src="https://github.com/user-attachments/assets/d4a4e751-9288-407e-8085-ab0700afd54a" />
