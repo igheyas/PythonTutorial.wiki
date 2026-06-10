@@ -211,5 +211,42 @@ print(df.columns)
 <img width="2278" height="560" alt="image" src="https://github.com/user-attachments/assets/2b34b297-db8d-4dfd-afcf-965ab1758d70" />
 <img width="1500" height="830" alt="image" src="https://github.com/user-attachments/assets/d9ff84a4-9104-4eb6-98ba-9620f1bde19f" />
 
+# Pandas DataFrame corr() Method
 
+<img width="1530" height="610" alt="image" src="https://github.com/user-attachments/assets/71f59a6f-e741-4962-95b4-5ebe73e2fa0e" />
 
+```python
+import pandas as pd
+
+data = {
+  "Duration": [50, 40, 45],
+  "Pulse": [109, 117, 110],
+  "Calories": [409.1, 479.5, 340.8]
+}
+
+df = pd.DataFrame(data)
+
+print(df.corr())
+```
+
+<img width="2002" height="608" alt="image" src="https://github.com/user-attachments/assets/fddb1026-539a-4dab-bac6-3fa6191fb0f8" />
+
+<img width="1502" height="558" alt="image" src="https://github.com/user-attachments/assets/e2fa915f-1d5e-4557-859f-d721aac5cab7" />
+<img width="1972" height="1168" alt="image" src="https://github.com/user-attachments/assets/a93203c5-93bf-4464-a3ea-729f0e3072d6" />
+
+# Pandas DataFrame cov() Method
+
+<img width="1486" height="656" alt="image" src="https://github.com/user-attachments/assets/0c5d8635-1105-4c0b-9318-ab059e3b9674" />
+
+```python
+import pandas as pd
+
+data = [[5, 6, 7], [2, 6, 9]]
+
+df = pd.DataFrame(data)
+
+print(df.cov())
+```
+<img width="1616" height="430" alt="image" src="https://github.com/user-attachments/assets/b9048687-538e-4cc6-b3ca-091988c9907e" />
+<img width="1632" height="626" alt="image" src="https://github.com/user-attachments/assets/cbb32e4b-0b27-4300-a344-3c5a6b786c38" />
+<img width="1954" height="1008" alt="image" src="https://github.com/user-attachments/assets/5653e26f-df8f-4243-b012-b8cbf8f0b176" />
