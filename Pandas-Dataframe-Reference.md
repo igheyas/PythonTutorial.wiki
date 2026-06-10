@@ -196,3 +196,20 @@ print(df.bool())
 <img width="1462" height="374" alt="image" src="https://github.com/user-attachments/assets/b0fe44f8-9e9e-4569-aeea-095aea9973f5" />
 
 <img width="1890" height="960" alt="image" src="https://github.com/user-attachments/assets/7a35b7d5-4760-4856-a340-7867ad383690" />
+
+# Pandas DataFrame columns Property
+
+<img width="1652" height="672" alt="image" src="https://github.com/user-attachments/assets/dc80c2ea-d6fc-4163-be40-fe154e6a50bf" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.columns)
+```
+<img width="2278" height="560" alt="image" src="https://github.com/user-attachments/assets/2b34b297-db8d-4dfd-afcf-965ab1758d70" />
+<img width="1500" height="830" alt="image" src="https://github.com/user-attachments/assets/d9ff84a4-9104-4eb6-98ba-9620f1bde19f" />
+
+
+
