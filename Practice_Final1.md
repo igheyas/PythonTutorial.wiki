@@ -1736,3 +1736,123 @@ result = my_function(5, 10, c = 15, d = 20)
 print(result)
 ```
 <img width="1450" height="274" alt="image" src="https://github.com/user-attachments/assets/0e0e1a0f-a445-4c89-bcdd-c1457f22b0e0" />
+
+# Python *args and **kwargs
+<img width="1722" height="778" alt="image" src="https://github.com/user-attachments/assets/4c6596e0-417f-4520-9095-25cc6775365c" />
+<img width="1860" height="608" alt="image" src="https://github.com/user-attachments/assets/1a0b4bd4-ba88-4d64-b391-c825624072a4" />
+
+```python
+def my_function(*kids):
+  print("The youngest child is " + kids[2])
+
+my_function("Emil", "Tobias", "Linus")
+```
+<img width="1762" height="288" alt="image" src="https://github.com/user-attachments/assets/54c5935c-9e97-49eb-a057-c54381352c4b" />
+
+<img width="1554" height="582" alt="image" src="https://github.com/user-attachments/assets/ae58a777-741d-4e72-b305-c54da620394f" />
+
+```python
+def my_function(*args):
+  print("Type:", type(args))
+  print("First argument:", args[0])
+  print("Second argument:", args[1])
+  print("All arguments:", args)
+
+my_function("Emil", "Tobias", "Linus")
+```
+<img width="2032" height="472" alt="image" src="https://github.com/user-attachments/assets/23d76e34-93ed-41bd-918d-20927cac56bf" />
+<img width="1400" height="486" alt="image" src="https://github.com/user-attachments/assets/9703c5f4-5ef5-45b9-8dfa-b11e1205d267" />
+
+```python
+def my_function(greeting, *names):
+  for name in names:
+    print(greeting, name)
+
+my_function("Hello", "Emil", "Tobias", "Linus")
+```
+<img width="1752" height="500" alt="image" src="https://github.com/user-attachments/assets/ab5cd936-bbd1-4a2b-9ce0-d55dfbd4d387" />
+<img width="1666" height="180" alt="image" src="https://github.com/user-attachments/assets/75c800c7-93db-41dd-9ae0-ac9ff62f7728" />
+<img width="1310" height="534" alt="image" src="https://github.com/user-attachments/assets/783e370f-475d-4811-8a5b-ee3cde0e5bf9" />
+
+```python
+def my_function(*numbers):
+  total = 0
+  for num in numbers:
+    total += num
+  return total
+
+print(my_function(1, 2, 3))
+print(my_function(10, 20, 30, 40))
+print(my_function(5))
+```
+<img width="1348" height="570" alt="image" src="https://github.com/user-attachments/assets/80845c18-2f70-4053-9d46-df3d50771d4d" />
+
+<img width="784" height="238" alt="image" src="https://github.com/user-attachments/assets/00e23f15-e294-4a8a-b055-af8538fd6611" />
+
+```python
+def my_function(*numbers):
+  if len(numbers) == 0:
+    return None
+  max_num = numbers[0]
+  for num in numbers:
+    if num > max_num:
+      max_num = num
+  return max_num
+
+print(my_function(3, 7, 2, 9, 1))
+```
+<img width="1332" height="460" alt="image" src="https://github.com/user-attachments/assets/3f7f6b5c-604b-46b7-9a1a-6a0ce8865106" />
+<img width="1822" height="698" alt="image" src="https://github.com/user-attachments/assets/3e46440f-e47b-46cc-9c5e-90f60e385c26" />
+
+```python
+def my_function(**kid):
+  print("His last name is " + kid["lname"])
+
+my_function(fname = "Tobias", lname = "Refsnes")
+```
+<img width="1890" height="852" alt="image" src="https://github.com/user-attachments/assets/487fcee3-7a99-46bf-9518-16976a076579" />
+
+```python
+def my_function(**myvar):
+  print("Type:", type(myvar))
+  print("Name:", myvar["name"])
+  print("Age:", myvar["age"])
+  print("All data:", myvar)
+
+my_function(name = "Tobias", age = 30, city = "Bergen")
+```
+<img width="2244" height="560" alt="image" src="https://github.com/user-attachments/assets/5cb1a208-7b87-4f3b-990c-a360728bff26" />
+<img width="1186" height="494" alt="image" src="https://github.com/user-attachments/assets/28d0e8f2-2c9c-44ef-b872-3d95c025cd47" />
+<img width="1634" height="542" alt="image" src="https://github.com/user-attachments/assets/932e37c4-79a5-492e-a6d5-2e39d43c5b5f" />
+
+```python
+def my_function(username, **details):
+  print("Username:", username)
+  print("Additional details:")
+  for key, value in details.items():
+    print(" ", key + ":", value)
+
+my_function("emil123", age = 25, city = "Oslo", hobby = "coding")
+```
+<img width="1200" height="524" alt="image" src="https://github.com/user-attachments/assets/e0fb299c-fef8-4ed2-955a-5411c060c280" />
+<img width="1182" height="730" alt="image" src="https://github.com/user-attachments/assets/4f624dfc-2d1b-4d44-b46c-4477f3e20813" />
+
+```python
+def my_function(title, *args, **kwargs):
+  print("Title:", title)
+  print("Positional arguments:", args)
+  print("Keyword arguments:", kwargs)
+
+my_function("User Info", "Emil", "Tobias", age = 25, city = "Oslo")
+```
+<img width="1160" height="424" alt="image" src="https://github.com/user-attachments/assets/5de7a0a2-a295-4a23-a5b6-a0ad6bc50166" />
+<img width="1820" height="782" alt="image" src="https://github.com/user-attachments/assets/fa7aa6ff-ce53-4fdd-94e7-80e2e551cec1" />
+
+```python
+def my_function(a, b, c):
+  return a + b + c
+
+numbers = [1, 2, 3]
+result = my_function(*numbers) # Same as: my_function(1, 2, 3)
+print(result)
+```
