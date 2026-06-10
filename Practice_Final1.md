@@ -1668,3 +1668,71 @@ print(fruits[2])
 <img width="1478" height="358" alt="image" src="https://github.com/user-attachments/assets/4a252f75-a095-4ecc-88d7-c28c28901b3b" />
 <img width="1246" height="784" alt="image" src="https://github.com/user-attachments/assets/0ec1a20f-8a9c-4dba-8c51-7f5d9e16cea1" />
 
+<img width="670" height="204" alt="image" src="https://github.com/user-attachments/assets/27a96800-b87a-4ee9-b9e5-a640aaf02cac" />
+
+```python
+def my_function():
+  return (10, 20)
+
+x, y = my_function()
+print("x:", x)
+print("y:", y)
+
+```
+<img width="1666" height="392" alt="image" src="https://github.com/user-attachments/assets/22147fe4-4cd4-4f5f-96f9-a855b064d83a" />
+
+# Positional-Only Arguments
+<img width="1292" height="526" alt="image" src="https://github.com/user-attachments/assets/12f5fb40-6157-4b0a-a687-da67756781d8" />
+
+```python
+def my_function(name, /):
+  print("Hello", name)
+
+my_function("Emil")
+```
+<img width="1412" height="338" alt="image" src="https://github.com/user-attachments/assets/f9ee68b4-5908-4ea2-a191-cac6dc022fcf" />
+<img width="1858" height="306" alt="image" src="https://github.com/user-attachments/assets/519fca0a-481f-487c-9417-e4536e406557" />
+
+```python
+def my_function(name):
+  print("Hello", name)
+
+my_function(name = "Emil")
+```
+<img width="1504" height="384" alt="image" src="https://github.com/user-attachments/assets/32d9c62c-2a55-4aa6-99b1-9c35ba8f3d25" />
+<img width="1394" height="486" alt="image" src="https://github.com/user-attachments/assets/0b09232e-20e9-4cfe-af24-3f5dfecb494b" />
+<img width="2314" height="410" alt="image" src="https://github.com/user-attachments/assets/999d35eb-afec-4f21-bd09-325a440b1ede" />
+
+# Keyword-Only Arguments
+<img width="1576" height="408" alt="image" src="https://github.com/user-attachments/assets/5989ab1f-092b-42ee-8d38-d334d491783d" />
+
+```python
+def my_function(*, name):
+  print("Hello", name)
+
+my_function(name = "Emil")
+```
+<img width="1424" height="270" alt="image" src="https://github.com/user-attachments/assets/91e8448e-1305-441d-8e8c-b4727959e744" />
+<img width="1638" height="272" alt="image" src="https://github.com/user-attachments/assets/c387f78d-7db4-4b27-9f8c-64d8dc853578" />
+
+```python
+def my_function(name):
+  print("Hello", name)
+
+my_function("Emil")
+```
+<img width="1606" height="382" alt="image" src="https://github.com/user-attachments/assets/e95f1f36-feac-421b-824d-f60d5fd62fdb" />
+<img width="1776" height="630" alt="image" src="https://github.com/user-attachments/assets/39c51279-ab34-4c37-9221-59f5246040d4" />
+<img width="2328" height="498" alt="image" src="https://github.com/user-attachments/assets/1223483d-300b-4bb4-9530-9e884f7ec002" />
+
+# Combining Positional-Only and Keyword-Only
+<img width="1626" height="482" alt="image" src="https://github.com/user-attachments/assets/b9905c95-f234-44ac-9d57-1947b7df84ff" />
+
+```python
+def my_function(a, b, /, *, c, d):
+  return a + b + c + d
+
+result = my_function(5, 10, c = 15, d = 20)
+print(result)
+```
+<img width="1450" height="274" alt="image" src="https://github.com/user-attachments/assets/0e0e1a0f-a445-4c89-bcdd-c1457f22b0e0" />
