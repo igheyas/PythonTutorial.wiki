@@ -127,3 +127,38 @@ newdf = df.astype('int64')
 <img width="1822" height="598" alt="image" src="https://github.com/user-attachments/assets/73e73fab-1e27-47b0-b041-b493343714c1" />
 <img width="1992" height="1026" alt="image" src="https://github.com/user-attachments/assets/4c69fbb8-d074-4678-85a9-2823691243e5" />
 <img width="2002" height="990" alt="image" src="https://github.com/user-attachments/assets/f64fb69c-93d7-4b80-955f-2cb992f050dc" />
+
+# Pandas DataFrame at Property
+<img width="1358" height="584" alt="image" src="https://github.com/user-attachments/assets/cfee8c6f-a57e-4f0c-949d-27dd84ba7af7" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+print(df.at[1, "firstname"])
+```
+<img width="1070" height="508" alt="image" src="https://github.com/user-attachments/assets/bdaa2aa1-3e45-4ca4-a5e9-deb6d6666236" />
+
+<img width="1292" height="684" alt="image" src="https://github.com/user-attachments/assets/50e732ea-2b6c-49e9-b8ed-5fc5f681812a" />
+<img width="1508" height="786" alt="image" src="https://github.com/user-attachments/assets/2c85e536-605e-4b0a-855e-f5293718a420" />
+
+# Pandas DataFrame axes Property
+
+<img width="1424" height="606" alt="image" src="https://github.com/user-attachments/assets/52a037f6-ac28-4b4e-a38d-8a9c14ee2756" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.axis)
+```
+<img width="1102" height="124" alt="image" src="https://github.com/user-attachments/assets/a87dc94e-6bcf-4630-9735-65d7755ef148" />
+
+<img width="1400" height="670" alt="image" src="https://github.com/user-attachments/assets/7d11b54d-89c6-4dbd-bdfd-4b70e58f22bb" />
