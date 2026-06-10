@@ -1502,3 +1502,92 @@ def my_function():
   pass
 ```
 <img width="1774" height="158" alt="image" src="https://github.com/user-attachments/assets/1f6e9f0e-3e00-4f22-8b5a-073b800f8bdb" />
+
+# Python Function Arguments
+<img width="1936" height="1038" alt="image" src="https://github.com/user-attachments/assets/4b7e41dc-c1f3-4ce5-a5f4-f6a8bfa77096" />
+
+```python
+def my_function(fname):
+  print(fname + " Refsnes")
+
+my_function("Emil")
+my_function("Tobias")
+my_function("Linus")
+```
+<img width="1522" height="344" alt="image" src="https://github.com/user-attachments/assets/03d8e7fa-ae93-420d-8bef-90dd3d03e07c" />
+
+# Parameters vs Arguments
+<img width="1888" height="1044" alt="image" src="https://github.com/user-attachments/assets/30d487d8-8174-4cd9-afe7-02ab2d6ba7de" />
+
+# Number of Arguments
+<img width="1538" height="584" alt="image" src="https://github.com/user-attachments/assets/70fbcadb-ee1d-4581-9203-1652d6b29b92" />
+
+```python
+def my_function(fname, lname):
+  print(fname + " " + lname)
+
+my_function("Emil", "Refsnes")
+```
+<img width="1460" height="326" alt="image" src="https://github.com/user-attachments/assets/f4f3da24-08d0-4f29-840e-a7c427adbd53" />
+<img width="1484" height="570" alt="image" src="https://github.com/user-attachments/assets/22b94600-0c4e-4ca5-86ef-3449ded9d44f" />
+<img width="2304" height="398" alt="image" src="https://github.com/user-attachments/assets/46c16d25-af6e-4c25-a563-46b21179749d" />
+
+# Default Parameter Values
+<img width="1738" height="408" alt="image" src="https://github.com/user-attachments/assets/419790b8-fb4a-4db2-be7e-ac701153a42c" />
+
+```python
+def my_function(name = "friend"):
+  print("Hello", name)
+
+my_function("Emil")
+my_function("Tobias")
+my_function()
+my_function("Linus")
+```
+<img width="1656" height="506" alt="image" src="https://github.com/user-attachments/assets/b350036b-8671-41b2-a97d-631f7e5e31ea" />
+<img width="766" height="246" alt="image" src="https://github.com/user-attachments/assets/957cb0d8-5901-4ca5-a9a0-6362c1cc0f40" />
+
+```python
+def my_function(country = "Norway"):
+  print("I am from", country)
+
+my_function("Sweden")
+my_function("India")
+my_function()
+my_function("Brazil")
+```
+<img width="1588" height="352" alt="image" src="https://github.com/user-attachments/assets/ba166173-7f1e-44a5-a61f-0c050c8bbd4d" />
+
+# Keyword Arguments
+<img width="1254" height="404" alt="image" src="https://github.com/user-attachments/assets/da0b74c8-060a-431a-b9a6-f77d5f320073" />
+
+```python
+def my_function(animal, name):
+  print("I have a", animal)
+  print("My", animal + "'s name is", name)
+
+my_function(animal = "dog", name = "Buddy")
+```
+<img width="1622" height="320" alt="image" src="https://github.com/user-attachments/assets/7e267883-a001-4272-8235-8d68f4c306b9" />
+<img width="1376" height="312" alt="image" src="https://github.com/user-attachments/assets/44614ce1-6653-4559-b011-5790372b55ac" />
+
+```python
+def my_function(animal, name):
+  print("I have a", animal)
+  print("My", animal + "'s name is", name)
+
+my_function(name = "Buddy", animal = "dog")
+```
+<img width="1742" height="314" alt="image" src="https://github.com/user-attachments/assets/d77a8871-0c03-431e-aa3e-e4191c48dd38" />
+<img width="1384" height="228" alt="image" src="https://github.com/user-attachments/assets/ed2fc072-f25a-4de1-b01a-59aff965533c" />
+
+# Positional Arguments
+<img width="1546" height="504" alt="image" src="https://github.com/user-attachments/assets/93fbd76e-d1ac-4b0d-9608-483809accd36" />
+
+```python
+def my_function(animal, name):
+  print("I have a", animal)
+  print("My", animal + "'s name is", name)
+
+my_function("dog", "Buddy")
+```
