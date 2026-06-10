@@ -1448,3 +1448,57 @@ traverseAndPrint(node1)
 <img width="1976" height="202" alt="image" src="https://github.com/user-attachments/assets/8de8dcd1-6003-470a-9628-da096e9dccfd" />
 # Time Complexity of Linked Lists Operations
 <img width="1938" height="970" alt="image" src="https://github.com/user-attachments/assets/0244ae47-ef44-47fd-b951-dda48da4e85b" />
+
+# Python Functions
+<img width="1152" height="750" alt="image" src="https://github.com/user-attachments/assets/ac3e8656-1830-4355-9701-7a6dae9f934b" />
+
+# Creating a Function
+<img width="1710" height="896" alt="image" src="https://github.com/user-attachments/assets/f736aa63-6ce5-4702-8c20-bb3de23b2c47" />
+
+# Calling a Function
+<img width="1068" height="416" alt="image" src="https://github.com/user-attachments/assets/09208f80-1bcd-42cf-99cb-fe4427098b1d" />
+
+```python
+def my_function():
+  print("Hello from a function")
+
+my_function()
+```
+<img width="1750" height="428" alt="image" src="https://github.com/user-attachments/assets/0f0b2b67-2b52-4fa1-aaef-296c93880a86" />
+<img width="1004" height="586" alt="image" src="https://github.com/user-attachments/assets/0f7d0401-8e07-472f-8220-eda04d244501" />
+
+# Function Names
+<img width="1522" height="648" alt="image" src="https://github.com/user-attachments/assets/0e4efe61-6c3a-4faf-8d47-a11cd8900bb2" />
+<img width="1438" height="522" alt="image" src="https://github.com/user-attachments/assets/2e5ae89e-adbd-48e0-839d-e531d1c282d4" />
+
+# Return Values
+<img width="1540" height="550" alt="image" src="https://github.com/user-attachments/assets/53b8b1bf-218f-4205-b591-bf011dee0c1e" />
+
+```python
+def get_greeting():
+  return "Hello from a function"
+
+message = get_greeting()
+print(message)
+```
+<img width="1780" height="340" alt="image" src="https://github.com/user-attachments/assets/d0a7b1d3-376e-4b16-8a2e-310cc979e1c9" />
+<img width="818" height="346" alt="image" src="https://github.com/user-attachments/assets/dea5bc96-7015-43f8-8332-f1988eaf614a" />
+
+```python
+def get_greeting():
+  return "Hello from a function"
+
+print(get_greeting())
+```
+<img width="1594" height="328" alt="image" src="https://github.com/user-attachments/assets/7803a943-8f3d-4a59-b6dc-456c12709a8a" />
+
+<img width="1190" height="230" alt="image" src="https://github.com/user-attachments/assets/a701f86f-c548-4aa2-af9c-37cc66f3b339" />
+
+# The pass Statement
+<img width="1898" height="428" alt="image" src="https://github.com/user-attachments/assets/f215b22a-7cd0-4984-b9f1-1d3adcb455b4" />
+
+```python
+def my_function():
+  pass
+```
+<img width="1774" height="158" alt="image" src="https://github.com/user-attachments/assets/1f6e9f0e-3e00-4f22-8b5a-073b800f8bdb" />
