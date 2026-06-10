@@ -162,3 +162,37 @@ print(df.axis)
 <img width="1102" height="124" alt="image" src="https://github.com/user-attachments/assets/a87dc94e-6bcf-4630-9735-65d7755ef148" />
 
 <img width="1400" height="670" alt="image" src="https://github.com/user-attachments/assets/7d11b54d-89c6-4dbd-bdfd-4b70e58f22bb" />
+
+# Pandas DataFrame bfill() Method
+
+<img width="1280" height="566" alt="image" src="https://github.com/user-attachments/assets/191a1320-3b9d-4358-be91-50d5ff2ac54c" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.bfill()
+```
+<img width="2356" height="1230" alt="image" src="https://github.com/user-attachments/assets/067d52c1-0005-4c41-8488-9a70cc594ba4" />
+<img width="1934" height="470" alt="image" src="https://github.com/user-attachments/assets/a2d3d698-58de-4694-a4f9-63ffcf15ef90" />
+<img width="1892" height="814" alt="image" src="https://github.com/user-attachments/assets/af9a983e-a3eb-4723-b5d9-c3497f1a9ae7" />
+<img width="1062" height="242" alt="image" src="https://github.com/user-attachments/assets/aaeaf24f-edfe-4b0b-90a5-20ab49f4007f" />
+
+# Pandas DataFrame bool() Method
+<img width="1190" height="454" alt="image" src="https://github.com/user-attachments/assets/457af58e-63f3-4949-ae9c-533b591cb332" />
+
+```python
+import pandas as pd
+
+data = {
+  "myval": [True]
+}
+
+df = pd.DataFrame(data)
+
+print(df.bool())
+```
+<img width="1462" height="374" alt="image" src="https://github.com/user-attachments/assets/b0fe44f8-9e9e-4569-aeea-095aea9973f5" />
+
+<img width="1890" height="960" alt="image" src="https://github.com/user-attachments/assets/7a35b7d5-4760-4856-a340-7867ad383690" />
