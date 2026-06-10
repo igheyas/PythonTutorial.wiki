@@ -1616,3 +1616,55 @@ my_function("dog", name = "Buddy", age = 5)
 
 <img width="1340" height="566" alt="image" src="https://github.com/user-attachments/assets/aefdc02c-c4db-4006-bd01-7cb7c1c9b87a" />
 <img width="1226" height="406" alt="image" src="https://github.com/user-attachments/assets/825c2ae7-a795-4ad1-82f0-b6095233204a" />
+
+# Passing Different Data Types
+<img width="1580" height="570" alt="image" src="https://github.com/user-attachments/assets/ff4745f7-07ba-44bd-884f-f94545421307" />
+
+```python
+def my_function(fruits):
+  for fruit in fruits:
+    print(fruit)
+
+my_fruits = ["apple", "banana", "cherry"]
+my_function(my_fruits)
+```
+<img width="1450" height="338" alt="image" src="https://github.com/user-attachments/assets/779acd92-8e98-4bf2-856f-ff701610d6ef" />
+<img width="752" height="238" alt="image" src="https://github.com/user-attachments/assets/fb6d2574-f8e8-4bcd-8474-b18d4ea85158" />
+
+```python
+def my_function(person):
+  print("Name:", person["name"])
+  print("Age:", person["age"])
+
+my_person = {"name": "Emil", "age": 25}
+my_function(my_person)
+```
+<img width="1674" height="444" alt="image" src="https://github.com/user-attachments/assets/63dbca78-c797-4b10-8f23-6c44e1b70502" />
+
+# Return Values
+<img width="1006" height="398" alt="image" src="https://github.com/user-attachments/assets/7b01d90d-63e5-488c-bfee-92a00095bc7d" />
+
+```python
+def my_function(x, y):
+  return x + y
+
+result = my_function(5, 3)
+print(result)
+```
+<img width="1356" height="472" alt="image" src="https://github.com/user-attachments/assets/20817181-1e12-4607-bce6-7255ac3ef11f" />
+
+# Returning Different Data Types
+<img width="1318" height="480" alt="image" src="https://github.com/user-attachments/assets/92167720-9531-42ed-847c-6afd7460a582" />
+
+```python
+def my_function():
+  return ["apple", "banana", "cherry"]
+
+fruits = my_function()
+print(fruits[0])
+print(fruits[1])
+print(fruits[2])
+```
+<img width="1478" height="358" alt="image" src="https://github.com/user-attachments/assets/4a252f75-a095-4ecc-88d7-c28c28901b3b" />
+<img width="1246" height="784" alt="image" src="https://github.com/user-attachments/assets/0ec1a20f-8a9c-4dba-8c51-7f5d9e16cea1" />
+
