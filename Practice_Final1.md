@@ -1856,3 +1856,6 @@ numbers = [1, 2, 3]
 result = my_function(*numbers) # Same as: my_function(1, 2, 3)
 print(result)
 ```
+<img width="1458" height="458" alt="image" src="https://github.com/user-attachments/assets/672c9027-bfe7-44ea-a8b3-2f148f8faac4" />
+<img width="1504" height="658" alt="image" src="https://github.com/user-attachments/assets/1a1d80d5-985c-4036-98f7-0c24ac920cf2" />
+<img width="1178" height="346" alt="image" src="https://github.com/user-attachments/assets/d75224c9-6bda-48ed-9a54-6f6900c9d0cf" />
