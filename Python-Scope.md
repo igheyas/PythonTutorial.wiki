@@ -169,3 +169,16 @@ def outer():
 outer()
 print("Global:", x)
 ```
+<img width="1480" height="542" alt="image" src="https://github.com/user-attachments/assets/4f9d8b72-a5ea-480e-bbb0-b7ee0a962028" />
+
+<img width="1318" height="446" alt="image" src="https://github.com/user-attachments/assets/6e9f648d-e0a1-45b9-b643-74d0bd9f3a35" />
+
+# Explanation of the above error: Start
+<img width="2046" height="910" alt="image" src="https://github.com/user-attachments/assets/a2c8dc0a-7ef8-4125-a451-3ef9ff97112b" />
+<img width="1618" height="788" alt="image" src="https://github.com/user-attachments/assets/75213d4e-723c-413e-a213-f636f6ffb592" />
+<img width="1560" height="622" alt="image" src="https://github.com/user-attachments/assets/56222d47-8786-4905-b38e-985cf2918fe0" />
+<img width="1626" height="1066" alt="image" src="https://github.com/user-attachments/assets/58ff9cd1-78ba-43fb-a922-604dcb242fb5" />
+<img width="1662" height="1036" alt="image" src="https://github.com/user-attachments/assets/5ccd2aa7-719a-43a7-bd0f-f36c63a09366" />
+<img width="1548" height="832" alt="image" src="https://github.com/user-attachments/assets/c5882087-99a6-4281-924e-c06ca1a79fcf" />
+
+# Explanation of the error: End
