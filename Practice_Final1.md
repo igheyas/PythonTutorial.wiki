@@ -83,8 +83,12 @@ a1=np.array([[2,3,4],[7,5,6]])
 a2=np.array([[11,12,13],[14,15,16]])
 ax=np.stack((a1,a2),axis=2)
 print(ax)
+print("The shape of a1:",np.shape(a1))
+print("The shape of a2:",np.shape(a2))
+print("The shape of ax:",np.shape(ax))
 ```
-<img width="858" height="550" alt="image" src="https://github.com/user-attachments/assets/2a466b83-955e-4d13-a7ac-856ffd037204" />
+<img width="964" height="720" alt="image" src="https://github.com/user-attachments/assets/6e094e17-0983-463d-9331-ca9c479f4432" />
+
 
 ```python
 import numpy as np
@@ -92,8 +96,11 @@ a1=np.array([[2,3,4],[7,5,6]])
 a2=np.array([[11,12,13],[14,15,16]])
 ax=np.dstack((a1,a2))
 print(ax)
+print("The shape of a1:",np.shape(a1))
+print("The shape of a2:",np.shape(a2))
+print("The shape of ax:",np.shape(ax))
 ```
-<img width="894" height="546" alt="image" src="https://github.com/user-attachments/assets/92673a78-522e-44a2-b9cd-9ad96e464a39" />
+<img width="1012" height="772" alt="image" src="https://github.com/user-attachments/assets/cdb84aa7-fe9e-48cd-817f-7def4bef96cf" />
 
 ```python
 import numpy as np
