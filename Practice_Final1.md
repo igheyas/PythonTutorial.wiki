@@ -1859,3 +1859,126 @@ print(result)
 <img width="1458" height="458" alt="image" src="https://github.com/user-attachments/assets/672c9027-bfe7-44ea-a8b3-2f148f8faac4" />
 <img width="1504" height="658" alt="image" src="https://github.com/user-attachments/assets/1a1d80d5-985c-4036-98f7-0c24ac920cf2" />
 <img width="1178" height="346" alt="image" src="https://github.com/user-attachments/assets/d75224c9-6bda-48ed-9a54-6f6900c9d0cf" />
+<img width="1724" height="552" alt="image" src="https://github.com/user-attachments/assets/5a92ee0e-9656-4dab-91fc-09c74bd4a72b" />
+
+```python
+def my_function(fname, lname):
+  print("Hello", fname, lname)
+
+person = {"fname": "Emil", "lname": "Refsnes"}
+my_function(**person) # Same as: my_function(fname="Emil", lname="Refsnes")
+
+```
+<img width="1588" height="402" alt="image" src="https://github.com/user-attachments/assets/ab59f3e8-caba-4c3e-9507-fa31f8eb1432" />
+<img width="1866" height="266" alt="image" src="https://github.com/user-attachments/assets/e3c7d387-e0ac-4b23-8e64-128b61a9fda6" />
+
+# Python Scope
+<img width="1870" height="1198" alt="image" src="https://github.com/user-attachments/assets/0bee0245-6cb5-4e47-ae53-0383a1b7e293" />
+
+```python
+def myfunc():
+  x = 300
+  print(x)
+
+myfunc()
+```
+<img width="1474" height="386" alt="image" src="https://github.com/user-attachments/assets/568546c8-4a06-4aa6-9540-a044da88c18c" />
+<img width="1862" height="578" alt="image" src="https://github.com/user-attachments/assets/058b6a83-48cd-4a51-8261-36ac62a713c3" />
+
+```python
+def myfunc():
+  x = 300
+  def myinnerfunc():
+    print(x)
+  myinnerfunc()
+
+myfunc()
+```
+<img width="1328" height="456" alt="image" src="https://github.com/user-attachments/assets/2107d7cc-9ba4-4813-acb4-d8026493be94" />
+<img width="1816" height="592" alt="image" src="https://github.com/user-attachments/assets/153b798e-ec06-47a8-a000-b43b7fab186a" />
+
+```python
+x = 300
+
+def myfunc():
+  print(x)
+
+myfunc()
+
+print(x)
+```
+<img width="1370" height="380" alt="image" src="https://github.com/user-attachments/assets/ca57921c-03b4-4ce5-9f4e-4c2e9319deb8" />
+<img width="1886" height="618" alt="image" src="https://github.com/user-attachments/assets/5e779aee-14aa-4dc0-bbdb-4a9d35a1bf63" />
+
+```python
+x = 300
+
+def myfunc():
+  x = 200
+  print(x)
+
+myfunc()
+
+print(x)
+```
+<img width="1256" height="586" alt="image" src="https://github.com/user-attachments/assets/f767686b-98c5-4bfa-89ae-f31d3b14d769" />
+
+<img width="1864" height="648" alt="image" src="https://github.com/user-attachments/assets/18fd558c-e7eb-4011-9401-a9368c8a4ad5" />
+
+```python
+def myfunc():
+  global x
+  x = 300
+
+myfunc()
+
+print(x)
+```
+<img width="1414" height="480" alt="image" src="https://github.com/user-attachments/assets/2960461e-56df-4115-8e45-8a4f331da549" />
+<img width="1952" height="420" alt="image" src="https://github.com/user-attachments/assets/6a282cb4-33c4-458c-8e0d-63354185c576" />
+
+```python
+x = 300
+
+def myfunc():
+  global x
+  x = 200
+
+myfunc()
+
+print(x)
+```
+<img width="1376" height="572" alt="image" src="https://github.com/user-attachments/assets/64d3fbb2-c1b7-41cf-b157-929078a09c59" />
+<img width="1696" height="632" alt="image" src="https://github.com/user-attachments/assets/077e52cb-8ff8-4809-9d3a-d39ae613b83c" />
+
+```python
+def myfunc1():
+  x = "Jane"
+  def myfunc2():
+    nonlocal x
+    x = "hello"
+  myfunc2()
+  return x
+
+print(myfunc1())
+
+```
+<img width="630" height="470" alt="image" src="https://github.com/user-attachments/assets/90fbf7cc-2298-42dc-b4f9-d73e188acc5a" />
+<img width="1660" height="756" alt="image" src="https://github.com/user-attachments/assets/f501ea91-923c-4b17-a508-200e4e3fdc2d" />
+
+```python
+x = "global"
+
+def outer():
+  x = "enclosing"
+  def inner():
+    x = "local"
+    print("Inner:", x)
+  inner()
+  print("Outer:", x)
+
+outer()
+print("Global:", x)
+
+```
+<img width="1698" height="610" alt="image" src="https://github.com/user-attachments/assets/17f6aaf5-dee5-4d8f-872c-4648d41e9009" />
