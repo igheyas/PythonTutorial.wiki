@@ -709,6 +709,66 @@ def my_range(start, stop, step=1):
 <img width="1548" height="910" alt="image" src="https://github.com/user-attachments/assets/ec03ecb9-ac72-4876-bad2-ec41889af930" />
 <img width="1516" height="800" alt="image" src="https://github.com/user-attachments/assets/f894971b-358e-4df6-9c78-42a82650803b" />
 <img width="1470" height="536" alt="image" src="https://github.com/user-attachments/assets/a7d30b80-514d-46aa-89db-30faefb94c9d" />
+<img width="1544" height="524" alt="image" src="https://github.com/user-attachments/assets/03e500cd-9d19-40b6-8731-76fe4d7b2931" />
+<img width="1524" height="206" alt="image" src="https://github.com/user-attachments/assets/dd280997-b364-415f-aa74-475c59b8002d" />
+
+```python
+yield x   # gives x to the caller
+
+```
+<img width="494" height="114" alt="image" src="https://github.com/user-attachments/assets/d35908cc-fcc4-4f6a-bf57-52fc43ceab8b" />
+
+```python
+value = yield x
+
+```
+<img width="1164" height="544" alt="image" src="https://github.com/user-attachments/assets/aafc4695-337c-42bc-b616-3c28db600fbe" />
+
+```python
+def greeter():
+    name = yield "What is your name?"
+    yield f"Hello, {name}!"
+
+```
+<img width="540" height="84" alt="image" src="https://github.com/user-attachments/assets/b2b97cd6-93c6-4779-8922-c5625c703008" />
+
+```python
+g = greeter()
+
+print(next(g))        # → "What is your name?"
+print(g.send("Iffat"))  # → "Hello, Iffat!"
+
+```
+<img width="1116" height="622" alt="image" src="https://github.com/user-attachments/assets/75634497-7caa-4fda-bd24-f8886aa6d846" />
+<img width="1204" height="952" alt="image" src="https://github.com/user-attachments/assets/74f758b0-ce28-468a-ba79-ae2a92b026b2" />
+
+<img width="1402" height="126" alt="image" src="https://github.com/user-attachments/assets/9c1b18f9-c2ea-47c9-a472-2f7b0a2865e6" />
+
+```python
+def running_average():
+    total = 0
+    count = 0
+    avg = None
+    while True:
+        number = yield avg
+        total += number
+        count += 1
+        avg = total / count
+
+```
+<img width="434" height="104" alt="image" src="https://github.com/user-attachments/assets/15aa964e-b582-402c-9890-b43e4a66365e" />
+
+```python
+g = running_average()
+
+next(g)          # Start the generator → yields None
+
+print(g.send(10))  # → 10.0
+print(g.send(20))  # → 15.0
+print(g.send(30))  # → 20.0
+
+```
+<img width="850" height="440" alt="image" src="https://github.com/user-attachments/assets/1f8de2ba-c20f-4c2d-802b-a82eb63c7a19" />
 
 # Understanding Generator Function: Teacher: CP: End
 
