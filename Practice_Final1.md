@@ -15,7 +15,6 @@ print("the shape of ax",np.shape(ax))
 <img width="1282" height="910" alt="image" src="https://github.com/user-attachments/assets/b1b2cf45-73e3-4485-b81b-bc99d580725d" />
 
 
-
 ```python
 import numpy as np
 a1=np.array([[[2,3,4],[5,6,7]],[[8,9,10],[11,12,13]]])
@@ -2188,3 +2187,14 @@ print(fibonacci(7))
 <img width="1318" height="512" alt="image" src="https://github.com/user-attachments/assets/1be98e5e-3790-4fe6-9eb6-fad594d1b658" />
 <img width="1364" height="556" alt="image" src="https://github.com/user-attachments/assets/4a8236a0-923c-4767-b2a4-2fbb69239cbf" />
 <img width="790" height="250" alt="image" src="https://github.com/user-attachments/assets/42bafa11-7595-455a-88f5-d599e47409ec" />
+```python
+def find_max(numbers):
+  if len(numbers) == 1:
+    return numbers[0]
+  else:
+    max_of_rest = find_max(numbers[1:])
+    return numbers[0] if numbers[0] > max_of_rest else max_of_rest
+
+my_list = [3, 7, 2, 9, 1]
+print(find_max(my_list))
+```
