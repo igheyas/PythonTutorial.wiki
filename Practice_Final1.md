@@ -108,8 +108,15 @@ a1=np.array([[2,3,4],[7,5,6]])
 a2=np.array([[11,12,13],[14,15,16]])
 ax=np.stack((a1,a2),axis=1)
 print(ax)
+print("The shape of a1:",np.shape(a1))
+print("The shape of a2:",np.shape(a2))
+print("The shape of ax:",np.shape(ax))
+print("The dimension of a1:", np.ndim(a1))
+print("The dimension of ax:", np.ndim(ax))
+
 ```
-<img width="832" height="496" alt="image" src="https://github.com/user-attachments/assets/a10af986-54d0-44b4-b02b-aec0c46bb0f2" />
+<img width="1092" height="856" alt="image" src="https://github.com/user-attachments/assets/a796f788-0d27-4fb4-af31-175d43f19ead" />
+
 
 ```python
 import numpy as np
@@ -117,9 +124,14 @@ a1=np.array([[2,3,4],[7,5,6]])
 a2=np.array([[11,12,13],[14,15,16]])
 ax=np.hstack((a1,a2))
 print(ax)
+print("The shape of a1:",np.shape(a1))
+print("The shape of a2:",np.shape(a2))
+print("The shape of ax:",np.shape(ax))
+print("The dimension of a1:", np.ndim(a1))
+print("The dimension of ax:", np.ndim(ax))
 ```
+<img width="962" height="824" alt="image" src="https://github.com/user-attachments/assets/77aeaf6a-684c-4390-a33a-0c23a6a9df98" />
 
-<img width="876" height="396" alt="image" src="https://github.com/user-attachments/assets/37fc3bba-4a66-413c-bf53-565b525f5014" />
 
 ```python
 import numpy as np
