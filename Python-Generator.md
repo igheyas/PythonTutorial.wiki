@@ -666,6 +666,25 @@ print(next(g))  # This will show StopIteration
 
 ```
 <img width="1080" height="560" alt="image" src="https://github.com/user-attachments/assets/c52cd687-535c-4528-b445-d1397c8243a0" />
+<img width="1468" height="544" alt="image" src="https://github.com/user-attachments/assets/8e81356d-ba4f-4006-aa02-bc73da3bdfcc" />
+
+```python
+python
+def my_range(n):
+    i = 0
+    while i < n:
+        yield i
+        i += 1
+```
+<img width="1112" height="484" alt="image" src="https://github.com/user-attachments/assets/6db8dc44-0a38-47f3-8e59-e3c3a9094690" />
+
+```python
+for num in my_range(5):
+    print(num)
+
+```
+<img width="1576" height="498" alt="image" src="https://github.com/user-attachments/assets/90cfa2cf-e4da-44a3-bdb1-a532125e7e00" />
+<img width="1222" height="780" alt="image" src="https://github.com/user-attachments/assets/cf21515e-3218-49c3-9df6-aff76be26b36" />
 
 # Understanding Generator Function: Teacher: CP: End
 
