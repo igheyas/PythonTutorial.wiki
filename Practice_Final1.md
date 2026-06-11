@@ -2143,3 +2143,48 @@ print(my_list)
 <img width="2408" height="1222" alt="image" src="https://github.com/user-attachments/assets/5eaae32c-1298-413d-b4c5-e45e2d4616f7" />
 <img width="1950" height="960" alt="image" src="https://github.com/user-attachments/assets/a000e101-e01d-4046-8bdd-796819a0e26a" />
 <img width="1896" height="1172" alt="image" src="https://github.com/user-attachments/assets/4708758b-75d2-44ba-b1fe-c7f4d0444b97" />
+
+# Python Recursion
+<img width="1912" height="1172" alt="image" src="https://github.com/user-attachments/assets/e7ae955b-519a-46cb-8a78-af1aed07b491" />
+
+```python
+def countdown(n):
+  if n <= 0:
+    print("Done!")
+  else:
+    print(n)
+    countdown(n - 1)
+
+countdown(5)
+```
+<img width="1290" height="536" alt="image" src="https://github.com/user-attachments/assets/b6036f63-f83a-42c4-8901-5330b1f03f1e" />
+<img width="1490" height="740" alt="image" src="https://github.com/user-attachments/assets/c87436ca-f151-457c-a46d-3268f5cd3bd2" />
+
+```python
+def factorial(n):
+  # Base case
+  if n == 0 or n == 1:
+    return 1
+  # Recursive case
+  else:
+    return n * factorial(n - 1)
+
+print(factorial(5))
+```
+<img width="1376" height="460" alt="image" src="https://github.com/user-attachments/assets/afd14559-22af-433d-84d3-343dd35ebc12" />
+<img width="1924" height="230" alt="image" src="https://github.com/user-attachments/assets/49613e6d-4b90-4117-9e8c-41bdbd582f8c" />
+<img width="1828" height="836" alt="image" src="https://github.com/user-attachments/assets/79e5a274-112e-4e5f-be12-fef67c319bca" />
+
+```python
+def fibonacci(n):
+  if n <= 1:
+    return n
+  else:
+    return fibonacci(n - 1) + fibonacci(n - 2)
+
+print(fibonacci(7))
+```
+<img width="1340" height="472" alt="image" src="https://github.com/user-attachments/assets/fa839be4-c13a-45d7-913a-96d15e404054" />
+<img width="1318" height="512" alt="image" src="https://github.com/user-attachments/assets/1be98e5e-3790-4fe6-9eb6-fad594d1b658" />
+<img width="1364" height="556" alt="image" src="https://github.com/user-attachments/assets/4a8236a0-923c-4767-b2a4-2fbb69239cbf" />
+<img width="790" height="250" alt="image" src="https://github.com/user-attachments/assets/42bafa11-7595-455a-88f5-d599e47409ec" />
