@@ -296,3 +296,98 @@ print(newdf)
 <img width="1922" height="778" alt="image" src="https://github.com/user-attachments/assets/926cdaf3-fdc8-43d6-a14b-1799de55625e" />
 <img width="1860" height="710" alt="image" src="https://github.com/user-attachments/assets/cf721708-87ba-48b5-9712-f94b1a8e50f7" />
 <img width="856" height="238" alt="image" src="https://github.com/user-attachments/assets/38ea5753-5ec2-4c97-af7b-c7c47c20bb80" />
+
+# Pandas DataFrame cumsum() Method
+
+<img width="1456" height="448" alt="image" src="https://github.com/user-attachments/assets/ebe78850-bdf2-4503-9601-b10c8b8ae1f2" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.cumsum())
+```
+<img width="1514" height="468" alt="image" src="https://github.com/user-attachments/assets/6ad8a01e-ac76-48c7-a3c6-75e84496514f" />
+
+<img width="1914" height="704" alt="image" src="https://github.com/user-attachments/assets/6ba62f16-5727-4b21-be04-b10b2d2b9443" />
+<img width="1908" height="858" alt="image" src="https://github.com/user-attachments/assets/f72fe9e6-f7fb-4472-a280-649384466adf" />
+<img width="926" height="302" alt="image" src="https://github.com/user-attachments/assets/3b960c2e-de6f-4705-9230-d64cb2f3f838" />
+
+# Pandas DataFrame describe() Method
+<img width="1298" height="446" alt="image" src="https://github.com/user-attachments/assets/9445a650-8be2-4965-9228-4acc8e93de2b" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.describe())
+```
+<img width="1930" height="644" alt="image" src="https://github.com/user-attachments/assets/5de5abd3-ef7f-4d69-838b-cb32768a0fc7" />
+<img width="1944" height="938" alt="image" src="https://github.com/user-attachments/assets/a2e77632-167f-4c10-a24b-53821d397938" />
+<img width="1902" height="856" alt="image" src="https://github.com/user-attachments/assets/6c02364d-89e9-4157-8595-fca36defc08f" />
+
+# Pandas DataFrame diff() Method
+
+<img width="1244" height="444" alt="image" src="https://github.com/user-attachments/assets/e67237aa-53b9-4e19-beb6-ae4ef933b6d8" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.diff())
+```
+<img width="1668" height="602" alt="image" src="https://github.com/user-attachments/assets/824971c6-bca5-4df2-bb98-cabedaafd9fc" />
+<img width="1578" height="598" alt="image" src="https://github.com/user-attachments/assets/fe6ec28b-cc92-499b-bb44-cf9fa08186dc" />
+<img width="1914" height="854" alt="image" src="https://github.com/user-attachments/assets/bd6da2ab-feeb-4bec-a269-bd503480b8ff" />
+
+# Pandas DataFrame div() Method
+<img width="1104" height="460" alt="image" src="https://github.com/user-attachments/assets/81e4c93e-815f-4e92-a571-b78ed2a4f017" />
+
+```python
+import pandas as pd
+
+data = {
+  "points": [100, 120, 114],
+  "total": [350, 340, 402]
+}
+
+df = pd.DataFrame(data)
+
+print(df.div(10))
+```
+<img width="1602" height="550" alt="image" src="https://github.com/user-attachments/assets/76aa1612-c9b1-44e7-b033-5a10ab213f08" />
+<img width="1952" height="1190" alt="image" src="https://github.com/user-attachments/assets/13cf4a98-2239-4367-8448-ee6a6a3da5df" />
+<img width="452" height="188" alt="image" src="https://github.com/user-attachments/assets/1f8bfe48-78d7-451b-8982-fa075ebce553" />
+
+# Pandas DataFrame dot() Method
+<img width="1216" height="440" alt="image" src="https://github.com/user-attachments/assets/791286ba-4a1c-4119-acc5-66a68a356dbd" />
+
+```python
+import pandas as pd
+
+df1 = pd.DataFrame([[1, 2], [3, 4]])
+df2 = pd.DataFrame([[5, 6], [7, 8]])
+
+print(df1.dot(df2))
+```
+<img width="1494" height="466" alt="image" src="https://github.com/user-attachments/assets/937b665b-bf86-44dc-8573-53900be6cf2f" />
+
+# show the calculation: start
+<img width="1510" height="778" alt="image" src="https://github.com/user-attachments/assets/fd9c2834-8b58-4650-8240-403f752351b1" />
+<img width="1282" height="756" alt="image" src="https://github.com/user-attachments/assets/b9411d22-f602-44ad-8ed0-1188a16966ea" />
+<img width="1268" height="768" alt="image" src="https://github.com/user-attachments/assets/11a3fbdd-55f3-4476-81fc-f269875c4715" />
+<img width="1096" height="800" alt="image" src="https://github.com/user-attachments/assets/308050fa-58de-46c3-a876-a73d7a1294a9" />
+
+# Show the calculation: end
+<img width="1842" height="1232" alt="image" src="https://github.com/user-attachments/assets/30f0ea38-955e-4cea-8a8c-b6d4a74dfcae" />
+<img width="1956" height="780" alt="image" src="https://github.com/user-attachments/assets/340c32fe-dcab-4f9d-954f-f65ee59c23c8" />
+<img width="670" height="208" alt="image" src="https://github.com/user-attachments/assets/dc5989fe-9d2b-442d-8a3a-17d76a650868" />
