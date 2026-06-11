@@ -685,6 +685,30 @@ for num in my_range(5):
 ```
 <img width="1576" height="498" alt="image" src="https://github.com/user-attachments/assets/90cfa2cf-e4da-44a3-bdb1-a532125e7e00" />
 <img width="1222" height="780" alt="image" src="https://github.com/user-attachments/assets/cf21515e-3218-49c3-9df6-aff76be26b36" />
+<img width="1598" height="278" alt="image" src="https://github.com/user-attachments/assets/80492eda-51d8-496d-b7f6-2602256a170f" />
+
+```python
+range(start, stop, step)
+
+```
+<img width="762" height="500" alt="image" src="https://github.com/user-attachments/assets/0c5d9653-48e8-4556-97c0-6bf8f210abd5" />
+
+```python
+def my_range(start, stop, step=1):
+    i = start
+    if step > 0:
+        while i < stop:
+            yield i
+            i += step
+    else:
+        while i > stop:
+            yield i
+            i += step
+```
+<img width="1204" height="590" alt="image" src="https://github.com/user-attachments/assets/964a2080-b740-47fc-bf52-7ba2ef360eee" />
+<img width="1548" height="910" alt="image" src="https://github.com/user-attachments/assets/ec03ecb9-ac72-4876-bad2-ec41889af930" />
+<img width="1516" height="800" alt="image" src="https://github.com/user-attachments/assets/f894971b-358e-4df6-9c78-42a82650803b" />
+<img width="1470" height="536" alt="image" src="https://github.com/user-attachments/assets/a7d30b80-514d-46aa-89db-30faefb94c9d" />
 
 # Understanding Generator Function: Teacher: CP: End
 
