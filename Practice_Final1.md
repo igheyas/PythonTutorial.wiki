@@ -2085,3 +2085,49 @@ print("'Pete' is in the Hash Table:", contains('Pete'))
 
 ```
 <img width="1866" height="904" alt="image" src="https://github.com/user-attachments/assets/5be98314-154a-4eb0-80ff-07f4a4e74be8" />
+<img width="1920" height="188" alt="image" src="https://github.com/user-attachments/assets/43e920b8-0d6b-4fdf-be49-603c34b490da" />
+<img width="1998" height="566" alt="image" src="https://github.com/user-attachments/assets/85ba958a-6b8e-4f10-9e9c-e6cd5af22f7d" />
+<img width="1206" height="738" alt="image" src="https://github.com/user-attachments/assets/9be37e07-68d3-414e-85a6-c972e5697f99" />
+<img width="1296" height="804" alt="image" src="https://github.com/user-attachments/assets/c5174fd4-e690-4c9f-b9ae-7dbeda684cb6" />
+
+```python
+my_list = [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+]
+
+def hash_function(value):
+  sum_of_chars = 0
+  for char in value:
+    sum_of_chars += ord(char)
+
+  return sum_of_chars % 10
+
+def add(name):
+  index = hash_function(name)
+  my_list[index].append(name)
+
+def contains(name):
+  index = hash_function(name)
+  return my_list[index] == name
+
+add('Bob')
+add('Pete')
+add('Jones')
+add('Lisa')
+add('Siri')
+add('Stuart')
+print(my_list)
+
+```
+<img width="2408" height="1222" alt="image" src="https://github.com/user-attachments/assets/5eaae32c-1298-413d-b4c5-e45e2d4616f7" />
+<img width="1950" height="960" alt="image" src="https://github.com/user-attachments/assets/a000e101-e01d-4046-8bdd-796819a0e26a" />
+<img width="1896" height="1172" alt="image" src="https://github.com/user-attachments/assets/4708758b-75d2-44ba-b1fe-c7f4d0444b97" />
