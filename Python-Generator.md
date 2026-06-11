@@ -630,5 +630,42 @@ result = sum(x*x for x in range(1_000_000))
 ```
 <img width="1242" height="180" alt="image" src="https://github.com/user-attachments/assets/455bd3b1-92b0-458d-b3aa-b0498ec814eb" />
 
+<img width="1570" height="880" alt="image" src="https://github.com/user-attachments/assets/afafba87-1288-475b-b994-82246089b97a" />
+
+```python
+def my_gen():
+    yield 1
+    yield 2
+
+g = my_gen()
+
+```
+<img width="544" height="110" alt="image" src="https://github.com/user-attachments/assets/afd33ef8-5891-4c48-9b49-aada1c8607ae" />
+
+```python
+next(g)  # gives 1
+next(g)  # gives 2
+next(g)  # ??? 
+
+```
+<img width="1156" height="512" alt="image" src="https://github.com/user-attachments/assets/e74530cf-509d-498d-89b8-9e0d334dbb26" />
+<img width="928" height="208" alt="image" src="https://github.com/user-attachments/assets/7e646645-d102-4daa-90e1-584cd1905927" />
+
+```python
+for x in my_gen():
+    print(x)
+
+```
+<img width="1510" height="636" alt="image" src="https://github.com/user-attachments/assets/00dd96d1-f0ba-4a65-baed-c6263a738139" />
+
+```python
+g = my_gen()
+print(next(g))
+print(next(g))
+print(next(g))  # This will show StopIteration
+
+```
+<img width="1080" height="560" alt="image" src="https://github.com/user-attachments/assets/c52cd687-535c-4528-b445-d1397c8243a0" />
+
 # Understanding Generator Function: Teacher: CP: End
 
