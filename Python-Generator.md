@@ -769,6 +769,68 @@ print(g.send(30))  # → 20.0
 
 ```
 <img width="850" height="440" alt="image" src="https://github.com/user-attachments/assets/1f8de2ba-c20f-4c2d-802b-a82eb63c7a19" />
+<img width="1656" height="564" alt="image" src="https://github.com/user-attachments/assets/3e6381f7-7e7c-4dde-9b82-4727e92de2bf" />
+<img width="1614" height="604" alt="image" src="https://github.com/user-attachments/assets/726041a4-986e-4b65-8100-b0be10d758b1" />
+<img width="1238" height="642" alt="image" src="https://github.com/user-attachments/assets/2c848ec8-862d-4127-8a61-35037fc1c5e9" />
+<img width="1692" height="956" alt="image" src="https://github.com/user-attachments/assets/e685c18a-c4bb-40d5-a8f4-c95062e0c5d0" />
+<img width="1544" height="430" alt="image" src="https://github.com/user-attachments/assets/66f6a84c-eee2-46ba-b486-4d3037186823" />
+<img width="1720" height="1014" alt="image" src="https://github.com/user-attachments/assets/e3c3e3b2-1be5-4420-9221-eae9a709b235" />
+<img width="1824" height="1118" alt="image" src="https://github.com/user-attachments/assets/7377df01-e907-4fdc-8eb5-cd9e6661697c" />
+<img width="1550" height="928" alt="image" src="https://github.com/user-attachments/assets/d46ed4bf-f425-4d25-bdba-7fd9bf42e6fa" />
+<img width="1588" height="944" alt="image" src="https://github.com/user-attachments/assets/e18c9cbf-f679-4e68-946f-487038653ab2" />
+<img width="1446" height="296" alt="image" src="https://github.com/user-attachments/assets/afd46d93-1b70-4cd4-9a3d-540407b47f58" />
+<img width="1790" height="874" alt="image" src="https://github.com/user-attachments/assets/1a394fc3-dcbb-43fb-a779-4d1959b3e065" />
+
+```python
+GeneratorExit
+
+```
+<img width="1184" height="386" alt="image" src="https://github.com/user-attachments/assets/5775b993-e55c-4cd2-b5b4-466bdd511596" />
+<img width="786" height="276" alt="image" src="https://github.com/user-attachments/assets/645ae1f5-b4e9-4d5e-b80b-956ace80dbcb" />
+
+```python
+def my_gen():
+    try:
+        yield 1
+        yield 2
+        yield 3
+    finally:
+        print("Cleaning up… generator is closing.")
+
+```
+<img width="754" height="160" alt="image" src="https://github.com/user-attachments/assets/abc738da-9778-4cce-be29-1fad2525b8e7" />
+
+```python
+g = my_gen()
+
+print(next(g))   # 1
+print(next(g))   # 2
+
+g.close()        # triggers cleanup
+
+```
+<img width="1548" height="850" alt="image" src="https://github.com/user-attachments/assets/533edf95-5747-4c6d-afc4-0af0776aab15" />
+<img width="1146" height="604" alt="image" src="https://github.com/user-attachments/assets/3c9405ce-8f8a-4ec5-bab7-725e2a59f892" />
+
+```python
+def read_file(path):
+    f = open(path)
+    try:
+        for line in f:
+            yield line
+    finally:
+        f.close()
+
+```
+<img width="460" height="96" alt="image" src="https://github.com/user-attachments/assets/12b28cb6-6078-4c92-a0e2-b36dc6bbed06" />
+
+```python
+g = read_file("data.txt")
+next(g)
+g.close()
+```
+<img width="1562" height="924" alt="image" src="https://github.com/user-attachments/assets/53dd76dc-f675-48d3-8429-8a8cba8866e4" />
+<img width="1606" height="286" alt="image" src="https://github.com/user-attachments/assets/61164f6b-5087-482a-a110-62ea10a86756" />
 
 # Understanding Generator Function: Teacher: CP: End
 
