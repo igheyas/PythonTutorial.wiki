@@ -529,3 +529,17 @@ gen.close()
 <img width="902" height="738" alt="image" src="https://github.com/user-attachments/assets/7a89ed17-dc2e-4954-9afb-b080bd478a88" />
 <img width="1212" height="808" alt="image" src="https://github.com/user-attachments/assets/d6d8ba35-abd8-4af7-bc01-8c67e59b39ac" />
 <img width="1104" height="742" alt="image" src="https://github.com/user-attachments/assets/eca6c583-b092-4000-ad92-c70ca72b64e8" />
+
+# Understanding Generator Function: Teacher: CP: Start
+<img width="1566" height="974" alt="image" src="https://github.com/user-attachments/assets/36eb439a-b6de-4831-a6a4-7eb103bcedd3" />
+<img width="1156" height="390" alt="image" src="https://github.com/user-attachments/assets/47b5d6be-96d6-44c3-9433-e2076c4b3869" />
+<img width="1452" height="690" alt="image" src="https://github.com/user-attachments/assets/e5cdde4c-876b-4358-abf2-4a78b4a8d8ec" />
+<img width="1618" height="826" alt="image" src="https://github.com/user-attachments/assets/b7f0d497-5f59-45de-8839-72f086123a90" />
+<img width="1608" height="872" alt="image" src="https://github.com/user-attachments/assets/40b6551f-8d2c-45e6-9333-271d263efaa8" />
+
+<img width="642" height="354" alt="image" src="https://github.com/user-attachments/assets/e1df204d-678e-4502-ae67-437c954503ce" />
+<img width="1046" height="470" alt="image" src="https://github.com/user-attachments/assets/72a0ce62-85bb-4f6e-9937-43bde79468d0" />
+<img width="1822" height="870" alt="image" src="https://github.com/user-attachments/assets/30ef7bba-e57c-4b4c-84ca-eb81b1a44a16" />
+
+# Understanding Generator Function: Teacher: CP: End
+
