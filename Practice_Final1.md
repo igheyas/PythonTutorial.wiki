@@ -2187,6 +2187,7 @@ print(fibonacci(7))
 <img width="1318" height="512" alt="image" src="https://github.com/user-attachments/assets/1be98e5e-3790-4fe6-9eb6-fad594d1b658" />
 <img width="1364" height="556" alt="image" src="https://github.com/user-attachments/assets/4a8236a0-923c-4767-b2a4-2fbb69239cbf" />
 <img width="790" height="250" alt="image" src="https://github.com/user-attachments/assets/42bafa11-7595-455a-88f5-d599e47409ec" />
+
 ```python
 def find_max(numbers):
   if len(numbers) == 1:
@@ -2198,3 +2199,5 @@ def find_max(numbers):
 my_list = [3, 7, 2, 9, 1]
 print(find_max(my_list))
 ```
+<img width="1428" height="564" alt="image" src="https://github.com/user-attachments/assets/bded25ec-e87c-4d5f-8858-085de6e2f0d9" />
+
