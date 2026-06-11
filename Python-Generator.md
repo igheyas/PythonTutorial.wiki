@@ -540,6 +540,95 @@ gen.close()
 <img width="642" height="354" alt="image" src="https://github.com/user-attachments/assets/e1df204d-678e-4502-ae67-437c954503ce" />
 <img width="1046" height="470" alt="image" src="https://github.com/user-attachments/assets/72a0ce62-85bb-4f6e-9937-43bde79468d0" />
 <img width="1822" height="870" alt="image" src="https://github.com/user-attachments/assets/30ef7bba-e57c-4b4c-84ca-eb81b1a44a16" />
+<img width="1452" height="708" alt="image" src="https://github.com/user-attachments/assets/6da5dc15-1bb3-41e1-a4c5-33bfd3dc25be" />
+
+```python
+def demo():
+    print("A")
+    yield 1
+    print("B")
+    yield 2
+    print("C")
+
+```
+<img width="556" height="98" alt="image" src="https://github.com/user-attachments/assets/5b8b0047-0619-4789-90d2-067efa435f58" />
+
+```python
+g = demo()
+
+next(g)
+
+```
+<img width="700" height="632" alt="image" src="https://github.com/user-attachments/assets/e7cb05ca-92cc-41ef-84e4-2db9f4a46345" />
+<img width="1194" height="738" alt="image" src="https://github.com/user-attachments/assets/be3e309b-c4c4-46a8-ba1d-c389d96f776b" />
+<img width="1206" height="528" alt="image" src="https://github.com/user-attachments/assets/9cc61aed-15a0-45cf-bcb2-20e6ac060b1c" />
+<img width="652" height="248" alt="image" src="https://github.com/user-attachments/assets/4cdf2d19-c16a-4944-bfa8-faa11769060e" />
+<img width="1564" height="1024" alt="image" src="https://github.com/user-attachments/assets/fca6d3ac-3f45-4a1d-b24a-930ceaf78677" />
+<img width="1644" height="834" alt="image" src="https://github.com/user-attachments/assets/3e759138-5db4-4b84-81a2-54613291cdf6" />
+<img width="958" height="262" alt="image" src="https://github.com/user-attachments/assets/7da20847-5834-41c0-8700-901e88fa8706" />
+<img width="1538" height="332" alt="image" src="https://github.com/user-attachments/assets/c6d0c32e-1f5d-45c3-a8ae-79d692b04396" />
+<img width="1820" height="604" alt="image" src="https://github.com/user-attachments/assets/b5c0a5dd-b15a-418e-be6f-bd7f28e73082" />
+<img width="1574" height="584" alt="image" src="https://github.com/user-attachments/assets/edcf17b1-8334-4db1-864b-763e20523e50" />
+<img width="1364" height="788" alt="image" src="https://github.com/user-attachments/assets/34176347-e7c4-4c1f-bf7a-508bb5b72a54" />
+<img width="1042" height="210" alt="image" src="https://github.com/user-attachments/assets/e879f92c-286c-4012-8ba2-79e6ac0077f6" />
+
+```python
+def read_lines():
+    for line in open("data.txt"):
+        yield line
+
+def filter_lines(lines):
+    for line in lines:
+        if "error" in line:
+            yield line
+
+for line in filter_lines(read_lines()):
+    print(line)
+
+```
+<img width="1256" height="204" alt="image" src="https://github.com/user-attachments/assets/69000cd6-fd12-4ab6-ad44-7d9447dc22dc" />
+<img width="1428" height="286" alt="image" src="https://github.com/user-attachments/assets/d80e745b-de2f-4de1-997c-5810489bb4e0" />
+
+```python
+def squares(n):
+    for i in range(n):
+        yield i * i
+
+```
+<img width="1018" height="512" alt="image" src="https://github.com/user-attachments/assets/ca2ad7c3-65d5-4fa8-a4f4-fbb7d1cf47de" />
+<img width="1688" height="588" alt="image" src="https://github.com/user-attachments/assets/cd25e488-d47c-44cc-91a9-8b541bc40df1" />
+
+```python
+[x * x for x in range(5)]
+
+```
+<img width="648" height="100" alt="image" src="https://github.com/user-attachments/assets/f703d8b2-9d6b-4edc-a7db-7e75af50b910" />
+
+```python
+(x * x for x in range(5))
+
+```
+<img width="1292" height="400" alt="image" src="https://github.com/user-attachments/assets/3b35c0b6-7a1b-4f9c-bb6a-685b9c904015" />
+
+```python
+g = (x * 2 for x in range(3))
+
+```
+<img width="378" height="132" alt="image" src="https://github.com/user-attachments/assets/af921e58-8004-479f-b826-15b94b8596e3" />
+
+```python
+next(g)   # 0
+next(g)   # 2
+next(g)   # 4
+
+```
+<img width="1248" height="592" alt="image" src="https://github.com/user-attachments/assets/10271bdb-ce78-4013-ac45-71b7f888b6af" />
+
+```python
+result = sum(x*x for x in range(1_000_000))
+
+```
+<img width="1242" height="180" alt="image" src="https://github.com/user-attachments/assets/455bd3b1-92b0-458d-b3aa-b0498ec814eb" />
 
 # Understanding Generator Function: Teacher: CP: End
 
