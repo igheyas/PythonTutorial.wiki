@@ -2201,3 +2201,18 @@ print(find_max(my_list))
 ```
 <img width="1428" height="564" alt="image" src="https://github.com/user-attachments/assets/bded25ec-e87c-4d5f-8858-085de6e2f0d9" />
 
+<img width="1736" height="472" alt="image" src="https://github.com/user-attachments/assets/b3f65cf7-15cb-4ff7-9ffd-b8d0fcddd056" />
+
+```python
+import sys
+print(sys.getrecursionlimit())
+```
+<img width="1438" height="434" alt="image" src="https://github.com/user-attachments/assets/f75ecf6c-1545-41af-b35e-af9dcfe2c739" />
+<img width="1652" height="266" alt="image" src="https://github.com/user-attachments/assets/c6a764fb-f3c3-479e-957f-d4a9ee601352" />
+
+```python
+import sys
+sys.setrecursionlimit(2000)
+print(sys.getrecursionlimit())
+```
+<img width="1882" height="204" alt="image" src="https://github.com/user-attachments/assets/c3ecf5c4-c1c7-4801-83b0-d00eb65d5289" />
