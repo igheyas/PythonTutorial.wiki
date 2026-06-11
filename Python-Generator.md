@@ -831,6 +831,116 @@ g.close()
 ```
 <img width="1562" height="924" alt="image" src="https://github.com/user-attachments/assets/53dd76dc-f675-48d3-8429-8a8cba8866e4" />
 <img width="1606" height="286" alt="image" src="https://github.com/user-attachments/assets/61164f6b-5087-482a-a110-62ea10a86756" />
+<img width="1722" height="834" alt="image" src="https://github.com/user-attachments/assets/fb1130ab-c398-4b7d-bbe6-deb2089e323a" />
+<img width="1338" height="246" alt="image" src="https://github.com/user-attachments/assets/261de905-7266-40c5-8e90-a9507ac75bdc" />
+
+```python
+g.throw(ValueError("oops"))
+
+```
+<img width="1702" height="752" alt="image" src="https://github.com/user-attachments/assets/f3ac0948-5d91-4742-ab8c-07c0e18447a8" />
+<img width="1274" height="218" alt="image" src="https://github.com/user-attachments/assets/e4e5ad84-dd23-4664-adf2-537af02d79bf" />
+
+```python
+def demo():
+    try:
+        yield "ready"
+    except ValueError:
+        yield "caught a ValueError"
+    yield "done"
+
+```
+<img width="558" height="122" alt="image" src="https://github.com/user-attachments/assets/205e9be9-b732-4536-b058-31335ff89327" />
+
+```python
+g = demo()
+
+print(next(g))                 # → "ready"
+print(g.throw(ValueError))     # → "caught a ValueError"
+print(next(g))                 # → "done"
+
+```
+<img width="1282" height="530" alt="image" src="https://github.com/user-attachments/assets/13760b5d-8ad2-49ee-9b16-779d70589bc8" />
+<img width="1482" height="1012" alt="image" src="https://github.com/user-attachments/assets/130cb45d-72bd-44b0-9c48-c103babce75f" />
+<img width="1454" height="200" alt="image" src="https://github.com/user-attachments/assets/088db34b-2ce3-4b33-a2c6-73dcd37249f8" />
+
+```python
+def processor():
+    total = 0
+    try:
+        while True:
+            try:
+                x = yield total
+                total += x
+            except ZeroDivisionError:
+                yield "cannot divide by zero"
+    finally:
+        print("processor shutting down")
+
+```
+<img width="400" height="124" alt="image" src="https://github.com/user-attachments/assets/110c3096-5c18-4ae5-978b-280b18c35f9d" />
+
+```python
+g = processor()
+print(next(g))          # start → 0
+print(g.send(10))       # → 10
+print(g.send(5))        # → 15
+print(g.throw(ZeroDivisionError))  # → "cannot divide by zero"
+g.close()               # → prints "processor shutting down"
+
+```
+<img width="1598" height="644" alt="image" src="https://github.com/user-attachments/assets/32ec4128-433a-41c5-9b8e-f8a531c32519" />
+
+```python
+def gen():
+    yield 1
+    yield 2
+
+```
+<img width="382" height="104" alt="image" src="https://github.com/user-attachments/assets/a9378465-2d9e-4aa6-a8f0-72a86acc9d50" />
+
+```python
+g = gen()
+next(g)                 # → 1
+g.throw(ValueError)     # → ValueError (not caught)
+
+```
+<img width="1478" height="1000" alt="image" src="https://github.com/user-attachments/assets/b4253c5a-1ed7-4c63-98b5-ffcb535274ae" />
+<img width="1582" height="774" alt="image" src="https://github.com/user-attachments/assets/193eea13-4c68-4d3d-b2db-91255a0c9c29" />
+<img width="1632" height="1120" alt="image" src="https://github.com/user-attachments/assets/de837672-31f8-483e-b9b6-27a7ce103bb7" />
+<img width="1784" height="916" alt="image" src="https://github.com/user-attachments/assets/7ced9b37-eb14-4b4e-b143-5f08c6f93e87" />
+<img width="1586" height="966" alt="image" src="https://github.com/user-attachments/assets/2f474c41-6026-40fc-ba25-ec87d5b26aaa" />
+<img width="1510" height="482" alt="image" src="https://github.com/user-attachments/assets/706cc546-ffe4-4914-a989-cfc017b45904" />
+<img width="1302" height="264" alt="image" src="https://github.com/user-attachments/assets/243b0f1d-6e87-4764-80a9-23d760856c87" />
+
+```python
+def processor():
+    total = 0
+    try:
+        while True:
+            try:
+                x = yield total
+                total += x
+            except ZeroDivisionError:
+                yield "cannot divide by zero"
+    finally:
+        print("processor shutting down")
+
+```
+<img width="498" height="152" alt="image" src="https://github.com/user-attachments/assets/76bc4365-eced-4258-a737-bff7b6cfa8a5" />
+
+```python
+g = processor()
+
+print(next(g))          # prints 0
+print(g.send(10))       # prints 10
+print(g.send(5))        # prints 15
+print(g.throw(ZeroDivisionError))  # prints "cannot divide by zero"
+g.close()               # prints "processor shutting down"
+
+```
+<img width="1588" height="738" alt="image" src="https://github.com/user-attachments/assets/30e5279c-e97e-4fb7-b091-4a0140a68cc1" />
+<img width="1674" height="944" alt="image" src="https://github.com/user-attachments/assets/d1a3c7d7-0f00-4741-95bb-ca38e074b290" />
 
 # Understanding Generator Function: Teacher: CP: End
 
