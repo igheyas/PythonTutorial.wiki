@@ -270,3 +270,29 @@ print(df.cov())
 <img width="1616" height="430" alt="image" src="https://github.com/user-attachments/assets/b9048687-538e-4cc6-b3ca-091988c9907e" />
 <img width="1632" height="626" alt="image" src="https://github.com/user-attachments/assets/cbb32e4b-0b27-4300-a344-3c5a6b786c38" />
 <img width="1954" height="1008" alt="image" src="https://github.com/user-attachments/assets/5653e26f-df8f-4243-b012-b8cbf8f0b176" />
+
+# Pandas DataFrame copy() Method
+
+<img width="1458" height="440" alt="image" src="https://github.com/user-attachments/assets/0959174b-ca63-4815-98d1-2c2b2fcaceff" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+
+#Make a copy:
+
+newdf = df.copy()
+
+print(newdf)
+```
+<img width="1636" height="650" alt="image" src="https://github.com/user-attachments/assets/ae05b3c1-660b-4aa8-8282-29999a394c1d" />
+
+<img width="1922" height="778" alt="image" src="https://github.com/user-attachments/assets/926cdaf3-fdc8-43d6-a14b-1799de55625e" />
+<img width="1860" height="710" alt="image" src="https://github.com/user-attachments/assets/cf721708-87ba-48b5-9712-f94b1a8e50f7" />
+<img width="856" height="238" alt="image" src="https://github.com/user-attachments/assets/38ea5753-5ec2-4c97-af7b-c7c47c20bb80" />
