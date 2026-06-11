@@ -619,3 +619,14 @@ class EmptyNode:
 ## Teacher CL: end
 # Explanation of the AVL code: end
 
+# Duplicate value handling in AVL: Start
+<img width="1512" height="472" alt="image" src="https://github.com/user-attachments/assets/90d9ae8e-e9cb-408f-bc37-dfcc71ccf57a" />
+<img width="1186" height="588" alt="image" src="https://github.com/user-attachments/assets/eca9c6ce-3723-49e0-8e84-22148baee4b5" />
+<img width="1498" height="734" alt="image" src="https://github.com/user-attachments/assets/7febc5fc-e43f-4240-af4a-08718e1e0d7a" />
+<img width="1506" height="442" alt="image" src="https://github.com/user-attachments/assets/169111fb-7ab5-4c96-b1a1-84b4a9bcef1f" />
+<img width="1650" height="848" alt="image" src="https://github.com/user-attachments/assets/74696ab6-3399-4898-ba4e-bfbbaa55430e" />
+<img width="1650" height="1066" alt="image" src="https://github.com/user-attachments/assets/e4654435-a3ca-4b61-a18a-606248827826" />
+<img width="1662" height="828" alt="image" src="https://github.com/user-attachments/assets/a03c0369-1bac-429d-b10d-25c84b953d3e" />
+<img width="1358" height="788" alt="image" src="https://github.com/user-attachments/assets/b487fe65-a5c1-4fc7-83bb-1c84592160eb" />
+
+# Duplicate value handling in AVL: End
