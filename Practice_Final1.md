@@ -1993,3 +1993,95 @@ print("Global:", x)
 <img width="1906" height="1274" alt="image" src="https://github.com/user-attachments/assets/d25ff8d2-dd69-4411-bfc1-d6751445dfb6" />
 <img width="1888" height="1114" alt="image" src="https://github.com/user-attachments/assets/3195c913-12cf-4e82-9a7f-fa478a8adc17" />
 <img width="1828" height="176" alt="image" src="https://github.com/user-attachments/assets/d4a4e751-9288-407e-8085-ab0700afd54a" />
+# Hash Tables with Python
+<img width="2030" height="1032" alt="image" src="https://github.com/user-attachments/assets/5012aa85-97d9-4361-9d0b-84ec6b8b2cf0" />
+
+<img width="1502" height="580" alt="image" src="https://github.com/user-attachments/assets/cf3a9d63-bfc7-4ad4-880a-ff4e5bde5d7d" />
+<img width="1656" height="598" alt="image" src="https://github.com/user-attachments/assets/0a1e12fb-a698-4aba-90f9-b55804168183" />
+<img width="1914" height="674" alt="image" src="https://github.com/user-attachments/assets/1b416883-b5a4-4982-bf47-a3a5f51ea7d8" />
+
+```python
+def hash_function(value):
+  sum_of_chars = 0
+  for char in value:
+    sum_of_chars += ord(char)
+
+  return sum_of_chars % 10
+
+print("'Bob' has hash code:", hash_function('Bob'))
+```
+<img width="1678" height="450" alt="image" src="https://github.com/user-attachments/assets/af6c4f97-1f12-4969-8cf1-56f04e334b18" />
+<img width="2000" height="708" alt="image" src="https://github.com/user-attachments/assets/8d636c6f-24f7-405d-a9bf-fd1ca28adf5b" />
+<img width="1110" height="404" alt="image" src="https://github.com/user-attachments/assets/21b94efb-1717-441b-822b-56fadd0dff20" />
+
+```python
+def add(name):
+  index = hash_function(name)
+  my_list[index] = name
+
+add('Bob')
+print(my_list)
+```
+<img width="2206" height="646" alt="image" src="https://github.com/user-attachments/assets/0e1444ee-61b3-41a9-aec0-db7d789021f3" />
+<img width="1880" height="510" alt="image" src="https://github.com/user-attachments/assets/091e082c-1526-4af6-af23-bca4ce81d437" />
+
+```python
+add('Pete')
+add('Jones')
+add('Lisa')
+add('Siri')
+print(my_list)
+```
+# Full code:
+```python
+my_list = [None, None, None, None, None, None, None, None, None, None]
+
+def hash_function(value):
+  sum_of_chars = 0
+  for char in value:
+    sum_of_chars += ord(char)
+
+  return sum_of_chars % 10
+
+def add(name):
+  index = hash_function(name)
+  my_list[index] = name
+
+add('Bob')
+add('Pete')
+add('Jones')
+add('Lisa')
+add('Siri')
+print(my_list)
+```
+<img width="2328" height="848" alt="image" src="https://github.com/user-attachments/assets/0fc2ca4f-da8c-49c6-b0a7-e67d7d7413f4" />
+<img width="1772" height="448" alt="image" src="https://github.com/user-attachments/assets/d885ba74-6584-483c-8539-c1aa98e17852" />
+<img width="2036" height="688" alt="image" src="https://github.com/user-attachments/assets/0090f80a-585f-4de5-bbb7-b8083096af79" />
+
+```python
+my_list = [None, None, None, None, None, None, None, None, None, None]
+
+def hash_function(value):
+  sum_of_chars = 0
+  for char in value:
+    sum_of_chars += ord(char)
+
+  return sum_of_chars % 10
+
+def add(name):
+  index = hash_function(name)
+  my_list[index] = name
+
+def contains(name):
+  index = hash_function(name)
+  return my_list[index] == name
+
+add('Bob')
+add('Pete')
+add('Jones')
+add('Lisa')
+add('Siri')
+print("'Pete' is in the Hash Table:", contains('Pete'))
+
+```
+<img width="1866" height="904" alt="image" src="https://github.com/user-attachments/assets/5be98314-154a-4eb0-80ff-07f4a4e74be8" />
