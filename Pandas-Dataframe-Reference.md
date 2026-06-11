@@ -233,6 +233,26 @@ print(df.corr())
 
 <img width="1502" height="558" alt="image" src="https://github.com/user-attachments/assets/e2fa915f-1d5e-4557-859f-d721aac5cab7" />
 <img width="1972" height="1168" alt="image" src="https://github.com/user-attachments/assets/a93203c5-93bf-4464-a3ea-729f0e3072d6" />
+# Pandas DataFrame count() Method
+<img width="1114" height="436" alt="image" src="https://github.com/user-attachments/assets/f9ce9837-52ee-4bf6-a63e-f6f32a7f2232" />
+
+```python
+import pandas as pd
+
+data = {
+  "Duration": [50, 40, None, None, 90, 20],
+  "Pulse": [109, 140, 110, 125, 138, 170]
+}
+
+df = pd.DataFrame(data)
+
+print(df.count())
+```
+<img width="1114" height="578" alt="image" src="https://github.com/user-attachments/assets/104fe36b-5956-4866-91cd-6805d591d0ee" />
+<img width="1914" height="508" alt="image" src="https://github.com/user-attachments/assets/ead7ec41-0f0d-4cac-b9eb-6a14fd9cd22a" />
+
+<img width="1930" height="746" alt="image" src="https://github.com/user-attachments/assets/9d5430be-e48a-4bd9-b7e8-6b94d4d0d835" />
+<img width="1136" height="364" alt="image" src="https://github.com/user-attachments/assets/752c62ec-f010-419b-bc23-eaf38f76bd65" />
 
 # Pandas DataFrame cov() Method
 
