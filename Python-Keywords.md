@@ -626,3 +626,46 @@ else:
 ```
 <img width="2232" height="890" alt="image" src="https://github.com/user-attachments/assets/fc132f13-83e9-4ac7-9bba-3cc25fbda45c" />
 
+# Python False Keyword
+<img width="1304" height="954" alt="image" src="https://github.com/user-attachments/assets/e3401781-1d92-49c2-8f23-ab3670f059e1" />
+<img width="1646" height="388" alt="image" src="https://github.com/user-attachments/assets/c58eba74-4811-4734-9a9b-8a4a52a0c731" />
+<img width="1636" height="838" alt="image" src="https://github.com/user-attachments/assets/e2a23dda-8988-4071-abae-3f4c687142e9" />
+
+```python
+print(5 > 6)
+
+print(4 in [1,2,3])
+
+print("hello" is "goodbye")
+
+print(5 == 6)
+
+print(5 == 6 or 6 == 7)
+
+print(5 == 6 and 6 == 7)
+
+print("hello" is not "hello")
+
+print(not(5 == 5))
+
+print(3 not in [1,2,3])
+```
+<img width="1706" height="702" alt="image" src="https://github.com/user-attachments/assets/107be19c-f675-49b3-bde4-0c0c4d0ee45c" />
+
+# Python finally Keyword
+
+<img width="1616" height="610" alt="image" src="https://github.com/user-attachments/assets/14637ff4-8d92-48eb-a795-6b19172f51c5" />
+
+```python
+try:
+  x > 3
+except:
+  print("Something went wrong")
+else:
+  print("Nothing went wrong")
+finally:
+  print("The try...except block is finished")
+
+```
+<img width="1866" height="602" alt="image" src="https://github.com/user-attachments/assets/b2ba03fe-e723-49d3-8c3b-8707e7fa3473" />
+<img width="1934" height="570" alt="image" src="https://github.com/user-attachments/assets/b9b39485-e4e2-4199-8c83-d9a807dfc6e3" />
