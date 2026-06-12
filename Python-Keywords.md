@@ -793,3 +793,115 @@ y = ["apple", "banana", "cherry"]
 print(x is y)
 ```
 <img width="1576" height="382" alt="image" src="https://github.com/user-attachments/assets/1510a6bd-9b06-48d6-8bdf-e4bcb3e44d18" />
+
+# Python lambda Keyword
+<img width="1562" height="680" alt="image" src="https://github.com/user-attachments/assets/90d1a47f-5de6-456e-9b61-e5ac72db9a38" />
+
+```python
+x = lambda a : a + 10
+
+print(x(5))
+```
+<img width="1296" height="222" alt="image" src="https://github.com/user-attachments/assets/446995e4-2755-47ea-ab81-832007ddd420" />
+
+<img width="1628" height="914" alt="image" src="https://github.com/user-attachments/assets/2cff577a-fe21-4466-89b4-e7b26dfbc0ed" />
+
+```python
+x = lambda a, b, c : a + b + c
+
+print(x(5, 6, 2))
+```
+<img width="1222" height="270" alt="image" src="https://github.com/user-attachments/assets/d89f062c-fcc2-4a81-8ea5-c363c0b298b2" />
+
+# Python match Keyword
+<img width="1190" height="618" alt="image" src="https://github.com/user-attachments/assets/b4eabb25-10d4-4a5a-bf29-ea96fcf30243" />
+
+```python
+role = "editor"
+match role:
+  case "admin":
+    print("Full access")
+  case "editor":
+    print("Edit content")
+  case "viewer":
+    print("Read-only")
+```
+<img width="1542" height="364" alt="image" src="https://github.com/user-attachments/assets/9b3e6da0-9e04-42a8-bf83-be9e1d3398d2" />
+<img width="1922" height="804" alt="image" src="https://github.com/user-attachments/assets/6f86a743-77f5-4a3f-bc12-b958c90745aa" />
+<img width="924" height="438" alt="image" src="https://github.com/user-attachments/assets/79420b0f-bdb5-4592-a0da-385c5ba784ac" />
+
+```python
+status = 404
+match status:
+  case 400 | 404:
+    print("Client Error")
+  case 200:
+    print("OK")
+  case 500:
+    print("Server Error")
+```
+<img width="1800" height="388" alt="image" src="https://github.com/user-attachments/assets/b565cea2-0843-47e7-b575-82d67155fb4f" />
+<img width="1084" height="266" alt="image" src="https://github.com/user-attachments/assets/6a19d514-6011-44d9-b9b6-f4c8d971c95f" />
+
+```python
+status = 201
+match status:
+  case 200:
+    print("OK")
+  case 201:
+    print("Created")
+  case _:
+    print("Other")
+
+```
+<img width="1494" height="506" alt="image" src="https://github.com/user-attachments/assets/5541e2e3-3208-4521-9c7e-1af8b5362fe8" />
+<img width="966" height="252" alt="image" src="https://github.com/user-attachments/assets/26a867a1-9495-44d8-b1f1-4c5023838dc2" />
+
+```python
+cmd = "quit"
+match cmd:
+  case "start":
+    print("Starting...")
+  case "stop":
+    print("Stopping...")
+  case _:
+    print("Unknown command")
+```
+<img width="1552" height="536" alt="image" src="https://github.com/user-attachments/assets/e2fab71f-f2da-4e4e-9bb1-eec85084ac1c" />
+
+<img width="1212" height="248" alt="image" src="https://github.com/user-attachments/assets/0e86c1c2-b079-4af1-8cec-79b8b26485d6" />
+
+```python
+n = 10
+match n:
+  case 0 | 1:
+    print("Small")
+  case x if x % 2 == 0:
+    print("Even number:", x)
+  case _:
+    print("Odd number:", n)
+```
+<img width="1588" height="452" alt="image" src="https://github.com/user-attachments/assets/6612a7f1-a9c1-49d5-a85f-da8abef2604e" />
+
+# Python None Keyword
+<img width="1528" height="630" alt="image" src="https://github.com/user-attachments/assets/0cbd43e8-77e2-4e68-9f3a-4c87600d7ec5" />
+
+```python
+x = None
+
+print(x)
+```
+<img width="1512" height="412" alt="image" src="https://github.com/user-attachments/assets/33e515c5-8384-4449-89a3-94c079082632" />
+<img width="1890" height="878" alt="image" src="https://github.com/user-attachments/assets/ad3023df-dba0-458e-9318-a529b1fc0636" />
+
+```python
+x = None
+
+if x:
+  print("Do you think None is True?")
+elif x is False:
+  print ("Do you think None is False?")
+else:
+  print("None is not True, or False, None is just None...")
+```
+<img width="2136" height="518" alt="image" src="https://github.com/user-attachments/assets/ed87ef58-2423-4661-a7ec-2d8192736cb0" />
