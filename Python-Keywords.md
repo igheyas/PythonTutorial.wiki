@@ -446,3 +446,96 @@ match ext:
 
 <img width="1172" height="254" alt="image" src="https://github.com/user-attachments/assets/9a5e8853-4418-449d-97c9-876a083abfb0" />
 <img width="1370" height="382" alt="image" src="https://github.com/user-attachments/assets/32137bf0-30d5-403e-bbb8-b879ad7f506c" />
+
+# Python class Keyword
+<img width="1410" height="644" alt="image" src="https://github.com/user-attachments/assets/d180b78a-404c-4b7a-9b09-a15613fd9a9c" />
+
+```python
+class Person:
+  name = "John"
+  age = 36
+```
+<img width="1376" height="408" alt="image" src="https://github.com/user-attachments/assets/26b7bee5-1466-4820-9c54-0bf5a5d87a48" />
+<img width="1826" height="812" alt="image" src="https://github.com/user-attachments/assets/43e6ab17-5f4a-4806-b6e3-a37d9d4d46a0" />
+<img width="1306" height="332" alt="image" src="https://github.com/user-attachments/assets/c34bdb34-7c86-43ad-897b-7409d722f8d8" />
+
+```python
+class Person:
+  name = "John"
+  age = 36
+
+p1 = Person()
+
+print(p1.name)
+
+```
+<img width="1610" height="492" alt="image" src="https://github.com/user-attachments/assets/eefd24ab-6c21-448e-aad7-bd441ef80bf6" />
+
+# Python continue Keyword
+<img width="1472" height="636" alt="image" src="https://github.com/user-attachments/assets/9b61267b-890a-4763-9a8b-63c569b15676" />
+<img width="1002" height="388" alt="image" src="https://github.com/user-attachments/assets/78a1861f-36b8-42c5-86d5-be6948c473d2" />
+
+```python
+for i in range(9):
+  if i == 3:
+    continue
+  print(i)
+
+````
+<img width="1430" height="552" alt="image" src="https://github.com/user-attachments/assets/79acf0a7-6d7b-4f12-9c47-439adab5c35a" />
+<img width="1956" height="794" alt="image" src="https://github.com/user-attachments/assets/6c75b009-1b83-4e50-b60e-a3306be9eeee" />
+
+```python
+i = 0
+while i < 9:
+  i += 1
+  if i == 3:
+    continue
+  print(i)
+```
+<img width="1768" height="788" alt="image" src="https://github.com/user-attachments/assets/0896faa5-3899-4449-ab1f-3610d8fda9b9" />
+
+# Python def Keyword
+<img width="1212" height="674" alt="image" src="https://github.com/user-attachments/assets/a00a3954-2790-4bcd-a658-f4d7c9ee5e5f" />
+
+```python
+def my_function():
+  print("Hello from a function")
+
+my_function()
+```
+<img width="1618" height="480" alt="image" src="https://github.com/user-attachments/assets/e4e662a0-5be6-4d42-beed-8965367b3079" />
+<img width="1290" height="332" alt="image" src="https://github.com/user-attachments/assets/d65a6b99-5b33-416b-ae0b-220ac74c853f" />
+
+# Python del Keyword
+<img width="1210" height="586" alt="image" src="https://github.com/user-attachments/assets/40ba2582-23e2-4755-9c70-fc70836c1ac5" />
+
+```python
+class MyClass:
+  name = "John"
+
+del MyClass
+
+print(MyClass)
+```
+<img width="2266" height="576" alt="image" src="https://github.com/user-attachments/assets/a057c97a-0813-4dba-9648-c14fae059677" />
+<img width="1950" height="752" alt="image" src="https://github.com/user-attachments/assets/cd7809c0-c779-406a-92a6-412823ee1725" />
+
+```python
+x = "hello"
+
+del x
+
+print(x)
+```
+<img width="2258" height="452" alt="image" src="https://github.com/user-attachments/assets/30453476-b916-475b-bb17-d6a59723446f" />
+<img width="678" height="268" alt="image" src="https://github.com/user-attachments/assets/e60facb6-f74e-491d-9d06-9da64323d29d" />
+
+```python
+x = ["apple", "banana", "cherry"]
+
+del x[0]
+
+print(x)
+```
+<img width="1636" height="444" alt="image" src="https://github.com/user-attachments/assets/b1afe9b3-718f-4e60-804f-70be9b0f5191" />
