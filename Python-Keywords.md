@@ -34,3 +34,28 @@ print(c.month_name[1])
 <img width="1442" height="236" alt="image" src="https://github.com/user-attachments/assets/4307dd59-bdc1-4506-8849-735307e64711" />
 <img width="2014" height="794" alt="image" src="https://github.com/user-attachments/assets/43195f90-13c0-48f3-82e1-6646e06c0422" />
 
+# Python assert Keyword
+<img width="1404" height="600" alt="image" src="https://github.com/user-attachments/assets/0413f7e0-98f6-4d3c-81e5-91e195aac4d7" />
+
+<img width="1596" height="592" alt="image" src="https://github.com/user-attachments/assets/ba6a1807-1f13-48ef-9f01-ea3a311a748a" />
+
+```python
+x = "hello"
+
+#if condition returns True, then nothing happens:
+assert x == "hello"
+
+#if condition returns False, AssertionError is raised:
+assert x == "goodbye"
+```
+<img width="2266" height="442" alt="image" src="https://github.com/user-attachments/assets/fd84384a-e53a-4147-8872-fdca5c7e86f2" />
+
+<img width="1848" height="952" alt="image" src="https://github.com/user-attachments/assets/aca2a33b-733f-45fc-ae62-17f7c8507554" />
+
+```python
+x = "welcome"
+
+#if condition returns False, AssertionError is raised:
+assert x != "welcome", "x should not be 'welcome'"
+```
+<img width="2252" height="366" alt="image" src="https://github.com/user-attachments/assets/3eef59ab-5962-4a51-8904-49a6725e2995" />
