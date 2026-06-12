@@ -999,3 +999,104 @@ if b > a:
   pass
 ```
 <img width="1552" height="590" alt="image" src="https://github.com/user-attachments/assets/ee6c9068-72d4-48fd-8602-c4f81ff77a3d" />
+
+# Python raise Keyword
+<img width="1134" height="644" alt="image" src="https://github.com/user-attachments/assets/2d99569e-6a5f-40b2-b530-217c93098b5e" />
+
+```python
+x = -1
+
+if x < 0:
+  raise Exception("Sorry, no numbers below zero")
+```
+<img width="2234" height="388" alt="image" src="https://github.com/user-attachments/assets/e18c82eb-9107-4827-97da-a5e8fd22be8f" />
+<img width="1556" height="794" alt="image" src="https://github.com/user-attachments/assets/ce65df13-fc2a-4653-85ca-ae066e0116b7" />
+
+```python
+x = "hello"
+
+if not type(x) is int:
+  raise TypeError("Only integers are allowed")
+```
+<img width="2244" height="554" alt="image" src="https://github.com/user-attachments/assets/010c6881-32da-480c-8324-3fd1b5e9a24d" />
+
+# Python return Keyword
+<img width="1216" height="646" alt="image" src="https://github.com/user-attachments/assets/f3ab99c0-eed0-45c4-83ee-f96bd7e288ad" />
+
+```python
+def myfunction():
+  return 3+3
+
+print(myfunction())
+```
+<img width="1392" height="486" alt="image" src="https://github.com/user-attachments/assets/dc71246a-fb58-4600-bc87-3473b2ce233f" />
+<img width="1212" height="676" alt="image" src="https://github.com/user-attachments/assets/c7308203-b9dc-4d0b-afd7-905456236068" />
+
+```python
+def myfunction():
+  return 3+3
+  print("Hello, World!")
+
+print(myfunction())
+```
+<img width="1426" height="420" alt="image" src="https://github.com/user-attachments/assets/8da88aa9-4b2b-42cd-a3eb-468682299b1d" />
+
+# Python True Keyword
+<img width="1134" height="840" alt="image" src="https://github.com/user-attachments/assets/dbba393d-f713-4bff-ae17-5eb879fed49e" />
+<img width="1538" height="416" alt="image" src="https://github.com/user-attachments/assets/19e9bc37-c221-4432-ab75-3b0fb45dc633" />
+<img width="1532" height="826" alt="image" src="https://github.com/user-attachments/assets/b6dd6aaa-b59c-468d-9caa-c6526de2c4a0" />
+
+```python
+print(5 < 6)
+
+print(2 in [1,2,3])
+
+print(5 is 5)
+
+print(5 == 5)
+
+print(5 == 5 or 6 == 7)
+
+print(5 == 5 and 7 == 7)
+
+print("hello" is not "goodbye")
+
+print(not(5 == 7))
+
+print(4 not in [1,2,3])
+
+```
+<img width="1466" height="910" alt="image" src="https://github.com/user-attachments/assets/9a6cd7ff-ed15-42fd-b678-4b2739324695" />
+
+# Python try Keyword
+<img width="1200" height="620" alt="image" src="https://github.com/user-attachments/assets/3996463f-b558-400c-bd3e-f53e04dd0a33" />
+
+```python
+try:
+  x > 3
+except:
+  print("Something went wrong")
+```
+<img width="1980" height="888" alt="image" src="https://github.com/user-attachments/assets/1fb544ba-b1e4-4b95-bc72-5e66c718597f" />
+
+```python
+try:
+  x > 3
+except:
+  Exception("Something went wrong")
+```
+<img width="2290" height="424" alt="image" src="https://github.com/user-attachments/assets/adb76cf6-0ad9-4fe1-ba7a-dc0653ed6a47" />
+
+# Python while Keyword
+<img width="1210" height="612" alt="image" src="https://github.com/user-attachments/assets/6c09cbcd-d75d-443b-acef-2c3350d4b580" />
+
+```python
+x = 0
+
+while x < 9:
+  print(x)
+  x = x + 1
+
+```
+<img width="1470" height="614" alt="image" src="https://github.com/user-attachments/assets/331993a9-da12-425c-9541-d486006e20cc" />
+<img width="1072" height="428" alt="image" src="https://github.com/user-attachments/assets/2f3aa984-9dd5-4df4-8c2c-a63654efe0d1" />
