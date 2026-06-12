@@ -415,3 +415,59 @@ print(newdf)
 <img width="1980" height="1174" alt="image" src="https://github.com/user-attachments/assets/9f872a21-01b6-4efd-acd0-f063dcd18a67" />
 <img width="1816" height="312" alt="image" src="https://github.com/user-attachments/assets/c154f0ac-dab5-4849-a137-41c3e134f511" />
 <img width="1366" height="248" alt="image" src="https://github.com/user-attachments/assets/e378812f-0336-466f-87ca-d5743b366989" />
+
+# Pandas DataFrame drop_duplicates() Method
+
+<img width="1634" height="782" alt="image" src="https://github.com/user-attachments/assets/e531627c-175a-41e3-bbc1-699e48f373c5" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John", "Mary"],
+  "age": [50, 40, 30, 40],
+  "qualified": [True, False, False, False]
+}
+
+df = pd.DataFrame(data)
+
+newdf = df.drop_duplicates()
+```
+<img width="1778" height="708" alt="image" src="https://github.com/user-attachments/assets/bd7f7523-a199-45f6-99ba-8dec1b77ee44" />
+<img width="1910" height="958" alt="image" src="https://github.com/user-attachments/assets/63339919-24a1-4fde-a919-f8d52b86e971" />
+<img width="1900" height="1084" alt="image" src="https://github.com/user-attachments/assets/b441f93a-443c-41b6-995e-7053b4b54b71" />
+<img width="1362" height="312" alt="image" src="https://github.com/user-attachments/assets/7b261aa4-f983-4619-9f17-079d058a3dda" />
+
+# Pandas DataFrame droplevel() Method
+<img width="1792" height="602" alt="image" src="https://github.com/user-attachments/assets/a17bf35a-4e1a-48db-88d0-42f00b9cd5b0" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Bill", "Bob", "Betty"],
+  "age": [50, 50, 30],
+  "qualified": [True, False, False]
+}
+df = pd.DataFrame(data).set_index(["name", "age"])
+
+newdf = df.droplevel(0)
+```
+<img width="1868" height="574" alt="image" src="https://github.com/user-attachments/assets/49b85e5c-ed9d-4823-b0a5-b14f1c4673de" />
+<img width="1744" height="970" alt="image" src="https://github.com/user-attachments/assets/1f871254-8383-4fb8-bd5b-fc70963b6794" />
+<img width="1894" height="878" alt="image" src="https://github.com/user-attachments/assets/f479ad08-2703-4e14-8cd0-ea8f33f21fd4" />
+
+# Pandas DataFrame dropna() Method
+
+<img width="1784" height="678" alt="image" src="https://github.com/user-attachments/assets/bab2da92-c8b2-4823-97f8-208a20056d7c" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.dropna()
+```
+<img width="2214" height="972" alt="image" src="https://github.com/user-attachments/assets/06d4915e-574c-482d-a829-b55c969bc653" />
+<img width="1912" height="1018" alt="image" src="https://github.com/user-attachments/assets/9be4f1c8-04dc-4822-ba1e-167d2a0cd632" />
+<img width="1862" height="896" alt="image" src="https://github.com/user-attachments/assets/852ee5c2-281e-4f2f-9dbb-e1495445e201" />
