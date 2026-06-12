@@ -471,3 +471,83 @@ newdf = df.dropna()
 <img width="2214" height="972" alt="image" src="https://github.com/user-attachments/assets/06d4915e-574c-482d-a829-b55c969bc653" />
 <img width="1912" height="1018" alt="image" src="https://github.com/user-attachments/assets/9be4f1c8-04dc-4822-ba1e-167d2a0cd632" />
 <img width="1862" height="896" alt="image" src="https://github.com/user-attachments/assets/852ee5c2-281e-4f2f-9dbb-e1495445e201" />
+
+# Pandas DataFrame dtypes Property
+<img width="1724" height="640" alt="image" src="https://github.com/user-attachments/assets/03671d5f-b260-4bb7-89fa-419baa6f7641" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.dtypes)
+```
+
+<img width="1718" height="426" alt="image" src="https://github.com/user-attachments/assets/3e2a7a30-a2ac-4702-bb5c-821f5f1ffc9b" />
+<img width="1498" height="866" alt="image" src="https://github.com/user-attachments/assets/bfec7efa-ca2f-4a6b-8db6-75dc2206cc37" />
+
+# Pandas DataFrame duplicated() Method
+<img width="1874" height="598" alt="image" src="https://github.com/user-attachments/assets/aafbed3b-3515-4daf-a3e4-205b027fa3b2" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["John", "Mary", "John", "Sally", "Mary"],
+  "age": [40, 30, 40, 50, 30],
+  "city": ["Bergen", "Oslo", "Stavanger", "Oslo", "Oslo"]
+}
+
+df = pd.DataFrame(data)
+
+s = df.duplicated()
+
+print(s)
+```
+<img width="1580" height="876" alt="image" src="https://github.com/user-attachments/assets/7cf4ff7f-662e-4863-a5e7-8487fde61511" />
+<img width="1938" height="1200" alt="image" src="https://github.com/user-attachments/assets/cb4bdd25-1b58-4673-ba34-efc5c8a8c359" />
+<img width="1874" height="646" alt="image" src="https://github.com/user-attachments/assets/f39197de-2f22-449e-91ba-45085167e71b" />
+<img width="1258" height="704" alt="image" src="https://github.com/user-attachments/assets/2410d938-83ba-4c26-9d16-c8407f2b0ed3" />
+
+```python
+s = df.duplicated(subset=["name", "age"])
+
+print(s)
+```
+<img width="1574" height="774" alt="image" src="https://github.com/user-attachments/assets/8e0ce5c1-ab3e-466b-b155-a7527b024cbb" />
+<img width="1052" height="262" alt="image" src="https://github.com/user-attachments/assets/99b980c3-bc53-46d2-a391-4643bc6ca90f" />
+
+```python
+s = df.duplicated(keep=False)
+
+print(s)
+```
+<img width="1510" height="742" alt="image" src="https://github.com/user-attachments/assets/821ed403-72dd-46f5-b693-c1845ec48a07" />
+
+# Pandas DataFrame empty Property
+
+<img width="1746" height="604" alt="image" src="https://github.com/user-attachments/assets/5017841f-2401-4e5e-8bb9-313053fa24d4" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.empty)
+```
+<img width="1760" height="520" alt="image" src="https://github.com/user-attachments/assets/84e1c47e-5725-47af-b4e1-fc7b738fedab" />
+<img width="1928" height="842" alt="image" src="https://github.com/user-attachments/assets/3381b6cb-3432-4790-8051-f3464b68222f" />
+
+# Pandas DataFrame eq() Method
+<img width="1586" height="602" alt="image" src="https://github.com/user-attachments/assets/c6d344c5-0beb-4f66-bc36-6c86323c7bdd" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame([[10, 12, 2], [3, 4, 7]])
+
+print(df.eq(7))
+```
+<img width="1712" height="310" alt="image" src="https://github.com/user-attachments/assets/5716f069-f04f-4548-b61f-1ac3da63fa95" />
+<img width="1896" height="660" alt="image" src="https://github.com/user-attachments/assets/e8bfe466-cb67-4817-b051-6576cd197771" />
+<img width="1862" height="734" alt="image" src="https://github.com/user-attachments/assets/8c29c08d-e61d-41c7-b60f-72b06ecba718" />
