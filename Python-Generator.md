@@ -941,6 +941,60 @@ g.close()               # prints "processor shutting down"
 ```
 <img width="1588" height="738" alt="image" src="https://github.com/user-attachments/assets/30e5279c-e97e-4fb7-b091-4a0140a68cc1" />
 <img width="1674" height="944" alt="image" src="https://github.com/user-attachments/assets/d1a3c7d7-0f00-4741-95bb-ca38e074b290" />
+<img width="1544" height="1070" alt="image" src="https://github.com/user-attachments/assets/311d23cf-8880-4785-aadb-aa85c113bead" />
+<img width="1660" height="312" alt="image" src="https://github.com/user-attachments/assets/bddda8e3-9695-4adf-9a38-33ece4047526" />
+<img width="1492" height="872" alt="image" src="https://github.com/user-attachments/assets/091ab593-201a-4279-8f56-7961ffb045e9" />
+
+```python
+def processor():
+    total = 0
+    try:
+        while True:
+            try:
+                x = yield total
+                total += x
+            except ZeroDivisionError:
+                yield "cannot divide by zero"
+    finally:
+        print("processor shutting down")
+
+```
+<img width="1102" height="418" alt="image" src="https://github.com/user-attachments/assets/bf6e4068-8a35-42ff-8605-cf5063152eb9" />
+
+```python
+g = processor()
+print(next(g))
+
+```
+<img width="1028" height="492" alt="image" src="https://github.com/user-attachments/assets/0ff9c869-3008-4ef6-820f-0611350530ef" />
+
+```python
+print(g.send(10))
+
+```
+<img width="906" height="536" alt="image" src="https://github.com/user-attachments/assets/074eb7bd-60c7-48b0-889a-57aefea90448" />
+
+```python
+print(g.send(5))
+
+```
+<img width="746" height="492" alt="image" src="https://github.com/user-attachments/assets/db69d5f5-1004-48ba-8ff4-9cb35205a8da" />
+
+```python
+print(g.throw(ZeroDivisionError))
+
+```
+<img width="1322" height="624" alt="image" src="https://github.com/user-attachments/assets/18d4e582-15ae-4ffd-8c77-9ff527d6bb57" />
+
+```python
+g.close()
+
+```
+<img width="1116" height="372" alt="image" src="https://github.com/user-attachments/assets/61935263-2e81-4e5c-b69b-b86b987ea732" />
+
+<img width="1434" height="836" alt="image" src="https://github.com/user-attachments/assets/06cf1479-3324-4ff7-8df3-fa268d455f80" />
+<img width="1728" height="906" alt="image" src="https://github.com/user-attachments/assets/af699259-2ee2-44da-b715-d5a0483c81d3" />
+
 
 # Understanding Generator Function: Teacher: CP: End
 
