@@ -551,3 +551,77 @@ print(df.eq(7))
 <img width="1712" height="310" alt="image" src="https://github.com/user-attachments/assets/5716f069-f04f-4548-b61f-1ac3da63fa95" />
 <img width="1896" height="660" alt="image" src="https://github.com/user-attachments/assets/e8bfe466-cb67-4817-b051-6576cd197771" />
 <img width="1862" height="734" alt="image" src="https://github.com/user-attachments/assets/8c29c08d-e61d-41c7-b60f-72b06ecba718" />
+
+# Pandas DataFrame equals() Method
+<img width="1624" height="612" alt="image" src="https://github.com/user-attachments/assets/1bbf467a-a562-4776-9026-585dcc766ba9" />
+
+```python
+import pandas as pd
+
+data1 = {
+  "name": ["Sally", "Mary", "John", "Mary"],
+  "age": [50, 40, 30, 40]
+}
+df1 = pd.DataFrame(data)
+
+data2 = {
+  "name": ["Sally", "Mary", "John", "Mary"],
+  "age": [50, 40, 30, 40]
+}
+df2 = pd.DataFrame(data)
+
+print(df1.equals(df2))
+```
+<img width="1504" height="632" alt="image" src="https://github.com/user-attachments/assets/5a91d3a9-c7c0-42ab-ad64-11b4b17e30f7" />
+<img width="1878" height="1044" alt="image" src="https://github.com/user-attachments/assets/cfa6b843-e6e4-4f25-9d17-c946d3084b20" />
+<img width="1874" height="986" alt="image" src="https://github.com/user-attachments/assets/86ad0a71-d826-45b5-bf57-de30fe5a7c96" />
+
+# Pandas DataFrame ffill() Method
+<img width="1568" height="726" alt="image" src="https://github.com/user-attachments/assets/cc2ce386-0193-497e-9a44-d570d2fbdd0a" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.ffill()
+```
+<img width="2194" height="1262" alt="image" src="https://github.com/user-attachments/assets/0687d29f-ffab-4609-b5cc-b411503a876b" />
+<img width="1842" height="928" alt="image" src="https://github.com/user-attachments/assets/f618ebac-a533-44e4-9b40-a711cf3c77da" />
+<img width="1854" height="796" alt="image" src="https://github.com/user-attachments/assets/c553ff9b-ba49-41b0-bf1b-1bc2761fce8f" />
+
+# Pandas DataFrame fillna() Method
+
+<img width="1584" height="680" alt="image" src="https://github.com/user-attachments/assets/61eb4d91-f838-400c-8814-0d28cf93e9e0" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.fillna(222222)
+```
+<img width="2216" height="1082" alt="image" src="https://github.com/user-attachments/assets/a327b047-21d3-4caf-8384-4dc85f9039b5" />
+<img width="1836" height="1038" alt="image" src="https://github.com/user-attachments/assets/8c0160db-da41-42b1-82e0-0cbf1138128c" />
+<img width="1800" height="1150" alt="image" src="https://github.com/user-attachments/assets/882f9cc2-1172-4685-9402-7655b9b2615c" />
+<img width="1824" height="324" alt="image" src="https://github.com/user-attachments/assets/ed997d60-657f-4602-9ae2-a17b05eb93ab" />
+
+# Pandas DataFrame filter() Method
+<img width="1598" height="624" alt="image" src="https://github.com/user-attachments/assets/87d157c5-0e25-47b2-9825-2b63ccde109c" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+df = pd.DataFrame(data)
+
+newdf = df.filter(items=["name", "age"])
+```
+<img width="1712" height="566" alt="image" src="https://github.com/user-attachments/assets/94466356-84b8-4d9c-85c7-96448dc36018" />
+
+<img width="1930" height="928" alt="image" src="https://github.com/user-attachments/assets/f680b5a5-e157-4fee-a46b-1e1279ce2688" />
+<img width="1862" height="844" alt="image" src="https://github.com/user-attachments/assets/e4bc2bb3-5b51-400b-937f-1362b8dbb1ee" />
