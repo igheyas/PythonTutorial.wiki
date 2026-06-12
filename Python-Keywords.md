@@ -393,3 +393,25 @@ asyncio.run(main())
 ```
 <img width="1620" height="616" alt="image" src="https://github.com/user-attachments/assets/25648ade-43db-44b8-aed0-1fe30e6b6402" />
 <img width="582" height="268" alt="image" src="https://github.com/user-attachments/assets/cca8a0d6-28ca-4870-9e78-142c680c8a1c" />
+
+# Python break Keyword
+<img width="916" height="252" alt="image" src="https://github.com/user-attachments/assets/14406f99-395b-4404-9f5b-5f30f74ce06b" />
+
+```python
+for i in range(9):
+  if i > 3:
+    break
+  print(i)
+```
+<img width="1350" height="372" alt="image" src="https://github.com/user-attachments/assets/83787cd8-bd37-4306-8f99-21f46b6edcdd" />
+<img width="1432" height="730" alt="image" src="https://github.com/user-attachments/assets/791a112b-7fa1-4b50-bf77-6a46656de4bc" />
+
+```python
+i = 1
+while i < 9:
+  print(i)
+  if i == 3:
+    break
+  i += 1
+```
+<img width="1510" height="562" alt="image" src="https://github.com/user-attachments/assets/fc37a530-9b84-4457-8d32-2c015e8aa1e4" />
