@@ -391,3 +391,27 @@ print(df1.dot(df2))
 <img width="1842" height="1232" alt="image" src="https://github.com/user-attachments/assets/30f0ea38-955e-4cea-8a8c-b6d4a74dfcae" />
 <img width="1956" height="780" alt="image" src="https://github.com/user-attachments/assets/340c32fe-dcab-4f9d-954f-f65ee59c23c8" />
 <img width="670" height="208" alt="image" src="https://github.com/user-attachments/assets/dc5989fe-9d2b-442d-8a3a-17d76a650868" />
+
+# Pandas DataFrame drop() Method
+<img width="1592" height="590" alt="image" src="https://github.com/user-attachments/assets/7b62566d-0834-4e1c-9032-ee48908d3b11" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+
+newdf = df.drop("age", axis='columns')
+
+print(newdf)
+```
+<img width="1816" height="646" alt="image" src="https://github.com/user-attachments/assets/db512a02-0b89-44fa-b74a-09a4e5ced48d" />
+<img width="1950" height="822" alt="image" src="https://github.com/user-attachments/assets/c76f6ab7-1608-49c2-a090-e4f49aa07de8" />
+<img width="1980" height="1174" alt="image" src="https://github.com/user-attachments/assets/9f872a21-01b6-4efd-acd0-f063dcd18a67" />
+<img width="1816" height="312" alt="image" src="https://github.com/user-attachments/assets/c154f0ac-dab5-4849-a137-41c3e134f511" />
+<img width="1366" height="248" alt="image" src="https://github.com/user-attachments/assets/e378812f-0336-466f-87ca-d5743b366989" />
