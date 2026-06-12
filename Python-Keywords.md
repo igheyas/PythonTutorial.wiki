@@ -415,3 +415,34 @@ while i < 9:
   i += 1
 ```
 <img width="1510" height="562" alt="image" src="https://github.com/user-attachments/assets/fc37a530-9b84-4457-8d32-2c015e8aa1e4" />
+
+# Python case Keyword
+<img width="1278" height="620" alt="image" src="https://github.com/user-attachments/assets/4c9a18d4-578a-4fe0-8ceb-4429ff4121dc" />
+
+```python
+command = "start"
+match command:
+  case "start":
+    print("Starting...")
+  case "stop":
+    print("Stopping...")
+  case _:
+    print("Unknown command")
+```
+<img width="1476" height="502" alt="image" src="https://github.com/user-attachments/assets/334dc5c3-ca18-462c-9f4f-ab11ec0aa74a" />
+<img width="1930" height="978" alt="image" src="https://github.com/user-attachments/assets/94587e9f-a5d1-4650-b276-dcc4f182d4cd" />
+
+```python
+ext = "jpg"
+match ext:
+  case "jpg" | "jpeg":
+    print("JPEG image")
+  case "png":
+    print("PNG image")
+  case _:
+    print("Other format")
+```
+<img width="1458" height="476" alt="image" src="https://github.com/user-attachments/assets/bfeb3f0b-a5aa-4308-94b3-36537556baf1" />
+
+<img width="1172" height="254" alt="image" src="https://github.com/user-attachments/assets/9a5e8853-4418-449d-97c9-876a083abfb0" />
+<img width="1370" height="382" alt="image" src="https://github.com/user-attachments/assets/32137bf0-30d5-403e-bbb8-b879ad7f506c" />
