@@ -720,6 +720,37 @@ print(x)
 <img width="1586" height="808" alt="image" src="https://github.com/user-attachments/assets/8cfcc515-536b-4cad-82fc-62cd0633b88b" />
 
 <img width="1840" height="322" alt="image" src="https://github.com/user-attachments/assets/14055cbc-8b95-491d-a6a3-10834094a45b" />
+# Python if Keyword
+<img width="1156" height="614" alt="image" src="https://github.com/user-attachments/assets/39c705cf-0bd3-4919-a637-bdf1ea83bc37" />
+
+```python
+x = 5
+if x > 3:
+  print("YES")
+```
+<img width="1314" height="392" alt="image" src="https://github.com/user-attachments/assets/cabf93be-8376-4dcd-824e-b78e1b567459" />
+<img width="1918" height="844" alt="image" src="https://github.com/user-attachments/assets/b8f7b656-33ea-4980-b0d4-77bbf08e32d9" />
+
+```python
+x = 5
+if x > 6:
+  print("YES")
+else:
+  print("NO")
+```
+<img width="1712" height="486" alt="image" src="https://github.com/user-attachments/assets/f9a75afc-0b65-4d34-ad4d-b4fe35aaf991" />
+
+# Python import Keyword
+<img width="1310" height="624" alt="image" src="https://github.com/user-attachments/assets/9a9d561c-704a-4142-9744-760655352fb4" />
+
+```python
+import datetime
+
+x = datetime.datetime.now()
+print(x)
+```
+<img width="2006" height="396" alt="image" src="https://github.com/user-attachments/assets/4a56a62d-e901-4f4c-b744-6761c97a579e" />
+<img width="940" height="294" alt="image" src="https://github.com/user-attachments/assets/5cd79980-7c47-43ab-9cf2-98fbfd35227f" />
 
 # Python in Keyword
 <img width="1124" height="642" alt="image" src="https://github.com/user-attachments/assets/f106b386-3ed6-42dd-bbfd-cc4c5641a6c2" />
@@ -740,3 +771,25 @@ for x in fruits:
   print(x)
 ```
 <img width="1440" height="430" alt="image" src="https://github.com/user-attachments/assets/b3c85189-8c68-4081-98f3-615f5a2aa376" />
+
+# Python is Keyword
+<img width="1130" height="622" alt="image" src="https://github.com/user-attachments/assets/2446e795-39e2-461b-a58b-c6bdeaefaa8e" />
+
+```python
+x = ["apple", "banana", "cherry"]
+
+y = x
+
+print(x is y)
+```
+<img width="1488" height="528" alt="image" src="https://github.com/user-attachments/assets/be26bf72-0e07-40f2-8d5f-fc2b82d51691" />
+<img width="1804" height="998" alt="image" src="https://github.com/user-attachments/assets/3f1fccf7-96f4-487d-8846-33283ae48322" />
+
+```python
+x = ["apple", "banana", "cherry"]
+
+y = ["apple", "banana", "cherry"]
+
+print(x is y)
+```
+<img width="1576" height="382" alt="image" src="https://github.com/user-attachments/assets/1510a6bd-9b06-48d6-8bdf-e4bcb3e44d18" />
