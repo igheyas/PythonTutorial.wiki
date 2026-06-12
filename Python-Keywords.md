@@ -669,3 +669,74 @@ finally:
 ```
 <img width="1866" height="602" alt="image" src="https://github.com/user-attachments/assets/b2ba03fe-e723-49d3-8c3b-8707e7fa3473" />
 <img width="1934" height="570" alt="image" src="https://github.com/user-attachments/assets/b9b39485-e4e2-4199-8c83-d9a807dfc6e3" />
+
+# Python for Keyword
+<img width="1380" height="646" alt="image" src="https://github.com/user-attachments/assets/19936bfa-803b-4d47-874f-03eb89900b46" />
+
+```python
+for x in range(1, 9):
+  print(x)
+```
+<img width="1528" height="564" alt="image" src="https://github.com/user-attachments/assets/93cb20b7-658f-451c-984f-946cd4d49df9" />
+<img width="1738" height="790" alt="image" src="https://github.com/user-attachments/assets/096dd760-459d-48e8-b4fc-70b5fd64807e" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+
+for x in fruits:
+  print(x)
+```
+<img width="1352" height="370" alt="image" src="https://github.com/user-attachments/assets/9c52abe3-4e81-418f-80e6-ed35ae603d18" />
+
+# Python from Keyword
+<img width="1856" height="630" alt="image" src="https://github.com/user-attachments/assets/33021ee8-71c0-4e2b-9ddf-6c5872eae167" />
+
+```python
+from datetime import time
+
+x = time(hour=15)
+
+print(x)
+```
+<img width="1424" height="408" alt="image" src="https://github.com/user-attachments/assets/7055add7-0ca4-4f04-9d60-d7c675062044" />
+<img width="1512" height="362" alt="image" src="https://github.com/user-attachments/assets/361da5e4-e6b4-4516-8495-3ac3c04c6e36" />
+
+# Python global Keyword
+<img width="1312" height="608" alt="image" src="https://github.com/user-attachments/assets/b8622c15-bef9-4337-a938-802427984c63" />
+
+```python
+#create a function:
+def myfunction():
+  global x
+  x = "hello"
+
+#execute the function:
+myfunction()
+
+#x should now be global, and accessible in the global scope.
+print(x)
+
+```
+<img width="1586" height="808" alt="image" src="https://github.com/user-attachments/assets/8cfcc515-536b-4cad-82fc-62cd0633b88b" />
+
+<img width="1840" height="322" alt="image" src="https://github.com/user-attachments/assets/14055cbc-8b95-491d-a6a3-10834094a45b" />
+
+# Python in Keyword
+<img width="1124" height="642" alt="image" src="https://github.com/user-attachments/assets/f106b386-3ed6-42dd-bbfd-cc4c5641a6c2" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+
+if "banana" in fruits:
+  print("yes")
+```
+<img width="1670" height="440" alt="image" src="https://github.com/user-attachments/assets/31b7ced3-e193-46a5-8140-3bcb524a7053" />
+<img width="1540" height="692" alt="image" src="https://github.com/user-attachments/assets/1ea3fb9e-5b27-4dec-9eeb-4432c1a8060a" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+
+for x in fruits:
+  print(x)
+```
+<img width="1440" height="430" alt="image" src="https://github.com/user-attachments/assets/b3c85189-8c68-4081-98f3-615f5a2aa376" />
