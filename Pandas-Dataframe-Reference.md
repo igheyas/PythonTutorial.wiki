@@ -640,3 +640,46 @@ print(df.ge(7))
 
 <img width="1826" height="726" alt="image" src="https://github.com/user-attachments/assets/8eef0eb9-974d-48d2-8512-73a554a19905" />
 <img width="1890" height="748" alt="image" src="https://github.com/user-attachments/assets/c37e753d-297e-4c3a-9b9e-d3a2334b5afd" />
+
+# Pandas DataFrame get() Method
+
+<img width="1692" height="698" alt="image" src="https://github.com/user-attachments/assets/6eb4c053-a7db-4141-8964-a8f1051fc3b8" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+print(df.get("firstname"))
+```
+<img width="1916" height="712" alt="image" src="https://github.com/user-attachments/assets/3dfa43c8-cd6a-4048-9c7c-b432453217db" />
+<img width="1882" height="970" alt="image" src="https://github.com/user-attachments/assets/a4daa427-a822-46b2-beb9-245f749e11b5" />
+
+<img width="1790" height="214" alt="image" src="https://github.com/user-attachments/assets/cc27f42e-3b93-4ab0-8b25-beb6ae6ac12d" />
+
+# Pandas DataFrame groupby() Method
+
+<img width="1702" height="638" alt="image" src="https://github.com/user-attachments/assets/ef936289-e36b-48fe-bd97-407a5fbb3a07" />
+
+```python
+import pandas as pd
+
+data = {
+  'co2': [95, 90, 99, 104, 105, 94, 99, 104],
+  'model': ['Citigo', 'Fabia', 'Fiesta', 'Rapid', 'Focus', 'Mondeo', 'Octavia', 'B-Max'],
+  'car': ['Skoda', 'Skoda', 'Ford', 'Skoda', 'Ford', 'Ford', 'Skoda', 'Ford']
+}
+
+df = pd.DataFrame(data)
+
+print(df.groupby(["car"]).mean())
+```
+<img width="1606" height="688" alt="image" src="https://github.com/user-attachments/assets/638ade30-7f5d-48a2-9b7d-68d27a899afb" />
+<img width="1832" height="890" alt="image" src="https://github.com/user-attachments/assets/ad306eb4-71f3-4543-917d-6f3a3f0ded0a" />
+<img width="1830" height="1090" alt="image" src="https://github.com/user-attachments/assets/30f138d5-b139-4968-bf60-9d3125dee16f" />
+<img width="1824" height="166" alt="image" src="https://github.com/user-attachments/assets/2925fe49-2103-48e9-acc3-56d496fd4e2f" />
