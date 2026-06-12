@@ -905,3 +905,33 @@ else:
   print("None is not True, or False, None is just None...")
 ```
 <img width="2136" height="518" alt="image" src="https://github.com/user-attachments/assets/ed87ef58-2423-4661-a7ec-2d8192736cb0" />
+
+# Python nonlocal Keyword
+
+<img width="1622" height="624" alt="image" src="https://github.com/user-attachments/assets/a2a1e2bc-ae4e-4832-a8b9-9c6742cf6a30" />
+
+```python
+def myfunc1():
+  x = "John"
+  def myfunc2():
+    nonlocal x
+    x = "hello"
+  myfunc2()
+  return x
+
+print(myfunc1())
+```
+<img width="1618" height="472" alt="image" src="https://github.com/user-attachments/assets/411a6b04-3846-48f8-9504-9f15016f89a3" />
+<img width="1816" height="864" alt="image" src="https://github.com/user-attachments/assets/d26231a0-4d1b-4b1c-adbe-369cfd6a05b9" />
+
+```python
+def myfunc1():
+  x = "John"
+  def myfunc2():
+    x = "hello"
+  myfunc2()
+  return x
+
+print(myfunc1())
+```
+<img width="1496" height="658" alt="image" src="https://github.com/user-attachments/assets/dc489a89-5125-4127-bf53-5f9470108c3c" />
