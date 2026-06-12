@@ -356,3 +356,40 @@ asyncio.run(main())
 <img width="1772" height="868" alt="image" src="https://github.com/user-attachments/assets/6b0a07ea-1903-42bf-b6e1-bce1f89e6b6d" />
 
 # Explanation asyncio: End
+
+# Python await Keyword
+
+<img width="1216" height="632" alt="image" src="https://github.com/user-attachments/assets/2a64c91d-7413-43df-8bfe-c24899ec2593" />
+
+```python
+import asyncio
+
+async def greet():
+  return "Hi"
+
+async def main():
+  msg = await greet()
+  print(msg)
+
+asyncio.run(main())
+```
+<img width="1546" height="496" alt="image" src="https://github.com/user-attachments/assets/8bf2725b-9b5e-453e-8ebb-74091bd9e543" />
+<img width="1600" height="854" alt="image" src="https://github.com/user-attachments/assets/5b142cf4-de67-437c-9fc9-958b26a928ea" />
+
+```python
+import asyncio
+
+async def one():
+  return "one"
+
+async def two():
+  return "two"
+
+async def main():
+  a, b = await asyncio.gather(one(), two())
+  print(a, b)
+
+asyncio.run(main())
+```
+<img width="1620" height="616" alt="image" src="https://github.com/user-attachments/assets/25648ade-43db-44b8-aed0-1fe30e6b6402" />
+<img width="582" height="268" alt="image" src="https://github.com/user-attachments/assets/cca8a0d6-28ca-4870-9e78-142c680c8a1c" />
