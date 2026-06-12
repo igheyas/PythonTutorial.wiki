@@ -683,3 +683,17 @@ print(df.groupby(["car"]).mean())
 <img width="1832" height="890" alt="image" src="https://github.com/user-attachments/assets/ad306eb4-71f3-4543-917d-6f3a3f0ded0a" />
 <img width="1830" height="1090" alt="image" src="https://github.com/user-attachments/assets/30f138d5-b139-4968-bf60-9d3125dee16f" />
 <img width="1824" height="166" alt="image" src="https://github.com/user-attachments/assets/2925fe49-2103-48e9-acc3-56d496fd4e2f" />
+
+# Pandas DataFrame gt() Method
+<img width="1558" height="662" alt="image" src="https://github.com/user-attachments/assets/306aa997-b4e7-49f7-a50d-b096873899ce" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame([[10, 12, 2], [3, 4, 7]])
+
+print(df.gt(7))
+```
+<img width="1736" height="410" alt="image" src="https://github.com/user-attachments/assets/aa9b805e-2222-4973-8397-16a6eb82ed17" />
+<img width="1920" height="640" alt="image" src="https://github.com/user-attachments/assets/40a85a14-a593-431d-83b6-662ae8bb9676" />
+<img width="1860" height="694" alt="image" src="https://github.com/user-attachments/assets/09486327-4efd-47f4-9979-a4d0570af9ee" />
