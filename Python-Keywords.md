@@ -539,3 +539,90 @@ del x[0]
 print(x)
 ```
 <img width="1636" height="444" alt="image" src="https://github.com/user-attachments/assets/b1afe9b3-718f-4e60-804f-70be9b0f5191" />
+
+# Python elif Keyword
+
+<img width="1712" height="622" alt="image" src="https://github.com/user-attachments/assets/feba251b-8742-4735-adca-0610410a7146" />
+
+```python
+for i in range(-5, 5):
+  if i > 0:
+    print("YES")
+  elif i == 0:
+    print("WHATEVER")
+  else:
+    print("NO")
+```
+<img width="1430" height="624" alt="image" src="https://github.com/user-attachments/assets/7dfee9c2-36c9-4426-8b4b-ada85e13252f" />
+<img width="1684" height="390" alt="image" src="https://github.com/user-attachments/assets/2e262aae-160e-4076-ac79-f543eb36b690" />
+
+# Python else Keyword
+<img width="1066" height="634" alt="image" src="https://github.com/user-attachments/assets/7f735b1f-b6ef-47c7-a786-0e4eed7ded4f" />
+
+```python
+x = 2
+if x > 3:
+  print("YES")
+else:
+  print("NO")
+```
+<img width="1292" height="400" alt="image" src="https://github.com/user-attachments/assets/4662e08f-c9e2-44d5-a965-5e1d89a60ec6" />
+<img width="1918" height="886" alt="image" src="https://github.com/user-attachments/assets/e9538982-3185-4dca-9a59-afc019da0812" />
+
+```python
+x = 5
+
+try:
+  x > 10
+except:
+  print("Something went wrong")
+else:
+  print("The 'Try' code was executed without raising any errors!")
+
+```
+<img width="2246" height="638" alt="image" src="https://github.com/user-attachments/assets/2d45ff5d-4fcc-4fb4-a527-90f11306bdc6" />
+
+# Python except Keyword
+<img width="1256" height="588" alt="image" src="https://github.com/user-attachments/assets/e6c12553-58b2-46aa-9c0b-74f6a2335859" />
+<img width="2208" height="564" alt="image" src="https://github.com/user-attachments/assets/2d4dae0b-bb9e-4cdf-8f04-437894c67fce" />
+<img width="1934" height="896" alt="image" src="https://github.com/user-attachments/assets/ab3f3011-e1d9-46ff-a35b-7b929fc59021" />
+
+```python
+x = "hello"
+
+try:
+  x > 3
+except NameError:
+  print("You have a variable that is not defined.")
+except TypeError:
+  print("You are comparing values of different type")
+```
+<img width="2110" height="646" alt="image" src="https://github.com/user-attachments/assets/04a90056-54e7-403f-bae6-14ee78c0cd1d" />
+
+```python
+try:
+  x = 1/0
+except NameError:
+  print("You have a variable that is not defined.")
+except TypeError:
+  print("You are comparing values of different type")
+except:
+  print("Something else went wrong")
+```
+<img width="1798" height="584" alt="image" src="https://github.com/user-attachments/assets/8bd4dd92-f895-42fe-a1a0-deebf142ba9b" />
+<img width="976" height="196" alt="image" src="https://github.com/user-attachments/assets/377f51f9-6a88-4c4d-8f57-3ea7006572a3" />
+
+```python
+x = 1
+
+try:
+  x > 10
+except NameError:
+  print("You have a variable that is not defined.")
+except TypeError:
+  print("You are comparing values of different type")
+else:
+  print("The 'Try' code was executed without raising any errors!")
+```
+<img width="2232" height="890" alt="image" src="https://github.com/user-attachments/assets/fc132f13-83e9-4ac7-9bba-3cc25fbda45c" />
+
