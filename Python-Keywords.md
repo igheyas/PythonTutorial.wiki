@@ -59,3 +59,300 @@ x = "welcome"
 assert x != "welcome", "x should not be 'welcome'"
 ```
 <img width="2252" height="366" alt="image" src="https://github.com/user-attachments/assets/3eef59ab-5962-4a51-8904-49a6725e2995" />
+
+
+# Python async Keyword
+<img width="1224" height="614" alt="image" src="https://github.com/user-attachments/assets/cc3c9a7b-3bc3-457e-b2dc-10095cdb702c" />
+
+```python
+import asyncio
+
+async def greet():
+  return "Hello"
+
+async def main():
+  msg = await greet()
+  print(msg)
+
+asyncio.run(main())
+```
+<img width="1474" height="580" alt="image" src="https://github.com/user-attachments/assets/5c6b21cb-28f9-4239-9886-0305025ff93e" />
+<img width="1906" height="828" alt="image" src="https://github.com/user-attachments/assets/0eac406e-22b7-4fc4-8ac3-d7761397afda" />
+
+```python
+import asyncio
+
+async def work():
+  await asyncio.sleep(0)
+  print("Done!")
+
+asyncio.run(work())
+```
+<img width="1342" height="372" alt="image" src="https://github.com/user-attachments/assets/aa1ecdc0-53b1-4b3e-9683-2fc89e15ae3f" />
+
+<img width="1298" height="392" alt="image" src="https://github.com/user-attachments/assets/099a23a7-0eba-4ea4-9ec7-e1c77314b19c" />
+
+# Explanation asyncio: Start
+<img width="1760" height="928" alt="image" src="https://github.com/user-attachments/assets/e8d9499a-eb85-449d-8760-55516dd18828" />
+<img width="886" height="206" alt="image" src="https://github.com/user-attachments/assets/b35c3656-4641-42e9-bbd6-e3cf5e648144" />
+
+```python
+import asyncio
+
+async def greet():
+    return "Hello"
+
+async def main():
+    msg = await greet()
+    print(msg)
+
+asyncio.run(main())
+
+```
+<img width="1606" height="966" alt="image" src="https://github.com/user-attachments/assets/9e2e419d-66be-432f-a434-b360e41e9c0b" />
+<img width="1352" height="216" alt="image" src="https://github.com/user-attachments/assets/67f36db6-d9b5-4c1a-a2e4-b6011cc94dfc" />
+
+```python
+async def greet():
+    return "Hello"
+
+```
+<img width="1520" height="626" alt="image" src="https://github.com/user-attachments/assets/49a81bfa-037e-401d-8ed7-ca0e2d8e84ee" />
+
+```python
+msg = await greet()
+
+```
+<img width="1578" height="722" alt="image" src="https://github.com/user-attachments/assets/c928d671-cd40-437f-8de8-57090125b9ad" />
+<img width="1440" height="308" alt="image" src="https://github.com/user-attachments/assets/e42d2121-c6b4-4526-8922-bfaf8c1b613b" />
+
+```python
+asyncio.run(main())
+
+```
+<img width="1494" height="592" alt="image" src="https://github.com/user-attachments/assets/0377a91d-1701-4cbe-a5bb-6eeda1cb436e" />
+<img width="1486" height="628" alt="image" src="https://github.com/user-attachments/assets/ef39cb7d-6e6e-4337-93e8-f42fcafcd679" />
+<img width="1620" height="816" alt="image" src="https://github.com/user-attachments/assets/5c795329-e665-4b88-b97b-0f4c670a1342" />
+<img width="1622" height="1000" alt="image" src="https://github.com/user-attachments/assets/3c5189bd-e07d-4c6e-9dd0-15dda3b2c3c3" />
+<img width="1488" height="964" alt="image" src="https://github.com/user-attachments/assets/9ae38b6f-d6e3-4c2c-954e-d5653e5aa81c" />
+<img width="1730" height="836" alt="image" src="https://github.com/user-attachments/assets/2f0bd197-b34d-4d19-a85c-28477492bc6c" />
+
+```python
+async def greet():
+    return "Hello"
+
+```
+<img width="1644" height="1036" alt="image" src="https://github.com/user-attachments/assets/7061865e-9e34-4df9-9d90-9f58c1c5b10f" />
+<img width="1360" height="728" alt="image" src="https://github.com/user-attachments/assets/65b7ce2b-a81e-48a3-afd1-812b49b38c0d" />
+
+```python
+await download_file()
+
+```
+<img width="874" height="178" alt="image" src="https://github.com/user-attachments/assets/54481b32-a442-4069-9a62-5b077604691d" />
+
+```python
+await asyncio.sleep(5)
+
+```
+<img width="730" height="168" alt="image" src="https://github.com/user-attachments/assets/194ebd80-906f-462d-99ee-12f2975545e4" />
+
+```python
+await fetch_data_from_server()
+
+```
+<img width="1530" height="294" alt="image" src="https://github.com/user-attachments/assets/83576e37-3be6-4cad-80bf-00d948b481c6" />
+
+```python
+import asyncio
+
+async def greet():
+    await asyncio.sleep(3)   # pretend this is downloading a file
+    return "Hello"
+
+async def main():
+    msg = await greet()
+    print(msg)
+
+asyncio.run(main())
+
+```
+<img width="1502" height="764" alt="image" src="https://github.com/user-attachments/assets/7cd88d3d-0812-42fb-bc8c-4731b81eec13" />
+<img width="1366" height="734" alt="image" src="https://github.com/user-attachments/assets/371bd42c-27d0-4772-9da5-f7d8d4c7efae" />
+<img width="1626" height="1082" alt="image" src="https://github.com/user-attachments/assets/ab1d1951-49ad-432a-a800-ddc8d88d4357" />
+```python
+def greet():
+    msg = yield from some_async_operation()
+    return msg
+
+```
+<img width="942" height="182" alt="image" src="https://github.com/user-attachments/assets/d797b0e6-ede1-4518-b4d8-6467bb288d3d" />
+
+```python
+async def greet():
+    msg = await some_async_operation()
+    return msg
+
+```
+<img width="1664" height="980" alt="image" src="https://github.com/user-attachments/assets/a7b447e8-d096-40b4-bd13-fcc9a56b6a2b" />
+<img width="1298" height="708" alt="image" src="https://github.com/user-attachments/assets/4b0d48f3-7bcb-4e39-b8d2-0e6fe4958f4b" />
+<img width="1528" height="832" alt="image" src="https://github.com/user-attachments/assets/fa8eb331-e049-4c94-a149-194e6739e5e5" />
+<img width="1588" height="950" alt="image" src="https://github.com/user-attachments/assets/888c3909-8238-4577-b1fd-f63aff1769c6" />
+<img width="1696" height="640" alt="image" src="https://github.com/user-attachments/assets/1278e203-0bea-4178-af91-d133eb969d2c" />
+<img width="1518" height="698" alt="image" src="https://github.com/user-attachments/assets/35cdcf75-1b03-4dd5-b305-5e2357ea2bef" />
+<img width="1030" height="480" alt="image" src="https://github.com/user-attachments/assets/9fd5ecf5-ea7d-4873-a832-12cbb3492ce2" />
+<img width="1802" height="942" alt="image" src="https://github.com/user-attachments/assets/9417b724-5261-4b58-868f-09e71058f1f4" />
+<img width="1836" height="634" alt="image" src="https://github.com/user-attachments/assets/54458b60-2775-45ce-b3e6-3a46598fef6c" />
+<img width="1554" height="612" alt="image" src="https://github.com/user-attachments/assets/457a4d95-c52b-4c43-829b-359e63c5ddd0" />
+<img width="1152" height="384" alt="image" src="https://github.com/user-attachments/assets/cfed4276-41b2-4d3c-9de1-c0c65bb8d777" />
+
+```python
+import asyncio
+
+async def task(name, delay):
+    await asyncio.sleep(delay)
+    print(f"{name} finished")
+
+async def main():
+    t1 = asyncio.create_task(task("Task 1", 2))
+    t2 = asyncio.create_task(task("Task 2", 3))
+
+    print("Both tasks started")
+    
+    await t1
+    await t2
+
+asyncio.run(main())
+
+```
+<img width="1292" height="934" alt="image" src="https://github.com/user-attachments/assets/bb2ebc5b-4989-4b07-9e25-1d91a9c1c91f" />
+
+```python
+import asyncio
+
+async def task(name, delay):
+    await asyncio.sleep(delay)
+    return f"{name} done"
+
+async def main():
+    results = await asyncio.gather(
+        task("A", 2),
+        task("B", 3),
+        task("C", 1)
+    )
+    print(results)
+
+asyncio.run(main())
+
+```
+<img width="1584" height="726" alt="image" src="https://github.com/user-attachments/assets/a47c7f15-af45-482d-abea-f4c02ef8b71a" />
+<img width="1586" height="1020" alt="image" src="https://github.com/user-attachments/assets/72d563fb-042e-4765-a091-19a8d3b77527" />
+<img width="1412" height="210" alt="image" src="https://github.com/user-attachments/assets/feb40a18-ca65-4b3a-8da7-ac43b4e741af" />
+
+```python
+import asyncio
+
+async def download(name, delay):
+    print(f"Starting {name}")
+    await asyncio.sleep(delay)   # pretend this is a real download
+    print(f"Finished {name}")
+    return name
+
+async def main():
+    results = await asyncio.gather(
+        download("file1", 3),
+        download("file2", 2),
+        download("file3", 1)
+    )
+    print("All done:", results)
+
+asyncio.run(main())
+
+```
+<img width="1462" height="548" alt="image" src="https://github.com/user-attachments/assets/fe5d61c4-819c-4cdf-be0f-735da6195f90" />
+<img width="1776" height="856" alt="image" src="https://github.com/user-attachments/assets/1d407649-0373-4b2b-8328-e5b1b5622d06" />
+
+```python
+def add(a, b):
+    return a + b
+
+```
+<img width="432" height="100" alt="image" src="https://github.com/user-attachments/assets/ac75d076-a2a0-4495-a3b1-dce40e23bcc2" />
+
+```python
+result = add(2, 3)
+
+```
+<img width="1438" height="350" alt="image" src="https://github.com/user-attachments/assets/92880997-6d11-493c-8320-7b2a52104222" />
+
+```python
+async def add(a, b):
+    return a + b
+
+```
+<img width="476" height="126" alt="image" src="https://github.com/user-attachments/assets/5949a8f1-a09e-458a-93b2-4a92ccc2d145" />
+
+```python
+result = add(2, 3)
+
+```
+<img width="816" height="248" alt="image" src="https://github.com/user-attachments/assets/c8f65c6f-4920-43d9-b0cf-b952af9607f4" />
+
+```python
+result = await add(2, 3)
+
+```
+<img width="264" height="92" alt="image" src="https://github.com/user-attachments/assets/8f809944-0345-44fe-b366-5c7bcd016f84" />
+
+```python
+asyncio.run(add(2, 3))
+
+```
+<img width="1194" height="324" alt="image" src="https://github.com/user-attachments/assets/37bd061f-5d56-45d8-a4f1-bb712a45867d" />
+
+```python
+async def add(a, b):
+    return a + b
+
+```
+<img width="1774" height="998" alt="image" src="https://github.com/user-attachments/assets/07ca0d03-5779-4294-9ec8-b46deae09b79" />
+
+<img width="1626" height="298" alt="image" src="https://github.com/user-attachments/assets/38f9b651-37b7-4273-bf06-e0ecc87dd9dc" />
+
+```python
+def fetch_data():
+    time.sleep(3)   # blocks the whole program
+    return "done"
+
+```
+<img width="758" height="224" alt="image" src="https://github.com/user-attachments/assets/34731d0c-3b96-4821-b1e3-0eb8dd336b17" />
+
+```python
+import asyncio
+
+async def fetch_data():
+    await asyncio.sleep(3)   # non-blocking
+    return "done"
+
+```
+<img width="1570" height="354" alt="image" src="https://github.com/user-attachments/assets/52d02826-1913-47dc-ba1e-f269ff9694d4" />
+
+```python
+async def fetch_data():
+    await asyncio.sleep(3)
+    return "done"
+
+async def main():
+    t1 = asyncio.create_task(fetch_data())
+    t2 = asyncio.create_task(fetch_data())
+    t3 = asyncio.create_task(fetch_data())
+
+    results = await asyncio.gather(t1, t2, t3)
+    print(results)
+
+asyncio.run(main())
+
+```
+<img width="1772" height="868" alt="image" src="https://github.com/user-attachments/assets/6b0a07ea-1903-42bf-b6e1-bce1f89e6b6d" />
+
+# Explanation asyncio: End
