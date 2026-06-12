@@ -625,3 +625,18 @@ newdf = df.filter(items=["name", "age"])
 
 <img width="1930" height="928" alt="image" src="https://github.com/user-attachments/assets/f680b5a5-e157-4fee-a46b-1e1279ce2688" />
 <img width="1862" height="844" alt="image" src="https://github.com/user-attachments/assets/e4bc2bb3-5b51-400b-937f-1362b8dbb1ee" />
+
+# Pandas DataFrame ge() Method
+<img width="1458" height="632" alt="image" src="https://github.com/user-attachments/assets/09ecb207-7e96-41ad-96f9-5a6585bb5415" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame([[10, 12, 2], [3, 4, 7]])
+
+print(df.ge(7))
+```
+<img width="1720" height="538" alt="image" src="https://github.com/user-attachments/assets/5e7a0c2d-07af-4897-badb-184881881f94" />
+
+<img width="1826" height="726" alt="image" src="https://github.com/user-attachments/assets/8eef0eb9-974d-48d2-8512-73a554a19905" />
+<img width="1890" height="748" alt="image" src="https://github.com/user-attachments/assets/c37e753d-297e-4c3a-9b9e-d3a2334b5afd" />
