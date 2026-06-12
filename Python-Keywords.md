@@ -935,3 +935,67 @@ def myfunc1():
 print(myfunc1())
 ```
 <img width="1496" height="658" alt="image" src="https://github.com/user-attachments/assets/dc489a89-5125-4127-bf53-5f9470108c3c" />
+
+# Python not Keyword
+
+<img width="1060" height="646" alt="image" src="https://github.com/user-attachments/assets/9c3bcfc0-53a9-499e-924d-fc424588c450" />
+
+```python
+x = False
+
+print(not x)
+```
+<img width="1680" height="304" alt="image" src="https://github.com/user-attachments/assets/c20f82fe-01ff-4f37-b105-b302f98ff209" />
+<img width="1780" height="484" alt="image" src="https://github.com/user-attachments/assets/6837e171-00d5-4ba9-b2d5-c4b158d4894b" />
+
+# Python or Keyword
+<img width="1082" height="604" alt="image" src="https://github.com/user-attachments/assets/afaea9bb-a869-4a0b-b1cc-84bb0c6fab48" />
+
+```python
+x = (5 > 3 or 5 > 10)
+
+print(x)
+```
+<img width="1802" height="498" alt="image" src="https://github.com/user-attachments/assets/7bc6db80-c8c7-4455-bcd2-cad3a3233d84" />
+<img width="1794" height="888" alt="image" src="https://github.com/user-attachments/assets/2428f635-2c3c-4b39-bee3-9f6405cc9b73" />
+
+```python
+if 5 > 3 or 5 > 10:
+  print("At least one of the statements are True")
+else:
+  print("None of the statements are True")
+```
+<img width="2024" height="442" alt="image" src="https://github.com/user-attachments/assets/51e1477d-f920-4db6-ab2d-4a2324a7e65f" />
+
+# Python pass Statement
+<img width="1142" height="622" alt="image" src="https://github.com/user-attachments/assets/7b322b96-2bd8-4eea-826b-9949b009da7a" />
+
+```python
+for x in [0, 1, 2]:
+  pass
+```
+<img width="1942" height="396" alt="image" src="https://github.com/user-attachments/assets/9650c8a7-9c28-46da-a902-df4b80092a5f" />
+<img width="1936" height="972" alt="image" src="https://github.com/user-attachments/assets/1ad84748-b158-4571-960a-6c8e81a4ff78" />
+
+```python
+def myfunction():
+  pass
+```
+<img width="1638" height="448" alt="image" src="https://github.com/user-attachments/assets/ef75752d-434a-4f9f-aeb7-d82d49e659c8" />
+<img width="1010" height="258" alt="image" src="https://github.com/user-attachments/assets/39b8751f-c10f-4f53-944b-33ece4854b0f" />
+
+```python
+class Person:
+  pass
+```
+<img width="1580" height="410" alt="image" src="https://github.com/user-attachments/assets/bd2e4ddf-4833-4d0d-9314-b5bc3899e601" />
+<img width="942" height="246" alt="image" src="https://github.com/user-attachments/assets/4a8c63d1-d18e-4f05-be29-133badb7859d" />
+
+```python
+a = 33
+b = 200
+
+if b > a:
+  pass
+```
+<img width="1552" height="590" alt="image" src="https://github.com/user-attachments/assets/ee6c9068-72d4-48fd-8602-c4f81ff77a3d" />
