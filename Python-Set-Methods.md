@@ -171,3 +171,119 @@ a -= b | c
 print(myset)
 ```
 <img width="1508" height="340" alt="image" src="https://github.com/user-attachments/assets/c2f0c3dd-08ba-4b3f-b162-fef160bc519a" />
+
+# Python Set discard() Method
+<img width="1222" height="462" alt="image" src="https://github.com/user-attachments/assets/99eb5e61-33ca-477b-978c-e86042580f23" />
+
+```python
+fruits = {"apple", "banana", "cherry"}
+
+fruits.discard("banana")
+
+print(fruits)
+```
+<img width="1566" height="446" alt="image" src="https://github.com/user-attachments/assets/c60eab36-51d6-478b-a37d-dcf4839723ea" />
+<img width="1886" height="844" alt="image" src="https://github.com/user-attachments/assets/ac043724-dc73-4020-87b0-ea7d9b2db8f5" />
+
+# Python Set intersection() Method
+<img width="1234" height="452" alt="image" src="https://github.com/user-attachments/assets/58c04806-db4c-4e3a-bca9-921814d5d03a" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+z = x.intersection(y)
+
+print(z)
+```
+<img width="1450" height="322" alt="image" src="https://github.com/user-attachments/assets/46d7527b-6e5f-4f5d-a4d4-9671da13d4f8" />
+<img width="1636" height="332" alt="image" src="https://github.com/user-attachments/assets/cfe3442c-87bc-4706-9ff2-caca252e3cd5" />
+<img width="1324" height="920" alt="image" src="https://github.com/user-attachments/assets/638d9de8-c3dc-40f0-b14d-d397e14113ad" />
+<img width="1160" height="324" alt="image" src="https://github.com/user-attachments/assets/82314d3b-97f0-4b48-9b35-1d4c2f0cf141" />
+<img width="850" height="330" alt="image" src="https://github.com/user-attachments/assets/b7f2009f-c46e-4a44-b49e-c6b6d99f708e" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+z = x & y
+
+print(z)
+```
+<img width="1458" height="376" alt="image" src="https://github.com/user-attachments/assets/c2c4362e-fd22-46ce-a1e4-9ce063e91dec" />
+<img width="816" height="168" alt="image" src="https://github.com/user-attachments/assets/a6802d05-b38e-4c95-a7cf-2cb7f25d73c7" />
+
+```python
+x = {"a", "b", "c"}
+y = {"c", "d", "e"}
+z = {"f", "g", "c"}
+
+result = x.intersection(y, z)
+
+print(result)
+```
+<img width="1576" height="324" alt="image" src="https://github.com/user-attachments/assets/435e0e78-6dbb-45ba-94d2-0f2a3ff7a5d7" />
+<img width="664" height="186" alt="image" src="https://github.com/user-attachments/assets/cf5d0bf6-efc3-4f8b-94e9-8d3fb0f21056" />
+
+```python
+x = {"a", "b", "c"}
+y = {"c", "d", "e"}
+z = {"f", "g", "c"}
+
+result = x & y & z
+
+print(result)
+```
+<img width="1006" height="310" alt="image" src="https://github.com/user-attachments/assets/8e66b2d2-e32f-4bd8-bc22-593cc8bce8b3" />
+
+# Python Set intersection_update() Method
+<img width="1388" height="486" alt="image" src="https://github.com/user-attachments/assets/d99a917e-9b6d-4adc-aa38-864a89d407a4" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+x.intersection_update(y)
+
+print(x)
+```
+<img width="1620" height="354" alt="image" src="https://github.com/user-attachments/assets/068bb797-afd6-42e2-928c-85d86bff97cd" />
+<img width="1888" height="418" alt="image" src="https://github.com/user-attachments/assets/b1eed4ff-b1e4-465f-80be-42e36c291d11" />
+<img width="1754" height="1302" alt="image" src="https://github.com/user-attachments/assets/778215ac-cec1-46f8-9ca5-d2762597092c" />
+<img width="952" height="344" alt="image" src="https://github.com/user-attachments/assets/fcd49c9e-dc5f-427e-9abc-e34fe9bad10d" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+x &= y
+
+print(x)
+```
+<img width="1568" height="318" alt="image" src="https://github.com/user-attachments/assets/1f4daf83-2fa3-4ce4-a3da-2e864be65ea9" />
+
+<img width="908" height="188" alt="image" src="https://github.com/user-attachments/assets/d0540d7c-91ef-4abc-a22d-516f0e3ee5f4" />
+
+```python
+x = {"a", "b", "c"}
+y = {"c", "d", "e"}
+z = {"f", "g", "c"}
+
+x.intersection_update(y, z)
+
+print(x)
+``` 
+<img width="1414" height="360" alt="image" src="https://github.com/user-attachments/assets/ebd1bee6-1101-485b-9a99-765e4fb30d86" />
+
+<img width="662" height="180" alt="image" src="https://github.com/user-attachments/assets/e243b580-b4aa-4ec0-b3f4-08e891cfe34f" />
+
+```python
+x = {"a", "b", "c"}
+y = {"c", "d", "e"}
+z = {"f", "g", "c"}
+
+x &= y & z
+
+print(result)
+```
+<img width="1392" height="430" alt="image" src="https://github.com/user-attachments/assets/1d81b2df-bf7a-414c-bb47-581cf744d8bf" />
