@@ -2396,3 +2396,24 @@ print(newdf)
 <img width="1762" height="1070" alt="image" src="https://github.com/user-attachments/assets/9f0ecab9-fead-4e35-b63b-d542853d7c5d" />
 <img width="1746" height="538" alt="image" src="https://github.com/user-attachments/assets/ede9c2e9-cc1e-4547-86a5-993033d55211" />
 <img width="1044" height="284" alt="image" src="https://github.com/user-attachments/assets/dafc9d20-dd92-4fa2-a5d0-bd7725b5d560" />
+
+# Pandas DataFrame replace() Method
+
+<img width="1258" height="474" alt="image" src="https://github.com/user-attachments/assets/1029b639-7dd3-4c1c-a789-0e635318c843" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Bill", "Bob", "Betty"],
+  "age": [50, 50, 30],
+  "qualified": [True, False, False]
+}
+df = pd.DataFrame(data)
+
+newdf = df.replace(50, 60)
+```
+<img width="1694" height="630" alt="image" src="https://github.com/user-attachments/assets/752d76ef-5316-4c71-beec-1835fe9b78b2" />
+<img width="1452" height="718" alt="image" src="https://github.com/user-attachments/assets/f3df174a-ee2f-479a-9215-042ee8eb3a7e" />
+<img width="1780" height="826" alt="image" src="https://github.com/user-attachments/assets/195558c2-3482-4c14-95f4-ad5c9b32ca87" />
+<img width="986" height="216" alt="image" src="https://github.com/user-attachments/assets/0ba35d41-c6a6-47a0-84ee-f255e85f9b69" />
