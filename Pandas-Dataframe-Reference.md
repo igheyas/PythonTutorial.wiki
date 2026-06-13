@@ -1993,3 +1993,78 @@ df = pd.DataFrame(data)
 print(df.min())
 ```
 <img width="1532" height="352" alt="image" src="https://github.com/user-attachments/assets/1734b6ae-4052-4c66-b050-6d153c08a21c" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+a=df.min()
+print(type(a))
+b=df.iloc[1]
+print(b)
+c=df.iloc[1,2]
+print(c)
+```
+<img width="1082" height="744" alt="image" src="https://github.com/user-attachments/assets/1da0080d-2af2-4baa-8646-3f3184f15e05" />
+<img width="1710" height="764" alt="image" src="https://github.com/user-attachments/assets/1003cdc7-224c-4a3e-a48e-356651bd083a" />
+<img width="986" height="404" alt="image" src="https://github.com/user-attachments/assets/df7a5478-c71c-4b42-a723-9cecad1a5e93" />
+
+# Pandas DataFrame mod() Method
+
+<img width="1222" height="476" alt="image" src="https://github.com/user-attachments/assets/e638bf32-6f42-4b15-a26b-2d54f57f53e1" />
+
+```python
+import pandas as pd
+
+data = {
+   "points": [5, 6, 4],
+  "total": [50, 40, 20]
+}
+
+df = pd.DataFrame(data)
+
+print(df.mod(3))
+```
+<img width="1642" height="504" alt="image" src="https://github.com/user-attachments/assets/97ceb8f8-b695-4033-8fc5-f8fe68183590" />
+<img width="1748" height="1194" alt="image" src="https://github.com/user-attachments/assets/f69ad518-0d4f-474e-a7b8-7c14ec44b310" />
+<img width="492" height="208" alt="image" src="https://github.com/user-attachments/assets/c7aae240-d68d-44ba-8607-1440021f09a4" />
+
+# Pandas DataFrame mode() Method
+<img width="1282" height="494" alt="image" src="https://github.com/user-attachments/assets/c82b75a4-cfd9-475a-a199-0ab0fc355f17" />
+
+```python
+import pandas as pd
+
+data = [[1, 1, 2], [6, 4, 2], [4, 2, 1], [4, 2, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.mode())
+```
+<img width="1608" height="540" alt="image" src="https://github.com/user-attachments/assets/f2374e32-a59c-4c65-98a8-f233155eb3b9" />
+<img width="1684" height="1048" alt="image" src="https://github.com/user-attachments/assets/5e10ac78-361b-4434-b64f-f2eb06a2dd64" />
+<img width="1714" height="586" alt="image" src="https://github.com/user-attachments/assets/dc5036bb-1b7f-4dd3-b086-0cb8d2b3cbca" />
+<img width="994" height="310" alt="image" src="https://github.com/user-attachments/assets/4c5f7b3d-df0b-41e2-ae3a-9be892b4b702" />
+
+# Pandas DataFrame mul() Method
+
+<img width="1312" height="506" alt="image" src="https://github.com/user-attachments/assets/fd9f4099-b4f7-4258-ba1c-d6759c016918" />
+
+```python
+import pandas as pd
+
+data = {
+  "points": [100, 120, 114],
+  "total": [350, 340, 402]
+}
+
+df = pd.DataFrame(data)
+
+print(df.mul(10))
+```
+<img width="1606" height="498" alt="image" src="https://github.com/user-attachments/assets/811a7797-6f13-492e-bb00-d1db971ef931" />
+<img width="1746" height="1180" alt="image" src="https://github.com/user-attachments/assets/2a9f4905-5667-4588-9f52-c301cbf0f05b" />
+<img width="654" height="228" alt="image" src="https://github.com/user-attachments/assets/4777a1f1-778b-4ae3-9263-c61f480687d1" />
