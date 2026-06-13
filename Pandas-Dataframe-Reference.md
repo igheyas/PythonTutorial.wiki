@@ -2636,3 +2636,69 @@ newdf = df.sort_values(by='age')
 <img width="1482" height="644" alt="image" src="https://github.com/user-attachments/assets/7330166e-a059-4b57-a783-cd587656eaf3" />
 <img width="1682" height="1054" alt="image" src="https://github.com/user-attachments/assets/4b6a2553-3ced-4da0-8dac-599b595ae9fc" />
 <img width="1026" height="210" alt="image" src="https://github.com/user-attachments/assets/032539cc-0978-488c-bba3-c35becfc0fc2" />
+
+# Pandas DataFrame squeeze() Method
+<img width="1400" height="466" alt="image" src="https://github.com/user-attachments/assets/1c7a8824-ac88-47f1-bb0c-568489076b78" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [50, 40, 30, 40, 20, 10, 30]
+}
+df = pd.DataFrame(data)
+
+s = df.squeeze()
+```
+<img width="1676" height="568" alt="image" src="https://github.com/user-attachments/assets/bbdc4276-fc52-4e42-8b37-a087b05d173b" />
+<img width="1724" height="1206" alt="image" src="https://github.com/user-attachments/assets/c1f4ba1f-0ddb-4feb-9c7f-dc5ca4cfe24d" />
+
+# Pandas DataFrame stack() Method
+
+<img width="1762" height="554" alt="image" src="https://github.com/user-attachments/assets/f116fc86-8384-48c6-9853-184879d560ca" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.stack()
+```
+<img width="2404" height="1412" alt="image" src="https://github.com/user-attachments/assets/fa4f6d78-bba3-4131-9ecb-186e45973dea" />
+<img width="1800" height="1196" alt="image" src="https://github.com/user-attachments/assets/9eb2df56-cee7-4d40-9d4f-851b154c535c" />
+
+# Pandas DataFrame std() Method
+
+<img width="1300" height="458" alt="image" src="https://github.com/user-attachments/assets/a5d678ee-3409-4f34-847d-78e724b6c11a" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.std())
+```
+<img width="1484" height="454" alt="image" src="https://github.com/user-attachments/assets/a0778f37-009a-47ac-aab3-260ecb7a6ecd" />
+<img width="1740" height="708" alt="image" src="https://github.com/user-attachments/assets/850dbb44-be08-4ff8-9070-2a544baf0d11" />
+<img width="1704" height="570" alt="image" src="https://github.com/user-attachments/assets/f0df52bd-2297-4bf0-af97-93f29f4d4cd2" />
+
+<img width="1006" height="344" alt="image" src="https://github.com/user-attachments/assets/bd4a2f67-ea29-4f03-9191-40b2dfbcc98e" />
+
+# Pandas DataFrame sum() Method
+<img width="1226" height="490" alt="image" src="https://github.com/user-attachments/assets/32538050-3d82-44f8-8ca8-c72cc0f17a99" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.sum())
+```
+<img width="1480" height="434" alt="image" src="https://github.com/user-attachments/assets/89b7dd5b-f368-40ea-a5f1-b4418438e098" />
+<img width="1620" height="744" alt="image" src="https://github.com/user-attachments/assets/793c3649-9d5b-49ab-9412-80559fc9e2d0" />
+<img width="1742" height="896" alt="image" src="https://github.com/user-attachments/assets/4a07019e-5867-4263-a6d4-a81874624cdc" />
+<img width="946" height="346" alt="image" src="https://github.com/user-attachments/assets/ae79eaac-f5e8-4301-a1d4-dc73104b0a58" />
