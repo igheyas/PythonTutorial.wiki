@@ -2795,3 +2795,95 @@ newdf = df.transpose()
 ```
 <img width="2134" height="620" alt="image" src="https://github.com/user-attachments/assets/82f7e405-ac36-4b47-a33f-43a4c865d675" />
 <img width="1668" height="1206" alt="image" src="https://github.com/user-attachments/assets/9bb735bb-5320-41ba-b7dc-6dea17f58e46" />
+
+# Pandas DataFrame truediv() Method
+
+<img width="1228" height="460" alt="image" src="https://github.com/user-attachments/assets/7838904f-4571-442a-b4a9-6b747b9e2878" />
+
+```python
+import pandas as pd
+
+data = {
+  "points": [100, 120, 114],
+  "total": [350, 340, 402]
+}
+
+df = pd.DataFrame(data)
+
+print(df.truediv(10)
+```
+<img width="1664" height="496" alt="image" src="https://github.com/user-attachments/assets/34aadf6b-db95-44f3-a514-fa2ab0be8b29" />
+<img width="1754" height="1218" alt="image" src="https://github.com/user-attachments/assets/50505c3b-fecd-4fe2-8bdf-89131d829adf" />
+<img width="472" height="192" alt="image" src="https://github.com/user-attachments/assets/28d1fcd3-63ad-45e9-b00b-03750f269e51" />
+
+# Pandas DataFrame truncate() Method
+
+<img width="1326" height="512" alt="image" src="https://github.com/user-attachments/assets/929ce49b-6958-4908-bbb9-fb35e4f79e07" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [50, 40, 30, 40, 20, 10, 30],
+  "qualified": [True, False, False, False, False, True, True]
+}
+df = pd.DataFrame(data)
+
+newdf = df.truncate(before=3, after=5)
+
+print(newdf)
+```
+<img width="1772" height="588" alt="image" src="https://github.com/user-attachments/assets/30e4ffe8-1bf0-48be-b1be-2a53576930ac" />
+<img width="1474" height="736" alt="image" src="https://github.com/user-attachments/assets/3e226c52-4f26-4731-84f8-3c3df29a669c" />
+<img width="1714" height="726" alt="image" src="https://github.com/user-attachments/assets/809554c7-329a-4f33-9c74-a06b933ed2c5" />
+<img width="490" height="212" alt="image" src="https://github.com/user-attachments/assets/a4df8aba-a832-4814-8c39-7616e13566f8" />
+
+# Pandas DataFrame update() Method
+
+<img width="1170" height="446" alt="image" src="https://github.com/user-attachments/assets/4eec504b-aeea-48b7-a6c5-440c3a7d9039" />
+
+```python
+import pandas as pd
+
+df1 = pd.DataFrame([["Emil", "Tobias", "Linus"], [16, 14, 10]])
+df2 = pd.DataFrame([["Emil"], [17]])
+
+df1.update(df2)
+```
+<img width="1644" height="446" alt="image" src="https://github.com/user-attachments/assets/07e36636-af9a-4d5f-871e-f65d9cd512ad" />
+<img width="1732" height="896" alt="image" src="https://github.com/user-attachments/assets/f200f116-7577-4be3-8d40-e6f656bb7f64" />
+<img width="1690" height="592" alt="image" src="https://github.com/user-attachments/assets/fe46768b-e0b5-43c7-8d7e-d57cdad48162" />
+<img width="972" height="236" alt="image" src="https://github.com/user-attachments/assets/ab628d74-08ca-43f9-994d-6f7731d4b5f2" />
+
+# Pandas DataFrame values Property
+
+<img width="1182" height="484" alt="image" src="https://github.com/user-attachments/assets/5b22a249-a364-4904-80c1-bb2bf65bdfa5" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.values)
+```
+<img width="2112" height="1406" alt="image" src="https://github.com/user-attachments/assets/db566b90-1c0d-499b-ac48-34899e1909c9" />
+<img width="1250" height="752" alt="image" src="https://github.com/user-attachments/assets/bb0ce4ba-f88e-4faa-8529-35b92b83e6e0" />
+
+# Pandas DataFrame var() Method
+
+<img width="1156" height="456" alt="image" src="https://github.com/user-attachments/assets/ba526e95-f119-4728-bb5a-2bbf8224743c" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.var())
+```
+<img width="1576" height="466" alt="image" src="https://github.com/user-attachments/assets/9499602b-0249-480e-8a12-37dbb1e285a8" />
+
+<img width="1606" height="728" alt="image" src="https://github.com/user-attachments/assets/afcd9341-fd14-4dd4-9702-5604f56bc1d6" />
+<img width="1728" height="674" alt="image" src="https://github.com/user-attachments/assets/f00d3e44-7182-4740-ba16-7045d74054fa" />
+<img width="1132" height="364" alt="image" src="https://github.com/user-attachments/assets/a29cb6f4-3749-4673-8fcc-0654a889f90c" />
