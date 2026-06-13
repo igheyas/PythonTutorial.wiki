@@ -1806,3 +1806,17 @@ print(df.loc["Mary", "age"])
 <img width="1708" height="1160" alt="image" src="https://github.com/user-attachments/assets/101aa1cd-6002-4d9b-9944-927a3d5af6b6" />
 <img width="1272" height="436" alt="image" src="https://github.com/user-attachments/assets/f56242d3-3045-427d-8257-9c771956861f" />
 <img width="1130" height="406" alt="image" src="https://github.com/user-attachments/assets/7e2ddadf-2291-41c4-b158-b09251f59a6e" />
+
+# Pandas DataFrame lt() Method
+<img width="1116" height="468" alt="image" src="https://github.com/user-attachments/assets/2ef88f63-39e1-405f-8b16-7ed094743d69" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame([[10, 12, 2], [3, 4, 7]])
+
+print(df.lt(7))
+```
+<img width="1676" height="388" alt="image" src="https://github.com/user-attachments/assets/ccbf6dcc-3a77-4bdf-9209-fe9ba5ba0422" />
+<img width="1830" height="516" alt="image" src="https://github.com/user-attachments/assets/b45da24b-1248-4a4a-9530-87fef5a8e78a" />
+<img width="1790" height="740" alt="image" src="https://github.com/user-attachments/assets/9e0bc7c3-969e-4fe3-ae52-5ab5b771d83d" />
