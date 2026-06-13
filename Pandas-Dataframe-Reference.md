@@ -2308,3 +2308,91 @@ print(df.quantile(0.2))
 <img width="1708" height="720" alt="image" src="https://github.com/user-attachments/assets/28ae0800-e5ee-4062-bcac-0cc21da28d9c" />
 <img width="1176" height="406" alt="image" src="https://github.com/user-attachments/assets/e49abb6a-13ce-4fd9-ae50-8d463489f5e4" />
 
+# Pandas DataFrame query() Method
+
+<img width="1384" height="428" alt="image" src="https://github.com/user-attachments/assets/d71c4db3-e0c3-4b1a-9a8d-5288b162f7f4" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+print(df.query('age > 35'))
+```
+<img width="1548" height="460" alt="image" src="https://github.com/user-attachments/assets/f698467e-8259-412a-9a03-6c7ab8e8df44" />
+<img width="1798" height="1132" alt="image" src="https://github.com/user-attachments/assets/1071b514-3764-4180-9e45-94d9c1b79668" />
+<img width="1710" height="228" alt="image" src="https://github.com/user-attachments/assets/bdbf73bf-f34c-458a-85d7-57a64d07ac02" />
+
+# Pandas DataFrame reindex() Method
+
+<img width="1262" height="452" alt="image" src="https://github.com/user-attachments/assets/71c6fc2c-8c9c-4957-a5d9-0d3ebecb15c2" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [50, 40, 30, 40],
+  "qualified": [True, False, False, False]
+}
+idx = ["Sally", "Mary", "John", "Monica"]
+df = pd.DataFrame(data, index=idx)
+
+newidx = ["Robert", "Cindy", "Chloe", "Pete"]
+newdf = df.reindex(newidx)
+print(newdf)
+```
+<img width="1854" height="860" alt="image" src="https://github.com/user-attachments/assets/8d4bfdb7-e8a3-4f68-95b3-16f4f06046a5" />
+
+<img width="1742" height="830" alt="image" src="https://github.com/user-attachments/assets/4f1e424a-9044-4a54-838e-f4877fe47022" />
+<img width="1036" height="326" alt="image" src="https://github.com/user-attachments/assets/41ab812a-c8a6-4f3e-bf53-d86c1c45c86e" />
+
+# Pandas DataFrame rename() Method
+<img width="1214" height="438" alt="image" src="https://github.com/user-attachments/assets/c2af42aa-bcb5-4afe-b5f8-61d869f6a94d" />
+
+```python
+import pandas as pd
+
+data = {
+"age": [50, 40, 30],
+"qualified": [True, False, False]
+}
+idx = ["Sally", "Mary", "John"]
+df = pd.DataFrame(data, index=idx)
+
+newdf = df.rename({"Sally": "Pete", "Mary": "Patrick", "John": "Paula"})
+
+print(newdf)
+```
+<img width="1806" height="528" alt="image" src="https://github.com/user-attachments/assets/d5539539-687f-47fe-807b-ea37f947b883" />
+
+<img width="1748" height="1040" alt="image" src="https://github.com/user-attachments/assets/20117667-54e0-46b3-a166-2052d02288c7" />
+<img width="1734" height="656" alt="image" src="https://github.com/user-attachments/assets/70dd2bea-8774-4ddd-b1d9-945eb75154b5" />
+<img width="1070" height="336" alt="image" src="https://github.com/user-attachments/assets/cafee470-85a5-46dd-9a55-d49a986e8005" />
+
+# Pandas DataFrame rename_axis() Method
+
+<img width="1358" height="478" alt="image" src="https://github.com/user-attachments/assets/b60b3b24-e385-4ae8-adf0-5997834a3109" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+df = pd.DataFrame(data)
+
+newdf = df.rename_axis("members")
+
+print(newdf)
+```
+<img width="1758" height="634" alt="image" src="https://github.com/user-attachments/assets/080ab77a-a0a5-4038-9732-625b2b2a1e33" />
+<img width="1762" height="1070" alt="image" src="https://github.com/user-attachments/assets/9f0ecab9-fead-4e35-b63b-d542853d7c5d" />
+<img width="1746" height="538" alt="image" src="https://github.com/user-attachments/assets/ede9c2e9-cc1e-4547-86a5-993033d55211" />
+<img width="1044" height="284" alt="image" src="https://github.com/user-attachments/assets/dafc9d20-dd92-4fa2-a5d0-bd7725b5d560" />
