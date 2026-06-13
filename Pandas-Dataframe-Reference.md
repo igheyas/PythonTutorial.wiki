@@ -2702,3 +2702,96 @@ print(df.sum())
 <img width="1620" height="744" alt="image" src="https://github.com/user-attachments/assets/793c3649-9d5b-49ab-9412-80559fc9e2d0" />
 <img width="1742" height="896" alt="image" src="https://github.com/user-attachments/assets/4a07019e-5867-4263-a6d4-a81874624cdc" />
 <img width="946" height="346" alt="image" src="https://github.com/user-attachments/assets/ae79eaac-f5e8-4301-a1d4-dc73104b0a58" />
+
+# Pandas DataFrame sub() Method
+
+<img width="1290" height="466" alt="image" src="https://github.com/user-attachments/assets/550da490-6e72-42fd-8c66-a4ac8a3bb953" />
+
+```python
+import pandas as pd
+
+data = {
+  "points": [100, 120, 114],
+  "total": [350, 340, 402]
+}
+
+df = pd.DataFrame(data)
+
+print(df.sub(15))
+```
+<img width="1654" height="534" alt="image" src="https://github.com/user-attachments/assets/a45919e6-2405-492f-a64e-deb89ec96758" />
+<img width="1724" height="1144" alt="image" src="https://github.com/user-attachments/assets/37a1b791-5898-4bbb-82a5-614afd57c687" />
+<img width="464" height="196" alt="image" src="https://github.com/user-attachments/assets/a47c070c-14ed-4c9c-8c01-479cf2dc669a" />
+
+# Pandas DataFrame tail() Method
+<img width="1172" height="542" alt="image" src="https://github.com/user-attachments/assets/5888a624-9437-42c8-b4a4-fb7a90d3a6a7" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.tail())
+```
+<img width="1914" height="522" alt="image" src="https://github.com/user-attachments/assets/58888df2-5561-4b2d-bf44-b8f9721db8bb" />
+
+<img width="1746" height="1236" alt="image" src="https://github.com/user-attachments/assets/ca356f13-f2fa-4663-bedf-0dce91247cb7" />
+
+# Pandas DataFrame take() Method
+
+<img width="1170" height="512" alt="image" src="https://github.com/user-attachments/assets/e48c03e1-521a-4263-b89c-2b702d2aea98" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.take([5, 10]))
+```
+<img width="1986" height="476" alt="image" src="https://github.com/user-attachments/assets/7d486a95-8e61-44e3-8b43-8edc5ed72ee2" />
+<img width="1378" height="732" alt="image" src="https://github.com/user-attachments/assets/22157229-46dd-41c6-b71a-848234996b16" />
+<img width="1786" height="710" alt="image" src="https://github.com/user-attachments/assets/51ed35ae-6474-4597-a575-445a9f97ad7b" />
+<img width="604" height="218" alt="image" src="https://github.com/user-attachments/assets/a8c47959-6353-4fdc-9c5a-bd4ee184de27" />
+
+# Pandas DataFrame transform() Method
+
+<img width="1270" height="470" alt="image" src="https://github.com/user-attachments/assets/a7302689-395e-4139-af04-f0ebcf6c0738" />
+
+```python
+import pandas as pd
+
+def eur_to_nok(x):
+  return x * 10
+
+data = {
+  "for1": [2, 6, 3],
+  "for5": [8, 20, 12]
+}
+
+df = pd.DataFrame(data)
+
+newdf = df.transform(eur_to_nok)
+
+print(newdf)
+```
+<img width="1672" height="748" alt="image" src="https://github.com/user-attachments/assets/bd24fd8a-232d-4ce0-8103-a9e081c32b56" />
+<img width="1730" height="1184" alt="image" src="https://github.com/user-attachments/assets/5f74dfa1-5df2-4f7d-995b-899a6e64e866" />
+<img width="926" height="318" alt="image" src="https://github.com/user-attachments/assets/f1e5a3f7-cf49-49dc-9290-67f90bc90484" />
+
+# Pandas DataFrame transpose() Method
+
+<img width="1338" height="470" alt="image" src="https://github.com/user-attachments/assets/7bf851dd-6199-4f20-98c3-75bb2c106aa7" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [50, 40, 30, 40, 20, 10, 30],
+  "qualified": [True, False, False, False, False, True, True]
+}
+df = pd.DataFrame(data)
+
+newdf = df.transpose()
+```
+<img width="2134" height="620" alt="image" src="https://github.com/user-attachments/assets/82f7e405-ac36-4b47-a33f-43a4c865d675" />
+<img width="1668" height="1206" alt="image" src="https://github.com/user-attachments/assets/9bb735bb-5320-41ba-b7dc-6dea17f58e46" />
