@@ -1581,3 +1581,19 @@ print(df)
 <img width="1808" height="940" alt="image" src="https://github.com/user-attachments/assets/005fb21f-e227-4883-9e6a-c5eee0e8592d" />
 <img width="724" height="200" alt="image" src="https://github.com/user-attachments/assets/f191b6ae-fba6-417a-815b-6b843ef8c989" />
 
+# Pandas DataFrame interpolate() Method
+<img width="1718" height="582" alt="image" src="https://github.com/user-attachments/assets/2f5ece22-0e25-4299-9e61-3f9db6aa9214" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.interpolate(method='linear')
+```
+<img width="2382" height="1398" alt="image" src="https://github.com/user-attachments/assets/2373153a-fab9-46e5-98c9-37032b5064cd" />
+<img width="1650" height="640" alt="image" src="https://github.com/user-attachments/assets/8da3fa7f-4316-4ed2-92c2-67a5f02260b9" />
+<img width="1884" height="974" alt="image" src="https://github.com/user-attachments/assets/47056d1c-7ba2-4ea5-ae6f-004ad6deac53" />
+<img width="1852" height="868" alt="image" src="https://github.com/user-attachments/assets/dc759630-4aaf-4e39-8054-259f65008ec5" />
+<img width="1008" height="220" alt="image" src="https://github.com/user-attachments/assets/6268e63c-e9bc-48a7-bf42-478c9139258b" />
+
