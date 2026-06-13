@@ -1624,9 +1624,24 @@ print(df.isin([50, 40]))
 ```python
 import pandas as pd
 
-df = pd.read_csv('data.csv')
+df = pd.read_csv('data.csv'
+)
 
 newdf = df.isna()
 ```
 <img width="2396" height="1442" alt="image" src="https://github.com/user-attachments/assets/243feece-1929-4914-9315-5f4b35c56c7d" />
 <img width="1904" height="914" alt="image" src="https://github.com/user-attachments/assets/1793c1b6-64ee-4360-b391-5c2674442949" />
+
+# Pandas DataFrame isnull() Method
+<img width="1174" height="520" alt="image" src="https://github.com/user-attachments/assets/98fe5957-2ada-4835-9413-8db0f31fc50b" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.isnull()
+```
+<img width="2104" height="1376" alt="image" src="https://github.com/user-attachments/assets/65a0c783-3b71-4ec3-a18c-f2239f421584" />
+
+<img width="1764" height="884" alt="image" src="https://github.com/user-attachments/assets/22fc7b09-8235-412b-95c1-32c17e409ca3" />
