@@ -2186,3 +2186,105 @@ print(df.pct_change())
 <img width="1784" height="740" alt="image" src="https://github.com/user-attachments/assets/6837f2de-eaf8-4ce2-85c6-66d151e4d0b8" />
 <img width="1726" height="678" alt="image" src="https://github.com/user-attachments/assets/ce3e2b15-7bc4-4cee-9043-26d213b3e524" />
 <img width="582" height="172" alt="image" src="https://github.com/user-attachments/assets/8b1e7d70-54e5-4d80-8b77-83d721a804dc" />
+
+# Pandas DataFrame pipe() Method
+<img width="1352" height="436" alt="image" src="https://github.com/user-attachments/assets/83b02564-ec47-4c54-8512-48f5eb7ac8a5" />
+
+```python
+import pandas as pd
+
+def change_age(x):
+  x["age"]=[10, 20, 30]
+  return x
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+df.pipe(change_age)
+print(df)
+```
+<img width="1534" height="590" alt="image" src="https://github.com/user-attachments/assets/0c2adfe0-d40a-41bc-96f3-2224c17ec5c5" />
+
+<img width="1658" height="1130" alt="image" src="https://github.com/user-attachments/assets/0d796c15-a950-4143-b38d-fce55d14d7ea" />
+
+# Pandas DataFrame pop() Method
+<img width="1328" height="484" alt="image" src="https://github.com/user-attachments/assets/5d10652f-dce9-412a-b1af-5098be235808" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+
+#Remove column:
+
+df.pop('age')
+
+print(df)
+```
+<img width="1632" height="590" alt="image" src="https://github.com/user-attachments/assets/04730968-d22c-445e-b235-bc87e264e401" />
+<img width="1436" height="1052" alt="image" src="https://github.com/user-attachments/assets/593a6542-ec22-4733-aea9-f6577240b9ec" />
+
+# Pandas DataFrame pow() Method
+<img width="1178" height="466" alt="image" src="https://github.com/user-attachments/assets/e22c5ffb-6ab7-4cf3-a0b9-b23b567e08e5" />
+
+```python
+import pandas as pd
+
+data = {
+  "points": [4, 5, 6],
+  "total": [10, 12, 15]
+}
+
+df = pd.DataFrame(data)
+
+print(df.pow(5))
+```
+<img width="1668" height="474" alt="image" src="https://github.com/user-attachments/assets/3bbfdc87-df13-40fd-952b-f41429c32363" />
+<img width="1774" height="1158" alt="image" src="https://github.com/user-attachments/assets/0a04446a-4356-4343-9bed-4f5ae2b93340" />
+<img width="698" height="240" alt="image" src="https://github.com/user-attachments/assets/20423530-d50c-4354-9e08-f499a9b665e9" />
+
+# Pandas DataFrame prod() Method
+
+<img width="1260" height="470" alt="image" src="https://github.com/user-attachments/assets/427c4528-141b-43c7-be7c-f008904dd5e0" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.prod())
+```
+<img width="1528" height="456" alt="image" src="https://github.com/user-attachments/assets/d1c904a9-07d0-4b32-97f4-f7160bf8a199" />
+
+<img width="1640" height="812" alt="image" src="https://github.com/user-attachments/assets/cac7f3ff-02ea-4a30-874c-111eade9e8af" />
+<img width="1772" height="970" alt="image" src="https://github.com/user-attachments/assets/e3445da0-afd7-4745-a2d3-62415db04408" />
+<img width="944" height="342" alt="image" src="https://github.com/user-attachments/assets/95304a88-5a43-4c6e-bc7d-448b0e735a62" />
+
+# Pandas DataFrame product() Method
+
+<img width="1326" height="462" alt="image" src="https://github.com/user-attachments/assets/ce59de6d-a60a-497d-bda7-fd21335d1c8d" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.product())
+```
+<img width="1794" height="516" alt="image" src="https://github.com/user-attachments/assets/baae45db-45fb-4d25-891a-ca5c9668814b" />
+<img width="1688" height="812" alt="image" src="https://github.com/user-attachments/assets/acd2a70b-5435-4a20-bfd3-aae51b497768" />
+<img width="1750" height="884" alt="image" src="https://github.com/user-attachments/assets/812c114a-c960-4df1-bace-0fc2786750f1" />
+<img width="1410" height="336" alt="image" src="https://github.com/user-attachments/assets/e74c48f2-6a18-4641-bd9c-411612a6accd" />
