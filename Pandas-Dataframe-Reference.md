@@ -1616,3 +1616,17 @@ print(df.isin([50, 40]))
 <img width="1886" height="730" alt="image" src="https://github.com/user-attachments/assets/c2c1900c-a5f1-4d93-a8e2-0d68e5748771" />
 <img width="1906" height="900" alt="image" src="https://github.com/user-attachments/assets/535afaa7-343f-4d77-bbaf-75e67d0cb72a" />
 <img width="1100" height="250" alt="image" src="https://github.com/user-attachments/assets/ab3c4036-7281-4e2a-a1c6-26efb5f8f79c" />
+
+# Pandas DataFrame isna() Method
+
+<img width="1202" height="534" alt="image" src="https://github.com/user-attachments/assets/50c30069-3250-4c72-9ce7-fc178c3f17ca" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.isna()
+```
+<img width="2396" height="1442" alt="image" src="https://github.com/user-attachments/assets/243feece-1929-4914-9315-5f4b35c56c7d" />
+<img width="1904" height="914" alt="image" src="https://github.com/user-attachments/assets/1793c1b6-64ee-4360-b391-5c2674442949" />
