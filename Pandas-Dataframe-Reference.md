@@ -1938,3 +1938,44 @@ newdf = df1.merge(df2, how='right')
 <img width="1900" height="1184" alt="image" src="https://github.com/user-attachments/assets/3097313b-c717-450f-8df5-d51c7ac5ff95" />
 <img width="1880" height="270" alt="image" src="https://github.com/user-attachments/assets/433778bb-9172-44dc-b005-69aad7a23c29" />
 <img width="894" height="298" alt="image" src="https://github.com/user-attachments/assets/bbffac9e-551e-4675-b436-9be304febb12" />
+
+# Explanation: Merge: Start
+<img width="1532" height="608" alt="image" src="https://github.com/user-attachments/assets/efb663a8-df49-4ea6-b222-68a4426bb23a" />
+<img width="1584" height="1012" alt="image" src="https://github.com/user-attachments/assets/a219beeb-3cfc-4682-be70-d7f2fc00a689" />
+<img width="1588" height="836" alt="image" src="https://github.com/user-attachments/assets/d45ab858-4f94-40db-b240-00334739ce09" />
+<img width="1728" height="972" alt="image" src="https://github.com/user-attachments/assets/5c9bf84e-b4fc-45e6-85e9-04578d45edc1" />
+<img width="1766" height="1110" alt="image" src="https://github.com/user-attachments/assets/946ceb0d-925d-4449-9430-9bc2a444b2e2" />
+<img width="1836" height="996" alt="image" src="https://github.com/user-attachments/assets/ca55404e-7063-498d-816d-b742cf5e477c" />
+<img width="1858" height="984" alt="image" src="https://github.com/user-attachments/assets/9b564ff2-75b6-4580-ba94-b61a8af56f5b" />
+<img width="1620" height="1074" alt="image" src="https://github.com/user-attachments/assets/23bb5aca-af4b-474c-bdda-4e3ced8e4bd2" />
+<img width="1662" height="720" alt="image" src="https://github.com/user-attachments/assets/6f64e4dd-8148-4260-b01a-f4ee6fb22ece" />
+<img width="1476" height="674" alt="image" src="https://github.com/user-attachments/assets/4e384145-d9c4-416d-98d4-3d485e475eb0" />
+<img width="1698" height="352" alt="image" src="https://github.com/user-attachments/assets/f9e367b6-8f9f-477c-be61-3b7ff7c2eb90" />
+
+ ## Some examples of Merge:
+
+```python
+import pandas as pd
+
+data1 = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+data2 = {
+  "name": ["Sally", "Peter", "Micky"],
+  "age": [77, 44, 22]
+}
+
+df1 = pd.DataFrame(data1)
+df2 = pd.DataFrame(data2)
+
+newdf = df1.merge(df2, how='left')
+print (newdf)
+```
+<img width="1248" height="850" alt="image" src="https://github.com/user-attachments/assets/a3b6030b-e6f9-415b-8419-b22c8b6121a8" />
+<img width="968" height="828" alt="image" src="https://github.com/user-attachments/assets/86e7e56c-4943-4214-8648-48240779c1d5" />
+<img width="1044" height="1014" alt="image" src="https://github.com/user-attachments/assets/b447c315-72a3-4eab-b3f6-ab9cbde5685e" />
+
+# Explanation: Merge: End
+
