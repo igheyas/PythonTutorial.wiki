@@ -2494,3 +2494,24 @@ print(df.sem())
 <img width="1772" height="782" alt="image" src="https://github.com/user-attachments/assets/97ea205c-b23a-47b5-8f67-2efe7ebbbfa6" />
 <img width="1724" height="716" alt="image" src="https://github.com/user-attachments/assets/1b59b495-ddb5-4066-b2a7-1d76f41a2aa4" />
 <img width="1100" height="376" alt="image" src="https://github.com/user-attachments/assets/a58131ce-0072-4c80-8854-f960b50f8814" />
+
+# Pandas DataFrame select_dtypes() Method
+
+<img width="1412" height="464" alt="image" src="https://github.com/user-attachments/assets/c9a536c2-96b2-41d7-9427-c86a8ba8bf63" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.select_dtypes(include='int64')
+```
+<img width="1788" height="724" alt="image" src="https://github.com/user-attachments/assets/a5564517-788a-4e3c-8b70-f147408b0738" />
+<img width="1780" height="1186" alt="image" src="https://github.com/user-attachments/assets/f59aac6a-b576-4e93-a7aa-0a8090f48fcb" />
+<img width="1050" height="204" alt="image" src="https://github.com/user-attachments/assets/9bfe119e-40d2-4c63-a420-2a9a4d1d5cc8" />
+
+# Pandas DataFrame shape Property
+
+<img width="1246" height="428" alt="image" src="https://github.com/user-attachments/assets/035307a4-d0c3-4f6b-bf48-a5aa22a1ca95" />
+
+```
