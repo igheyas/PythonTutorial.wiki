@@ -1413,3 +1413,24 @@ print(df.head())
 <img width="1982" height="616" alt="image" src="https://github.com/user-attachments/assets/7520213a-66db-4665-af44-fc2223609a49" />
 <img width="1822" height="934" alt="image" src="https://github.com/user-attachments/assets/c1879c2a-0ef6-4afc-88f7-8e3e69157296" />
 <img width="1558" height="358" alt="image" src="https://github.com/user-attachments/assets/8d50973f-c982-4d14-9f61-55e3989f501b" />
+
+# Pandas DataFrame iat Property
+<img width="1350" height="598" alt="image" src="https://github.com/user-attachments/assets/323ac8a8-d872-4bde-a315-315e1d456e40" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+print(df.iat[2, 1])
+```
+<img width="1538" height="530" alt="image" src="https://github.com/user-attachments/assets/b0a8b9d9-05b9-4a59-b64f-20eabb48d8e0" />
+
+<img width="1530" height="870" alt="image" src="https://github.com/user-attachments/assets/54156140-ba3d-4885-8662-9eebbadb55ed" />
+<img width="1458" height="512" alt="image" src="https://github.com/user-attachments/assets/6dea63c0-6bbb-4bc0-8ad3-46c01d5e6c35" />
+
