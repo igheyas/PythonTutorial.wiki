@@ -1755,3 +1755,35 @@ newdf = df1.join(df2)
 <img width="1488" height="666" alt="image" src="https://github.com/user-attachments/assets/6b2e970c-542b-4e28-89d7-429219f41766" />
 <img width="1884" height="714" alt="image" src="https://github.com/user-attachments/assets/7097463a-6e9e-4959-927b-6f6483a1e779" />
 <img width="922" height="302" alt="image" src="https://github.com/user-attachments/assets/2e245316-eb1e-44c3-ab45-f2b9c7f17924" />
+
+# Pandas DataFrame last() Method
+<img width="1542" height="456" alt="image" src="https://github.com/user-attachments/assets/5da14832-84f2-4d36-a9fd-91b7ac084239" />
+
+```python
+import pandas as pd
+
+jan = pd.date_range(start='2021-01-01', end='2021-01-31')
+
+data = {
+  "registered": [5, 4, 3, 4, 3, 5, 1, 6, 1, 9, 5, 3, 7, 2, 8, 4, 4, 6, 4, 3, 2, 5, 3, 4, 2, 6, 8, 5, 3, 4, 5]
+}
+df = pd.DataFrame(data, index=jan)
+
+print(df.last('5D'))
+```
+<img width="1802" height="512" alt="image" src="https://github.com/user-attachments/assets/3522d971-6091-4cec-b6bc-04fde2af46aa" />
+<img width="1828" height="1016" alt="image" src="https://github.com/user-attachments/assets/8a98ecc1-1ffd-4d16-aa7a-7953da6e2d65" />
+
+# Pandas DataFrame le() Method
+
+<img width="1142" height="436" alt="image" src="https://github.com/user-attachments/assets/73082858-3801-445c-95ac-6ed7bbbd969c" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame([[10, 12, 2], [3, 4, 7]])
+
+print(df.le(7))
+```
+<img width="1904" height="1022" alt="image" src="https://github.com/user-attachments/assets/9916e74f-67ac-4e9e-a76d-805306601554" />
+<img width="472" height="208" alt="image" src="https://github.com/user-attachments/assets/49685cb6-eea8-4b8f-b9cc-aefd2dcf3e49" />
