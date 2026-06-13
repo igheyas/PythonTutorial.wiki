@@ -2887,3 +2887,41 @@ print(df.var())
 <img width="1606" height="728" alt="image" src="https://github.com/user-attachments/assets/afcd9341-fd14-4dd4-9702-5604f56bc1d6" />
 <img width="1728" height="674" alt="image" src="https://github.com/user-attachments/assets/f00d3e44-7182-4740-ba16-7045d74054fa" />
 <img width="1132" height="364" alt="image" src="https://github.com/user-attachments/assets/a29cb6f4-3749-4673-8fcc-0654a889f90c" />
+
+# Pandas DataFrame where() Method
+<img width="1228" height="478" alt="image" src="https://github.com/user-attachments/assets/81caa60e-5344-4dd9-a38a-c82502b6f134" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [50, 40, 30, 40, 20, 10, 30],
+  "qualified": [True, False, False, False, False, True, True]
+}
+df = pd.DataFrame(data)
+
+newdf = df.where(df["age"] > 30)
+```
+<img width="1596" height="542" alt="image" src="https://github.com/user-attachments/assets/f4a9165e-3f8f-47f5-8419-e20db16825a4" />
+<img width="1410" height="704" alt="image" src="https://github.com/user-attachments/assets/1c092712-359b-44cc-8bf1-864e785b233a" />
+<img width="1724" height="878" alt="image" src="https://github.com/user-attachments/assets/6205f58e-d634-4acb-bf6e-d5047de5d1f5" />
+<img width="1014" height="214" alt="image" src="https://github.com/user-attachments/assets/8b7a44d8-a25d-44cf-82b0-b45e83922019" />
+
+# Pandas DataFrame __iter__() Method
+<img width="1282" height="458" alt="image" src="https://github.com/user-attachments/assets/eb48d65f-6f40-4f26-a473-ba267d9259ea" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+for x in df.__iter__():
+  print(x)
+```
+<img width="1606" height="480" alt="image" src="https://github.com/user-attachments/assets/a33ae0c2-aeec-4f12-bdc9-398d00e039bb" />
+<img width="1236" height="838" alt="image" src="https://github.com/user-attachments/assets/a495e956-b5f7-4d4c-b10b-948ab33a2474" />
