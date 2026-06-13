@@ -1979,3 +1979,17 @@ print (newdf)
 
 # Explanation: Merge: End
 
+# Pandas DataFrame min() Method
+
+<img width="1370" height="440" alt="image" src="https://github.com/user-attachments/assets/53d691f2-ab64-401b-b5f2-f2aba347942c" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.min())
+```
+<img width="1532" height="352" alt="image" src="https://github.com/user-attachments/assets/1734b6ae-4052-4c66-b050-6d153c08a21c" />
