@@ -1859,3 +1859,54 @@ newdf = df.mask(df["age"] > 30)
 <img width="1530" height="758" alt="image" src="https://github.com/user-attachments/assets/f0770be1-a07f-4bfe-8244-b4fa7b764915" />
 <img width="1890" height="888" alt="image" src="https://github.com/user-attachments/assets/a7a92132-8efe-48e1-b200-a179c6373e12" />
 <img width="1004" height="174" alt="image" src="https://github.com/user-attachments/assets/2296ade0-6438-4c60-8ad7-47c042c191b6" />
+
+# Pandas DataFrame max() Method
+<img width="1210" height="478" alt="image" src="https://github.com/user-attachments/assets/74ef3570-8cf8-4889-b65a-fc0fd93d3d5e" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.max())
+```
+<img width="1556" height="434" alt="image" src="https://github.com/user-attachments/assets/4f4abc1e-16f9-430f-8508-7db668e232e0" />
+<img width="1786" height="720" alt="image" src="https://github.com/user-attachments/assets/e0d5653d-7f58-4c1b-9a88-affb904f980b" />
+<img width="1898" height="786" alt="image" src="https://github.com/user-attachments/assets/ada6d5bb-6b08-41ce-b0f1-04758d237a02" />
+<img width="1122" height="386" alt="image" src="https://github.com/user-attachments/assets/843f1f9a-573c-4326-a46d-7af0363adba3" />
+
+# Pandas DataFrame mean() Method
+<img width="1338" height="450" alt="image" src="https://github.com/user-attachments/assets/77f70f91-2c03-4118-806f-cb91ecc47826" />
+
+```python
+import pandas as pd
+
+data = [[1, 1, 2], [6, 4, 2], [4, 2, 1], [4, 2, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.mean())
+```
+<img width="1558" height="440" alt="image" src="https://github.com/user-attachments/assets/0a4b9909-5cc1-42c8-93ac-09710deb019e" />
+<img width="1694" height="1068" alt="image" src="https://github.com/user-attachments/assets/52f9d156-ccd5-4275-bcbc-f0b14c972f0e" />
+<img width="1920" height="748" alt="image" src="https://github.com/user-attachments/assets/03f97f8d-f8a3-478c-92d0-87fc7701a7f4" />
+<img width="1174" height="350" alt="image" src="https://github.com/user-attachments/assets/412d70cb-ce36-4a81-b0d3-6f7f0edf20a2" />
+
+# Pandas DataFrame median() Method
+<img width="1458" height="454" alt="image" src="https://github.com/user-attachments/assets/7d89c481-c47d-4bec-9d7e-b2df5a88ab2c" />
+
+```python
+import pandas as pd
+
+data = [[1, 1, 2], [6, 4, 2], [4, 2, 1], [4, 2, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.median())
+```
+<img width="1582" height="464" alt="image" src="https://github.com/user-attachments/assets/cb830512-d08e-408e-b9d2-e78557eb7bc7" />
+<img width="1750" height="1066" alt="image" src="https://github.com/user-attachments/assets/66e7311c-efb3-4f18-b11b-a6190a231434" />
+<img width="1890" height="764" alt="image" src="https://github.com/user-attachments/assets/0ab61087-f0bb-4328-9a0e-ad71847247f2" />
+<img width="1024" height="346" alt="image" src="https://github.com/user-attachments/assets/6091c163-2199-4203-a597-062b5c2eba31" />
