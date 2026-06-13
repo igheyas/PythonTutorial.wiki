@@ -1434,3 +1434,44 @@ print(df.iat[2, 1])
 <img width="1530" height="870" alt="image" src="https://github.com/user-attachments/assets/54156140-ba3d-4885-8662-9eebbadb55ed" />
 <img width="1458" height="512" alt="image" src="https://github.com/user-attachments/assets/6dea63c0-6bbb-4bc0-8ad3-46c01d5e6c35" />
 
+# Pandas DataFrame idxmax() Method
+
+<img width="1692" height="654" alt="image" src="https://github.com/user-attachments/assets/76738e76-6a3d-4cb3-9266-020dbaf2b19d" />
+
+```python
+import pandas as pd
+
+data = {
+  "sales": [23, 34, 56],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+print(df.idxmax())
+
+```
+<img width="1574" height="590" alt="image" src="https://github.com/user-attachments/assets/4d036d92-ce84-464f-9fbe-214f876ec56c" />
+
+<img width="1922" height="1018" alt="image" src="https://github.com/user-attachments/assets/9f0c0b20-e9f0-4252-9b70-b849541e6d73" />
+
+<img width="1890" height="546" alt="image" src="https://github.com/user-attachments/assets/d6ecdef1-b7fe-4c21-9641-f85617d37aad" />
+
+# Pandas DataFrame idxmin() Method
+<img width="1868" height="612" alt="image" src="https://github.com/user-attachments/assets/c58c0a4f-eb3b-442c-8829-6fb06f2c9811" />
+
+```python
+import pandas as pd
+
+data = {
+  "sales": [23, 34, 56],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+print(df.idxmin())
+```
+<img width="1494" height="570" alt="image" src="https://github.com/user-attachments/assets/44744c62-78b4-452f-bcdd-5b3e6a7df64b" />
+<img width="1846" height="1026" alt="image" src="https://github.com/user-attachments/assets/96db6de7-5494-4d0c-a7fc-34db22ae4b0a" />
+<img width="1822" height="556" alt="image" src="https://github.com/user-attachments/assets/cd052130-8f4e-439b-9923-01b5416886b8" />
