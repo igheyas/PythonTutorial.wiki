@@ -1475,3 +1475,36 @@ print(df.idxmin())
 <img width="1494" height="570" alt="image" src="https://github.com/user-attachments/assets/44744c62-78b4-452f-bcdd-5b3e6a7df64b" />
 <img width="1846" height="1026" alt="image" src="https://github.com/user-attachments/assets/96db6de7-5494-4d0c-a7fc-34db22ae4b0a" />
 <img width="1822" height="556" alt="image" src="https://github.com/user-attachments/assets/cd052130-8f4e-439b-9923-01b5416886b8" />
+
+# Pandas DataFrame iloc Property
+
+<img width="1576" height="632" alt="image" src="https://github.com/user-attachments/assets/2acb3e61-4d6c-483b-839e-5d4568b2c99e" />
+
+```python
+import pandas as pd
+
+data = [[50, True], [40, False], [30, False]]
+
+df = pd.DataFrame(data)
+
+print(df.iloc[1, 0])
+```
+<img width="1368" height="470" alt="image" src="https://github.com/user-attachments/assets/27f1cddd-e208-475f-b66b-39b2a8b29db5" />
+<img width="1900" height="1226" alt="image" src="https://github.com/user-attachments/assets/f7db6398-57d8-4138-adfc-5c6c462dc993" />
+<img width="1804" height="818" alt="image" src="https://github.com/user-attachments/assets/a3020116-249a-4c4a-806c-3612f3d0a31a" />
+<img width="1470" height="552" alt="image" src="https://github.com/user-attachments/assets/fe81b94d-bb3d-4906-9944-65f164136336" />
+
+# Pandas DataFrame index Property
+<img width="1608" height="638" alt="image" src="https://github.com/user-attachments/assets/e65227ec-1f87-4f0a-b85d-668158a580c2" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.index)
+```
+<img width="2040" height="506" alt="image" src="https://github.com/user-attachments/assets/8abc4b86-3300-4681-a6f4-1486a5855f3a" />
+
+<img width="1864" height="752" alt="image" src="https://github.com/user-attachments/assets/4494be7c-d1ff-4ed4-bc40-e3844c9e6004" />
+<img width="1314" height="450" alt="image" src="https://github.com/user-attachments/assets/f8bf9084-76b3-4bad-a665-e5d9fcf5ad00" />
