@@ -9,6 +9,17 @@ import pandas as pd
 
 data = [[-50, 40, 30], [-1, 2, -2]]
 df = pd.DataFrame(data)
+source: https://www.w3schools.com/python/pandas/pandas_ref_dataframe.asp
+# Pandas DataFrame abs() Method
+
+
+<img width="1462" height="500" alt="image" src="https://github.com/user-attachments/assets/7ce68d88-656e-427e-986d-4c550f3434a4" />
+
+```python
+import pandas as pd
+
+data = [[-50, 40, 30], [-1, 2, -2]]
+df = pd.DataFrame(data)
 
 print(df.abs())
 ```
@@ -697,3 +708,708 @@ print(df.gt(7))
 <img width="1736" height="410" alt="image" src="https://github.com/user-attachments/assets/aa9b805e-2222-4973-8397-16a6eb82ed17" />
 <img width="1920" height="640" alt="image" src="https://github.com/user-attachments/assets/40a85a14-a593-431d-83b6-662ae8bb9676" />
 <img width="1860" height="694" alt="image" src="https://github.com/user-attachments/assets/09486327-4efd-47f4-9979-a4d0570af9ee" />
+
+
+
+print(df.abs())
+```
+<img width="1632" height="398" alt="image" src="https://github.com/user-attachments/assets/7278eef7-6931-416c-be01-6c07c9af4be0" />
+<img width="1630" height="1024" alt="image" src="https://github.com/user-attachments/assets/7da8d093-076d-4487-a717-b9fc9b8fa1f1" />
+
+# Pandas DataFrame add() Method
+<img width="1370" height="538" alt="image" src="https://github.com/user-attachments/assets/253efa9b-9a48-4ef6-ab8c-6d7122d0e96b" />
+
+```python
+import pandas as pd
+
+data = {
+  "points": [100, 120, 114],
+  "total": [350, 340, 402]
+}
+
+df = pd.DataFrame(data)
+
+print(df.add(15))
+```
+<img width="1786" height="600" alt="image" src="https://github.com/user-attachments/assets/775ceedf-3c6e-4fb5-abf0-17cd96450852" />
+<img width="2034" height="1328" alt="image" src="https://github.com/user-attachments/assets/8654bde4-08cf-4a58-b0ed-d257f6a1e80d" />
+<img width="666" height="276" alt="image" src="https://github.com/user-attachments/assets/8ab51eba-b076-421f-8b21-1d1071778d2f" />
+
+# Pandas DataFrame all() Method
+<img width="1344" height="508" alt="image" src="https://github.com/user-attachments/assets/05d1b5e5-2986-425b-b65f-920469676eb9" />
+
+```python
+import pandas as pd
+
+data = [[True, False, True], [True, True, True]]
+df = pd.DataFrame(data)
+
+print(df.all())
+```
+<img width="1504" height="442" alt="image" src="https://github.com/user-attachments/assets/86f5a187-d0b5-412e-a3c0-0d57757dcfd3" />
+<img width="1892" height="814" alt="image" src="https://github.com/user-attachments/assets/e47adf37-6906-4d26-b36d-97d1059c2909" />
+<img width="2028" height="1082" alt="image" src="https://github.com/user-attachments/assets/a4d2ea65-3bec-4bed-a5b0-1f9037d63b2d" />
+
+# Pandas DataFrame any() Method
+<img width="1346" height="540" alt="image" src="https://github.com/user-attachments/assets/ef420622-903d-44fe-9c36-98881150d3eb" />
+
+```python
+import pandas as pd
+
+data = [[True, False, True], [True, False, False]]
+df = pd.DataFrame(data)
+
+print(df.any())
+```
+<img width="1558" height="432" alt="image" src="https://github.com/user-attachments/assets/020b774b-6ba3-48b0-9b47-4e84abf63eb5" />
+<img width="1572" height="790" alt="image" src="https://github.com/user-attachments/assets/10ea19e1-8c2c-499e-a4af-9aaa999f1f95" />
+<img width="1954" height="834" alt="image" src="https://github.com/user-attachments/assets/582f8b57-6997-4ede-ba7b-8c9e0013376d" />
+
+# Pandas DataFrame append() Method
+<img width="1558" height="516" alt="image" src="https://github.com/user-attachments/assets/cbc3a5b7-a56f-4111-a2ac-ad9460f28ea8" />
+
+```python
+import pandas as pd
+
+data1 = {
+  "age": [16, 14, 10],
+  "qualified": [True, True, True]
+}
+df1 = pd.DataFrame(data1)
+
+data2 = {
+  "age": [55, 40],
+  "qualified": [True, False]
+}
+df2 = pd.DataFrame(data2)
+
+newdf = df1.append(df2)
+
+```
+<img width="1668" height="612" alt="image" src="https://github.com/user-attachments/assets/ae4ce80b-a997-41a0-b506-650f1c0e4ddf" />
+<img width="1658" height="798" alt="image" src="https://github.com/user-attachments/assets/75db6f5c-b161-4ac1-9837-881caa6041a6" />
+<img width="2016" height="666" alt="image" src="https://github.com/user-attachments/assets/86c5a76d-869d-4994-abdd-ac5baeffb187" />
+
+# Pandas DataFrame assign() Method
+
+<img width="1434" height="528" alt="image" src="https://github.com/user-attachments/assets/6830817f-b12d-4960-869c-4f7a51aa77a5" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [16, 14, 10],
+  "qualified": [True, True, True]
+}
+df = pd.DataFrame(data)
+
+newdf = df.assign(name = ["Emil", "Tobias", "Linus"])
+```
+<img width="1838" height="624" alt="image" src="https://github.com/user-attachments/assets/ff3ea343-340b-42e3-905b-63fcf92f169f" />
+<img width="1742" height="1194" alt="image" src="https://github.com/user-attachments/assets/0569f078-f615-4851-8057-762730a6d6b1" />
+
+# Pandas DataFrame astype() Method
+
+<img width="1426" height="530" alt="image" src="https://github.com/user-attachments/assets/a65fa7b8-266c-478d-9889-f39eb716c05f" />
+
+```python
+import pandas as pd
+
+data = {
+  "Duration": [50, 40, 45],
+  "Pulse": [109, 117, 110],
+  "Calories": [409.1, 479.5, 340.8]
+}
+
+df = pd.DataFrame(data)
+
+newdf = df.astype('int64')
+```
+<img width="1822" height="598" alt="image" src="https://github.com/user-attachments/assets/73e73fab-1e27-47b0-b041-b493343714c1" />
+<img width="1992" height="1026" alt="image" src="https://github.com/user-attachments/assets/4c69fbb8-d074-4678-85a9-2823691243e5" />
+<img width="2002" height="990" alt="image" src="https://github.com/user-attachments/assets/f64fb69c-93d7-4b80-955f-2cb992f050dc" />
+
+# Pandas DataFrame at Property
+<img width="1358" height="584" alt="image" src="https://github.com/user-attachments/assets/cfee8c6f-a57e-4f0c-949d-27dd84ba7af7" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+print(df.at[1, "firstname"])
+```
+<img width="1070" height="508" alt="image" src="https://github.com/user-attachments/assets/bdaa2aa1-3e45-4ca4-a5e9-deb6d6666236" />
+
+<img width="1292" height="684" alt="image" src="https://github.com/user-attachments/assets/50e732ea-2b6c-49e9-b8ed-5fc5f681812a" />
+<img width="1508" height="786" alt="image" src="https://github.com/user-attachments/assets/2c85e536-605e-4b0a-855e-f5293718a420" />
+
+# Pandas DataFrame axes Property
+
+<img width="1424" height="606" alt="image" src="https://github.com/user-attachments/assets/52a037f6-ac28-4b4e-a38d-8a9c14ee2756" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.axis)
+```
+<img width="1102" height="124" alt="image" src="https://github.com/user-attachments/assets/a87dc94e-6bcf-4630-9735-65d7755ef148" />
+
+<img width="1400" height="670" alt="image" src="https://github.com/user-attachments/assets/7d11b54d-89c6-4dbd-bdfd-4b70e58f22bb" />
+
+# Pandas DataFrame bfill() Method
+
+<img width="1280" height="566" alt="image" src="https://github.com/user-attachments/assets/191a1320-3b9d-4358-be91-50d5ff2ac54c" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.bfill()
+```
+<img width="2356" height="1230" alt="image" src="https://github.com/user-attachments/assets/067d52c1-0005-4c41-8488-9a70cc594ba4" />
+<img width="1934" height="470" alt="image" src="https://github.com/user-attachments/assets/a2d3d698-58de-4694-a4f9-63ffcf15ef90" />
+<img width="1892" height="814" alt="image" src="https://github.com/user-attachments/assets/af9a983e-a3eb-4723-b5d9-c3497f1a9ae7" />
+<img width="1062" height="242" alt="image" src="https://github.com/user-attachments/assets/aaeaf24f-edfe-4b0b-90a5-20ab49f4007f" />
+
+# Pandas DataFrame bool() Method
+<img width="1190" height="454" alt="image" src="https://github.com/user-attachments/assets/457af58e-63f3-4949-ae9c-533b591cb332" />
+
+```python
+import pandas as pd
+
+data = {
+  "myval": [True]
+}
+
+df = pd.DataFrame(data)
+
+print(df.bool())
+```
+<img width="1462" height="374" alt="image" src="https://github.com/user-attachments/assets/b0fe44f8-9e9e-4569-aeea-095aea9973f5" />
+
+<img width="1890" height="960" alt="image" src="https://github.com/user-attachments/assets/7a35b7d5-4760-4856-a340-7867ad383690" />
+
+# Pandas DataFrame columns Property
+
+<img width="1652" height="672" alt="image" src="https://github.com/user-attachments/assets/dc80c2ea-d6fc-4163-be40-fe154e6a50bf" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.columns)
+```
+<img width="2278" height="560" alt="image" src="https://github.com/user-attachments/assets/2b34b297-db8d-4dfd-afcf-965ab1758d70" />
+<img width="1500" height="830" alt="image" src="https://github.com/user-attachments/assets/d9ff84a4-9104-4eb6-98ba-9620f1bde19f" />
+
+# Pandas DataFrame corr() Method
+
+<img width="1530" height="610" alt="image" src="https://github.com/user-attachments/assets/71f59a6f-e741-4962-95b4-5ebe73e2fa0e" />
+
+```python
+import pandas as pd
+
+data = {
+  "Duration": [50, 40, 45],
+  "Pulse": [109, 117, 110],
+  "Calories": [409.1, 479.5, 340.8]
+}
+
+df = pd.DataFrame(data)
+
+print(df.corr())
+```
+
+<img width="2002" height="608" alt="image" src="https://github.com/user-attachments/assets/fddb1026-539a-4dab-bac6-3fa6191fb0f8" />
+
+<img width="1502" height="558" alt="image" src="https://github.com/user-attachments/assets/e2fa915f-1d5e-4557-859f-d721aac5cab7" />
+<img width="1972" height="1168" alt="image" src="https://github.com/user-attachments/assets/a93203c5-93bf-4464-a3ea-729f0e3072d6" />
+# Pandas DataFrame count() Method
+<img width="1114" height="436" alt="image" src="https://github.com/user-attachments/assets/f9ce9837-52ee-4bf6-a63e-f6f32a7f2232" />
+
+```python
+import pandas as pd
+
+data = {
+  "Duration": [50, 40, None, None, 90, 20],
+  "Pulse": [109, 140, 110, 125, 138, 170]
+}
+
+df = pd.DataFrame(data)
+
+print(df.count())
+```
+<img width="1114" height="578" alt="image" src="https://github.com/user-attachments/assets/104fe36b-5956-4866-91cd-6805d591d0ee" />
+<img width="1914" height="508" alt="image" src="https://github.com/user-attachments/assets/ead7ec41-0f0d-4cac-b9eb-6a14fd9cd22a" />
+
+<img width="1930" height="746" alt="image" src="https://github.com/user-attachments/assets/9d5430be-e48a-4bd9-b7e8-6b94d4d0d835" />
+<img width="1136" height="364" alt="image" src="https://github.com/user-attachments/assets/752c62ec-f010-419b-bc23-eaf38f76bd65" />
+
+# Pandas DataFrame cov() Method
+
+<img width="1486" height="656" alt="image" src="https://github.com/user-attachments/assets/0c5d8635-1105-4c0b-9318-ab059e3b9674" />
+
+```python
+import pandas as pd
+
+data = [[5, 6, 7], [2, 6, 9]]
+
+df = pd.DataFrame(data)
+
+print(df.cov())
+```
+<img width="1616" height="430" alt="image" src="https://github.com/user-attachments/assets/b9048687-538e-4cc6-b3ca-091988c9907e" />
+<img width="1632" height="626" alt="image" src="https://github.com/user-attachments/assets/cbb32e4b-0b27-4300-a344-3c5a6b786c38" />
+<img width="1954" height="1008" alt="image" src="https://github.com/user-attachments/assets/5653e26f-df8f-4243-b012-b8cbf8f0b176" />
+
+# Pandas DataFrame copy() Method
+
+<img width="1458" height="440" alt="image" src="https://github.com/user-attachments/assets/0959174b-ca63-4815-98d1-2c2b2fcaceff" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+
+#Make a copy:
+
+newdf = df.copy()
+
+print(newdf)
+```
+<img width="1636" height="650" alt="image" src="https://github.com/user-attachments/assets/ae05b3c1-660b-4aa8-8282-29999a394c1d" />
+
+<img width="1922" height="778" alt="image" src="https://github.com/user-attachments/assets/926cdaf3-fdc8-43d6-a14b-1799de55625e" />
+<img width="1860" height="710" alt="image" src="https://github.com/user-attachments/assets/cf721708-87ba-48b5-9712-f94b1a8e50f7" />
+<img width="856" height="238" alt="image" src="https://github.com/user-attachments/assets/38ea5753-5ec2-4c97-af7b-c7c47c20bb80" />
+
+# Pandas DataFrame cumsum() Method
+
+<img width="1456" height="448" alt="image" src="https://github.com/user-attachments/assets/ebe78850-bdf2-4503-9601-b10c8b8ae1f2" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.cumsum())
+```
+<img width="1514" height="468" alt="image" src="https://github.com/user-attachments/assets/6ad8a01e-ac76-48c7-a3c6-75e84496514f" />
+
+<img width="1914" height="704" alt="image" src="https://github.com/user-attachments/assets/6ba62f16-5727-4b21-be04-b10b2d2b9443" />
+<img width="1908" height="858" alt="image" src="https://github.com/user-attachments/assets/f72fe9e6-f7fb-4472-a280-649384466adf" />
+<img width="926" height="302" alt="image" src="https://github.com/user-attachments/assets/3b960c2e-de6f-4705-9230-d64cb2f3f838" />
+
+# Pandas DataFrame describe() Method
+<img width="1298" height="446" alt="image" src="https://github.com/user-attachments/assets/9445a650-8be2-4965-9228-4acc8e93de2b" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.describe())
+```
+<img width="1930" height="644" alt="image" src="https://github.com/user-attachments/assets/5de5abd3-ef7f-4d69-838b-cb32768a0fc7" />
+<img width="1944" height="938" alt="image" src="https://github.com/user-attachments/assets/a2e77632-167f-4c10-a24b-53821d397938" />
+<img width="1902" height="856" alt="image" src="https://github.com/user-attachments/assets/6c02364d-89e9-4157-8595-fca36defc08f" />
+
+# Pandas DataFrame diff() Method
+
+<img width="1244" height="444" alt="image" src="https://github.com/user-attachments/assets/e67237aa-53b9-4e19-beb6-ae4ef933b6d8" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.diff())
+```
+<img width="1668" height="602" alt="image" src="https://github.com/user-attachments/assets/824971c6-bca5-4df2-bb98-cabedaafd9fc" />
+<img width="1578" height="598" alt="image" src="https://github.com/user-attachments/assets/fe6ec28b-cc92-499b-bb44-cf9fa08186dc" />
+<img width="1914" height="854" alt="image" src="https://github.com/user-attachments/assets/bd6da2ab-feeb-4bec-a269-bd503480b8ff" />
+
+# Pandas DataFrame div() Method
+<img width="1104" height="460" alt="image" src="https://github.com/user-attachments/assets/81e4c93e-815f-4e92-a571-b78ed2a4f017" />
+
+```python
+import pandas as pd
+
+data = {
+  "points": [100, 120, 114],
+  "total": [350, 340, 402]
+}
+
+df = pd.DataFrame(data)
+
+print(df.div(10))
+```
+<img width="1602" height="550" alt="image" src="https://github.com/user-attachments/assets/76aa1612-c9b1-44e7-b033-5a10ab213f08" />
+<img width="1952" height="1190" alt="image" src="https://github.com/user-attachments/assets/13cf4a98-2239-4367-8448-ee6a6a3da5df" />
+<img width="452" height="188" alt="image" src="https://github.com/user-attachments/assets/1f8bfe48-78d7-451b-8982-fa075ebce553" />
+
+# Pandas DataFrame dot() Method
+<img width="1216" height="440" alt="image" src="https://github.com/user-attachments/assets/791286ba-4a1c-4119-acc5-66a68a356dbd" />
+
+```python
+import pandas as pd
+
+df1 = pd.DataFrame([[1, 2], [3, 4]])
+df2 = pd.DataFrame([[5, 6], [7, 8]])
+
+print(df1.dot(df2))
+```
+<img width="1494" height="466" alt="image" src="https://github.com/user-attachments/assets/937b665b-bf86-44dc-8573-53900be6cf2f" />
+
+# show the calculation: start
+<img width="1510" height="778" alt="image" src="https://github.com/user-attachments/assets/fd9c2834-8b58-4650-8240-403f752351b1" />
+<img width="1282" height="756" alt="image" src="https://github.com/user-attachments/assets/b9411d22-f602-44ad-8ed0-1188a16966ea" />
+<img width="1268" height="768" alt="image" src="https://github.com/user-attachments/assets/11a3fbdd-55f3-4476-81fc-f269875c4715" />
+<img width="1096" height="800" alt="image" src="https://github.com/user-attachments/assets/308050fa-58de-46c3-a876-a73d7a1294a9" />
+
+# Show the calculation: end
+<img width="1842" height="1232" alt="image" src="https://github.com/user-attachments/assets/30f0ea38-955e-4cea-8a8c-b6d4a74dfcae" />
+<img width="1956" height="780" alt="image" src="https://github.com/user-attachments/assets/340c32fe-dcab-4f9d-954f-f65ee59c23c8" />
+<img width="670" height="208" alt="image" src="https://github.com/user-attachments/assets/dc5989fe-9d2b-442d-8a3a-17d76a650868" />
+
+# Pandas DataFrame drop() Method
+<img width="1592" height="590" alt="image" src="https://github.com/user-attachments/assets/7b62566d-0834-4e1c-9032-ee48908d3b11" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+
+newdf = df.drop("age", axis='columns')
+
+print(newdf)
+```
+<img width="1816" height="646" alt="image" src="https://github.com/user-attachments/assets/db512a02-0b89-44fa-b74a-09a4e5ced48d" />
+<img width="1950" height="822" alt="image" src="https://github.com/user-attachments/assets/c76f6ab7-1608-49c2-a090-e4f49aa07de8" />
+<img width="1980" height="1174" alt="image" src="https://github.com/user-attachments/assets/9f872a21-01b6-4efd-acd0-f063dcd18a67" />
+<img width="1816" height="312" alt="image" src="https://github.com/user-attachments/assets/c154f0ac-dab5-4849-a137-41c3e134f511" />
+<img width="1366" height="248" alt="image" src="https://github.com/user-attachments/assets/e378812f-0336-466f-87ca-d5743b366989" />
+
+# Pandas DataFrame drop_duplicates() Method
+
+<img width="1634" height="782" alt="image" src="https://github.com/user-attachments/assets/e531627c-175a-41e3-bbc1-699e48f373c5" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John", "Mary"],
+  "age": [50, 40, 30, 40],
+  "qualified": [True, False, False, False]
+}
+
+df = pd.DataFrame(data)
+
+newdf = df.drop_duplicates()
+```
+<img width="1778" height="708" alt="image" src="https://github.com/user-attachments/assets/bd7f7523-a199-45f6-99ba-8dec1b77ee44" />
+<img width="1910" height="958" alt="image" src="https://github.com/user-attachments/assets/63339919-24a1-4fde-a919-f8d52b86e971" />
+<img width="1900" height="1084" alt="image" src="https://github.com/user-attachments/assets/b441f93a-443c-41b6-995e-7053b4b54b71" />
+<img width="1362" height="312" alt="image" src="https://github.com/user-attachments/assets/7b261aa4-f983-4619-9f17-079d058a3dda" />
+
+# Pandas DataFrame droplevel() Method
+<img width="1792" height="602" alt="image" src="https://github.com/user-attachments/assets/a17bf35a-4e1a-48db-88d0-42f00b9cd5b0" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Bill", "Bob", "Betty"],
+  "age": [50, 50, 30],
+  "qualified": [True, False, False]
+}
+df = pd.DataFrame(data).set_index(["name", "age"])
+
+newdf = df.droplevel(0)
+```
+<img width="1868" height="574" alt="image" src="https://github.com/user-attachments/assets/49b85e5c-ed9d-4823-b0a5-b14f1c4673de" />
+<img width="1744" height="970" alt="image" src="https://github.com/user-attachments/assets/1f871254-8383-4fb8-bd5b-fc70963b6794" />
+<img width="1894" height="878" alt="image" src="https://github.com/user-attachments/assets/f479ad08-2703-4e14-8cd0-ea8f33f21fd4" />
+
+# Pandas DataFrame dropna() Method
+
+<img width="1784" height="678" alt="image" src="https://github.com/user-attachments/assets/bab2da92-c8b2-4823-97f8-208a20056d7c" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.dropna()
+```
+<img width="2214" height="972" alt="image" src="https://github.com/user-attachments/assets/06d4915e-574c-482d-a829-b55c969bc653" />
+<img width="1912" height="1018" alt="image" src="https://github.com/user-attachments/assets/9be4f1c8-04dc-4822-ba1e-167d2a0cd632" />
+<img width="1862" height="896" alt="image" src="https://github.com/user-attachments/assets/852ee5c2-281e-4f2f-9dbb-e1495445e201" />
+
+# Pandas DataFrame dtypes Property
+<img width="1724" height="640" alt="image" src="https://github.com/user-attachments/assets/03671d5f-b260-4bb7-89fa-419baa6f7641" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.dtypes)
+```
+
+<img width="1718" height="426" alt="image" src="https://github.com/user-attachments/assets/3e2a7a30-a2ac-4702-bb5c-821f5f1ffc9b" />
+<img width="1498" height="866" alt="image" src="https://github.com/user-attachments/assets/bfec7efa-ca2f-4a6b-8db6-75dc2206cc37" />
+
+# Pandas DataFrame duplicated() Method
+<img width="1874" height="598" alt="image" src="https://github.com/user-attachments/assets/aafbed3b-3515-4daf-a3e4-205b027fa3b2" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["John", "Mary", "John", "Sally", "Mary"],
+  "age": [40, 30, 40, 50, 30],
+  "city": ["Bergen", "Oslo", "Stavanger", "Oslo", "Oslo"]
+}
+
+df = pd.DataFrame(data)
+
+s = df.duplicated()
+
+print(s)
+```
+<img width="1580" height="876" alt="image" src="https://github.com/user-attachments/assets/7cf4ff7f-662e-4863-a5e7-8487fde61511" />
+<img width="1938" height="1200" alt="image" src="https://github.com/user-attachments/assets/cb4bdd25-1b58-4673-ba34-efc5c8a8c359" />
+<img width="1874" height="646" alt="image" src="https://github.com/user-attachments/assets/f39197de-2f22-449e-91ba-45085167e71b" />
+<img width="1258" height="704" alt="image" src="https://github.com/user-attachments/assets/2410d938-83ba-4c26-9d16-c8407f2b0ed3" />
+
+```python
+s = df.duplicated(subset=["name", "age"])
+
+print(s)
+```
+<img width="1574" height="774" alt="image" src="https://github.com/user-attachments/assets/8e0ce5c1-ab3e-466b-b155-a7527b024cbb" />
+<img width="1052" height="262" alt="image" src="https://github.com/user-attachments/assets/99b980c3-bc53-46d2-a391-4643bc6ca90f" />
+
+```python
+s = df.duplicated(keep=False)
+
+print(s)
+```
+<img width="1510" height="742" alt="image" src="https://github.com/user-attachments/assets/821ed403-72dd-46f5-b693-c1845ec48a07" />
+
+# Pandas DataFrame empty Property
+
+<img width="1746" height="604" alt="image" src="https://github.com/user-attachments/assets/5017841f-2401-4e5e-8bb9-313053fa24d4" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.empty)
+```
+<img width="1760" height="520" alt="image" src="https://github.com/user-attachments/assets/84e1c47e-5725-47af-b4e1-fc7b738fedab" />
+<img width="1928" height="842" alt="image" src="https://github.com/user-attachments/assets/3381b6cb-3432-4790-8051-f3464b68222f" />
+
+# Pandas DataFrame eq() Method
+<img width="1586" height="602" alt="image" src="https://github.com/user-attachments/assets/c6d344c5-0beb-4f66-bc36-6c86323c7bdd" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame([[10, 12, 2], [3, 4, 7]])
+
+print(df.eq(7))
+```
+<img width="1712" height="310" alt="image" src="https://github.com/user-attachments/assets/5716f069-f04f-4548-b61f-1ac3da63fa95" />
+<img width="1896" height="660" alt="image" src="https://github.com/user-attachments/assets/e8bfe466-cb67-4817-b051-6576cd197771" />
+<img width="1862" height="734" alt="image" src="https://github.com/user-attachments/assets/8c29c08d-e61d-41c7-b60f-72b06ecba718" />
+
+# Pandas DataFrame equals() Method
+<img width="1624" height="612" alt="image" src="https://github.com/user-attachments/assets/1bbf467a-a562-4776-9026-585dcc766ba9" />
+
+```python
+import pandas as pd
+
+data1 = {
+  "name": ["Sally", "Mary", "John", "Mary"],
+  "age": [50, 40, 30, 40]
+}
+df1 = pd.DataFrame(data)
+
+data2 = {
+  "name": ["Sally", "Mary", "John", "Mary"],
+  "age": [50, 40, 30, 40]
+}
+df2 = pd.DataFrame(data)
+
+print(df1.equals(df2))
+```
+<img width="1504" height="632" alt="image" src="https://github.com/user-attachments/assets/5a91d3a9-c7c0-42ab-ad64-11b4b17e30f7" />
+<img width="1878" height="1044" alt="image" src="https://github.com/user-attachments/assets/cfa6b843-e6e4-4f25-9d17-c946d3084b20" />
+<img width="1874" height="986" alt="image" src="https://github.com/user-attachments/assets/86ad0a71-d826-45b5-bf57-de30fe5a7c96" />
+
+# Pandas DataFrame ffill() Method
+<img width="1568" height="726" alt="image" src="https://github.com/user-attachments/assets/cc2ce386-0193-497e-9a44-d570d2fbdd0a" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.ffill()
+```
+<img width="2194" height="1262" alt="image" src="https://github.com/user-attachments/assets/0687d29f-ffab-4609-b5cc-b411503a876b" />
+<img width="1842" height="928" alt="image" src="https://github.com/user-attachments/assets/f618ebac-a533-44e4-9b40-a711cf3c77da" />
+<img width="1854" height="796" alt="image" src="https://github.com/user-attachments/assets/c553ff9b-ba49-41b0-bf1b-1bc2761fce8f" />
+
+# Pandas DataFrame fillna() Method
+
+<img width="1584" height="680" alt="image" src="https://github.com/user-attachments/assets/61eb4d91-f838-400c-8814-0d28cf93e9e0" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.fillna(222222)
+```
+<img width="2216" height="1082" alt="image" src="https://github.com/user-attachments/assets/a327b047-21d3-4caf-8384-4dc85f9039b5" />
+<img width="1836" height="1038" alt="image" src="https://github.com/user-attachments/assets/8c0160db-da41-42b1-82e0-0cbf1138128c" />
+<img width="1800" height="1150" alt="image" src="https://github.com/user-attachments/assets/882f9cc2-1172-4685-9402-7655b9b2615c" />
+<img width="1824" height="324" alt="image" src="https://github.com/user-attachments/assets/ed997d60-657f-4602-9ae2-a17b05eb93ab" />
+
+# Pandas DataFrame filter() Method
+<img width="1598" height="624" alt="image" src="https://github.com/user-attachments/assets/87d157c5-0e25-47b2-9825-2b63ccde109c" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+df = pd.DataFrame(data)
+
+newdf = df.filter(items=["name", "age"])
+```
+<img width="1712" height="566" alt="image" src="https://github.com/user-attachments/assets/94466356-84b8-4d9c-85c7-96448dc36018" />
+
+<img width="1930" height="928" alt="image" src="https://github.com/user-attachments/assets/f680b5a5-e157-4fee-a46b-1e1279ce2688" />
+<img width="1862" height="844" alt="image" src="https://github.com/user-attachments/assets/e4bc2bb3-5b51-400b-937f-1362b8dbb1ee" />
+
+# Pandas DataFrame ge() Method
+<img width="1458" height="632" alt="image" src="https://github.com/user-attachments/assets/09ecb207-7e96-41ad-96f9-5a6585bb5415" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame([[10, 12, 2], [3, 4, 7]])
+
+print(df.ge(7))
+```
+<img width="1720" height="538" alt="image" src="https://github.com/user-attachments/assets/5e7a0c2d-07af-4897-badb-184881881f94" />
+
+<img width="1826" height="726" alt="image" src="https://github.com/user-attachments/assets/8eef0eb9-974d-48d2-8512-73a554a19905" />
+<img width="1890" height="748" alt="image" src="https://github.com/user-attachments/assets/c37e753d-297e-4c3a-9b9e-d3a2334b5afd" />
+
+# Pandas DataFrame get() Method
+
+<img width="1692" height="698" alt="image" src="https://github.com/user-attachments/assets/6eb4c053-a7db-4141-8964-a8f1051fc3b8" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+print(df.get("firstname"))
+```
+<img width="1916" height="712" alt="image" src="https://github.com/user-attachments/assets/3dfa43c8-cd6a-4048-9c7c-b432453217db" />
+<img width="1882" height="970" alt="image" src="https://github.com/user-attachments/assets/a4daa427-a822-46b2-beb9-245f749e11b5" />
+
+<img width="1790" height="214" alt="image" src="https://github.com/user-attachments/assets/cc27f42e-3b93-4ab0-8b25-beb6ae6ac12d" />
+
+# Pandas DataFrame groupby() Method
+
+<img width="1702" height="638" alt="image" src="https://github.com/user-attachments/assets/ef936289-e36b-48fe-bd97-407a5fbb3a07" />
+
+```python
+import pandas as pd
+
+data = {
+  'co2': [95, 90, 99, 104, 105, 94, 99, 104],
+  'model': ['Citigo', 'Fabia', 'Fiesta', 'Rapid', 'Focus', 'Mondeo', 'Octavia', 'B-Max'],
+  'car': ['Skoda', 'Skoda', 'Ford', 'Skoda', 'Ford', 'Ford', 'Skoda', 'Ford']
+}
+
+df = pd.DataFrame(data)
+
+print(df.groupby(["car"]).mean())
+```
+<img width="1606" height="688" alt="image" src="https://github.com/user-attachments/assets/638ade30-7f5d-48a2-9b7d-68d27a899afb" />
+<img width="1832" height="890" alt="image" src="https://github.com/user-attachments/assets/ad306eb4-71f3-4543-917d-6f3a3f0ded0a" />
+<img width="1830" height="1090" alt="image" src="https://github.com/user-attachments/assets/30f138d5-b139-4968-bf60-9d3125dee16f" />
+<img width="1824" height="166" alt="image" src="https://github.com/user-attachments/assets/2925fe49-2103-48e9-acc3-56d496fd4e2f" />
+
+# Pandas DataFrame gt() Method
+<img width="1558" height="662" alt="image" src="https://github.com/user-attachments/assets/306aa997-b4e7-49f7-a50d-b096873899ce" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame([[10, 12, 2], [3, 4, 7]])
+
+print(df.gt(7))
+```
+<img width="1736" height="410" alt="image" src="https://github.com/user-attachments/assets/aa9b805e-2222-4973-8397-16a6eb82ed17" />
+<img width="1920" height="640" alt="image" src="https://github.com/user-attachments/assets/40a85a14-a593-431d-83b6-662ae8bb9676" />
+<img width="1860" height="694" alt="image" src="https://github.com/user-attachments/assets/09486327-4efd-47f4-9979-a4d0570af9ee" />
+
+# Pandas DataFrame head() Method
+
+<img width="1614" height="690" alt="image" src="https://github.com/user-attachments/assets/43d49958-109e-4fe5-afb1-7471b08a88c0" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.head())
+```
+<img width="1982" height="616" alt="image" src="https://github.com/user-attachments/assets/7520213a-66db-4665-af44-fc2223609a49" />
+<img width="1822" height="934" alt="image" src="https://github.com/user-attachments/assets/c1879c2a-0ef6-4afc-88f7-8e3e69157296" />
+<img width="1558" height="358" alt="image" src="https://github.com/user-attachments/assets/8d50973f-c982-4d14-9f61-55e3989f501b" />
