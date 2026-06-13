@@ -2288,3 +2288,23 @@ print(df.product())
 <img width="1688" height="812" alt="image" src="https://github.com/user-attachments/assets/acd2a70b-5435-4a20-bfd3-aae51b497768" />
 <img width="1750" height="884" alt="image" src="https://github.com/user-attachments/assets/812c114a-c960-4df1-bace-0fc2786750f1" />
 <img width="1410" height="336" alt="image" src="https://github.com/user-attachments/assets/e74c48f2-6a18-4641-bd9c-411612a6accd" />
+
+# Pandas DataFrame quantile() Method
+
+<img width="1316" height="480" alt="image" src="https://github.com/user-attachments/assets/f7b0780d-8766-4585-8781-e0a72425b347" />
+
+```python
+import pandas as pd
+
+data = [[1, 1, 2], [6, 4, 2], [4, 2, 1], [4, 2, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.quantile(0.2))
+```
+<img width="1662" height="528" alt="image" src="https://github.com/user-attachments/assets/91f38a7b-5e5a-4e2b-9f1d-f784576d6d2b" />
+<img width="1716" height="756" alt="image" src="https://github.com/user-attachments/assets/8468bde4-b7c1-460d-bc17-3df0c5213140" />
+<img width="1708" height="720" alt="image" src="https://github.com/user-attachments/assets/8e7a2be6-cb16-492b-a3e8-26878a66252a" />
+<img width="1708" height="720" alt="image" src="https://github.com/user-attachments/assets/28ae0800-e5ee-4062-bcac-0cc21da28d9c" />
+<img width="1176" height="406" alt="image" src="https://github.com/user-attachments/assets/e49abb6a-13ce-4fd9-ae50-8d463489f5e4" />
+
