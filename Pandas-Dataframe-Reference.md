@@ -1787,3 +1787,22 @@ print(df.le(7))
 ```
 <img width="1904" height="1022" alt="image" src="https://github.com/user-attachments/assets/9916e74f-67ac-4e9e-a76d-805306601554" />
 <img width="472" height="208" alt="image" src="https://github.com/user-attachments/assets/49685cb6-eea8-4b8f-b9cc-aefd2dcf3e49" />
+
+# Pandas DataFrame loc Property
+<img width="1160" height="472" alt="image" src="https://github.com/user-attachments/assets/1bd4d915-9a6e-4aa2-8714-1118ed6872b5" />
+
+```python
+import pandas as pd
+
+data = [[50, True], [40, False], [30, False]]
+label_rows = ["Sally", "Mary", "John"]
+label_cols = ["age", "qualified"]
+
+df = pd.DataFrame(data, label_rows, label_cols)
+print(df.loc["Mary", "age"])
+```
+<img width="1524" height="534" alt="image" src="https://github.com/user-attachments/assets/d0055bf7-81e4-455e-a0ff-dadbab695d9c" />
+
+<img width="1708" height="1160" alt="image" src="https://github.com/user-attachments/assets/101aa1cd-6002-4d9b-9944-927a3d5af6b6" />
+<img width="1272" height="436" alt="image" src="https://github.com/user-attachments/assets/f56242d3-3045-427d-8257-9c771956861f" />
+<img width="1130" height="406" alt="image" src="https://github.com/user-attachments/assets/7e2ddadf-2291-41c4-b158-b09251f59a6e" />
