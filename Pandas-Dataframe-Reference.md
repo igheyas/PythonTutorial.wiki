@@ -1508,3 +1508,54 @@ print(df.index)
 
 <img width="1864" height="752" alt="image" src="https://github.com/user-attachments/assets/4494be7c-d1ff-4ed4-bc40-e3844c9e6004" />
 <img width="1314" height="450" alt="image" src="https://github.com/user-attachments/assets/f8bf9084-76b3-4bad-a665-e5d9fcf5ad00" />
+
+# Pandas DataFrame infer_objects() Method
+
+<img width="1866" height="592" alt="image" src="https://github.com/user-attachments/assets/f3993764-1916-4bf4-8fdc-7a070962fd01" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": ["fifty", 40, 30],
+  "qualified": ["No", True, False]
+}
+
+df = pd.DataFrame(data)
+
+print("Original DataFrame:")
+print(df)
+print("Original dtypes:")
+print(df.dtypes)
+
+#Remove the first row in both colums:
+
+df = df.iloc[1:]
+
+print("New DataFrame:")
+print(df)
+
+newdf = df.infer_objects()
+
+print("New dtypes:")
+print(newdf.dtypes)
+```
+<img width="1994" height="1186" alt="image" src="https://github.com/user-attachments/assets/8cc7e698-496e-4c10-a0f9-86af0e03aa04" />
+<img width="1860" height="944" alt="image" src="https://github.com/user-attachments/assets/5e7a8b4e-f305-4618-b6e7-9e50f729d9cb" />
+<img width="846" height="242" alt="image" src="https://github.com/user-attachments/assets/78a22aff-30e8-4710-9235-aaf84360d254" />
+
+# Pandas DataFrame info() Method
+<img width="1568" height="572" alt="image" src="https://github.com/user-attachments/assets/738b4227-0993-4266-8afe-acbb8549bc69" />
+<img width="1980" height="796" alt="image" src="https://github.com/user-attachments/assets/0778a3f8-068b-4a24-bcfb-436b95b53106" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+df.info()
+```
+<img width="2046" height="866" alt="image" src="https://github.com/user-attachments/assets/977356b9-d2e4-49ab-8028-b730a7cf8800" />
+<img width="1842" height="1022" alt="image" src="https://github.com/user-attachments/assets/41409e90-3f7e-42c8-abc6-26500286d24e" />
+<img width="1894" height="1080" alt="image" src="https://github.com/user-attachments/assets/65f2e66f-4e50-4996-a90c-7c6fcc878948" />
+<img width="1390" height="354" alt="image" src="https://github.com/user-attachments/assets/55b04fed-2fcf-4b69-9436-f02286e40e0c" />
