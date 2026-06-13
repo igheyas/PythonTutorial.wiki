@@ -2068,3 +2068,31 @@ print(df.mul(10))
 <img width="1606" height="498" alt="image" src="https://github.com/user-attachments/assets/811a7797-6f13-492e-bb00-d1db971ef931" />
 <img width="1746" height="1180" alt="image" src="https://github.com/user-attachments/assets/2a9f4905-5667-4588-9f52-c301cbf0f05b" />
 <img width="654" height="228" alt="image" src="https://github.com/user-attachments/assets/4777a1f1-778b-4ae3-9263-c61f480687d1" />
+
+# Pandas DataFrame ndim Property
+<img width="1310" height="464" alt="image" src="https://github.com/user-attachments/assets/7ff9a54a-f6b2-4006-b8a0-412effabec3d" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.ndim)
+```
+<img width="1372" height="302" alt="image" src="https://github.com/user-attachments/assets/b972245a-08f7-4a3e-8725-64866228f972" />
+<img width="1392" height="820" alt="image" src="https://github.com/user-attachments/assets/25f28e89-6e51-41bb-91b4-523636fe07e5" />
+
+# Pandas DataFrame ne() Method
+
+<img width="1160" height="440" alt="image" src="https://github.com/user-attachments/assets/a902d6d0-5f75-4786-a391-c3e4c0ef6fec" />
+
+```python
+import pandas as pd
+
+df = pd.DataFrame([[10, 12, 2], [3, 4, 7]])
+
+print(df.ne(7))
+```
+<img width="1680" height="450" alt="image" src="https://github.com/user-attachments/assets/ba9f9a21-16b6-4b5d-8f82-5206cd387816" />
+<img width="1784" height="1214" alt="image" src="https://github.com/user-attachments/assets/bdf83fbb-4a3d-45b3-af2d-d55b9fe99a8a" />
+
