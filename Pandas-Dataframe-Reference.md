@@ -2096,3 +2096,93 @@ print(df.ne(7))
 <img width="1680" height="450" alt="image" src="https://github.com/user-attachments/assets/ba9f9a21-16b6-4b5d-8f82-5206cd387816" />
 <img width="1784" height="1214" alt="image" src="https://github.com/user-attachments/assets/bdf83fbb-4a3d-45b3-af2d-d55b9fe99a8a" />
 
+# Pandas DataFrame nlargest() Method
+
+<img width="1458" height="518" alt="image" src="https://github.com/user-attachments/assets/92e642e7-1a97-434c-8fb0-a461171b0d13" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.nlargest(10, "Calories")
+```
+<img width="2020" height="582" alt="image" src="https://github.com/user-attachments/assets/55cf4b90-22cb-4951-9f88-5b562982efc4" />
+<img width="1808" height="1110" alt="image" src="https://github.com/user-attachments/assets/c14b2f57-efbe-4b79-a9e3-47ade5d0b4ff" />
+<img width="746" height="290" alt="image" src="https://github.com/user-attachments/assets/b71be009-64fc-41ec-a0c7-b2d60d2c9d7c" />
+
+# Pandas DataFrame notna() Method
+<img width="1322" height="514" alt="image" src="https://github.com/user-attachments/assets/12e982fe-4f22-4b8d-ba39-4faad4e185c8" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.notna()
+```
+<img width="2392" height="962" alt="image" src="https://github.com/user-attachments/assets/6635c984-a714-4717-992f-3a601bad16eb" />
+<img width="1744" height="930" alt="image" src="https://github.com/user-attachments/assets/f52c161b-9b12-4ac1-b12a-52975dac4418" />
+
+# Pandas DataFrame notnull() Method
+
+<img width="1256" height="512" alt="image" src="https://github.com/user-attachments/assets/c5f62329-7976-49b3-8dbb-1b650d80ec27" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.notnull()
+```
+<img width="2380" height="1082" alt="image" src="https://github.com/user-attachments/assets/47ef0814-16c7-46de-8676-34ccb592f3e9" />
+<img width="1774" height="928" alt="image" src="https://github.com/user-attachments/assets/cad6bf2d-a5ae-46df-a5c6-cf7b1435b409" />
+
+# Pandas DataFrame nsmallest() Method
+<img width="1230" height="526" alt="image" src="https://github.com/user-attachments/assets/90ad8d8e-59a2-4ece-9a6b-ea2e7c73b931" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+newdf = df.nsmallest(10, "Calories")
+```
+<img width="2010" height="712" alt="image" src="https://github.com/user-attachments/assets/e7933963-ccd5-421b-aee0-ddb07e943e83" />
+<img width="1732" height="1112" alt="image" src="https://github.com/user-attachments/assets/ca2b3e3c-8cf7-4003-9025-19e906ad3040" />
+<img width="796" height="298" alt="image" src="https://github.com/user-attachments/assets/c062dac6-e9d4-42e0-9225-440b2d67c867" />
+
+# Pandas DataFrame nunique() Method
+
+<img width="1364" height="458" alt="image" src="https://github.com/user-attachments/assets/2fc90070-adb8-41e4-9967-450f9ffa552a" />
+
+```python
+import pandas as pd
+
+data = [[10, 20, 0], [10, 10, 10], [10, 20, 30]]
+
+df = pd.DataFrame(data)
+
+print(df.nunique())
+```
+<img width="2012" height="506" alt="image" src="https://github.com/user-attachments/assets/76678e49-e8fd-4572-aa79-a26e3395a86e" />
+<img width="1790" height="1114" alt="image" src="https://github.com/user-attachments/assets/d38e21dd-8f57-408a-8bfa-a930635bb649" />
+<img width="900" height="254" alt="image" src="https://github.com/user-attachments/assets/bb1c4225-8a28-4dbd-b04b-d8a1e79de85e" />
+
+# Pandas DataFrame pct_change() Method
+<img width="1324" height="442" alt="image" src="https://github.com/user-attachments/assets/97d23a12-3ef9-43c3-9dc4-1fb93f60c426" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [20, 15, 8], [30, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.pct_change())
+```
+<img width="1932" height="548" alt="image" src="https://github.com/user-attachments/assets/da334845-c2e2-4d13-9a78-6f24e8e902fe" />
+
+<img width="1784" height="740" alt="image" src="https://github.com/user-attachments/assets/6837f2de-eaf8-4ce2-85c6-66d151e4d0b8" />
+<img width="1726" height="678" alt="image" src="https://github.com/user-attachments/assets/ce3e2b15-7bc4-4cee-9043-26d213b3e524" />
+<img width="582" height="172" alt="image" src="https://github.com/user-attachments/assets/8b1e7d70-54e5-4d80-8b77-83d721a804dc" />
