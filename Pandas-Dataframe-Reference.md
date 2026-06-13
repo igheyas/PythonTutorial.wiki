@@ -1559,3 +1559,25 @@ df.info()
 <img width="1842" height="1022" alt="image" src="https://github.com/user-attachments/assets/41409e90-3f7e-42c8-abc6-26500286d24e" />
 <img width="1894" height="1080" alt="image" src="https://github.com/user-attachments/assets/65f2e66f-4e50-4996-a90c-7c6fcc878948" />
 <img width="1390" height="354" alt="image" src="https://github.com/user-attachments/assets/55b04fed-2fcf-4b69-9436-f02286e40e0c" />
+
+# Pandas DataFrame insert() Method
+<img width="1204" height="442" alt="image" src="https://github.com/user-attachments/assets/cca440a0-3188-478f-ab9e-5f982041eeb4" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "qualified": [True, False, False]
+}
+
+df = pd.DataFrame(data)
+
+df.insert(1, "age", [50, 40, 30])
+
+print(df)
+```
+<img width="1674" height="592" alt="image" src="https://github.com/user-attachments/assets/bb3aa330-db86-41fc-b5fc-1ac5386fb776" />
+<img width="1808" height="940" alt="image" src="https://github.com/user-attachments/assets/005fb21f-e227-4883-9e6a-c5eee0e8592d" />
+<img width="724" height="200" alt="image" src="https://github.com/user-attachments/assets/f191b6ae-fba6-417a-815b-6b843ef8c989" />
+
