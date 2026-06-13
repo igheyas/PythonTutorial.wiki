@@ -1820,3 +1820,42 @@ print(df.lt(7))
 <img width="1676" height="388" alt="image" src="https://github.com/user-attachments/assets/ccbf6dcc-3a77-4bdf-9209-fe9ba5ba0422" />
 <img width="1830" height="516" alt="image" src="https://github.com/user-attachments/assets/b45da24b-1248-4a4a-9530-87fef5a8e78a" />
 <img width="1790" height="740" alt="image" src="https://github.com/user-attachments/assets/9e0bc7c3-969e-4fe3-ae52-5ab5b771d83d" />
+
+# Pandas DataFrame keys() Method
+
+<img width="1256" height="496" alt="image" src="https://github.com/user-attachments/assets/9436361b-4e3d-4ba2-be8a-b3a772055495" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+print(df.keys())
+```
+<img width="1898" height="582" alt="image" src="https://github.com/user-attachments/assets/71648ba4-3c8d-4cd7-85d6-50fd051f3630" />
+<img width="1228" height="946" alt="image" src="https://github.com/user-attachments/assets/8f6d74e9-32f7-408f-94bf-4024de7eec02" />
+
+# Pandas DataFrame mask() Method
+
+<img width="1468" height="528" alt="image" src="https://github.com/user-attachments/assets/bc7a1aa5-e6f2-422a-be77-c56582fe6852" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [50, 40, 30, 40, 20, 10, 30],
+  "qualified": [True, False, False, False, False, True, True]
+}
+df = pd.DataFrame(data)
+
+newdf = df.mask(df["age"] > 30)
+```
+<img width="1656" height="544" alt="image" src="https://github.com/user-attachments/assets/143841f1-1e94-4f59-bd0b-8c4facab508a" />
+<img width="1530" height="758" alt="image" src="https://github.com/user-attachments/assets/f0770be1-a07f-4bfe-8244-b4fa7b764915" />
+<img width="1890" height="888" alt="image" src="https://github.com/user-attachments/assets/a7a92132-8efe-48e1-b200-a179c6373e12" />
+<img width="1004" height="174" alt="image" src="https://github.com/user-attachments/assets/2296ade0-6438-4c60-8ad7-47c042c191b6" />
