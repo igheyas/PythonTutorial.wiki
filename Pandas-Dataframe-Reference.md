@@ -2514,4 +2514,83 @@ newdf = df.select_dtypes(include='int64')
 
 <img width="1246" height="428" alt="image" src="https://github.com/user-attachments/assets/035307a4-d0c3-4f6b-bf48-a5aa22a1ca95" />
 
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.shape)
 ```
+<img width="1540" height="396" alt="image" src="https://github.com/user-attachments/assets/7b658ff2-aca7-4c33-93b8-f756ecd96566" />
+<img width="1146" height="778" alt="image" src="https://github.com/user-attachments/assets/5ad36b2f-a4db-40c0-9ded-e261f6edd951" />
+
+# Pandas DataFrame set_axis() Method
+<img width="1176" height="476" alt="image" src="https://github.com/user-attachments/assets/5fe13503-7c10-49ff-ba9d-4e56a094ad0f" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [50, 40, 30],
+  "qualified": [True, False, False]
+}
+df = pd.DataFrame(data)
+
+newdf = df.set_axis(["John", "Peter", "Alex"])
+
+print(newdf)
+```
+<img width="1976" height="804" alt="image" src="https://github.com/user-attachments/assets/09948bf5-65c7-446a-844f-cfe926599b1f" />
+<img width="1776" height="1162" alt="image" src="https://github.com/user-attachments/assets/dd5e9364-865b-4af2-9418-9989a1eabed8" />
+<img width="986" height="210" alt="image" src="https://github.com/user-attachments/assets/b098a7dd-fada-4e1c-9db7-2ab60b44c539" />
+
+# Pandas DataFrame set_index() Method
+<img width="1192" height="436" alt="image" src="https://github.com/user-attachments/assets/f6594b42-040b-451c-88a6-6d6ba0a60540" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John", "Monica"],
+  "age": [50, 40, 30, 40],
+  "qualified": [True, False, False, False]
+}
+
+df = pd.DataFrame(data)
+
+newdf = df.set_index('name')
+```
+<img width="1794" height="606" alt="image" src="https://github.com/user-attachments/assets/e41aa3d4-3a68-44c4-b541-b1b14ef47e34" />
+
+<img width="1740" height="1266" alt="image" src="https://github.com/user-attachments/assets/1a75d0c6-0f80-45ba-a4bf-191a5233a56c" />
+<img width="988" height="234" alt="image" src="https://github.com/user-attachments/assets/0337289f-0e8e-46c2-b7c4-1d79fd452af4" />
+
+# Pandas DataFrame size Property
+<img width="1078" height="448" alt="image" src="https://github.com/user-attachments/assets/5a1c1fd4-7a1b-47fb-89b3-de42fa01f8f9" />
+
+```python
+import pandas as pd
+
+df = pd.read_csv('data.csv')
+
+print(df.size)
+```
+<img width="1440" height="452" alt="image" src="https://github.com/user-attachments/assets/6802a25f-5a8a-4131-9839-325099433823" />
+<img width="1048" height="816" alt="image" src="https://github.com/user-attachments/assets/8e48285a-ff5f-48b1-b584-2b2868cf30bf" />
+
+# Pandas DataFrame skew() Method
+<img width="1356" height="474" alt="image" src="https://github.com/user-attachments/assets/81bb8696-cab1-4be3-b00b-f8110902f1f5" />
+
+```python
+import pandas as pd
+
+data = [[10, 18, 11], [13, 15, 8], [9, 20, 3]]
+
+df = pd.DataFrame(data)
+
+print(df.skew())
+```
+<img width="1478" height="430" alt="image" src="https://github.com/user-attachments/assets/dd663335-7ec4-4a33-b160-90500af1e8ed" />
+<img width="1678" height="730" alt="image" src="https://github.com/user-attachments/assets/dd022800-06df-4b38-a3af-30a0a79d39b3" />
+<img width="1714" height="766" alt="image" src="https://github.com/user-attachments/assets/01a7f340-81a1-4bda-bb47-fd19929b420d" />
+<img width="1062" height="322" alt="image" src="https://github.com/user-attachments/assets/d1a70a37-5ddf-4200-b661-557e9141dc78" />
