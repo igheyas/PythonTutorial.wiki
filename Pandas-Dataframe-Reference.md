@@ -1730,3 +1730,28 @@ for row in df.itertuples():
 ```
 <img width="1984" height="596" alt="image" src="https://github.com/user-attachments/assets/0837156b-c280-43a2-bd74-1e827e6aa843" />
 <img width="1622" height="920" alt="image" src="https://github.com/user-attachments/assets/af798812-d3b0-415b-bbea-f8ef6dc6ea97" />
+
+# Pandas DataFrame join() Method
+<img width="1264" height="458" alt="image" src="https://github.com/user-attachments/assets/9296d22b-fc9b-4d98-a01d-62f8a3b6550a" />
+
+```python
+import pandas as pd
+
+data1 = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+data2 = {
+  "qualified": [True, False, False]
+}
+
+df1 = pd.DataFrame(data1)
+df2 = pd.DataFrame(data2)
+
+newdf = df1.join(df2)
+```
+<img width="1698" height="678" alt="image" src="https://github.com/user-attachments/assets/bf9d3f48-8aad-4ba2-a4c2-364d285b8681" />
+<img width="1488" height="666" alt="image" src="https://github.com/user-attachments/assets/6b2e970c-542b-4e28-89d7-429219f41766" />
+<img width="1884" height="714" alt="image" src="https://github.com/user-attachments/assets/7097463a-6e9e-4959-927b-6f6483a1e779" />
+<img width="922" height="302" alt="image" src="https://github.com/user-attachments/assets/2e245316-eb1e-44c3-ab45-f2b9c7f17924" />
