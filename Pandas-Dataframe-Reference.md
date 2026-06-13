@@ -1689,3 +1689,44 @@ for x, y in df.iteritems():
 <img width="1762" height="716" alt="image" src="https://github.com/user-attachments/assets/c6b2663d-59d2-4951-bf0e-5299963ca1d9" />
 <img width="1576" height="1096" alt="image" src="https://github.com/user-attachments/assets/a6515e0a-64a0-4e3c-8e22-75ddb47a18f9" />
 <img width="1462" height="196" alt="image" src="https://github.com/user-attachments/assets/e69e7cdb-5f76-477c-a45e-0262c5c21ca1" />
+
+# Pandas DataFrame iterrows() Method
+
+<img width="1572" height="458" alt="image" src="https://github.com/user-attachments/assets/0bd8a04c-db04-4a8e-a789-d5710656afc9" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+for index, row in df.iterrows():
+  print(row["firstname"])
+```
+<img width="1668" height="596" alt="image" src="https://github.com/user-attachments/assets/35030e29-34ec-4ee4-a950-971a7a6cc4b3" />
+<img width="1330" height="642" alt="image" src="https://github.com/user-attachments/assets/be7786b7-ae6c-4d60-a618-899e45e10a6b" />
+<img width="958" height="752" alt="image" src="https://github.com/user-attachments/assets/26f617d8-0c80-4afc-a918-96c952496a69" />
+<img width="1698" height="932" alt="image" src="https://github.com/user-attachments/assets/95374ab9-b8c3-45c5-bb82-58ad4e4435af" />
+
+# Pandas DataFrame itertuples() Method
+<img width="1466" height="442" alt="image" src="https://github.com/user-attachments/assets/e876c312-e173-412b-997a-844c963d5829" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+for row in df.itertuples():
+  print(row)
+```
+<img width="1984" height="596" alt="image" src="https://github.com/user-attachments/assets/0837156b-c280-43a2-bd74-1e827e6aa843" />
+<img width="1622" height="920" alt="image" src="https://github.com/user-attachments/assets/af798812-d3b0-415b-bbea-f8ef6dc6ea97" />
