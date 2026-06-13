@@ -1910,3 +1910,31 @@ print(df.median())
 <img width="1750" height="1066" alt="image" src="https://github.com/user-attachments/assets/66e7311c-efb3-4f18-b11b-a6190a231434" />
 <img width="1890" height="764" alt="image" src="https://github.com/user-attachments/assets/0ab61087-f0bb-4328-9a0e-ad71847247f2" />
 <img width="1024" height="346" alt="image" src="https://github.com/user-attachments/assets/6091c163-2199-4203-a597-062b5c2eba31" />
+
+# Pandas DataFrame merge() Method
+
+<img width="1610" height="490" alt="image" src="https://github.com/user-attachments/assets/29f13169-9f7c-4fb2-8949-0ead8a15d21f" />
+
+```python
+import pandas as pd
+
+data1 = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+data2 = {
+  "name": ["Sally", "Peter", "Micky"],
+  "age": [77, 44, 22]
+}
+
+df1 = pd.DataFrame(data1)
+df2 = pd.DataFrame(data2)
+
+newdf = df1.merge(df2, how='right')
+```
+<img width="1574" height="650" alt="image" src="https://github.com/user-attachments/assets/96ed486f-1d87-4b41-abb2-c24d38ab2d83" />
+<img width="1784" height="716" alt="image" src="https://github.com/user-attachments/assets/c1ee9608-cc89-4aec-8120-079309638dcd" />
+<img width="1900" height="1184" alt="image" src="https://github.com/user-attachments/assets/3097313b-c717-450f-8df5-d51c7ac5ff95" />
+<img width="1880" height="270" alt="image" src="https://github.com/user-attachments/assets/433778bb-9172-44dc-b005-69aad7a23c29" />
+<img width="894" height="298" alt="image" src="https://github.com/user-attachments/assets/bbffac9e-551e-4675-b436-9be304febb12" />
