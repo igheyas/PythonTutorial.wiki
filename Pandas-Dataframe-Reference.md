@@ -2594,3 +2594,45 @@ print(df.skew())
 <img width="1678" height="730" alt="image" src="https://github.com/user-attachments/assets/dd022800-06df-4b38-a3af-30a0a79d39b3" />
 <img width="1714" height="766" alt="image" src="https://github.com/user-attachments/assets/01a7f340-81a1-4bda-bb47-fd19929b420d" />
 <img width="1062" height="322" alt="image" src="https://github.com/user-attachments/assets/d1a70a37-5ddf-4200-b661-557e9141dc78" />
+
+# Pandas DataFrame sort_index() Method
+
+<img width="1380" height="454" alt="image" src="https://github.com/user-attachments/assets/383278a1-56cf-4670-a5bd-dfa101f788dd" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [50, 40, 30, 40, 20, 10, 30],
+  "qualified": [True, False, False, False, False, True, True]
+}
+
+idx = ["Mary", "Sally", "Emil", "Tobias", "Linus", "John", "Peter"]
+df = pd.DataFrame(data, index = idx)
+
+newdf = df.sort_index()
+```
+<img width="1690" height="668" alt="image" src="https://github.com/user-attachments/assets/ec959688-2f65-4f35-a423-f91fdb7ceb83" />
+<img width="1624" height="672" alt="image" src="https://github.com/user-attachments/assets/e31ba81f-9670-4976-bd55-a01c643a2eaa" />
+<img width="1714" height="1176" alt="image" src="https://github.com/user-attachments/assets/0df08608-1925-4a82-b91e-4d1015249d5e" />
+<img width="1102" height="242" alt="image" src="https://github.com/user-attachments/assets/acbfb77b-434f-43d7-806e-880d11a692a5" />
+
+# Pandas DataFrame sort_values() Method
+
+<img width="1414" height="452" alt="image" src="https://github.com/user-attachments/assets/9c45d632-0a33-41d3-b2d2-d1638bfddaeb" />
+
+```python
+import pandas as pd
+
+data = {
+  "age": [50, 40, 30, 40, 20, 10, 30],
+  "qualified": [True, False, False, False, False, True, True]
+}
+df = pd.DataFrame(data)
+
+newdf = df.sort_values(by='age')
+```
+<img width="1864" height="602" alt="image" src="https://github.com/user-attachments/assets/192ae852-be15-4dd6-834d-585e86e263a2" />
+<img width="1482" height="644" alt="image" src="https://github.com/user-attachments/assets/7330166e-a059-4b57-a783-cd587656eaf3" />
+<img width="1682" height="1054" alt="image" src="https://github.com/user-attachments/assets/4b6a2553-3ced-4da0-8dac-599b595ae9fc" />
+<img width="1026" height="210" alt="image" src="https://github.com/user-attachments/assets/032539cc-0978-488c-bba3-c35becfc0fc2" />
