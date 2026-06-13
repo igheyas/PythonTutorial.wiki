@@ -1597,3 +1597,22 @@ newdf = df.interpolate(method='linear')
 <img width="1852" height="868" alt="image" src="https://github.com/user-attachments/assets/dc759630-4aaf-4e39-8054-259f65008ec5" />
 <img width="1008" height="220" alt="image" src="https://github.com/user-attachments/assets/6268e63c-e9bc-48a7-bf42-478c9139258b" />
 
+# Pandas DataFrame isin() Method
+<img width="1262" height="444" alt="image" src="https://github.com/user-attachments/assets/948e9a91-1552-4e1c-ba4c-5f5298a4b49a" />
+
+```python
+import pandas as pd
+
+data = {
+  "name": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+print(df.isin([50, 40]))
+```
+<img width="1558" height="546" alt="image" src="https://github.com/user-attachments/assets/8c294f79-888d-477d-94e8-378c3a00a096" />
+<img width="1886" height="730" alt="image" src="https://github.com/user-attachments/assets/c2c1900c-a5f1-4d93-a8e2-0d68e5748771" />
+<img width="1906" height="900" alt="image" src="https://github.com/user-attachments/assets/535afaa7-343f-4d77-bbaf-75e67d0cb72a" />
+<img width="1100" height="250" alt="image" src="https://github.com/user-attachments/assets/ab3c4036-7281-4e2a-a1c6-26efb5f8f79c" />
