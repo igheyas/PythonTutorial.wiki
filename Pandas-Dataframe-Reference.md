@@ -1645,3 +1645,47 @@ newdf = df.isnull()
 <img width="2104" height="1376" alt="image" src="https://github.com/user-attachments/assets/65a0c783-3b71-4ec3-a18c-f2239f421584" />
 
 <img width="1764" height="884" alt="image" src="https://github.com/user-attachments/assets/22fc7b09-8235-412b-95c1-32c17e409ca3" />
+
+# Pandas DataFrame items() Method
+
+<img width="1262" height="444" alt="image" src="https://github.com/user-attachments/assets/9e38e607-d4dd-4edd-89c1-adf907572820" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+for x, y in df.items():
+  print(x)
+  print(y)
+```
+<img width="1916" height="742" alt="image" src="https://github.com/user-attachments/assets/2bd1d811-8407-43c7-aac2-dd0dc5753b77" />
+<img width="1876" height="1154" alt="image" src="https://github.com/user-attachments/assets/e7a705b4-d104-488d-a71a-ad20490abe0c" />
+<img width="1588" height="228" alt="image" src="https://github.com/user-attachments/assets/3f1cc3e0-1ecc-438f-9a3a-76c0444acfe1" />
+
+# Pandas DataFrame iteritems() Method
+
+<img width="1310" height="462" alt="image" src="https://github.com/user-attachments/assets/857f0d21-d091-4d22-bad9-3a2bb255601f" />
+
+```python
+import pandas as pd
+
+data = {
+  "firstname": ["Sally", "Mary", "John"],
+  "age": [50, 40, 30]
+}
+
+df = pd.DataFrame(data)
+
+for x, y in df.iteritems():
+  print(x)
+  print(y)
+```
+<img width="1762" height="716" alt="image" src="https://github.com/user-attachments/assets/c6b2663d-59d2-4951-bf0e-5299963ca1d9" />
+<img width="1576" height="1096" alt="image" src="https://github.com/user-attachments/assets/a6515e0a-64a0-4e3c-8e22-75ddb47a18f9" />
+<img width="1462" height="196" alt="image" src="https://github.com/user-attachments/assets/e69e7cdb-5f76-477c-a45e-0262c5c21ca1" />
