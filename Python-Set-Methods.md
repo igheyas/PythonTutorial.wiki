@@ -287,3 +287,66 @@ x &= y & z
 print(result)
 ```
 <img width="1392" height="430" alt="image" src="https://github.com/user-attachments/assets/1d81b2df-bf7a-414c-bb47-581cf744d8bf" />
+
+# Python Set isdisjoint() Method
+<img width="1094" height="458" alt="image" src="https://github.com/user-attachments/assets/85db2770-9d0e-4a51-babd-5808714c64e2" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "facebook"}
+
+z = x.isdisjoint(y)
+
+print(z)
+```
+<img width="1454" height="484" alt="image" src="https://github.com/user-attachments/assets/4573870f-8a46-4753-806c-6c08c4429a82" />
+<img width="1632" height="894" alt="image" src="https://github.com/user-attachments/assets/49e55905-3221-4f17-82be-5335d677ffa9" />
+<img width="882" height="256" alt="image" src="https://github.com/user-attachments/assets/a8216445-6f8f-4f93-8b2b-4177d48b2e6a" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+z = x.isdisjoint(y)
+
+print(z)
+```
+<img width="1412" height="456" alt="image" src="https://github.com/user-attachments/assets/580586c4-b568-432a-a94c-c975d0c936f6" />
+
+# Python Set issubset() Method
+<img width="1126" height="480" alt="image" src="https://github.com/user-attachments/assets/837034b9-7e4d-4dd9-af63-bde9e3899cef" />
+
+```python
+x = {"a", "b", "c"}
+y = {"f", "e", "d", "c", "b", "a"}
+
+z = x.issubset(y)
+
+print(z)
+
+```
+<img width="1366" height="448" alt="image" src="https://github.com/user-attachments/assets/76a41c96-8279-4043-b3f3-0f945381db4f" />
+<img width="1596" height="948" alt="image" src="https://github.com/user-attachments/assets/2315d0f7-284c-4dc6-a6ff-adc48459ba99" />
+<img width="754" height="340" alt="image" src="https://github.com/user-attachments/assets/31dfbff6-9dff-422e-8c91-ebe4d92955c1" />
+
+```python
+x = {"a", "b", "c"}
+y = {"f", "e", "d", "c", "b", "a"}
+
+z = x <= y
+
+print(z)
+```
+<img width="1396" height="460" alt="image" src="https://github.com/user-attachments/assets/d3a042c2-89a5-4742-88d7-c4f05388c087" />
+
+<img width="874" height="238" alt="image" src="https://github.com/user-attachments/assets/a1a6cbd6-e4f6-442a-a8a3-d580610743ed" />
+
+```python
+x = {"a", "b", "c"}
+y = {"f", "e", "d", "c", "b"}
+
+z = x.issubset(y)
+
+print(z)
+```
+<img width="1688" height="494" alt="image" src="https://github.com/user-attachments/assets/ecb8fcb4-d3bc-463f-8de1-762f540270a1" />
