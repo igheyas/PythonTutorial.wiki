@@ -76,3 +76,16 @@ x = txt.split("#", 1)
 print(x)
 ```
 <img width="1806" height="446" alt="image" src="https://github.com/user-attachments/assets/8603f98b-d72d-4831-8edd-5e9bdf9f296e" />
+
+# Python String casefold() Method
+<img width="1514" height="624" alt="image" src="https://github.com/user-attachments/assets/9ab12920-b706-4deb-a57c-ccd1c1ea097b" />
+
+```python
+txt = "Hello, And Welcome To My World!"
+
+x = txt.casefold()
+
+print(x)
+```
+<img width="1780" height="430" alt="image" src="https://github.com/user-attachments/assets/550024b4-f0c1-4aa2-8bd4-e4dcb6ef37fe" />
+<img width="1878" height="1044" alt="image" src="https://github.com/user-attachments/assets/59cc4279-86e5-4f05-8709-a93215366734" />
