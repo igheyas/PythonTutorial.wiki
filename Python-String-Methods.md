@@ -280,3 +280,90 @@ print(txt.find("q"))
 print(txt.index("q"))
 ```
 <img width="2244" height="618" alt="image" src="https://github.com/user-attachments/assets/f2cc2e79-44c1-45f6-8ff5-19f0ea5ff1f8" />
+
+# Python String format() Method
+<img width="1560" height="590" alt="image" src="https://github.com/user-attachments/assets/43fa93c2-faea-4441-b508-75e20f5987f1" />
+
+```python
+txt = "For only {price:.2f} dollars!"
+print(txt.format(price = 49))
+```
+<img width="1654" height="364" alt="image" src="https://github.com/user-attachments/assets/494e72f2-6198-4633-81db-85938f13f4de" />
+
+<img width="1924" height="956" alt="image" src="https://github.com/user-attachments/assets/e78b95c4-6369-4dbb-aaf1-fccd43d6d768" />
+<img width="1934" height="1060" alt="image" src="https://github.com/user-attachments/assets/4712fa9c-533d-464d-adf4-aff6a97ed287" />
+<img width="1042" height="234" alt="image" src="https://github.com/user-attachments/assets/469df7e2-476f-41e4-80da-7ddeffff1889" />
+
+```python
+txt1 = "My name is {fname}, I'm {age}".format(fname = "John", age = 36)
+txt2 = "My name is {0}, I'm {1}".format("John",36)
+txt3 = "My name is {}, I'm {}".format("John",36)
+```
+<img width="1790" height="572" alt="image" src="https://github.com/user-attachments/assets/7385ca6c-867c-4dba-9050-b254b5a6c2b5" />
+<img width="1536" height="1316" alt="image" src="https://github.com/user-attachments/assets/559db29a-1c1e-4f19-bc3c-3698d0ddeb30" />
+<img width="702" height="262" alt="image" src="https://github.com/user-attachments/assets/9d87b159-a14f-469b-a832-cf18e30b0d9a" />
+
+```python
+#To demonstrate, we insert the number 8 to set the available space for the value to 8 characters.
+
+#Use "<" to left-align the value:
+
+txt = "We have {:<8} chickens."
+print(txt.format(49))
+```
+<img width="1650" height="438" alt="image" src="https://github.com/user-attachments/assets/3c0e53b4-490d-499f-bf6e-1297a19a1608" />
+
+```python
+#To demonstrate, we insert the number 8 to set the available space for the value to 8 characters.
+
+#Use ">" to right-align the value:
+
+txt = "We have {:>8} chickens."
+print(txt.format(49))
+
+```
+<img width="1834" height="496" alt="image" src="https://github.com/user-attachments/assets/3e827f8f-3b8c-4a0a-9ba1-96880dba4932" />
+
+```python
+#To demonstrate, we insert the number 8 to set the available space for the value to 8 characters.
+
+#Use "^" to center-align the value:
+
+txt = "We have {:^8} chickens."
+print(txt.format(49))
+
+```
+<img width="2180" height="578" alt="image" src="https://github.com/user-attachments/assets/fe56ef0c-402a-4ecf-a6a5-103979232fb3" />
+
+```python
+#To demonstrate, we insert the number 8 to specify the available space for the value.
+
+#Use "=" to place the plus/minus sign at the left most position:
+
+txt = "The temperature is {:=8} degrees celsius."
+
+print(txt.format(-5))
+
+```
+<img width="1792" height="544" alt="image" src="https://github.com/user-attachments/assets/dd347506-0671-4c5e-bc2e-63e993c4463d" />
+
+```python
+#Use "+" to always indicate if the number is positive or negative:
+
+txt = "The temperature is between {:+} and {:+} degrees celsius."
+
+print(txt.format(-3, 7))
+```
+<img width="1964" height="392" alt="image" src="https://github.com/user-attachments/assets/158dcc10-67bf-4cfc-bf5f-82fccf4b69b0" />
+
+```python
+#Use "-" to always indicate if the number is negative (positive numbers are displayed without any sign):
+
+txt = "The temperature is between {:-} and {:-} degrees celsius."
+
+print(txt.format(-3, 7))
+
+```
+<img width="2024" height="376" alt="image" src="https://github.com/user-attachments/assets/cc1c2c44-0afb-4fb6-9e0c-8bbe11448ebe" />
+
+
