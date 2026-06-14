@@ -765,3 +765,22 @@ print(x)
 ```
 <img width="1510" height="324" alt="image" src="https://github.com/user-attachments/assets/c98ae51a-d83a-4878-8701-e847d9854b86" />
 <img width="1588" height="728" alt="image" src="https://github.com/user-attachments/assets/e75f72e7-001b-458b-af19-3fcc2cc8d4a1" />
+
+# Python pow() Function
+<img width="1066" height="644" alt="image" src="https://github.com/user-attachments/assets/ec510067-078e-4c53-b2f6-677e36f286ee" />
+
+```python
+x = pow(4, 3)
+
+print(x)
+```
+<img width="1490" height="328" alt="image" src="https://github.com/user-attachments/assets/162d7338-ee10-4c7c-94ab-6728af5d69e3" />
+<img width="1730" height="936" alt="image" src="https://github.com/user-attachments/assets/70590cee-04fb-457d-8211-8bd6ee4da060" />
+<img width="1436" height="520" alt="image" src="https://github.com/user-attachments/assets/9e99f730-30fd-40c0-947b-c32aa0209a2d" />
+
+```python
+x = pow(4, 3, 5)
+
+print(x)
+```
+<img width="1764" height="476" alt="image" src="https://github.com/user-attachments/assets/51d1ce5d-3ffb-4ee7-90a0-77428ef2b3a4" />
