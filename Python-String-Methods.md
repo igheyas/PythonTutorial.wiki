@@ -1212,3 +1212,161 @@ x = txt.startswith(("Hello", "Hi"))
 print(x)
 ```
 <img width="1426" height="414" alt="image" src="https://github.com/user-attachments/assets/47afd07b-36b3-45e0-a6c7-980f51c8a314" />
+
+# Python String strip() Method
+<img width="1378" height="562" alt="image" src="https://github.com/user-attachments/assets/a68b0581-b1ac-4f13-9695-72f1e73dfba1" />
+
+```python
+txt = "     banana     "
+
+x = txt.strip()
+
+print("of all fruits", x, "is my favorite")
+```
+<img width="1862" height="424" alt="image" src="https://github.com/user-attachments/assets/929dbd64-f308-4bdc-866f-0edd3f9b92e2" />
+
+<img width="1936" height="1074" alt="image" src="https://github.com/user-attachments/assets/3318d3d0-ee38-4f8c-94cb-c22d7d0737c5" />
+<img width="916" height="362" alt="image" src="https://github.com/user-attachments/assets/b4a378d8-25ae-4076-972f-c484ce17faee" />
+
+```python
+txt = ",,,,,rrttgg.....banana....rrr"
+
+x = txt.strip(",.grt")
+
+print(x)
+```
+<img width="1428" height="318" alt="image" src="https://github.com/user-attachments/assets/942d0120-4bd6-4219-945c-92fa18fb8f7d" />
+
+# Python String swapcase() Method
+<img width="1390" height="546" alt="image" src="https://github.com/user-attachments/assets/81c74f3b-f0c2-4638-803b-7025602a6fa4" />
+
+```python
+txt = "Hello My Name Is PETER"
+
+x = txt.swapcase()
+
+print(x)
+
+```
+<img width="2068" height="378" alt="image" src="https://github.com/user-attachments/assets/aa3795a0-66fc-425b-b78f-8482f5dd635e" />
+<img width="1666" height="764" alt="image" src="https://github.com/user-attachments/assets/b5f8c7e2-2610-4d85-89c5-a0363b4378d5" />
+
+# Python String title() Method
+<img width="1264" height="580" alt="image" src="https://github.com/user-attachments/assets/cde464f8-15c9-47ec-a21d-ecb88d709064" />
+
+```python
+txt = "Welcome to my world"
+
+x = txt.title()
+
+print(x)
+```
+<img width="1628" height="396" alt="image" src="https://github.com/user-attachments/assets/f8a808d8-59d3-4c30-b41e-6c2868727226" />
+<img width="1788" height="1206" alt="image" src="https://github.com/user-attachments/assets/3852b594-ae41-4c8c-a420-17750af0b7b9" />
+
+```python
+txt = "Welcome to my 2nd world"
+
+x = txt.title()
+
+print(x)
+```
+<img width="1602" height="298" alt="image" src="https://github.com/user-attachments/assets/38eef7f5-f554-41fe-ae74-451c5c6c29b8" />
+<img width="1442" height="192" alt="image" src="https://github.com/user-attachments/assets/f7ea251b-0a81-4930-a517-19df82bc7d47" />
+
+```python
+txt = "hello b2b2b2 and 3g3g3g"
+
+x = txt.title()
+
+print(x)
+```
+<img width="1678" height="410" alt="image" src="https://github.com/user-attachments/assets/0186fb19-1231-4c52-91b1-62032189a73a" />
+
+# Python String translate() Method
+<img width="1378" height="576" alt="image" src="https://github.com/user-attachments/assets/f6a84be3-24a4-4711-8ad3-b89e8e63f50d" />
+
+```python
+#use a dictionary with ascii codes to replace 83 (S) with 80 (P):
+mydict = {83:  80}
+txt = "Hello Sam!"
+print(txt.translate(mydict))
+```
+<img width="1758" height="512" alt="image" src="https://github.com/user-attachments/assets/81d1d951-3d0a-4303-90bb-c823458c28df" />
+<img width="1924" height="1102" alt="image" src="https://github.com/user-attachments/assets/e19c7c6c-c99a-4762-abe1-32a548ccba67" />
+<img width="964" height="390" alt="image" src="https://github.com/user-attachments/assets/63bcb7e7-2e64-4771-ab0b-44a5dc4d43a2" />
+
+```python
+txt = "Hello Sam!"
+mytable = str.maketrans("S", "P")
+print(txt.translate(mytable))
+```
+<img width="1762" height="430" alt="image" src="https://github.com/user-attachments/assets/f2c13064-95d7-424e-8340-5f4f6cf36d17" />
+<img width="880" height="216" alt="image" src="https://github.com/user-attachments/assets/a2e7e811-8e6b-481e-851d-5eb45a6f3bd6" />
+
+```python
+txt = "Hi Sam!"
+x = "mSa"
+y = "eJo"
+mytable = str.maketrans(x, y)
+print(txt.translate(mytable))
+```
+<img width="1660" height="438" alt="image" src="https://github.com/user-attachments/assets/c3554669-3b5b-42ca-9106-7825114f3be1" />
+
+<img width="1594" height="236" alt="image" src="https://github.com/user-attachments/assets/1cfc1236-d052-4229-a5ae-5d17ca0a5ea4" />
+
+```python
+txt = "Good night Sam!"
+x = "mSa"
+y = "eJo"
+z = "odnght"
+mytable = str.maketrans(x, y, z)
+print(txt.translate(mytable))
+```
+<img width="1674" height="554" alt="image" src="https://github.com/user-attachments/assets/e3e1968b-6e9d-41f9-91c6-cf10fd707933" />
+<img width="1478" height="250" alt="image" src="https://github.com/user-attachments/assets/c4c5ba56-49bb-44f6-8696-e6c0951f30e5" />
+
+```python
+txt = "Good night Sam!"
+mydict = {109: 101, 83: 74, 97: 111, 111: None, 100: None, 110: None, 103: None, 104: None, 116: None}
+print(txt.translate(mydict))
+```
+
+# Python String upper() Method
+<img width="1512" height="620" alt="image" src="https://github.com/user-attachments/assets/d77f10f8-e4c8-4ff2-b56c-b72e961709db" />
+
+```python
+txt = "Hello my friends"
+
+x = txt.upper()
+
+print(x)
+
+```
+<img width="1316" height="812" alt="image" src="https://github.com/user-attachments/assets/36da0619-bc7d-40a8-8c61-19101f2ce7f9" />
+<img width="936" height="788" alt="image" src="https://github.com/user-attachments/assets/fbe49e4b-1efd-4929-a2a1-a7488fb813b0" />
+
+# Python String zfill() Method
+<img width="1204" height="522" alt="image" src="https://github.com/user-attachments/assets/c3e7d119-2b2e-4756-a951-150075551d54" />
+
+```python
+txt = "50"
+
+x = txt.zfill(10)
+
+print(x)
+```
+<img width="1526" height="512" alt="image" src="https://github.com/user-attachments/assets/a7b5db0e-0a0b-420f-8e6c-479ed5c5b3f0" />
+<img width="1758" height="1122" alt="image" src="https://github.com/user-attachments/assets/93ef774d-2586-4c89-ae7e-ec12b0c68afa" />
+<img width="1042" height="388" alt="image" src="https://github.com/user-attachments/assets/a4dd9159-1348-4072-b9ab-58de405a5594" />
+
+```python
+a = "hello"
+b = "welcome to the jungle"
+c = "10.000"
+
+print(a.zfill(10))
+print(b.zfill(10))
+print(c.zfill(10))
+```
+<img width="1706" height="550" alt="image" src="https://github.com/user-attachments/assets/4c0cdac6-5ca0-4854-acdc-dcc6bc478d94" />
