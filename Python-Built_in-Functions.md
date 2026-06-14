@@ -275,3 +275,26 @@ print(list(y))
 ```
 <img width="2108" height="554" alt="image" src="https://github.com/user-attachments/assets/77226339-e5f4-4c71-8742-29859a8dfd1f" />
 <img width="1994" height="968" alt="image" src="https://github.com/user-attachments/assets/c2b9a359-29ed-4a5c-9d73-27f22c7258c9" />
+
+# Python eval() Function
+
+<img width="1258" height="752" alt="image" src="https://github.com/user-attachments/assets/c6e60963-e763-4440-8242-9a7e5cd994e8" />
+
+```python
+x = 'print(55)'
+eval(x)
+
+```
+<img width="1404" height="298" alt="image" src="https://github.com/user-attachments/assets/09c89c43-2025-4f99-8f58-5a705aed46bf" />
+<img width="1888" height="948" alt="image" src="https://github.com/user-attachments/assets/409cb503-871d-4ac8-ac2c-12cfbf2d382f" />
+
+# Python exec() Function
+<img width="1024" height="740" alt="image" src="https://github.com/user-attachments/assets/d0e57f1c-3f66-4057-8585-2374321ebe0b" />
+
+```python
+x = 'name = "John"\nprint(name)'
+exec(x)
+
+```
+<img width="1366" height="348" alt="image" src="https://github.com/user-attachments/assets/c99af22b-875a-48ee-96de-7af9f2f5ab91" />
+<img width="1976" height="994" alt="image" src="https://github.com/user-attachments/assets/b9a408c0-953d-4499-a32d-2df1a2c588aa" />
