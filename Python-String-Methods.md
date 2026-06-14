@@ -376,3 +376,139 @@ print(txt.format(-3, 7))
 ```
 <img width="2038" height="338" alt="image" src="https://github.com/user-attachments/assets/402336ca-21a2-4774-8e8e-4a95720ad7d7" />
 
+```python
+#Use " " (a space) to insert a space before positive numbers and a minus sign before negative numbers:
+
+txt = "The temperature is between {: } and {: } degrees celsius."
+
+print(txt.format(-3, 7))
+
+```
+<img width="1960" height="386" alt="image" src="https://github.com/user-attachments/assets/880611b8-3030-48f3-87d5-4bfde7e5b62b" />
+
+```python
+#Use "_" to add a underscore character as a thousand separator:
+
+txt = "The universe is {:_} years old."
+
+print(txt.format(13800000000))
+```
+<img width="1846" height="348" alt="image" src="https://github.com/user-attachments/assets/af413ea8-9a96-40a0-b41c-79aa12ae902b" />
+
+```python
+#Use "b" to convert the number into binary format:
+
+txt = "The binary version of {0} is {0:b}"
+
+print(txt.format(5))
+```
+<img width="1706" height="368" alt="image" src="https://github.com/user-attachments/assets/45a7a739-e4fc-4334-b783-ae813275eded" />
+
+```python
+#Use "d" to convert a number, in this case a binary number, into decimal number format:
+
+txt = "We have {:d} chickens."
+print(txt.format(0b101))
+```
+<img width="1734" height="388" alt="image" src="https://github.com/user-attachments/assets/f447e96c-19b1-48f7-9709-9d0cc2391ffb" />
+
+# :e
+
+```python
+#Use "e" to convert a number into scientific number format (with a lower-case e):
+
+txt = "We have {:e} chickens."
+print(txt.format(5))
+```
+<img width="1902" height="342" alt="image" src="https://github.com/user-attachments/assets/79544d2d-d904-49de-bf36-cc300ba441d7" />
+
+# : E
+
+```python
+#Use "E" to convert a number into scientific number format (with an upper-case E):
+
+txt = "We have {:E} chickens."
+print(txt.format(5))
+
+```
+<img width="1632" height="316" alt="image" src="https://github.com/user-attachments/assets/4d59b8de-9a14-495b-ad8f-3f0a93ab52a2" />
+
+# : f
+
+```python
+#Use "f" to convert a number into a fixed point number, default with 6 decimals, but use a period followed by a number to specify the number of decimals:
+
+txt = "The price is {:.2f} dollars."
+print(txt.format(45))
+
+#without the ".2" inside the placeholder, this number will be displayed like this:
+
+txt = "The price is {:f} dollars."
+print(txt.format(45))
+
+```
+<img width="1784" height="382" alt="image" src="https://github.com/user-attachments/assets/77a602dd-6570-45ee-8c4b-3706284bc5f2" />
+
+```python
+#Use "F" to convert a number into a fixed point number, but display inf and nan as INF and NAN:
+
+x = float('inf')
+
+txt = "The price is {:F} dollars."
+print(txt.format(x))
+
+#same example, but with a lower case f:
+
+txt = "The price is {:f} dollars."
+print(txt.format(x))
+
+```
+<img width="1726" height="480" alt="image" src="https://github.com/user-attachments/assets/f4edac1f-1a51-45c9-920d-1714f5f39095" />
+
+```python
+#Use "o" to convert the number into octal format:
+
+txt = "The octal version of {0} is {0:o}"
+
+print(txt.format(10))
+```
+<img width="1850" height="372" alt="image" src="https://github.com/user-attachments/assets/1179cea4-a75b-4641-a7c3-806d32f56001" />
+
+## Hex Format
+```python
+#Use "x" to convert the number into Hex format:
+
+txt = "The Hexadecimal version of {0} is {0:x}"
+
+print(txt.format(255))
+
+```
+
+<img width="1810" height="300" alt="image" src="https://github.com/user-attachments/assets/08802171-9a30-46b4-8d17-45f5192fee38" />
+
+## : X
+```python
+#Use "X" to convert the number into upper-case Hex format:
+
+txt = "The Hexadecimal version of {0} is {0:X}"
+
+print(txt.format(255))
+
+```
+<img width="1936" height="472" alt="image" src="https://github.com/user-attachments/assets/425ec103-5933-4ce1-9052-219000223b2d" />
+
+# % format
+
+```python
+#Use "%" to convert the number into a percentage format:
+
+txt = "You scored {:%}"
+print(txt.format(0.25))
+
+#Or, without any decimals:
+
+txt = "You scored {:.0%}"
+print(txt.format(0.25))
+
+```
+<img width="1658" height="454" alt="image" src="https://github.com/user-attachments/assets/28ce614a-34e9-4779-8d43-db7507296494" />
