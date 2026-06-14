@@ -317,3 +317,99 @@ for x in adults:
   print(x)
 ```
 <img width="2002" height="878" alt="image" src="https://github.com/user-attachments/assets/caa0171d-f7e6-4890-bbfb-478c59fceacc" />
+
+# Python float() Function
+<img width="1152" height="690" alt="image" src="https://github.com/user-attachments/assets/efc31d25-0b8f-4b06-b2a0-932766e30aa8" />
+
+```python
+x = float(3)
+
+print(x)
+
+```
+<img width="1328" height="302" alt="image" src="https://github.com/user-attachments/assets/9e874c57-3fcc-418c-b99a-bafd0e075c6a" />
+<img width="1896" height="1154" alt="image" src="https://github.com/user-attachments/assets/f163abd6-a19e-40e9-bf88-11e0c954857b" />
+
+```python
+x = float("3.500")
+
+print(x)
+
+```
+<img width="1388" height="396" alt="image" src="https://github.com/user-attachments/assets/8bf0fdb5-b73d-4b3c-89fa-bbb77f2b012d" />
+
+# Python format() Function
+
+<img width="1266" height="762" alt="image" src="https://github.com/user-attachments/assets/39efa5af-6ce1-4719-ba1c-a03a76a55c52" />
+
+```python
+x = format(0.5, '%')
+
+print(x)
+```
+<img width="1416" height="374" alt="image" src="https://github.com/user-attachments/assets/7dbd70f1-bd8b-413b-950d-d34a8a10f264" />
+<img width="1176" height="612" alt="image" src="https://github.com/user-attachments/assets/2aa85f3f-7f90-4168-8b13-36a2bcde6ae7" />
+<img width="1558" height="1254" alt="image" src="https://github.com/user-attachments/assets/97eaf8c2-dafa-4f7b-a698-b3bebfae9404" />
+<img width="960" height="110" alt="image" src="https://github.com/user-attachments/assets/bd68f004-5c8e-4ee8-a779-9fdd7b48c2e7" />
+<img width="650" height="548" alt="image" src="https://github.com/user-attachments/assets/ec405bfa-cc2c-4f53-8e71-e2b90e7c9a33" />
+
+```python
+x = format(255, 'x')
+
+print(x)
+
+```
+<img width="1428" height="340" alt="image" src="https://github.com/user-attachments/assets/67e9cc90-8b4b-4668-a7f4-4b2b63322f34" />
+
+# Python frozenset() Function
+<img width="1092" height="762" alt="image" src="https://github.com/user-attachments/assets/1bbbd332-f9e3-42df-9a3a-391bc2f68ef1" />
+
+```python
+mylist = ['apple', 'banana', 'cherry']
+x = frozenset(mylist)
+print(x)
+```
+<img width="1920" height="456" alt="image" src="https://github.com/user-attachments/assets/69162f92-fb24-467c-8b72-e95506d6b5aa" />
+<img width="1846" height="956" alt="image" src="https://github.com/user-attachments/assets/1d65760f-adc3-4a48-a968-34553a604eed" />
+<img width="1010" height="536" alt="image" src="https://github.com/user-attachments/assets/5fbfa4ab-3b07-4320-9068-641a41bc6c33" />
+
+```python
+mylist = ['apple', 'banana', 'cherry']
+x = frozenset(mylist)
+x[1] = "strawberry"
+print(x)
+
+```
+
+<img width="2252" height="346" alt="image" src="https://github.com/user-attachments/assets/7d8497aa-5973-411f-9582-8a5382c5562a" />
+
+# Python getattr() Function
+<img width="1104" height="516" alt="image" src="https://github.com/user-attachments/assets/4a4b00d1-e6a6-4bca-be2a-400f4c74d44b" />
+
+```python
+class Person:
+  name = "John"
+  age = 36
+  country = "Norway"
+
+x = getattr(Person, 'age')
+
+print(x)
+
+```
+<img width="1562" height="414" alt="image" src="https://github.com/user-attachments/assets/8ac856af-8d0b-4722-a304-0c638dc5a205" />
+
+<img width="1794" height="948" alt="image" src="https://github.com/user-attachments/assets/5f574179-1aad-4def-b956-e8698f413953" />
+<img width="1460" height="644" alt="image" src="https://github.com/user-attachments/assets/77e4fdba-63bb-4c9a-bd37-d179deb32e87" />
+
+```python
+class Person:
+  name = "John"
+  age = 36
+  country = "Norway"
+
+x = getattr(Person, 'page', 'my message')
+
+print(x)
+```
+<img width="1378" height="416" alt="image" src="https://github.com/user-attachments/assets/e8c5eba9-fc88-4155-ae10-ac3c444cbb2b" />
