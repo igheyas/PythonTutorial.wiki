@@ -512,3 +512,16 @@ print(txt.format(0.25))
 
 ```
 <img width="1658" height="454" alt="image" src="https://github.com/user-attachments/assets/28ce614a-34e9-4779-8d43-db7507296494" />
+
+# Python String format_map() Method
+<img width="1156" height="406" alt="image" src="https://github.com/user-attachments/assets/374708de-df2e-4dbb-a021-5b612243f7b8" />
+
+```python
+myvar = {"name" : "Jane", "age" : 36}
+txt = "Happy birthday {name} you are now on level {age}!"
+print(txt.format_map(myvar))
+```
+
+<img width="1872" height="372" alt="image" src="https://github.com/user-attachments/assets/c5da5614-9598-4da1-bc8b-664920a9e379" />
+
+<img width="1798" height="742" alt="image" src="https://github.com/user-attachments/assets/c4b782fb-7aca-41db-840b-ed18cabbf627" />
