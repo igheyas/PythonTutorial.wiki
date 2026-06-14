@@ -263,3 +263,15 @@ print(x)
 ```
 <img width="1436" height="418" alt="image" src="https://github.com/user-attachments/assets/e596148a-f62e-485f-94ca-aa345e61d360" />
 <img width="2046" height="906" alt="image" src="https://github.com/user-attachments/assets/c708fb5f-eb2c-47e2-a662-e51f376764e4" />
+
+# Python enumerate() Function
+<img width="1278" height="790" alt="image" src="https://github.com/user-attachments/assets/40cc3090-d238-45d0-9c10-a6d4b4fff95c" />
+
+```python
+x = ('apple', 'banana', 'cherry')
+y = enumerate(x)
+
+print(list(y))
+```
+<img width="2108" height="554" alt="image" src="https://github.com/user-attachments/assets/77226339-e5f4-4c71-8742-29859a8dfd1f" />
+<img width="1994" height="968" alt="image" src="https://github.com/user-attachments/assets/c2b9a359-29ed-4a5c-9d73-27f22c7258c9" />
