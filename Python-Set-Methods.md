@@ -350,3 +350,41 @@ z = x.issubset(y)
 print(z)
 ```
 <img width="1688" height="494" alt="image" src="https://github.com/user-attachments/assets/ecb8fcb4-d3bc-463f-8de1-762f540270a1" />
+
+# Python Set issuperset() Method
+<img width="1112" height="474" alt="image" src="https://github.com/user-attachments/assets/c0300357-eec5-4b7a-838a-cf827da21052" />
+
+```python
+x = {"f", "e", "d", "c", "b", "a"}
+y = {"a", "b", "c"}
+
+z = x.issuperset(y)
+
+print(z)
+
+```
+<img width="1368" height="426" alt="image" src="https://github.com/user-attachments/assets/3ac99a8a-d7b0-4f2c-b034-74f852af6d31" />
+
+<img width="1798" height="968" alt="image" src="https://github.com/user-attachments/assets/309c76c5-51e1-4863-a2cf-7d0293891272" />
+<img width="798" height="304" alt="image" src="https://github.com/user-attachments/assets/2549a20c-32c0-4631-ae5e-dbc03b11f6df" />
+
+```python
+x = {"f", "e", "d", "c", "b", "a"}
+y = {"a", "b", "c"}
+
+z = x >= y
+
+print(z)
+```
+<img width="1396" height="454" alt="image" src="https://github.com/user-attachments/assets/1808cf65-bd15-4034-b8c5-460a0fcc2800" />
+<img width="812" height="238" alt="image" src="https://github.com/user-attachments/assets/6bb3c0e2-f4e2-4b25-b8bf-9bc7e5d6448a" />
+
+```python
+x = {"f", "e", "d", "c", "b"}
+y = {"a", "b", "c"}
+
+z = x.issuperset(y)
+
+print(z)
+```
+<img width="1506" height="428" alt="image" src="https://github.com/user-attachments/assets/6295ed86-cea3-4745-be99-a7ddc40b94f6" />
