@@ -298,3 +298,22 @@ exec(x)
 ```
 <img width="1366" height="348" alt="image" src="https://github.com/user-attachments/assets/c99af22b-875a-48ee-96de-7af9f2f5ab91" />
 <img width="1976" height="994" alt="image" src="https://github.com/user-attachments/assets/b9a408c0-953d-4499-a32d-2df1a2c588aa" />
+
+# Python filter() Function
+<img width="1334" height="498" alt="image" src="https://github.com/user-attachments/assets/037ce899-e7b0-456c-9376-98b2a970fa48" />
+
+```python
+ages = [5, 12, 17, 18, 24, 32]
+
+def myFunc(x):
+  if x < 18:
+    return False
+  else:
+    return True
+
+adults = filter(myFunc, ages)
+
+for x in adults:
+  print(x)
+```
+<img width="2002" height="878" alt="image" src="https://github.com/user-attachments/assets/caa0171d-f7e6-4890-bbfb-478c59fceacc" />
