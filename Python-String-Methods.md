@@ -233,3 +233,50 @@ print(txt.expandtabs(4))
 print(txt.expandtabs(10))
 ```
 <img width="2054" height="546" alt="image" src="https://github.com/user-attachments/assets/e3561a22-6510-486a-b9e6-8faa6b1be5e3" />
+
+# Python String find() Method
+
+<img width="1396" height="616" alt="image" src="https://github.com/user-attachments/assets/6ba49e77-402f-4997-8226-8de422dda7af" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.find("welcome")
+
+print(x)
+
+```
+<img width="1386" height="374" alt="image" src="https://github.com/user-attachments/assets/9e3fb00c-83cd-4fb1-bb67-8cc26cb218ea" />
+<img width="1942" height="814" alt="image" src="https://github.com/user-attachments/assets/04d5bf01-d056-40ee-b19c-f3c61fa92163" />
+<img width="1868" height="1026" alt="image" src="https://github.com/user-attachments/assets/55d06f62-57f3-477b-9674-20f1680b0032" />
+<img width="1146" height="446" alt="image" src="https://github.com/user-attachments/assets/6cc3f2f9-e426-4c16-a154-5e8ffc1da1d0" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.find("e")
+
+print(x)
+```
+<img width="1878" height="384" alt="image" src="https://github.com/user-attachments/assets/f6076e3c-1123-4e37-bdbe-0bb5d9d1831d" />
+
+<img width="1764" height="258" alt="image" src="https://github.com/user-attachments/assets/b6ff7eca-bd28-488d-af27-ee7c57dc3a1a" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.find("e", 5, 10)
+
+print(x)
+```
+<img width="1304" height="436" alt="image" src="https://github.com/user-attachments/assets/471678ec-7b1d-45dd-9fee-8213695c5ed7" />
+
+<img width="1704" height="256" alt="image" src="https://github.com/user-attachments/assets/28099981-4473-4a99-8930-16f5dee09a16" />
+
+```python
+txt = "Hello, welcome to my world."
+
+print(txt.find("q"))
+print(txt.index("q"))
+```
+<img width="2244" height="618" alt="image" src="https://github.com/user-attachments/assets/f2cc2e79-44c1-45f6-8ff5-19f0ea5ff1f8" />
