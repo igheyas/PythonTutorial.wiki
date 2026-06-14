@@ -251,3 +251,15 @@ print(dir(Person))
 ```
 <img width="2012" height="452" alt="image" src="https://github.com/user-attachments/assets/5f5ba8de-7f7f-4c41-9085-93bd536d7bd3" />
 <img width="1828" height="736" alt="image" src="https://github.com/user-attachments/assets/f4da0e1b-e67f-40b8-875c-8ac9e07be464" />
+
+# Python divmod() Function
+
+<img width="1488" height="768" alt="image" src="https://github.com/user-attachments/assets/ce2815b8-ab2e-447d-bc54-2efbc278e76b" />
+
+```python
+x = divmod(5, 2)
+
+print(x)
+```
+<img width="1436" height="418" alt="image" src="https://github.com/user-attachments/assets/e596148a-f62e-485f-94ca-aa345e61d360" />
+<img width="2046" height="906" alt="image" src="https://github.com/user-attachments/assets/c708fb5f-eb2c-47e2-a662-e51f376764e4" />
