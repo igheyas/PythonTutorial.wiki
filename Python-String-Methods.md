@@ -1,4 +1,7 @@
 Source: https://www.w3schools.com/python/python_ref_string.asp
+<img width="1764" height="1252" alt="image" src="https://github.com/user-attachments/assets/9022e951-8db9-4dca-82d7-ade2b2c33467" />
+<img width="1748" height="1180" alt="image" src="https://github.com/user-attachments/assets/56e5c4c0-6a00-4826-ae26-dbdd314f5760" />
+<img width="1846" height="1234" alt="image" src="https://github.com/user-attachments/assets/14600675-e310-4bcb-aa50-d4bcc99c6460" />
 
 # Python String capitalize() Method
 <img width="1298" height="438" alt="image" src="https://github.com/user-attachments/assets/b001f0b0-f877-4c78-8b78-1ff19c3cefb9" />
