@@ -926,6 +926,48 @@ x = txt.lstrip(",.asw")
 print(x)
 ```
 <img width="1462" height="374" alt="image" src="https://github.com/user-attachments/assets/136d47e5-88ec-4639-ba1e-1a5e4429b43f" />
+# Python String maketrans() Method
+<img width="1744" height="568" alt="image" src="https://github.com/user-attachments/assets/0eaa83df-2f21-4319-8d3f-41d5d7e50754" />
+
+```python
+txt = "Hello Sam!"
+mytable = str.maketrans("S", "P")
+print(txt.translate(mytable))
+```
+<img width="1502" height="406" alt="image" src="https://github.com/user-attachments/assets/5c6878a5-5955-4592-bb2e-d961fe32e2d9" />
+<img width="1980" height="714" alt="image" src="https://github.com/user-attachments/assets/8ae9fa79-031b-481c-89bb-5b8b06b48a95" />
+<img width="1940" height="946" alt="image" src="https://github.com/user-attachments/assets/4f975256-facf-4dbf-ad3f-6cabee644890" />
+
+```python
+txt = "Hi Sam!"
+x = "mSa"
+y = "eJo"
+mytable = str.maketrans(x, y)
+print(txt.translate(mytable))
+```
+<img width="1664" height="506" alt="image" src="https://github.com/user-attachments/assets/3ee1c65d-6a47-4935-87a5-c2db869d475e" />
+<img width="1676" height="250" alt="image" src="https://github.com/user-attachments/assets/3cd384f0-b0ea-4090-ae2b-65f9b4599047" />
+
+```python
+txt = "Good night Sam!"
+x = "mSa"
+y = "eJo"
+z = "odnght"
+mytable = str.maketrans(x, y, z)
+print(txt.translate(mytable))
+
+```
+<img width="1494" height="560" alt="image" src="https://github.com/user-attachments/assets/24aaa696-4954-44f9-ab9c-d97983cfbb8b" />
+<img width="1520" height="230" alt="image" src="https://github.com/user-attachments/assets/3a8b8078-a6d3-4232-8891-fce7690c08d7" />
+
+```python
+txt = "Good night Sam!"
+x = "mSa"
+y = "eJo"
+z = "odnght"
+print(str.maketrans(x, y, z))
+```
+<img width="2374" height="502" alt="image" src="https://github.com/user-attachments/assets/7eed09f8-82c4-461b-bf9d-d0798bbf4a27" />
 
 # Python String partition() Method
 
