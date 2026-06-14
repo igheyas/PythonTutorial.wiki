@@ -207,3 +207,29 @@ print(x)
 
 ```
 <img width="1476" height="448" alt="image" src="https://github.com/user-attachments/assets/4778e75a-b0ad-4d12-a9c8-b816d0466767" />
+
+# Python String expandtabs() Method
+
+<img width="1550" height="608" alt="image" src="https://github.com/user-attachments/assets/da9a3932-cd48-4da2-b5ae-024e699ccb80" />
+
+```python
+txt = "H\te\tl\tl\to"
+
+x =  txt.expandtabs(2)
+
+print(x)
+```
+<img width="1454" height="524" alt="image" src="https://github.com/user-attachments/assets/bb32ab1c-8eb9-4cbe-accc-29159b52db5d" />
+<img width="1950" height="1272" alt="image" src="https://github.com/user-attachments/assets/7e83e033-f630-464d-9e53-c4f0dd744f66" />
+<img width="800" height="270" alt="image" src="https://github.com/user-attachments/assets/7b50cf31-0e1b-472d-bc6b-0cbbdb25004e" />
+
+```python
+txt = "H\te\tl\tl\to"
+
+print(txt)
+print(txt.expandtabs())
+print(txt.expandtabs(2))
+print(txt.expandtabs(4))
+print(txt.expandtabs(10))
+```
+<img width="2054" height="546" alt="image" src="https://github.com/user-attachments/assets/e3561a22-6510-486a-b9e6-8faa6b1be5e3" />
