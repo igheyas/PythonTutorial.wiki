@@ -1156,3 +1156,59 @@ x = txt.rstrip(",.qsw")
 print(x)
 ```
 <img width="1810" height="432" alt="image" src="https://github.com/user-attachments/assets/45d82059-2ed1-4bca-a0c6-65cf7f37bf6c" />
+
+# Python String splitlines() Method
+<img width="1396" height="534" alt="image" src="https://github.com/user-attachments/assets/999129e9-580f-4965-bab2-95b9478719d2" />
+
+```python
+txt = "Thank you for the music\nWelcome to the jungle"
+
+x = txt.splitlines()
+
+print(x)
+```
+<img width="2204" height="466" alt="image" src="https://github.com/user-attachments/assets/2ce3d975-a2b5-4de5-bff9-24ce8924eb2b" />
+<img width="1946" height="900" alt="image" src="https://github.com/user-attachments/assets/b8a08ae8-afe0-4b7b-8b36-51d2a8541135" />
+<img width="798" height="366" alt="image" src="https://github.com/user-attachments/assets/94fb3737-4ccd-43c3-bae5-b0a768dfa78a" />
+
+```python
+txt = "Thank you for the music\nWelcome to the jungle"
+
+x = txt.splitlines(True)
+
+print(x)
+```
+<img width="2168" height="308" alt="image" src="https://github.com/user-attachments/assets/952e00ff-ef02-4c4d-b83b-e098c6d43231" />
+
+# Python String startswith() Method
+<img width="1476" height="544" alt="image" src="https://github.com/user-attachments/assets/a53e28fb-0610-417f-9655-ae8d57121a99" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.startswith("Hello")
+
+print(x)
+```
+<img width="1462" height="292" alt="image" src="https://github.com/user-attachments/assets/5f6095cc-7d25-4eb6-b3f7-fee124df7925" />
+<img width="1958" height="1054" alt="image" src="https://github.com/user-attachments/assets/94f41541-93c0-44be-aec1-3e4e881a7049" />
+<img width="1222" height="394" alt="image" src="https://github.com/user-attachments/assets/a5b8302e-b720-4670-875a-35b1b665dc76" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.startswith("wel", 7, 20)
+
+print(x)
+```
+<img width="1812" height="358" alt="image" src="https://github.com/user-attachments/assets/8e28506a-5dbc-4688-a4b0-5d6863726653" />
+<img width="908" height="250" alt="image" src="https://github.com/user-attachments/assets/8b52f976-502e-494c-a91b-af65de4d431b" />
+
+```python
+txt = "Hi, welcome to my world."
+
+x = txt.startswith(("Hello", "Hi"))
+
+print(x)
+```
+<img width="1426" height="414" alt="image" src="https://github.com/user-attachments/assets/47afd07b-36b3-45e0-a6c7-980f51c8a314" />
