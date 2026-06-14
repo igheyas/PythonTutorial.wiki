@@ -853,3 +853,36 @@ print(x)
 <img width="1862" height="1174" alt="image" src="https://github.com/user-attachments/assets/3cfade81-f6c9-4450-8be8-c99f0fb28426" />
 <img width="718" height="550" alt="image" src="https://github.com/user-attachments/assets/c10dd9eb-9a33-417e-a096-385304c6c144" />
 <img width="1294" height="336" alt="image" src="https://github.com/user-attachments/assets/80f336ac-fdcc-4df7-bff1-965d034d450c" />
+
+# Python set() Function
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/6c7117d7-9cff-48d3-a608-6744cb2f40e4" />
+
+```python
+x = set(("apple", "banana", "cherry"))
+
+print(x)
+
+# Note: the set list is unordered, so the result will display the items in a random order.
+```
+<img width="1710" height="366" alt="image" src="https://github.com/user-attachments/assets/e32a8581-7db6-40bc-92fe-a97ff00843b9" />
+<img width="1592" height="880" alt="image" src="https://github.com/user-attachments/assets/5927dfeb-8f5a-4d30-8ec5-4f7e7f7e8376" />
+
+# Python setattr() Function
+<img width="1012" height="838" alt="image" src="https://github.com/user-attachments/assets/01dc34ec-fa3d-4ad6-a382-fe7616291a3f" />
+
+```python
+class Person:
+  name = "John"
+  age = 36
+  country = "Norway"
+
+setattr(Person, 'age', 40)
+
+# The age property will now have the value: 40
+
+x = getattr(Person, 'age')
+
+print(x)
+```
+<img width="1438" height="472" alt="image" src="https://github.com/user-attachments/assets/b2849cb0-e899-4057-ba31-66ccf7cf0561" />
+<img width="1354" height="1118" alt="image" src="https://github.com/user-attachments/assets/c2411176-8b21-46b1-943b-ad127d97b055" />
