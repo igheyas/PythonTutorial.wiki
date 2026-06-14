@@ -454,3 +454,139 @@ print(x)
 ```
 <img width="1632" height="310" alt="image" src="https://github.com/user-attachments/assets/930c37ad-0abc-40fd-b6e2-55d59f72770a" />
 <img width="1064" height="734" alt="image" src="https://github.com/user-attachments/assets/dc174b24-7ac2-4bb9-8203-6ecfd7267e21" />
+
+# Python id() Function
+<img width="918" height="648" alt="image" src="https://github.com/user-attachments/assets/71c28daa-d89f-4034-a787-fadb716e8a71" />
+
+```python
+x = ('apple', 'banana', 'cherry')
+y = id(x)
+print(y)
+
+# This value is the memory address of the object and will be different every time you run the program
+```
+<img width="1396" height="390" alt="image" src="https://github.com/user-attachments/assets/598bdbba-3c88-4f2c-97d3-052473850b6b" />
+<img width="1874" height="950" alt="image" src="https://github.com/user-attachments/assets/68a51ae7-6ef3-4caa-aa91-a15bd42a61db" />
+# Python input() Function
+<img width="926" height="746" alt="image" src="https://github.com/user-attachments/assets/20490ce7-ef42-4db6-b428-f9a2ad66c67c" />
+
+```python
+print("Enter your name:")
+x = input()
+print("Hello, " + x)
+
+```
+<img width="1522" height="370" alt="image" src="https://github.com/user-attachments/assets/783b17e8-09eb-4afd-ae7e-78073c37069e" />
+<img width="1626" height="1038" alt="image" src="https://github.com/user-attachments/assets/43612148-0090-4a7f-80d4-5178d07815a3" />
+<img width="1004" height="512" alt="image" src="https://github.com/user-attachments/assets/2a95401f-27c3-487a-aeb1-3018f36ff777" />
+
+```python
+x = input("Enter your name:")
+print("Hello, " + x)
+```
+<img width="1550" height="348" alt="image" src="https://github.com/user-attachments/assets/e22108bb-577b-490f-b6d6-b369b60b952a" />
+<img width="1584" height="258" alt="image" src="https://github.com/user-attachments/assets/c0902c16-3ad3-4915-8eb9-6b7a026aa441" />
+
+# Python int() Function
+
+<img width="898" height="630" alt="image" src="https://github.com/user-attachments/assets/8609a9e9-8f10-462a-898d-7e396d588523" />
+
+```python
+x = int(3.5)
+
+print(x)
+```
+<img width="1472" height="510" alt="image" src="https://github.com/user-attachments/assets/fe1806c0-3f4f-4a4c-aac3-7fc6a42881a3" />
+<img width="1450" height="1244" alt="image" src="https://github.com/user-attachments/assets/4a5595e9-1610-44ad-a007-6850c1c18a31" />
+
+```python
+x = int("12")
+
+print(x)
+```
+<img width="1336" height="320" alt="image" src="https://github.com/user-attachments/assets/8c690ead-601a-4024-b9cd-348f4a67acee" />
+
+# Python isinstance() Function
+<img width="1186" height="660" alt="image" src="https://github.com/user-attachments/assets/17ec0b7d-f4e6-411c-b156-add151b08108" />
+
+```python
+x = isinstance(5, int)
+
+print(x)
+```
+<img width="1488" height="388" alt="image" src="https://github.com/user-attachments/assets/ae4eea9d-5c85-4f92-976c-fe0b30aa1232" />
+<img width="1354" height="1144" alt="image" src="https://github.com/user-attachments/assets/97c23b8d-a00b-4239-8bec-3ffadb24754c" />
+
+```python
+x = isinstance("Hello", (str, float, int, str, list, dict, tuple))
+
+print(x)
+
+```
+<img width="1860" height="346" alt="image" src="https://github.com/user-attachments/assets/df873cf0-1abe-4148-8fed-49ade69a7637" />
+<img width="740" height="500" alt="image" src="https://github.com/user-attachments/assets/e8326bfd-2578-496a-9282-ec9af683ff21" />
+
+```python
+class myObj:
+  name = "John"
+
+y = myObj()
+
+x = isinstance(y, myObj)
+
+print(x)
+```
+<img width="1486" height="428" alt="image" src="https://github.com/user-attachments/assets/d9b72622-f8b3-48ca-bc1f-17b3cdac0fa9" />
+
+# Python issubclass() Function
+
+<img width="1168" height="876" alt="image" src="https://github.com/user-attachments/assets/6c0b42cc-f19a-4fb3-8260-689b3c0c295a" />
+
+```python
+class myAge:
+  age = 36
+
+class myObj(myAge):
+  name = "John"
+  age = myAge
+
+x = issubclass(myObj, myAge)
+
+print(x)
+
+```
+<img width="1458" height="520" alt="image" src="https://github.com/user-attachments/assets/e267c035-6b0a-40ad-af02-487a4f069b7d" />
+<img width="1604" height="764" alt="image" src="https://github.com/user-attachments/assets/94a7c7b4-a449-4d5e-91b7-5191a8ac5af5" />
+
+# Python iter() Function
+<img width="904" height="786" alt="image" src="https://github.com/user-attachments/assets/fa5e4f3b-4087-4ae8-b353-a99bf75e2b4c" />
+
+```python
+x = iter(["apple", "banana", "cherry"])
+print(next(x))
+print(next(x))
+print(next(x))
+```
+<img width="1370" height="302" alt="image" src="https://github.com/user-attachments/assets/e5802fa4-e50c-47e7-a0bf-3741d47cb7ea" />
+<img width="1798" height="774" alt="image" src="https://github.com/user-attachments/assets/9180a26e-6bb8-4811-94f6-8a052b5852b1" />
+
+# Python len() Function
+<img width="1090" height="700" alt="image" src="https://github.com/user-attachments/assets/cf745bad-4fa8-4759-b25b-b03213be323f" />
+
+```python
+mylist = ["apple", "orange", "cherry"]
+
+x = len(mylist)
+
+print(x)
+```
+<img width="1424" height="402" alt="image" src="https://github.com/user-attachments/assets/c455b414-3ef9-4728-b875-a23763c21736" />
+<img width="1536" height="1114" alt="image" src="https://github.com/user-attachments/assets/a0728358-c2a9-40ce-9b56-8701346a9636" />
+<img width="770" height="396" alt="image" src="https://github.com/user-attachments/assets/1b98a643-4d13-4fe1-89d7-7702c233c1e8" />
+
+```python
+x = len("Hello")
+
+print(x)
+```
+<img width="1312" height="340" alt="image" src="https://github.com/user-attachments/assets/ac104b02-8182-4b3c-9a92-1373f5a76509" />
