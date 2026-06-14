@@ -737,3 +737,105 @@ print(b.islower())
 print(c.islower())
 ```
 <img width="1466" height="524" alt="image" src="https://github.com/user-attachments/assets/4dca4bfe-b74a-494f-bc34-41ea98a4e618" />
+
+# Python String isnumeric() Method
+
+<img width="1396" height="598" alt="image" src="https://github.com/user-attachments/assets/4530be1d-b518-4cf0-a6e3-15962e55d1c0" />
+
+```python
+txt = "565543"
+
+x = txt.isnumeric()
+
+print(x)
+```
+<img width="1448" height="472" alt="image" src="https://github.com/user-attachments/assets/561daa85-6df0-4427-bea2-e65a8526269a" />
+<img width="1912" height="1118" alt="image" src="https://github.com/user-attachments/assets/0d3e506c-1a5a-401f-9461-21a82b5c5a74" />
+<img width="662" height="230" alt="image" src="https://github.com/user-attachments/assets/17b179ff-86a3-4276-96a0-7902f0a16a91" />
+
+```python
+a = "\u0030" #unicode for 0
+b = "\u00B2" #unicode for &sup2;
+c = "10km2"
+d = "-1"
+e = "1.5"
+
+print(a.isnumeric())
+print(b.isnumeric())
+print(c.isnumeric())
+print(d.isnumeric())
+print(e.isnumeric())
+```
+<img width="1568" height="748" alt="image" src="https://github.com/user-attachments/assets/6c8729d2-f2a5-4c75-8ada-5d65c6fa630c" />
+
+# Python String isprintable() Method
+
+<img width="1348" height="598" alt="image" src="https://github.com/user-attachments/assets/40920d79-967d-44b6-8f2f-beacc4b31481" />
+
+```python
+txt = "Hello! Are you #1?"
+
+x = txt.isprintable()
+
+print(x)
+```
+<img width="1304" height="406" alt="image" src="https://github.com/user-attachments/assets/5629f0d4-cf43-4ec3-aab3-3c3ffd63eb4f" />
+<img width="1614" height="1240" alt="image" src="https://github.com/user-attachments/assets/189619e0-cd9e-4fe5-b6bf-5880cda759cf" />
+
+```python
+txt = "Hello!\nAre you #1?"
+
+x = txt.isprintable()
+
+print(x)
+```
+<img width="1502" height="422" alt="image" src="https://github.com/user-attachments/assets/d327f086-886c-4bd4-9805-103c1970014f" />
+
+# Python String isspace() Method
+
+<img width="1294" height="566" alt="image" src="https://github.com/user-attachments/assets/15d2a05c-08fb-41eb-9baf-c5ba5d4a721e" />
+
+```python
+txt = "   "
+
+x = txt.isspace()
+
+print(x)
+```
+<img width="1818" height="1162" alt="image" src="https://github.com/user-attachments/assets/193d572a-c807-45cd-ab17-cccf43846580" />
+
+```python
+txt = "   s   "
+
+x = txt.isspace()
+
+print(x)
+```
+<img width="1532" height="536" alt="image" src="https://github.com/user-attachments/assets/ce43e267-ba38-4098-860d-4da10eb45949" />
+
+# Python String isupper() Method
+
+<img width="1366" height="572" alt="image" src="https://github.com/user-attachments/assets/fd3ca099-4f55-4df1-b189-f6be01f00811" />
+
+```python
+txt = "THIS IS NOW!"
+
+x = txt.isupper()
+
+print(x)
+
+```
+<img width="1594" height="446" alt="image" src="https://github.com/user-attachments/assets/ad866fe3-2bef-4a50-a73c-ee4aaecdf63b" />
+
+<img width="1754" height="1212" alt="image" src="https://github.com/user-attachments/assets/5f6c8284-163e-44ec-b4d2-bd01207dd2c8" />
+
+```python
+a = "Hello World!"
+b = "hello 123"
+c = "MY NAME IS PETER"
+
+print(a.isupper())
+print(b.isupper())
+print(c.isupper())
+```
+<img width="1530" height="492" alt="image" src="https://github.com/user-attachments/assets/80097f96-0497-4f3b-85df-ca0e9de73e8d" />
