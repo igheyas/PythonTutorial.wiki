@@ -784,3 +784,43 @@ x = pow(4, 3, 5)
 print(x)
 ```
 <img width="1764" height="476" alt="image" src="https://github.com/user-attachments/assets/51d1ce5d-3ffb-4ee7-90a0-77428ef2b3a4" />
+
+# Python print() Function
+<img width="1010" height="664" alt="image" src="https://github.com/user-attachments/assets/6cd0e7c3-0799-47f4-a6dc-a97355fb90d0" />
+<img width="1460" height="254" alt="image" src="https://github.com/user-attachments/assets/d098f009-ca69-4b16-afd1-c944a06bfba2" />
+<img width="1802" height="1050" alt="image" src="https://github.com/user-attachments/assets/4b4195b5-b985-401a-8ff2-1513beeb2be9" />
+<img width="848" height="512" alt="image" src="https://github.com/user-attachments/assets/ae20965f-be3d-4bbe-9744-09429f268d84" />
+<img width="1938" height="434" alt="image" src="https://github.com/user-attachments/assets/3f176a43-5f2d-4749-add6-b8c40dfc494c" />
+<img width="960" height="384" alt="image" src="https://github.com/user-attachments/assets/a7d43c03-65e7-4f42-8a67-bfdb9bff9536" />
+<img width="1698" height="222" alt="image" src="https://github.com/user-attachments/assets/ac4e6ddf-57f6-4ecb-befa-14b792c2c8ba" />
+<img width="888" height="358" alt="image" src="https://github.com/user-attachments/assets/365eb9e4-27a3-47b5-b315-907fc237ec85" />
+```python
+print("Hello", "how are you?", sep="---")
+```
+<img width="1644" height="254" alt="image" src="https://github.com/user-attachments/assets/4b1abddd-ed47-4d88-a432-73cc1740f76e" />
+
+# Python range() Function
+<img width="1046" height="480" alt="image" src="https://github.com/user-attachments/assets/a3793796-f8e0-438c-a2f0-969f2d9ca9cf" />
+
+```python
+x = range(6)
+for n in x:
+  print(n)
+```
+<img width="1414" height="444" alt="image" src="https://github.com/user-attachments/assets/71f1c9b5-5081-4311-9a0e-a5adbf5b2255" />
+<img width="1950" height="1152" alt="image" src="https://github.com/user-attachments/assets/21ec1da7-87cc-4054-bc20-548893369aef" />
+
+```python
+x = range(3, 6)
+for n in x:
+  print(n)
+```
+<img width="1440" height="390" alt="image" src="https://github.com/user-attachments/assets/e12cb498-2bc9-4652-ba72-2cc5a9e9f0ff" />
+<img width="1012" height="192" alt="image" src="https://github.com/user-attachments/assets/eeda970f-cdeb-4689-a7a8-2f0da4221e63" />
+
+```python
+x = range(3, 20, 2)
+for n in x:
+  print(n
+```
+<img width="1454" height="496" alt="image" src="https://github.com/user-attachments/assets/a3082d00-942c-4f47-a60a-bc32432aed8a" />
