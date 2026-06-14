@@ -753,3 +753,15 @@ print(f.read())
 <img width="1816" height="432" alt="image" src="https://github.com/user-attachments/assets/3b8992c0-41bc-4c23-bd4a-0dcc92260518" />
 <img width="1732" height="1174" alt="image" src="https://github.com/user-attachments/assets/69afe236-d09c-458d-a4ab-32cb58c52d94" />
 <img width="1278" height="350" alt="image" src="https://github.com/user-attachments/assets/2928d9ca-aa36-4f6e-9449-6118874db5dd" />
+
+# Python ord() Function
+<img width="1048" height="696" alt="image" src="https://github.com/user-attachments/assets/a3f03af7-9ce2-4fdd-b72a-37ed626ae324" />
+
+```python
+x = ord("h")
+
+print(x)
+
+```
+<img width="1510" height="324" alt="image" src="https://github.com/user-attachments/assets/c98ae51a-d83a-4878-8701-e847d9854b86" />
+<img width="1588" height="728" alt="image" src="https://github.com/user-attachments/assets/e75f72e7-001b-458b-af19-3fcc2cc8d4a1" />
