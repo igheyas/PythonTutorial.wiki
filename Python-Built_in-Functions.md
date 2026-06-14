@@ -590,3 +590,53 @@ x = len("Hello")
 print(x)
 ```
 <img width="1312" height="340" alt="image" src="https://github.com/user-attachments/assets/ac104b02-8182-4b3c-9a92-1373f5a76509" />
+
+# Python list() Function
+<img width="1138" height="730" alt="image" src="https://github.com/user-attachments/assets/29fcf938-6c80-44ae-8d58-f56c6509457d" />
+
+```python
+x = list(('apple', 'banana', 'cherry'))
+
+print(x)
+
+```
+<img width="1686" height="266" alt="image" src="https://github.com/user-attachments/assets/539eec8f-8a03-4e4d-b081-a9282a3f2d5a" />
+
+<img width="1812" height="878" alt="image" src="https://github.com/user-attachments/assets/02e3caaa-21af-4257-bceb-ec067260e202" />
+
+# Python locals() Function
+<img width="1470" height="726" alt="image" src="https://github.com/user-attachments/assets/14d55920-2913-4f74-be6c-faaaa6a5c2cf" />
+<img width="2418" height="554" alt="image" src="https://github.com/user-attachments/assets/e0ade9a9-71de-436e-be95-34ec0904180d" />
+<img width="1330" height="1228" alt="image" src="https://github.com/user-attachments/assets/840e4718-2274-48de-9e44-083cd96ad434" />
+<img width="1620" height="158" alt="image" src="https://github.com/user-attachments/assets/13fcd4be-023b-4709-a7f3-042ebd43b3a6" />
+
+# Python map() Function
+<img width="1016" height="776" alt="image" src="https://github.com/user-attachments/assets/920edf4e-03a4-4566-b332-1e288ecd3e22" />
+
+```python
+def myfunc(a):
+  return len(a)
+
+x = map(myfunc, ('apple', 'banana', 'cherry'))
+
+print(x)
+
+#convert the map into a list, for readability:
+print(list(x))
+```
+<img width="1710" height="656" alt="image" src="https://github.com/user-attachments/assets/3d4049a5-8dd5-4933-92c4-953798589f5c" />
+<img width="1900" height="848" alt="image" src="https://github.com/user-attachments/assets/b7f8fabc-3548-407e-8356-f5ef26854e93" />
+<img width="1516" height="618" alt="image" src="https://github.com/user-attachments/assets/561ab0b7-b5e2-40bd-9135-60ecaf36c989" />
+
+```python
+def myfunc(a, b):
+  return a + b
+
+x = map(myfunc, ('apple', 'banana', 'cherry'), ('orange', 'lemon', 'pineapple'))
+
+print(x)
+
+#convert the map into a list, for readability:
+print(list(x))
+```
+<img width="1958" height="472" alt="image" src="https://github.com/user-attachments/assets/9220d4bb-e1c1-46a3-ae26-42e48ca3a9b1" />
