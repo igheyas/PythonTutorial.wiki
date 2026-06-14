@@ -89,3 +89,76 @@ print(x)
 ```
 <img width="1780" height="430" alt="image" src="https://github.com/user-attachments/assets/550024b4-f0c1-4aa2-8bd4-e4dcb6ef37fe" />
 <img width="1878" height="1044" alt="image" src="https://github.com/user-attachments/assets/59cc4279-86e5-4f05-8709-a93215366734" />
+
+# Python String center() Method
+<img width="1626" height="668" alt="image" src="https://github.com/user-attachments/assets/6ee473e7-fdea-451d-9475-76aac001f9fb" />
+
+```python
+txt = "banana"
+
+x = txt.center(20)
+
+print(x)
+```
+<img width="1602" height="450" alt="image" src="https://github.com/user-attachments/assets/12839038-709c-4f46-b297-d23896e937d8" />
+<img width="1908" height="1204" alt="image" src="https://github.com/user-attachments/assets/624e89b6-8c92-4ada-91af-d7595011b6df" />
+<img width="904" height="250" alt="image" src="https://github.com/user-attachments/assets/d45fdd53-ff6d-4511-988c-06931132f0b0" />
+
+```python
+txt = "banana"
+
+x = txt.center(20, "O")
+
+print(x)
+```
+<img width="1630" height="438" alt="image" src="https://github.com/user-attachments/assets/85cb558e-543e-4f67-8685-86e03f70f619" />
+
+# Python String count() Method
+<img width="1342" height="642" alt="image" src="https://github.com/user-attachments/assets/7063c9e3-d3ac-46d5-aaa2-cc0f0fd48e48" />
+
+```python
+txt = "I love apples, apple are my favorite fruit"
+
+x = txt.count("apple")
+
+print(x)
+```
+<img width="1412" height="464" alt="image" src="https://github.com/user-attachments/assets/3af88222-c537-41e1-82af-0d349bd2139a" />
+<img width="1868" height="1078" alt="image" src="https://github.com/user-attachments/assets/54527cde-8630-49b6-9bb0-36f1fd165b37" />
+<img width="870" height="416" alt="image" src="https://github.com/user-attachments/assets/27575cac-a508-4d5a-b358-9080fc47a356" />
+
+```python
+txt = "I love apples, apple are my favorite fruit"
+
+x = txt.count("apple", 10, 24)
+
+print(x)
+```
+<img width="1372" height="388" alt="image" src="https://github.com/user-attachments/assets/27c22364-d561-4528-a03f-2a28f1bd7d11" />
+
+# Python String encode() Method
+
+<img width="1366" height="648" alt="image" src="https://github.com/user-attachments/assets/8bd5f4cf-201e-4fc9-b179-32bb9d6302a0" />
+
+```python
+txt = "My name is Ståle"
+
+x = txt.encode()
+
+print(x)
+```
+<img width="1720" height="478" alt="image" src="https://github.com/user-attachments/assets/fb8e8cdb-e891-411d-ac0c-c7b5f4a2c569" />
+<img width="1934" height="764" alt="image" src="https://github.com/user-attachments/assets/da96aec7-d292-4ac1-bce6-9142ccccf81c" />
+<img width="1802" height="972" alt="image" src="https://github.com/user-attachments/assets/cd12d18c-35c4-4c6c-8389-193f54f2a9c1" />
+<img width="1782" height="484" alt="image" src="https://github.com/user-attachments/assets/70f2c603-2474-4946-b891-5f861438adf8" />
+
+```python
+txt = "My name is Ståle"
+
+print(txt.encode(encoding="ascii",errors="backslashreplace"))
+print(txt.encode(encoding="ascii",errors="ignore"))
+print(txt.encode(encoding="ascii",errors="namereplace"))
+print(txt.encode(encoding="ascii",errors="replace"))
+print(txt.encode(encoding="ascii",errors="xmlcharrefreplace"))
+```
+<img width="2256" height="614" alt="image" src="https://github.com/user-attachments/assets/6115958c-6464-4e91-a1ad-991d662c0ea5" />
