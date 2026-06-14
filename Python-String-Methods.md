@@ -162,3 +162,48 @@ print(txt.encode(encoding="ascii",errors="replace"))
 print(txt.encode(encoding="ascii",errors="xmlcharrefreplace"))
 ```
 <img width="2256" height="614" alt="image" src="https://github.com/user-attachments/assets/6115958c-6464-4e91-a1ad-991d662c0ea5" />
+
+# Python String endswith() Method
+
+<img width="1536" height="648" alt="image" src="https://github.com/user-attachments/assets/2d7db3ac-441b-4f0a-9656-f79274eb1fb5" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.endswith(".")
+
+print(x)
+```
+<img width="1482" height="382" alt="image" src="https://github.com/user-attachments/assets/86ba3574-2f20-4a1c-8358-613e3132b0d7" />
+<img width="1922" height="1204" alt="image" src="https://github.com/user-attachments/assets/fe0332e0-26d9-4d30-8edf-ba1957d23c55" />
+<img width="1150" height="424" alt="image" src="https://github.com/user-attachments/assets/f6102250-2587-4dc8-a8c7-9c2be5e3ab02" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.endswith("my world.")
+
+print(x)
+```
+<img width="1476" height="340" alt="image" src="https://github.com/user-attachments/assets/1542c334-c160-4a31-a921-d27561c979af" />
+<img width="1104" height="266" alt="image" src="https://github.com/user-attachments/assets/4e73b16d-f57e-449b-950a-757c20fc3a62" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.endswith("my world.", 5, 11)
+
+print(x)
+```
+<img width="1478" height="428" alt="image" src="https://github.com/user-attachments/assets/dd5ba2e5-9e77-49d2-82a3-634c589c748e" />
+<img width="1330" height="246" alt="image" src="https://github.com/user-attachments/assets/07b4a92e-2bf3-40a0-903a-f22c4ac687aa" />
+
+```python
+txt = "Hi, welcome to my castle."
+
+x = txt.endswith(("world.", "castle."))
+
+print(x)
+
+```
+<img width="1476" height="448" alt="image" src="https://github.com/user-attachments/assets/4778e75a-b0ad-4d12-a9c8-b816d0466767" />
