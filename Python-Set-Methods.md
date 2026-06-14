@@ -526,3 +526,55 @@ result = x | y | z
 print(result)
 ```
 <img width="1748" height="480" alt="image" src="https://github.com/user-attachments/assets/69812f68-b31d-4faf-9057-c1af8f99a1ee" />
+
+# Python Set update() Method
+
+<img width="1094" height="446" alt="image" src="https://github.com/user-attachments/assets/43553d9b-3682-43c9-9b7a-0a552919beac" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+x.update(y)
+
+print(x)
+```
+<img width="2086" height="454" alt="image" src="https://github.com/user-attachments/assets/01812662-ecf2-4187-ba23-4176252c5389" />
+<img width="1552" height="322" alt="image" src="https://github.com/user-attachments/assets/c4b9f183-481a-48c3-b320-d56580738bfb" />
+<img width="1604" height="1258" alt="image" src="https://github.com/user-attachments/assets/bf5482d3-4b05-4702-90cb-b65ef36f10df" />
+<img width="698" height="364" alt="image" src="https://github.com/user-attachments/assets/344ff2d8-8033-4e2a-a829-b3033edf840b" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+x |= y
+
+print(x)
+```
+<img width="2124" height="458" alt="image" src="https://github.com/user-attachments/assets/503e6368-ec2a-4894-bc84-cb26c0008cf6" />
+<img width="696" height="196" alt="image" src="https://github.com/user-attachments/assets/8c3c1f9d-d108-430e-aa23-92c3028e3800" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+z = {"cherry", "micra", "bluebird"}
+
+x.update(y, z)
+
+print(x)
+
+```
+<img width="2330" height="588" alt="image" src="https://github.com/user-attachments/assets/fccb6e25-2a26-42c7-9a51-c28495ee55ed" />
+<img width="702" height="214" alt="image" src="https://github.com/user-attachments/assets/86e4319b-5e97-4653-aadd-9a3059bf48be" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+z = {"cherry", "micra", "bluebird"}
+
+x |= y | z
+
+print(x)
+```
+<img width="678" height="244" alt="image" src="https://github.com/user-attachments/assets/ca41e2b7-dfd7-4cad-b7ff-467e71175c35" />
