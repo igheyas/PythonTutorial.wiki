@@ -839,3 +839,90 @@ print(b.isupper())
 print(c.isupper())
 ```
 <img width="1530" height="492" alt="image" src="https://github.com/user-attachments/assets/80097f96-0497-4f3b-85df-ca0e9de73e8d" />
+
+# Python String join() Method
+
+<img width="1182" height="562" alt="image" src="https://github.com/user-attachments/assets/3ed0e555-6287-4f03-a2d0-f0464c9c58e6" />
+
+```python
+myTuple = ("John", "Peter", "Vicky")
+
+x = "#".join(myTuple)
+
+print(x)
+```
+<img width="1588" height="380" alt="image" src="https://github.com/user-attachments/assets/dfb6fd9e-a8c1-4eaa-9bfe-afc088db9339" />
+<img width="1620" height="1080" alt="image" src="https://github.com/user-attachments/assets/d0b9b5ce-cbb0-42fd-b526-a6fd588024c7" />
+<img width="1276" height="226" alt="image" src="https://github.com/user-attachments/assets/b85208e6-51e8-4e3c-87f1-cfefda255e8c" />
+
+```python
+myDict = {"name": "John", "country": "Norway"}
+mySeparator = "TEST"
+
+x = mySeparator.join(myDict)
+
+print(x)
+```
+<img width="1552" height="306" alt="image" src="https://github.com/user-attachments/assets/671d74e4-7c17-46e7-a929-472996168980" />
+<img width="1624" height="186" alt="image" src="https://github.com/user-attachments/assets/39cc0679-906a-4fdd-a5a4-3293982c5531" />
+
+# Python String ljust() Method
+<img width="1328" height="570" alt="image" src="https://github.com/user-attachments/assets/8efdbd53-438d-4711-bee7-3b7d52e5dc8e" />
+
+```python
+txt = "banana"
+
+x = txt.ljust(20)
+
+print(x, "is my favorite fruit.")
+```
+<img width="2046" height="516" alt="image" src="https://github.com/user-attachments/assets/40c45220-685a-41b8-8b44-cc53cfb6d3c5" />
+<img width="1838" height="1180" alt="image" src="https://github.com/user-attachments/assets/dc1111b2-c702-4f54-b894-19029b4b87a0" />
+<img width="734" height="356" alt="image" src="https://github.com/user-attachments/assets/9c111aab-869a-4ec0-a1ba-0ceee85062cd" />
+
+```python
+txt = "banana"
+
+x = txt.ljust(20, "O")
+
+print(x)
+```
+
+<img width="1776" height="418" alt="image" src="https://github.com/user-attachments/assets/088fcd60-338e-4205-95d9-d910ac8297f0" />
+
+# Python String lower() Method
+<img width="1218" height="560" alt="image" src="https://github.com/user-attachments/assets/0303f8c8-90f1-4ffd-bc9c-b2be1093e9fe" />
+
+```python
+txt = "Hello my FRIENDS"
+
+x = txt.lower()
+
+print(x)
+```
+<img width="1640" height="468" alt="image" src="https://github.com/user-attachments/assets/bf5e29d0-bc98-462a-adda-0a9f96fa042f" />
+<img width="1360" height="850" alt="image" src="https://github.com/user-attachments/assets/f10279f5-0436-4598-bb58-2f5a4a93fe91" />
+
+# Python String lstrip() Method
+
+<img width="1292" height="582" alt="image" src="https://github.com/user-attachments/assets/1587072e-d9e6-4fd3-b4e7-ed81b774ee33" />
+
+```python
+txt = "     banana     "
+
+x = txt.lstrip()
+
+print("of all fruits", x, "is my favorite")
+```
+<img width="2004" height="486" alt="image" src="https://github.com/user-attachments/assets/79990888-81c6-4c09-a682-bcb5e2619133" />
+<img width="1882" height="962" alt="image" src="https://github.com/user-attachments/assets/ada0dfb2-0821-4543-bf4d-d3027f7a8f95" />
+<img width="804" height="388" alt="image" src="https://github.com/user-attachments/assets/f6001368-464d-4d8f-9cad-def980e4a200" />
+
+```python
+txt = ",,,,,ssaaww.....banana"
+
+x = txt.lstrip(",.asw")
+
+print(x)
+```
+<img width="1462" height="374" alt="image" src="https://github.com/user-attachments/assets/136d47e5-88ec-4639-ba1e-1a5e4429b43f" />
