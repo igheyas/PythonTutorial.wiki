@@ -388,3 +388,91 @@ z = x.issuperset(y)
 print(z)
 ```
 <img width="1506" height="428" alt="image" src="https://github.com/user-attachments/assets/6295ed86-cea3-4745-be99-a7ddc40b94f6" />
+
+# Python Set pop() Method
+<img width="892" height="456" alt="image" src="https://github.com/user-attachments/assets/4e45ef1a-90f4-4ab3-8f9d-c0a32de62b87" />
+
+```python
+fruits = {"apple", "banana", "cherry"}
+
+fruits.pop()
+
+print(fruits)
+```
+<img width="1650" height="522" alt="image" src="https://github.com/user-attachments/assets/691ee17b-a077-41b6-98c2-1ad778e853dc" />
+
+<img width="1160" height="992" alt="image" src="https://github.com/user-attachments/assets/9c60cebc-7d49-4ce8-b009-01ad5facf225" />
+
+```python
+fruits = {"apple", "banana", "cherry"}
+
+x = fruits.pop()
+
+print(x)
+```
+<img width="1440" height="538" alt="image" src="https://github.com/user-attachments/assets/e75dcfde-e42c-4dbd-abcd-a6a5fcf3d8d5" />
+<img width="882" height="254" alt="image" src="https://github.com/user-attachments/assets/63106131-0e01-4701-9484-65ba7addd5e1" />
+
+# Python Set remove() Method
+<img width="990" height="468" alt="image" src="https://github.com/user-attachments/assets/a8d9c105-da78-4e2b-af33-f027efa06c2a" />
+
+```python
+fruits = {"apple", "banana", "cherry"}
+
+fruits.remove("banana")
+
+print(fruits)
+```
+<img width="1598" height="424" alt="image" src="https://github.com/user-attachments/assets/c632761c-69bd-487a-9f63-d720e491aff8" />
+<img width="1820" height="820" alt="image" src="https://github.com/user-attachments/assets/d0b280f3-16f9-490f-b84b-dbb3fda1fef4" />
+
+# Python Set symmetric_difference() Method
+
+<img width="1482" height="460" alt="image" src="https://github.com/user-attachments/assets/1e89d1b5-5d7b-4e35-98ef-ab2048d015cf" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+z = x.symmetric_difference(y)
+
+print(z)
+```
+<img width="1960" height="572" alt="image" src="https://github.com/user-attachments/assets/7907da12-5707-429e-a1e5-ac4c1f418599" />
+<img width="1696" height="1302" alt="image" src="https://github.com/user-attachments/assets/ef233bdf-067e-4232-a273-16435419cc79" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+z = x ^ y
+
+print(z)
+```
+<img width="1970" height="506" alt="image" src="https://github.com/user-attachments/assets/f989b515-028e-4bd8-a3da-ac07cb57d76a" />
+
+# Python Set symmetric_difference_update() Method
+
+<img width="1668" height="492" alt="image" src="https://github.com/user-attachments/assets/a4c4667a-5a99-4495-a745-1edfafae0759" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+x.symmetric_difference_update(y)
+
+print(x)
+```
+<img width="1940" height="592" alt="image" src="https://github.com/user-attachments/assets/47fc9387-2c69-49a0-ac06-0532363a1040" />
+<img width="1820" height="1092" alt="image" src="https://github.com/user-attachments/assets/edd5107e-83bc-4e71-a648-f28354ac57df" />
+<img width="968" height="196" alt="image" src="https://github.com/user-attachments/assets/e5c81ab4-0c3d-4d2f-994a-a84ed00e6563" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+x ^= y
+
+print(x)
+```
+<img width="1920" height="340" alt="image" src="https://github.com/user-attachments/assets/bacba962-4963-4154-9059-86f5702897e5" />
