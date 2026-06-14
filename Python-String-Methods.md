@@ -712,3 +712,28 @@ print(c.isidentifier())
 print(d.isidentifier())
 ```
 <img width="1440" height="460" alt="image" src="https://github.com/user-attachments/assets/6734a122-bf7d-4f92-97ae-9db0e29efb43" />
+
+# Python String islower() Method
+
+<img width="1322" height="568" alt="image" src="https://github.com/user-attachments/assets/ba5e2522-ba92-4388-b07f-5f939d329c3d" />
+
+```python
+txt = "hello world!"
+
+x = txt.islower()
+
+print(x)
+```
+<img width="1312" height="406" alt="image" src="https://github.com/user-attachments/assets/9d5df2e3-284b-4063-9cc8-ad6606dcad68" />
+<img width="1832" height="1246" alt="image" src="https://github.com/user-attachments/assets/ed9a223a-cbd2-4ec1-b74c-571227b89410" />
+
+```python
+a = "Hello world!"
+b = "hello 123"
+c = "mynameisPeter"
+
+print(a.islower())
+print(b.islower())
+print(c.islower())
+```
+<img width="1466" height="524" alt="image" src="https://github.com/user-attachments/assets/4dca4bfe-b74a-494f-bc34-41ea98a4e618" />
