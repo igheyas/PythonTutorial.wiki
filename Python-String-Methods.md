@@ -926,3 +926,233 @@ x = txt.lstrip(",.asw")
 print(x)
 ```
 <img width="1462" height="374" alt="image" src="https://github.com/user-attachments/assets/136d47e5-88ec-4639-ba1e-1a5e4429b43f" />
+
+# Python String partition() Method
+
+<img width="1376" height="758" alt="image" src="https://github.com/user-attachments/assets/891d7cf3-0373-4a20-a270-2f9b9dfa1e38" />
+
+```python
+txt = "I could eat bananas all day"
+
+x = txt.partition("bananas")
+
+print(x)
+```
+<img width="1956" height="442" alt="image" src="https://github.com/user-attachments/assets/cbd4607c-b1d4-4733-bf01-1a9069f25e26" />
+<img width="1948" height="982" alt="image" src="https://github.com/user-attachments/assets/56b23a17-2752-402e-bbb8-aa0483f00cdb" />
+<img width="1968" height="778" alt="image" src="https://github.com/user-attachments/assets/fee4216a-d689-4054-ad70-4e6f9b089a64" />
+
+```python
+txt = "I could eat bananas all day"
+
+x = txt.partition("apples")
+
+print(x)
+```
+<img width="2156" height="498" alt="image" src="https://github.com/user-attachments/assets/e5418e6f-a498-4c2b-bc68-eae63407feef" />
+
+# Python String replace() Method
+
+<img width="1476" height="550" alt="image" src="https://github.com/user-attachments/assets/09d965f8-0e3c-4783-aa27-3f7fb348f7fc" />
+
+```python
+txt = "I like bananas"
+
+x = txt.replace("bananas", "apples")
+
+print(x)
+```
+<img width="1470" height="412" alt="image" src="https://github.com/user-attachments/assets/ab8d39a7-e8bb-4ce5-a977-e0fbd22140e0" />
+<img width="1640" height="754" alt="image" src="https://github.com/user-attachments/assets/893d1727-3a36-4565-b5a2-6d4cc08c5fa0" />
+<img width="1998" height="956" alt="image" src="https://github.com/user-attachments/assets/034b8bf3-67ec-4a79-933d-cb15e51f0e0f" />
+
+```python
+txt = "one one was a race horse, two two was one too."
+
+x = txt.replace("one", "three")
+
+print(x)
+```
+<img width="2172" height="512" alt="image" src="https://github.com/user-attachments/assets/20215b85-6a46-4eda-9636-e02a68f159b2" />
+<img width="816" height="222" alt="image" src="https://github.com/user-attachments/assets/13df2a1e-688a-4bc9-bbd9-a142cef2d36a" />
+
+```python
+txt = "one one was a race horse, two two was one too."
+
+x = txt.replace("one", "three", 2)
+
+print(x)
+```
+<img width="2160" height="538" alt="image" src="https://github.com/user-attachments/assets/039ee11e-ed80-416a-b5c6-56da65b56052" />
+
+# Python String rfind() Method
+
+<img width="1384" height="552" alt="image" src="https://github.com/user-attachments/assets/e1807362-01e2-476b-8d89-7908661491df" />
+
+```python
+txt = "Mi casa, su casa."
+
+x = txt.rfind("casa")
+
+print(x)
+```
+<img width="1490" height="440" alt="image" src="https://github.com/user-attachments/assets/cb39408a-1c86-4ff2-8906-0670dfd051c3" />
+<img width="1828" height="1198" alt="image" src="https://github.com/user-attachments/assets/e012b746-1a0e-4a78-ac99-014696eac5c9" />
+<img width="962" height="324" alt="image" src="https://github.com/user-attachments/assets/83c32c5f-4438-4830-bb0a-cb14d49c5f27" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.rfind("e")
+
+print(x)
+```
+<img width="1408" height="346" alt="image" src="https://github.com/user-attachments/assets/227b962f-f276-4539-a9ea-5e1d2db20761" />
+<img width="1752" height="226" alt="image" src="https://github.com/user-attachments/assets/98ba88a5-7c97-496c-8ef9-c8b1016d9d83" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.rfind("e", 5, 10)
+
+print(x)
+```
+<img width="1514" height="422" alt="image" src="https://github.com/user-attachments/assets/7a1c63bc-4084-4fc0-8902-23f7e0203e74" />
+<img width="1594" height="246" alt="image" src="https://github.com/user-attachments/assets/da73bb8c-39cd-45e5-a8a9-a4127844e7ea" />
+
+```python
+txt = "Hello, welcome to my world."
+
+print(txt.rfind("q"))
+print(txt.rindex("q"))
+```
+<img width="2296" height="518" alt="image" src="https://github.com/user-attachments/assets/4cf382a2-9451-4272-a8b6-de9967a422c4" />
+
+# Python String rindex() Method
+
+<img width="1458" height="582" alt="image" src="https://github.com/user-attachments/assets/47b8d54c-2d7e-478b-858e-6ae2fccaf57a" />
+
+```python
+txt = "Mi casa, su casa."
+
+x = txt.rindex("casa")
+
+print(x)
+```
+<img width="1434" height="416" alt="image" src="https://github.com/user-attachments/assets/9a63e1ac-52c7-4b79-b7c6-bf24845a6345" />
+<img width="1888" height="1180" alt="image" src="https://github.com/user-attachments/assets/208a54a1-6735-44ac-99e2-19513c97e94f" />
+<img width="1004" height="384" alt="image" src="https://github.com/user-attachments/assets/5dd63caa-895d-4a5b-9a0f-f4802cd63c4d" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.rindex("e")
+
+print(x)
+```
+<img width="1372" height="284" alt="image" src="https://github.com/user-attachments/assets/120019bb-1a64-4cae-9c2a-292cbb7d04b8" />
+<img width="1544" height="226" alt="image" src="https://github.com/user-attachments/assets/346e051c-f187-47f5-b46d-0b2599ee3bae" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.rindex("e", 5, 10)
+
+print(x)
+```
+<img width="2294" height="598" alt="image" src="https://github.com/user-attachments/assets/92c972c8-c61a-42ec-ae54-7e3d1ec2dfbb" />
+
+# Python String rjust() Method
+
+<img width="1382" height="572" alt="image" src="https://github.com/user-attachments/assets/9619b726-16ce-4f5b-8061-d54658ffb16e" />
+
+```python
+txt = "banana"
+
+x = txt.rjust(20)
+
+print(x, "is my favorite fruit.")
+```
+<img width="1998" height="406" alt="image" src="https://github.com/user-attachments/assets/060cc95c-a41c-4555-8106-33758230c96c" />
+<img width="2108" height="1176" alt="image" src="https://github.com/user-attachments/assets/9b5bdd21-b0d6-447a-be41-d58ad21f2b60" />
+<img width="964" height="362" alt="image" src="https://github.com/user-attachments/assets/2705aae8-d34a-4e67-bdb8-21485075261a" />
+
+```python
+txt = "banana"
+
+x = txt.rjust(20, "O")
+
+print(x)
+```
+<img width="1630" height="364" alt="image" src="https://github.com/user-attachments/assets/1079738f-b816-4638-84df-20fd7758ea86" />
+
+# Python String rpartition() Method
+
+<img width="1550" height="782" alt="image" src="https://github.com/user-attachments/assets/2cad678a-e3ed-49ca-b3f7-b5495be7ca0f" />
+
+```python
+txt = "I could eat bananas all day, bananas are my favorite fruit"
+
+x = txt.rpartition("bananas")
+
+print(x)
+```
+<img width="2308" height="498" alt="image" src="https://github.com/user-attachments/assets/9ec77f05-9dba-4643-8d3e-3c09f85d067c" />
+<img width="1968" height="1150" alt="image" src="https://github.com/user-attachments/assets/f0d43d6a-eb53-49a2-b484-b55fc004fa33" />
+<img width="1968" height="416" alt="image" src="https://github.com/user-attachments/assets/9831fc82-ac5e-464f-be7a-c52033796541" />
+
+```python
+txt = "I could eat bananas all day, bananas are my favorite fruit"
+
+x = txt.rpartition("apples")
+
+print(x)
+```
+<img width="2306" height="490" alt="image" src="https://github.com/user-attachments/assets/34867b89-0884-49d8-be50-351e27e47200" />
+
+# Python String rsplit() Method
+<img width="1422" height="530" alt="image" src="https://github.com/user-attachments/assets/ec1a8e29-65f3-45e9-8c0e-4fdc0e612b31" />
+
+```python
+txt = "apple, banana, cherry"
+
+x = txt.rsplit(", ")
+
+print(x)
+```
+<img width="1852" height="372" alt="image" src="https://github.com/user-attachments/assets/972e3676-a61e-456c-a18d-97a6e3778121" />
+<img width="1840" height="836" alt="image" src="https://github.com/user-attachments/assets/102dcc7e-c794-41ec-a4e7-cfa3c4e2e1ff" />
+<img width="1922" height="878" alt="image" src="https://github.com/user-attachments/assets/b3daf082-b428-4de0-91ab-fcf819f90686" />
+
+```python
+txt = "apple, banana, cherry"
+
+# setting the maxsplit parameter to 1, will return a list with 2 elements!
+x = txt.rsplit(", ", 1)
+
+print(x)
+```
+<img width="1786" height="508" alt="image" src="https://github.com/user-attachments/assets/274acb64-45fd-4264-b6a4-65856c00c43b" />
+
+# Python String rstrip() Method
+
+<img width="1392" height="542" alt="image" src="https://github.com/user-attachments/assets/463844d3-e92d-49ea-aa39-a427489d8336" />
+
+```python
+txt = "     banana     "
+
+x = txt.rstrip()
+
+print("of all fruits", x, "is my favorite")
+```
+<img width="2290" height="398" alt="image" src="https://github.com/user-attachments/assets/8b11a0e6-2efe-4a4c-8f8b-c4af37426425" />
+<img width="1948" height="1280" alt="image" src="https://github.com/user-attachments/assets/4d358ef7-e4e8-4502-8130-aedccfb5ea5f" />
+
+```python
+txt = "banana,,,,,ssqqqww....."
+
+x = txt.rstrip(",.qsw")
+
+print(x)
+```
+<img width="1810" height="432" alt="image" src="https://github.com/user-attachments/assets/45d82059-2ed1-4bca-a0c6-65cf7f37bf6c" />
