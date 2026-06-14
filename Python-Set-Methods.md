@@ -476,3 +476,53 @@ x ^= y
 print(x)
 ```
 <img width="1920" height="340" alt="image" src="https://github.com/user-attachments/assets/bacba962-4963-4154-9059-86f5702897e5" />
+
+# Python Set union() Method
+<img width="1146" height="520" alt="image" src="https://github.com/user-attachments/assets/a935d920-01d5-4b37-9b21-afa66e1ed556" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+z = x.union(y)
+
+print(z)
+```
+<img width="1992" height="476" alt="image" src="https://github.com/user-attachments/assets/bae6fa41-e1bb-4da1-a6d3-810c9e35166d" />
+<img width="1514" height="812" alt="image" src="https://github.com/user-attachments/assets/ecde2a06-dd5d-4952-baf9-33be5f578177" />
+<img width="1146" height="998" alt="image" src="https://github.com/user-attachments/assets/a64c5d6b-2890-48cc-abde-ca42d3a0ffe2" />
+<img width="824" height="344" alt="image" src="https://github.com/user-attachments/assets/1728bb60-4224-4c71-a3d2-092977c41818" />
+
+```python
+x = {"apple", "banana", "cherry"}
+y = {"google", "microsoft", "apple"}
+
+z = x | y
+
+print(z)
+```
+<img width="2046" height="486" alt="image" src="https://github.com/user-attachments/assets/5d9aabb8-7e98-4ca2-ab3e-916c6f608775" />
+<img width="686" height="200" alt="image" src="https://github.com/user-attachments/assets/53ec5343-6738-440e-8cca-4aa404e4f49c" />
+
+```python
+x = {"a", "b", "c"}
+y = {"f", "d", "a"}
+z = {"c", "d", "e"}
+
+result = x.union(y, z)
+
+print(result)
+```
+<img width="1994" height="358" alt="image" src="https://github.com/user-attachments/assets/785c06ec-eb5f-4aa7-a0ee-336f87cbc487" />
+<img width="758" height="186" alt="image" src="https://github.com/user-attachments/assets/9d1cd789-ea4f-41a2-bc89-f331d04b0bf5" />
+
+```python
+x = {"a", "b", "c"}
+y = {"c", "d", "e"}
+z = {"f", "g", "c"}
+
+result = x | y | z
+
+print(result)
+```
+<img width="1748" height="480" alt="image" src="https://github.com/user-attachments/assets/69812f68-b31d-4faf-9057-c1af8f99a1ee" />
