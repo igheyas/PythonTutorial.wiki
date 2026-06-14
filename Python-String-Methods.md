@@ -366,4 +366,13 @@ print(txt.format(-3, 7))
 ```
 <img width="2024" height="376" alt="image" src="https://github.com/user-attachments/assets/cc1c2c44-0afb-4fb6-9e0c-8bbe11448ebe" />
 
+```python
+#Use " " (a space) to insert a space before positive numbers and a minus sign before negative numbers:
+
+txt = "The temperature is between {: } and {: } degrees celsius."
+
+print(txt.format(-3, 7))
+
+```
+<img width="2038" height="338" alt="image" src="https://github.com/user-attachments/assets/402336ca-21a2-4774-8e8e-4a95720ad7d7" />
 
