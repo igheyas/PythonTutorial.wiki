@@ -413,3 +413,44 @@ x = getattr(Person, 'page', 'my message')
 print(x)
 ```
 <img width="1378" height="416" alt="image" src="https://github.com/user-attachments/assets/e8c5eba9-fc88-4155-ae10-ac3c444cbb2b" />
+
+# Python globals() Function
+
+<img width="1180" height="774" alt="image" src="https://github.com/user-attachments/assets/23722e43-9fed-447f-a787-6de52fdd49a1" />
+
+```python
+x = globals()
+print(x)
+
+```
+<img width="2414" height="390" alt="image" src="https://github.com/user-attachments/assets/f13bf912-d93e-4025-9e2c-e10e37f0acad" />
+
+<img width="1120" height="1176" alt="image" src="https://github.com/user-attachments/assets/ea9319d8-dfe5-4d07-99ed-4144fce77e32" />
+<img width="1594" height="346" alt="image" src="https://github.com/user-attachments/assets/3ae6c78e-09c1-411e-a424-c13bb0d6e0b7" />
+
+# Python hasattr() Function
+<img width="1070" height="796" alt="image" src="https://github.com/user-attachments/assets/447eaa2d-a4b7-49b5-99b7-247b3c04aa89" />
+
+```python
+class Person:
+  name = "John"
+  age = 36
+  country = "Norway"
+
+x = hasattr(Person, 'age')
+
+print(x)
+
+```
+<img width="1406" height="390" alt="image" src="https://github.com/user-attachments/assets/f5bb165c-92ce-4605-ad07-f75f254245cc" />
+<img width="1754" height="772" alt="image" src="https://github.com/user-attachments/assets/7ada9944-1abb-4f24-98c3-d419cb37c71c" />
+
+# Python hex() Function
+<img width="1224" height="638" alt="image" src="https://github.com/user-attachments/assets/a2686765-bee2-4001-a961-20b0537f814b" />
+
+```python
+x = hex(255)
+print(x)
+```
+<img width="1632" height="310" alt="image" src="https://github.com/user-attachments/assets/930c37ad-0abc-40fd-b6e2-55d59f72770a" />
+<img width="1064" height="734" alt="image" src="https://github.com/user-attachments/assets/dc174b24-7ac2-4bb9-8203-6ecfd7267e21" />
