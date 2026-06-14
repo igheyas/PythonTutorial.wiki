@@ -640,3 +640,81 @@ print(x)
 print(list(x))
 ```
 <img width="1958" height="472" alt="image" src="https://github.com/user-attachments/assets/9220d4bb-e1c1-46a3-ae26-42e48ca3a9b1" />
+
+# Python max() Function
+<img width="1174" height="676" alt="image" src="https://github.com/user-attachments/assets/6813ec0b-e240-4905-a0a5-9a34fa1acf28" />
+
+```python
+x = max(5, 10)
+
+print(x)
+
+```
+<img width="1396" height="202" alt="image" src="https://github.com/user-attachments/assets/7713dfe7-2896-497e-9845-d02563fae789" />
+
+<img width="1678" height="1166" alt="image" src="https://github.com/user-attachments/assets/6b871c2e-0c45-4772-a3b5-7c5d29ea4e95" />
+<img width="1052" height="476" alt="image" src="https://github.com/user-attachments/assets/d38a13ba-dd0e-462f-8b78-404c5f618ffd" />
+<img width="1318" height="186" alt="image" src="https://github.com/user-attachments/assets/5665009d-eb64-4c5c-ac7b-ab152d8976f1" />
+<img width="842" height="394" alt="image" src="https://github.com/user-attachments/assets/96e10819-6001-49e8-ac7a-e64ed627a3e1" />
+<img width="1300" height="216" alt="image" src="https://github.com/user-attachments/assets/df9c20b5-8236-4972-8d57-d31f4ad25968" />
+
+# Python memoryview() Function
+<img width="1266" height="938" alt="image" src="https://github.com/user-attachments/assets/21c55241-36f9-4a2b-8650-cc9cbfa785f5" />
+
+```python
+x = memoryview(b"Hello")
+
+print(x)
+
+#return the Unicode of the first character
+print(x[0])
+
+#return the Unicode of the second character
+print(x[1])
+```
+<img width="1660" height="508" alt="image" src="https://github.com/user-attachments/assets/93498503-a01f-4290-a2f2-ea996153a430" />
+<img width="1720" height="704" alt="image" src="https://github.com/user-attachments/assets/a5d091ac-a523-42ab-b65e-eff9d5e731dd" />
+
+# Python min() Function
+<img width="1072" height="664" alt="image" src="https://github.com/user-attachments/assets/e7d1742c-6378-48a7-8828-57638aece408" />
+
+```python
+x = min(5, 10)
+
+print(x)
+
+```
+<img width="1364" height="254" alt="image" src="https://github.com/user-attachments/assets/4020aa7d-a67d-4f93-8a25-650f2e61f43f" />
+<img width="1758" height="1172" alt="image" src="https://github.com/user-attachments/assets/005cfc33-f774-4ab9-bd2f-c2706ce07e34" />
+<img width="914" height="482" alt="image" src="https://github.com/user-attachments/assets/ad0904e3-09f4-4413-824a-fd3b45cc13be" />
+<img width="1410" height="234" alt="image" src="https://github.com/user-attachments/assets/d2a09063-5ed9-4d43-ac15-668dac31cebb" />
+<img width="930" height="394" alt="image" src="https://github.com/user-attachments/assets/3ae4cfe4-058e-4040-a42a-5d83c237f651" />
+<img width="1330" height="276" alt="image" src="https://github.com/user-attachments/assets/a411eb97-70d4-439b-8c3f-85fd1fdd449e" />
+
+# Python next() Function
+<img width="1198" height="448" alt="image" src="https://github.com/user-attachments/assets/f3b5c618-fcac-4f0b-a73c-1c9a7dcd0703" />
+
+```python
+mylist = iter(["apple", "banana", "cherry"])
+x = next(mylist)
+print(x)
+x = next(mylist)
+print(x)
+x = next(mylist)
+print(x)
+```
+<img width="1408" height="412" alt="image" src="https://github.com/user-attachments/assets/e2b043ae-884f-4f7a-be82-72c53f6b7f74" />
+<img width="1502" height="1156" alt="image" src="https://github.com/user-attachments/assets/b1dd8414-7c1a-4bd5-8b30-b1830c563815" />
+
+```python
+mylist = iter(["apple", "banana", "cherry"])
+x = next(mylist, "orange")
+print(x)
+x = next(mylist, "orange")
+print(x)
+x = next(mylist, "orange")
+print(x)
+x = next(mylist, "orange")
+print(x)
+```
+<img width="1536" height="446" alt="image" src="https://github.com/user-attachments/assets/5eb7e51c-c25b-4236-81a1-3b23ad63ff2e" />
