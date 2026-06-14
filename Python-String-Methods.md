@@ -525,3 +525,48 @@ print(txt.format_map(myvar))
 <img width="1872" height="372" alt="image" src="https://github.com/user-attachments/assets/c5da5614-9598-4da1-bc8b-664920a9e379" />
 
 <img width="1798" height="742" alt="image" src="https://github.com/user-attachments/assets/c4b782fb-7aca-41db-840b-ed18cabbf627" />
+
+# Python String index() Method
+<img width="1208" height="560" alt="image" src="https://github.com/user-attachments/assets/fcc28875-0f3f-4edc-80eb-f82bf7361f2b" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.index("welcome")
+
+print(x)
+```
+<img width="1430" height="424" alt="image" src="https://github.com/user-attachments/assets/e6d45fe1-5360-4a51-8257-271b4fcd7c86" />
+
+<img width="1960" height="1230" alt="image" src="https://github.com/user-attachments/assets/9cdbaf83-af2d-450a-93e5-af7f8affad9b" />
+<img width="1090" height="400" alt="image" src="https://github.com/user-attachments/assets/f670fa8d-eb9f-4311-8ad8-ca016208e4b3" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.index("e")
+
+print(x)
+```
+<img width="1710" height="542" alt="image" src="https://github.com/user-attachments/assets/478b3a2c-b1b5-4f7a-be41-0ed3934ce172" />
+
+<img width="1626" height="234" alt="image" src="https://github.com/user-attachments/assets/d5948d0c-5e5a-413d-941c-f8a54e9b2544" />
+
+```python
+txt = "Hello, welcome to my world."
+
+x = txt.index("e", 5, 10)
+
+print(x)
+```
+<img width="1536" height="462" alt="image" src="https://github.com/user-attachments/assets/bf9b4fe7-ebf3-4b4d-993c-5e70718f5ec1" />
+
+<img width="1776" height="218" alt="image" src="https://github.com/user-attachments/assets/2d86429c-ecad-433b-a681-313610487598" />
+
+```python
+txt = "Hello, welcome to my world."
+
+print(txt.find("q"))
+print(txt.index("q"))
+```
+<img width="2286" height="524" alt="image" src="https://github.com/user-attachments/assets/85a85362-625a-46f1-b4c0-c7c8f411201e" />
