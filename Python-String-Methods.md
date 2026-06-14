@@ -570,3 +570,145 @@ print(txt.find("q"))
 print(txt.index("q"))
 ```
 <img width="2286" height="524" alt="image" src="https://github.com/user-attachments/assets/85a85362-625a-46f1-b4c0-c7c8f411201e" />
+
+# Python String isalnum() Method
+<img width="1392" height="568" alt="image" src="https://github.com/user-attachments/assets/49378566-5ec4-4b23-a6cd-d31970cfc094" />
+
+```python
+txt = "Company12"
+
+x = txt.isalnum()
+
+print(x)
+```
+<img width="1314" height="444" alt="image" src="https://github.com/user-attachments/assets/cc00d84d-f511-4e0b-a25f-4d238137b4a5" />
+
+<img width="1934" height="1208" alt="image" src="https://github.com/user-attachments/assets/dd19b919-8c2e-4949-8b90-5734b7d7a206" />
+
+```python
+txt = "Company 12"
+
+x = txt.isalnum()
+
+print(x)
+```
+<img width="1388" height="336" alt="image" src="https://github.com/user-attachments/assets/88b35564-4117-4d1d-87d6-1ca079cd1b7a" />
+
+# Python String isalpha() Method
+<img width="1358" height="560" alt="image" src="https://github.com/user-attachments/assets/63fd9634-35b9-44fe-864f-6a27685eadf8" />
+
+```python
+txt = "CompanyX"
+
+x = txt.isalpha()
+
+print(x)
+```
+<img width="1458" height="394" alt="image" src="https://github.com/user-attachments/assets/5a321e1e-fcbf-4b21-9123-2c85607c9a92" />
+<img width="1896" height="1236" alt="image" src="https://github.com/user-attachments/assets/dd8ba898-2cd0-4ced-bb8b-222d2cea6130" />
+
+```python
+txt = "Company10"
+
+x = txt.isalpha()
+
+print(x)
+```
+<img width="1398" height="534" alt="image" src="https://github.com/user-attachments/assets/dff48595-32fe-43b5-ba2a-d3d0fbc15262" />
+
+# Python String isascii() Method
+<img width="1304" height="566" alt="image" src="https://github.com/user-attachments/assets/6b9c68a3-4815-4dda-9944-8ef8449e0ae0" />
+
+```python
+txt = "Company123"
+
+x = txt.isascii()
+
+print(x)
+```
+<img width="1470" height="624" alt="image" src="https://github.com/user-attachments/assets/2eac3d68-8317-4537-ba7a-af4c93780a3c" />
+<img width="1440" height="828" alt="image" src="https://github.com/user-attachments/assets/05ae5316-84e1-49c8-b9ca-84af509a16b0" />
+
+# Python String isdecimal() Method
+<img width="1418" height="564" alt="image" src="https://github.com/user-attachments/assets/d7277a97-5beb-4e12-a452-3b08781c7b2f" />
+
+```python
+txt = "1234"
+
+x = txt.isdecimal()
+
+print(x)
+```
+<img width="1522" height="476" alt="image" src="https://github.com/user-attachments/assets/5a99e678-b5e2-4742-86e9-dc00afcd2b41" />
+
+<img width="1538" height="1240" alt="image" src="https://github.com/user-attachments/assets/749bc2c5-4573-496a-9579-9d14c3135c74" />
+
+```python
+a = "\u0030" #unicode for 0
+b = "\u0047" #unicode for G
+
+print(a.isdecimal())
+print(b.isdecimal())
+```
+<img width="1392" height="356" alt="image" src="https://github.com/user-attachments/assets/31b58962-586a-41a9-85d8-e43a2ca5150c" />
+
+# Explanation of the above code: start
+<img width="1754" height="594" alt="image" src="https://github.com/user-attachments/assets/65848313-f6c8-4766-b293-786c742754ac" />
+<img width="1510" height="890" alt="image" src="https://github.com/user-attachments/assets/12696d8a-40e2-47bb-ac5c-652caf2ec0ce" />
+<img width="1646" height="816" alt="image" src="https://github.com/user-attachments/assets/5f61e593-ff47-421d-8cf0-367363d6c8b4" />
+<img width="1320" height="808" alt="image" src="https://github.com/user-attachments/assets/9bc2bb35-8085-49c6-bf9a-170e4b62071b" />
+<img width="1178" height="1014" alt="image" src="https://github.com/user-attachments/assets/5c4a8b08-cd51-40ad-aa27-a5deab013be3" />
+<img width="1396" height="706" alt="image" src="https://github.com/user-attachments/assets/b6644821-72fe-4822-9214-b41366de3d06" />
+<img width="1676" height="1150" alt="image" src="https://github.com/user-attachments/assets/ccad109a-afa9-44ed-96d9-69fe8ba5e022" />
+
+# Explanation of the above code: end
+
+# Python String isdigit() Method
+<img width="1264" height="568" alt="image" src="https://github.com/user-attachments/assets/bfabfef2-f7ba-4d69-9213-d40c8bae645c" />
+
+```python
+txt = "50800"
+
+x = txt.isdigit()
+
+print(x)
+```
+<img width="1334" height="364" alt="image" src="https://github.com/user-attachments/assets/198d2f6c-4efe-4054-81f4-89504b415294" />
+
+<img width="1756" height="1248" alt="image" src="https://github.com/user-attachments/assets/2d2169b4-7b94-48d7-814c-b4557a1f0901" />
+
+```python
+a = "\u0030" #unicode for 0
+b = "\u00B2" #unicode for ²
+
+print(a.isdigit())
+print(b.isdigit())
+```
+<img width="1452" height="348" alt="image" src="https://github.com/user-attachments/assets/85139e24-a4f6-42d1-bd96-a0b3ea9cf163" />
+
+# Python String isidentifier() Method
+
+<img width="1424" height="562" alt="image" src="https://github.com/user-attachments/assets/fee6118d-36d5-44cf-8650-e91cd5646eee" />
+
+```python
+txt = "Demo"
+
+x = txt.isidentifier()
+
+print(x)
+```
+<img width="1674" height="484" alt="image" src="https://github.com/user-attachments/assets/1d1ba916-96f9-406a-bc2b-a770650c2894" />
+<img width="1964" height="1260" alt="image" src="https://github.com/user-attachments/assets/763310c2-4b33-4fa6-ac12-a13ab8838a71" />
+
+```python
+a = "MyFolder"
+b = "Demo002"
+c = "2bring"
+d = "my demo"
+
+print(a.isidentifier())
+print(b.isidentifier())
+print(c.isidentifier())
+print(d.isidentifier())
+```
+<img width="1440" height="460" alt="image" src="https://github.com/user-attachments/assets/6734a122-bf7d-4f92-97ae-9db0e29efb43" />
