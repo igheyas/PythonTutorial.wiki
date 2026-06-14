@@ -718,3 +718,38 @@ x = next(mylist, "orange")
 print(x)
 ```
 <img width="1536" height="446" alt="image" src="https://github.com/user-attachments/assets/5eb7e51c-c25b-4236-81a1-3b23ad63ff2e" />
+
+# Python object() Function
+
+<img width="1028" height="662" alt="image" src="https://github.com/user-attachments/assets/3a0b2122-445e-4c30-900c-ee70b22b4446" />
+
+```python
+x = object()
+
+print(dir(x))
+```
+<img width="2402" height="588" alt="image" src="https://github.com/user-attachments/assets/5f92172e-2385-43e1-9117-9b04659ea785" />
+<img width="1440" height="778" alt="image" src="https://github.com/user-attachments/assets/7fc7914d-c699-46b2-9153-15ab9cab9452" />
+
+# Python oct() Function
+<img width="1012" height="688" alt="image" src="https://github.com/user-attachments/assets/30629c29-218e-4bb0-b479-3b6a6369f685" />
+
+```python
+x = oct(12)
+
+print(x)
+```
+<img width="1366" height="310" alt="image" src="https://github.com/user-attachments/assets/f1a138cd-f79b-43bd-ad46-c9251828d819" />
+<img width="1408" height="822" alt="image" src="https://github.com/user-attachments/assets/d6139980-8f31-4eb2-987d-26cc6b91d911" />
+
+# Python open() Function
+<img width="960" height="686" alt="image" src="https://github.com/user-attachments/assets/55f1ce45-43c0-4587-be91-8ea443659e42" />
+
+```python
+f = open("demofile.txt", "r")
+
+print(f.read())
+```
+<img width="1816" height="432" alt="image" src="https://github.com/user-attachments/assets/3b8992c0-41bc-4c23-bd4a-0dcc92260518" />
+<img width="1732" height="1174" alt="image" src="https://github.com/user-attachments/assets/69afe236-d09c-458d-a4ab-32cb58c52d94" />
+<img width="1278" height="350" alt="image" src="https://github.com/user-attachments/assets/2928d9ca-aa36-4f6e-9449-6118874db5dd" />
