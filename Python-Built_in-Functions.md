@@ -824,3 +824,32 @@ for n in x:
   print(n
 ```
 <img width="1454" height="496" alt="image" src="https://github.com/user-attachments/assets/a3082d00-942c-4f47-a60a-bc32432aed8a" />
+
+# Python reversed() Function
+<img width="1234" height="736" alt="image" src="https://github.com/user-attachments/assets/496b9724-b7ba-4851-a46a-b056a286936f" />
+
+```python
+alph = ["a", "b", "c", "d"]
+
+ralph = reversed(alph)
+
+for x in ralph:
+  print(x)
+
+```
+<img width="1512" height="424" alt="image" src="https://github.com/user-attachments/assets/d9015568-da28-49aa-a622-bd34d4ceae26" />
+<img width="1322" height="708" alt="image" src="https://github.com/user-attachments/assets/46eb8033-b71e-4575-bda5-049eb4d5cf59" />
+
+# Python round() Function
+
+<img width="870" height="740" alt="image" src="https://github.com/user-attachments/assets/4a204c0f-236a-4c7a-9c0c-662119d4217a" />
+
+```python
+x = round(5.76543, 2)
+print(x)
+
+```
+<img width="1340" height="250" alt="image" src="https://github.com/user-attachments/assets/c553fe05-206a-43f2-9527-856ddac5e941" />
+<img width="1862" height="1174" alt="image" src="https://github.com/user-attachments/assets/3cfade81-f6c9-4450-8be8-c99f0fb28426" />
+<img width="718" height="550" alt="image" src="https://github.com/user-attachments/assets/c10dd9eb-9a33-417e-a096-385304c6c144" />
+<img width="1294" height="336" alt="image" src="https://github.com/user-attachments/assets/80f336ac-fdcc-4df7-bff1-965d034d450c" />
