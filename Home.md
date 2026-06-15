@@ -151,6 +151,8 @@
 
 [Python Tuple](https://github.com/igheyas/PythonTutorial/wiki/Tuples)
 
+[Python Arrays](https://github.com/igheyas/PythonTutorial/wiki/Python-Arrays)
+
 [Python List-New](https://github.com/igheyas/PythonTutorial/wiki/List)
 
 2. [python List](https://github.com/igheyas/PythonTutorial/wiki/python-List)
