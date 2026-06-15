@@ -104,3 +104,55 @@ a.append(b)
 print(a)
 ```
 <img width="2268" height="502" alt="image" src="https://github.com/user-attachments/assets/a3a55e1c-3b4b-432f-8561-bf157d0b3f1d" />
+
+# Python List clear() Method
+<img width="1396" height="880" alt="image" src="https://github.com/user-attachments/assets/fbac5ee1-187e-4a6a-a3f9-3bd90f9999d1" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+
+fruits.clear()
+
+print(fruits)
+```
+<img width="1614" height="440" alt="image" src="https://github.com/user-attachments/assets/a6d333d9-8286-46db-bc8e-8782ade76f1b" />
+<img width="1448" height="790" alt="image" src="https://github.com/user-attachments/assets/81f7aeea-ea32-4993-90c1-861dca1982ab" />
+
+# Python List copy() Method
+<img width="1234" height="854" alt="image" src="https://github.com/user-attachments/assets/5c8d7e4d-ad01-4f8d-8b05-302ca1ce95ae" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+
+x = fruits.copy()
+
+print(x)
+
+```
+<img width="1802" height="370" alt="image" src="https://github.com/user-attachments/assets/6558f3eb-2ef7-4cd1-b0cb-388b4587ae8b" />
+<img width="1254" height="1110" alt="image" src="https://github.com/user-attachments/assets/1e5cad07-ee57-4e6d-875a-ca6d0a272027" />
+
+# Python List count() Method
+
+<img width="1338" height="874" alt="image" src="https://github.com/user-attachments/assets/6c1473b6-d3d3-4917-a5b6-e5a6cca2a45f" />
+
+```python
+fruits = ["apple", "banana", "cherry"]
+
+x = fruits.count("cherry")
+
+print(x)
+```
+<img width="1532" height="384" alt="image" src="https://github.com/user-attachments/assets/24666036-b5f8-4fde-9f07-e8d1e1065ca4" />
+
+<img width="2022" height="1238" alt="image" src="https://github.com/user-attachments/assets/64e6865d-e2df-405d-bd46-c417c4e7a800" />
+<img width="1350" height="630" alt="image" src="https://github.com/user-attachments/assets/69bb6463-8323-4976-a3d4-1ca9277a622e" />
+
+```python
+points = [1, 4, 2, 9, 7, 8, 9, 3, 1]
+
+x = points.count(9)
+
+print(x)
+```
+<img width="1398" height="410" alt="image" src="https://github.com/user-attachments/assets/2e0f74ea-4f4c-4a4d-9de8-a2f8a82891b1" />
