@@ -1034,3 +1034,81 @@ x.printmessage()
 ```
 <img width="1528" height="598" alt="image" src="https://github.com/user-attachments/assets/adfe0f74-70d8-4609-974f-9c124fe1fca2" />
 <img width="1380" height="684" alt="image" src="https://github.com/user-attachments/assets/5936ebef-7f15-44f6-afa6-c49c45e370a3" />
+
+# Python tuple() Function
+<img width="990" height="678" alt="image" src="https://github.com/user-attachments/assets/18aae85e-5ca9-43a9-b2d4-8d47cce386c3" />
+
+```python
+x = tuple(("apple", "banana", "cherry"))
+
+print(x)
+
+```
+<img width="1788" height="424" alt="image" src="https://github.com/user-attachments/assets/d09fdaae-35f4-4e96-8e68-062d19e3ad08" />
+<img width="1384" height="976" alt="image" src="https://github.com/user-attachments/assets/06627ba6-9eb7-47a1-adea-f026ef8ec534" />
+<img width="628" height="410" alt="image" src="https://github.com/user-attachments/assets/4d3acb32-009d-4413-b0b6-5d676118f42f" />
+
+# Python type() Function
+<img width="816" height="494" alt="image" src="https://github.com/user-attachments/assets/92fb842b-820d-4554-8ed9-885563c96841" />
+
+```python
+a = ('apple', 'banana', 'cherry')
+b = "Hello World"
+c = 33
+
+x = type(a)
+y = type(b)
+z = type(c)
+
+print(x)
+print(y)
+print(z)
+```
+<img width="1484" height="552" alt="image" src="https://github.com/user-attachments/assets/ef01da49-bbed-4e52-b0aa-a20a31a54846" />
+<img width="1794" height="1068" alt="image" src="https://github.com/user-attachments/assets/7b9c3845-fa7e-4c37-8122-db6e46012d81" />
+
+# Python vars() Function
+<img width="894" height="804" alt="image" src="https://github.com/user-attachments/assets/8d94bae3-dd0e-4092-96ce-cfb1adfd019e" />
+
+```python
+class Person:
+  name = "John"
+  age = 36
+  country = "norway"
+
+x = vars(Person)
+
+print(x)
+```
+<img width="2408" height="606" alt="image" src="https://github.com/user-attachments/assets/1e568865-2a72-4d94-97da-2399a150b69c" />
+<img width="1648" height="984" alt="image" src="https://github.com/user-attachments/assets/3d373478-bdc8-4e39-a003-1fa40b423894" />
+
+# Python zip() Function
+<img width="908" height="746" alt="image" src="https://github.com/user-attachments/assets/898264d7-0c0c-42ec-9c5c-450b8615f3e9" />
+
+```python
+a = ("John", "Charles", "Mike")
+b = ("Jenny", "Christy", "Monica")
+
+x = zip(a, b)
+
+#use the tuple() function to display a readable version of the result:
+
+print(tuple(x))
+
+```
+<img width="2296" height="424" alt="image" src="https://github.com/user-attachments/assets/4d1852ea-30a5-45bf-98d7-b7ca444e4fa6" />
+<img width="1948" height="1188" alt="image" src="https://github.com/user-attachments/assets/531f0a90-493a-433b-8f29-97979bcea9e9" />
+
+```python
+a = ("John", "Charles", "Mike")
+b = ("Jenny", "Christy", "Monica", "Vicky")
+
+x = zip(a, b)
+
+#use the tuple() function to display a readable version of the result:
+
+print(tuple(x))
+
+```
+<img width="2216" height="434" alt="image" src="https://github.com/user-attachments/assets/51113dde-97ea-4178-8379-c5cf56ed9c34" />
