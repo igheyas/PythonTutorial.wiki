@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Object-Oriented-Programming)
+
 # super() in deeper inheritance chains
 <img width="1940" height="1222" alt="image" src="https://github.com/user-attachments/assets/5da4889f-f703-40fa-be14-5ceb8a4a45b2" />
 <img width="1432" height="632" alt="image" src="https://github.com/user-attachments/assets/7496493f-b845-46f0-8e13-5deec8aa808e" />
