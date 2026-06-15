@@ -1,5 +1,7 @@
 Source: https://www.w3schools.com/python/python_polymorphism.asp
 
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Object-Oriented-Programming)
+
 <img width="1994" height="504" alt="image" src="https://github.com/user-attachments/assets/a5e292bf-35cc-49a6-811e-3bc7fb38eaed" />
 <img width="1446" height="556" alt="image" src="https://github.com/user-attachments/assets/bd57e31b-248a-4453-a43e-cc738d4e9584" />
 
