@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Object-Oriented-Programming)
+
 # override methods in single inheritance AND multiple inheritance
 <img width="1632" height="1006" alt="image" src="https://github.com/user-attachments/assets/7962f561-8ffb-46b5-8dbf-9975013bf34c" />
 <img width="1616" height="802" alt="image" src="https://github.com/user-attachments/assets/0fcd6165-abe0-46b9-a5c7-e0760c5f98ad" />
