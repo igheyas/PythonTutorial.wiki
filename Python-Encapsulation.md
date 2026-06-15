@@ -1,5 +1,7 @@
 Source: https://www.w3schools.com/python/python_encapsulation.asp
 
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Object-Oriented-Programming)
+
 <img width="1958" height="804" alt="image" src="https://github.com/user-attachments/assets/0c0677c1-cfe7-4f4b-a505-d41f54154dc6" />
 <img width="1368" height="466" alt="image" src="https://github.com/user-attachments/assets/b3311a31-d4e4-40ea-8f49-1aa7ac8a6f56" />
 
