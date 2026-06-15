@@ -886,3 +886,151 @@ print(x)
 ```
 <img width="1438" height="472" alt="image" src="https://github.com/user-attachments/assets/b2849cb0-e899-4057-ba31-66ccf7cf0561" />
 <img width="1354" height="1118" alt="image" src="https://github.com/user-attachments/assets/c2411176-8b21-46b1-943b-ad127d97b055" />
+
+# Python slice() Function
+
+<img width="1310" height="728" alt="image" src="https://github.com/user-attachments/assets/3f38b0db-ad9b-4d6f-af2b-8e1b471c0b92" />
+
+```python
+a = ("a", "b", "c", "d", "e", "f", "g", "h")
+
+x = slice(2)
+
+print(a[x])
+
+```
+<img width="1424" height="506" alt="image" src="https://github.com/user-attachments/assets/99a5a391-c70c-4e20-83bf-f0eebab2dcca" />
+<img width="1868" height="1240" alt="image" src="https://github.com/user-attachments/assets/99fd9a79-8f46-4967-961f-ede6c7dd725d" />
+
+```python
+a = ("a", "b", "c", "d", "e", "f", "g", "h")
+x = slice(3, 5)
+print(a[x]
+```
+<img width="1502" height="420" alt="image" src="https://github.com/user-attachments/assets/bfb78a1b-46ab-4089-9311-cd7e327a4a7c" />
+<img width="1166" height="196" alt="image" src="https://github.com/user-attachments/assets/7f87cb39-be70-4742-b44f-2cd84d113116" />
+
+```python
+a = ("a", "b", "c", "d", "e", "f", "g", "h")
+x = slice(0, 8, 3)
+print(a[x])
+```
+<img width="1732" height="372" alt="image" src="https://github.com/user-attachments/assets/2ce4dafe-82f9-44bd-bac9-3215be35f3bf" />
+
+# Python sorted() Function
+<img width="1028" height="740" alt="image" src="https://github.com/user-attachments/assets/e1af70ce-1035-4a45-9d89-db70404f2bf9" />
+
+```python
+a = ("b", "g", "a", "d", "f", "c", "h", "e")
+x = sorted(a)
+print(x)
+```
+<img width="1898" height="372" alt="image" src="https://github.com/user-attachments/assets/4939fcaf-cd39-4f6b-954c-05d7af8358e5" />
+<img width="1806" height="1104" alt="image" src="https://github.com/user-attachments/assets/39c605e2-a611-4276-8d43-0ae7e0613fa9" />
+<img width="908" height="312" alt="image" src="https://github.com/user-attachments/assets/8a74f883-42fd-4336-bf90-88f55b542c0b" />
+
+```python
+a = (1, 11, 2)
+x = sorted(a)
+print(x)
+```
+<img width="1522" height="498" alt="image" src="https://github.com/user-attachments/assets/eab48557-d5df-4c3b-9254-52146ac065b4" />
+
+<img width="568" height="186" alt="image" src="https://github.com/user-attachments/assets/1f1582c6-feef-470f-b997-c9e731e1c520" />
+
+```python
+a = ("h", "b", "a", "c", "f", "d", "e", "g")
+x = sorted(a)
+print(x)
+```
+<img width="1874" height="438" alt="image" src="https://github.com/user-attachments/assets/ace1cfe2-e915-4d0f-a21e-c4b758bf6347" />
+<img width="680" height="190" alt="image" src="https://github.com/user-attachments/assets/3912eb14-814f-4503-b0fa-97bccbe689a4" />
+
+```python
+a = ("h", "b", "a", "c", "f", "d", "e", "g")
+x = sorted(a, reverse=True)
+print(x)
+```
+<img width="1848" height="420" alt="image" src="https://github.com/user-attachments/assets/a21a7315-8332-45cc-bcad-bf9ee156318a" />
+
+<img width="884" height="236" alt="image" src="https://github.com/user-attachments/assets/bc1d4cf5-651f-4737-8cda-8945087c6f3a" />
+
+```python
+a = ("Jenifer", "Sally", "Jane")
+x = sorted(a, key=len)
+print(x)
+```
+<img width="1672" height="418" alt="image" src="https://github.com/user-attachments/assets/89495765-2610-4c3b-8b1a-1522d2c0aa0b" />
+<img width="836" height="238" alt="image" src="https://github.com/user-attachments/assets/aeaf711d-0ef7-4815-8106-141400f52f02" />
+
+```python
+def myfunc(n):
+  return abs(10-n)
+
+a = (5, 3, 1, 11, 2, 12, 17)
+x = sorted(a, key=myfunc)
+print(x)
+```
+<img width="1616" height="458" alt="image" src="https://github.com/user-attachments/assets/bf9dc7fb-a656-4091-8784-71830d69aac1" />
+
+# Python str() Function
+<img width="1076" height="662" alt="image" src="https://github.com/user-attachments/assets/9276e786-c030-417f-8b96-a171db70dd27" />
+
+```python
+x = str(3.5)
+
+print(x)
+
+```
+<img width="1528" height="452" alt="image" src="https://github.com/user-attachments/assets/e28b2952-38bb-40a2-8fb2-f9cdce280536" />
+<img width="1442" height="1150" alt="image" src="https://github.com/user-attachments/assets/51a1aebf-4758-4d19-84dd-139ebb712805" />
+
+```python
+x = int("12")
+
+print(x)
+
+```
+<img width="1512" height="456" alt="image" src="https://github.com/user-attachments/assets/75c731cd-8399-4760-87c3-f97c532563a5" />
+
+# Python sum() Function
+<img width="894" height="652" alt="image" src="https://github.com/user-attachments/assets/47e4e67d-e9b2-4df0-a059-e5da9b1a4887" />
+
+```python
+a = (1, 2, 3, 4, 5)
+x = sum(a)
+print(x)
+
+```
+<img width="1416" height="372" alt="image" src="https://github.com/user-attachments/assets/e399a41e-09b3-44d8-abef-4df507f6d3dc" />
+
+<img width="1248" height="1102" alt="image" src="https://github.com/user-attachments/assets/550c2251-3f31-4cff-82d0-e2496fd08dec" />
+
+```python
+a = (1, 2, 3, 4, 5)
+x = sum(a, 7)
+print(x)
+```
+<img width="1402" height="474" alt="image" src="https://github.com/user-attachments/assets/1a539671-7a82-469a-8e1a-be5938f223df" />
+
+# Python super() Function
+<img width="1220" height="462" alt="image" src="https://github.com/user-attachments/assets/7092ec57-09da-49eb-aa6c-c2c1b9c33007" />
+
+```python
+class Parent:
+  def __init__(self, txt):
+    self.message = txt
+
+  def printmessage(self):
+    print(self.message)
+
+class Child(Parent):
+  def __init__(self, txt):
+    super().__init__(txt)
+
+x = Child("Hello, and welcome!")
+
+x.printmessage()
+```
+<img width="1528" height="598" alt="image" src="https://github.com/user-attachments/assets/adfe0f74-70d8-4609-974f-9c124fe1fca2" />
+<img width="1380" height="684" alt="image" src="https://github.com/user-attachments/assets/5936ebef-7f15-44f6-afa6-c49c45e370a3" />
