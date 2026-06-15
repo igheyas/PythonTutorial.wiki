@@ -147,11 +147,13 @@
 [Python Data]
 [Python Reference](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
 
+[Python Arrays](https://github.com/igheyas/PythonTutorial/wiki/Python-Arrays)
+
+
 1. [Tuple](https://github.com/igheyas/PythonTutorial/wiki/Tuple%E2%80%90New)
 
 [Python Tuple](https://github.com/igheyas/PythonTutorial/wiki/Tuples)
 
-[Python Arrays](https://github.com/igheyas/PythonTutorial/wiki/Python-Arrays)
 
 [Python List-New](https://github.com/igheyas/PythonTutorial/wiki/List)
 
