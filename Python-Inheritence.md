@@ -1,4 +1,7 @@
 Source:https://www.w3schools.com/python/python_inheritance.asp
+
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Object-Oriented-Programming)
+
 <img width="1556" height="760" alt="image" src="https://github.com/user-attachments/assets/28378984-74c3-4ece-af37-df27bfa0aca5" />
 <img width="1608" height="194" alt="image" src="https://github.com/user-attachments/assets/0d00d200-78b0-40e5-b38c-f049ba469c0d" />
 
