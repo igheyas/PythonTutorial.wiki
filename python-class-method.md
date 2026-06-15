@@ -1,5 +1,7 @@
 Source: https://www.w3schools.com/python/python_class_methods.asp
 
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Object-Oriented-Programming)
+
 <img width="1462" height="636" alt="image" src="https://github.com/user-attachments/assets/11de2111-4685-4013-b601-696dedaddfd2" />
 
 ```python
