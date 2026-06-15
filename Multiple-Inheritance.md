@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Object-Oriented-Programming)
+
 <img width="1738" height="1054" alt="image" src="https://github.com/user-attachments/assets/ea9276d4-8524-4dc1-aec1-2ef16e6d058b" />
 <img width="1348" height="584" alt="image" src="https://github.com/user-attachments/assets/8c2439c0-2b35-4e0b-9fe4-4b893004f1ff" />
 <img width="1012" height="426" alt="image" src="https://github.com/user-attachments/assets/7c1a3ade-2621-41b2-a1e4-42c176debb91" />
