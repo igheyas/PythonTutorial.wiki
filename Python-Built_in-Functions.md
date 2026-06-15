@@ -1,5 +1,11 @@
 Source: https://www.w3schools.com/python/python_ref_functions.asp
 
+<img width="1524" height="1274" alt="image" src="https://github.com/user-attachments/assets/7b741a62-3619-4c59-bf78-0c5ffbee5cb7" />
+<img width="1510" height="1306" alt="image" src="https://github.com/user-attachments/assets/67a6d45f-b4ff-49cc-87a1-9df1555e0991" />
+<img width="1722" height="1254" alt="image" src="https://github.com/user-attachments/assets/fef82cf4-ac91-48d4-80d1-9985b6b3f5be" />
+
+<img width="1510" height="1150" alt="image" src="https://github.com/user-attachments/assets/c5992736-ac55-45ba-8df1-b6c32ccf2b81" />
+
 # Python abs() Function
 <img width="1226" height="506" alt="image" src="https://github.com/user-attachments/assets/c2fbcb19-00d0-4636-9f53-4c79dad11b19" />
 
