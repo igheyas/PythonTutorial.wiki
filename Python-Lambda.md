@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-Function)
+
 Source: https://www.w3schools.com/python/python_lambda.asp
 <img width="1282" height="1136" alt="image" src="https://github.com/user-attachments/assets/e6753309-c8d9-4302-a0bd-c05123ba07f6" />
 
