@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-Function)
+
 Source: https://www.w3schools.com/python/python_recursion.asp
 <img width="1996" height="1000" alt="image" src="https://github.com/user-attachments/assets/2deea7ff-5482-446c-8ab2-8c8bedc8cc36" />
 
