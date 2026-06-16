@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-Function)
+
 Source: https://www.w3schools.com/python/python_generators.asp
 <img width="1842" height="558" alt="image" src="https://github.com/user-attachments/assets/a015fa8e-5a54-45ab-a485-078ca362d2e6" />
 
