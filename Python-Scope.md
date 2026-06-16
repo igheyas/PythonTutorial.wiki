@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-Function)
+
 Source:https://www.w3schools.com/python/python_scope.asp
 <img width="1846" height="1018" alt="image" src="https://github.com/user-attachments/assets/a7118c61-df32-4db9-966e-3c708e7a8359" />
 
