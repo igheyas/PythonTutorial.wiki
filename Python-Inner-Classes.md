@@ -87,3 +87,19 @@ computer.ram.store()
 <img width="1112" height="614" alt="image" src="https://github.com/user-attachments/assets/f8a07913-dbb7-43a4-a0be-46f7fd751cbc" />
 <img width="1168" height="644" alt="image" src="https://github.com/user-attachments/assets/4193b178-8e3e-4785-83b1-5d125c0ccc5c" />
 
+# Learning Inner classes: CP: start
+<img width="1718" height="1022" alt="image" src="https://github.com/user-attachments/assets/cde2606e-ec79-407b-8b46-573de6f25766" />
+<img width="1502" height="780" alt="image" src="https://github.com/user-attachments/assets/380b26af-af01-4d10-aa4a-b71ce6066666" />
+<img width="1592" height="1058" alt="image" src="https://github.com/user-attachments/assets/7edb277b-a773-45d5-9c43-076b49f04aa0" />
+<img width="1532" height="626" alt="image" src="https://github.com/user-attachments/assets/7756a606-ef56-4ea1-a239-a2eed4f25304" />
+<img width="1736" height="1158" alt="image" src="https://github.com/user-attachments/assets/29baf266-80d0-4c1b-a5a2-27f2ab45f24e" />
+<img width="1780" height="940" alt="image" src="https://github.com/user-attachments/assets/4222ea05-0bb1-4988-bd4c-071e505c7c86" />
+<img width="1384" height="976" alt="image" src="https://github.com/user-attachments/assets/bd59167e-5013-4364-ad0e-6695a8e0b8d6" />
+<img width="1760" height="942" alt="image" src="https://github.com/user-attachments/assets/be369601-19e5-4a18-b5df-5d7e071b8aeb" />
+<img width="1644" height="602" alt="image" src="https://github.com/user-attachments/assets/39b540ed-166c-41f0-931c-d1cf2ccddd49" />
+<img width="1134" height="560" alt="image" src="https://github.com/user-attachments/assets/983d7c4e-4bfa-45fc-aa06-e0be53c5606a" />
+
+# Learning Inner classes: CP: end
+
+
+
