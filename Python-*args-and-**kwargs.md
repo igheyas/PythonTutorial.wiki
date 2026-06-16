@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-Function)
+
 source:https://www.w3schools.com/python/python_args_kwargs.asp
 <img width="1732" height="726" alt="image" src="https://github.com/user-attachments/assets/dda84538-3bc4-415e-bfa9-3fcdfd1c4c16" />
 
