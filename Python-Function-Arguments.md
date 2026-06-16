@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-Function)
+
 Source:https://www.w3schools.com/python/python_arguments.asp
 <img width="1832" height="738" alt="image" src="https://github.com/user-attachments/assets/3c076d2e-9d00-4021-a6f5-8c6d9e353a36" />
 
