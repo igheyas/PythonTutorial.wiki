@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-Function)
+
 Source:https://www.w3schools.com/python/python_decorators.asp
 
 <img width="1618" height="896" alt="image" src="https://github.com/user-attachments/assets/5677b0a7-1fa2-4c86-bed5-a68322a474bc" />
