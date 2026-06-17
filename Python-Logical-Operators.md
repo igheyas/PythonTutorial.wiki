@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-If-Statement)
+
 Source:https://www.w3schools.com/python/python_if_logical.asp
 <img width="1456" height="658" alt="image" src="https://github.com/user-attachments/assets/1d7179d5-ffaf-4a9a-9c6c-ab3632acd277" />
 <img width="1968" height="484" alt="image" src="https://github.com/user-attachments/assets/2e6908e0-c248-4cff-9d53-ead2dd1f8986" />
