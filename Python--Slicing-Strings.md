@@ -35,3 +35,14 @@ b = "Hello, World!"
 print(b[-5:-2])
 ```
 <img width="1394" height="234" alt="image" src="https://github.com/user-attachments/assets/f81ce235-485f-48d6-855b-1f9b358aa0dd" />
+
+# Explanation: above code: start
+<img width="1798" height="970" alt="image" src="https://github.com/user-attachments/assets/4a183c08-d72a-47b5-90a0-7f1b3febee62" />
+<img width="1718" height="852" alt="image" src="https://github.com/user-attachments/assets/10780e64-4370-4be6-b304-12ab7f2c254e" />
+<img width="1624" height="890" alt="image" src="https://github.com/user-attachments/assets/ccc389c4-6f20-45a4-96cf-1d63c6998854" />
+<img width="1570" height="924" alt="image" src="https://github.com/user-attachments/assets/e4ee0e09-5dfb-42ea-80c3-ba103306cc6c" />
+<img width="1216" height="954" alt="image" src="https://github.com/user-attachments/assets/733bcfe4-72f3-4ae7-8143-119090abd3d0" />
+<img width="1554" height="918" alt="image" src="https://github.com/user-attachments/assets/67ee477b-d80c-431c-9f8a-b91847a896ff" />
+<img width="1666" height="476" alt="image" src="https://github.com/user-attachments/assets/d9d67d32-3be1-4519-8d47-778a6be7bb3b" />
+
+# Explanation: above code: end
