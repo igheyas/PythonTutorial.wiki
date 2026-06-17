@@ -16,3 +16,10 @@ f"the price is {price:.2F}"
 <img width="690" height="212" alt="image" src="https://github.com/user-attachments/assets/56d09264-1399-4298-97be-83074571017c" />
 <img width="1566" height="558" alt="image" src="https://github.com/user-attachments/assets/d744fd17-5b0c-4a2a-a617-251a35605bda" />
 <img width="1228" height="562" alt="image" src="https://github.com/user-attachments/assets/9e76aaf1-60aa-4c21-b630-4b9a8a79c750" />
+
+```python
+price=0.3
+f"the price is {price:%}"
+```
+<img width="676" height="194" alt="image" src="https://github.com/user-attachments/assets/32fc26b2-f537-4b2e-910e-3cbcdad3e4b6" />
+
