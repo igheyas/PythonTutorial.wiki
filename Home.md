@@ -1,5 +1,7 @@
 [Practice](https://github.com/igheyas/PythonTutorial/wiki/Practice)
 
+[string practice](https://github.com/igheyas/PythonTutorial/wiki/String-Practice)
+
 [Practice_Final1](https://github.com/igheyas/PythonTutorial/wiki/Practice_Final1)
 
 'Source: https://www.w3schools.com/python/python_file_handling.asp
