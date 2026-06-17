@@ -10,3 +10,9 @@ price=30
 f"the price is {price:.2F}"
 ```
 <img width="716" height="206" alt="image" src="https://github.com/user-attachments/assets/26efa94a-e00b-45df-90c8-65a733c0bf9c" />
+
+<img width="794" height="218" alt="image" src="https://github.com/user-attachments/assets/70afec24-4c50-414a-bf9e-073f2abb30a9" />
+<img width="756" height="208" alt="image" src="https://github.com/user-attachments/assets/d6d4f00e-3ad5-4d40-9176-55b4b8099822" />
+<img width="690" height="212" alt="image" src="https://github.com/user-attachments/assets/56d09264-1399-4298-97be-83074571017c" />
+<img width="1566" height="558" alt="image" src="https://github.com/user-attachments/assets/d744fd17-5b0c-4a2a-a617-251a35605bda" />
+<img width="1228" height="562" alt="image" src="https://github.com/user-attachments/assets/9e76aaf1-60aa-4c21-b630-4b9a8a79c750" />
