@@ -1,3 +1,6 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-Reference)
+
+
 Source: https://www.w3schools.com/python/python_ref_functions.asp
 
 <img width="1524" height="1274" alt="image" src="https://github.com/user-attachments/assets/7b741a62-3619-4c59-bf78-0c5ffbee5cb7" />
