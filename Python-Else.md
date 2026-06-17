@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Python-If-Statement)
+
 Source: https://www.w3schools.com/python/python_if_else.asp
 <img width="1450" height="572" alt="image" src="https://github.com/user-attachments/assets/e3baa2ce-5c30-4e8a-a0c6-f27a21bcc5f4" />
 
