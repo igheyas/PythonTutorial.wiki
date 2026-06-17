@@ -23,3 +23,11 @@ f"the price is {price:%}"
 ```
 <img width="676" height="194" alt="image" src="https://github.com/user-attachments/assets/32fc26b2-f537-4b2e-910e-3cbcdad3e4b6" />
 
+```python
+price=0.3
+f"the price is {price:.0%}"
+```
+<img width="1150" height="268" alt="image" src="https://github.com/user-attachments/assets/766a7108-7b25-41d4-82fa-6ad73a9e8e4f" />
+
+[Note: mind the .0% (point before 0%)
+<img width="1402" height="452" alt="image" src="https://github.com/user-attachments/assets/f225538e-8f6a-45b6-9087-27b27559e095" />
