@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
+
 Rule1: hsplit creates required number of column arrays using the corresponding elements from each array. For example, the first column array consists of first elements from each array:
 
 Rule 2: vsplit splits the list of arrays into blocks of arrays, each block consists of consecutive arrays in way so that required number of blocks are created.
