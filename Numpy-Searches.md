@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
+
 Source: https://www.w3schools.com/python/numpy/numpy_array_search.asp
 <img width="1242" height="510" alt="image" src="https://github.com/user-attachments/assets/aea9fb78-dab4-4868-8850-09fc41a714f8" />
 <img width="872" height="196" alt="image" src="https://github.com/user-attachments/assets/3d5b38f9-079e-4f1e-aa0a-16b4164f4b51" />
