@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
+
 Rule1: In stacking if there is blocks--then in axis 0, all blocks will be concatenated. 
 
 Rule2: In stacking, if there is blocks--then after axis 0 conversion, in axis 1 --each block will consists of corresponding arrays from each block.
