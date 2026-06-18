@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
+
 Rule1: In concatenation function when concatenation is done axis=0 wise, all blocks will be merged into one and the concatenated block will consists of all arrays from all blocks
 
 
