@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/Numpy)
+
 Case1: 0d array
 
 ```python
