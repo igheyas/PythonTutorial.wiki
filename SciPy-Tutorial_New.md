@@ -1,1 +1,5 @@
 Source: https://www.w3schools.com/python/scipy/index.php
+<img width="878" height="868" alt="image" src="https://github.com/user-attachments/assets/3520a327-8ef3-4b72-bcdc-a4f338884c9b" />
+
+
+[SciPy Introduction]()
