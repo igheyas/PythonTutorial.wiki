@@ -1,3 +1,5 @@
+[Back](https://github.com/igheyas/PythonTutorial/wiki/SciPy-Tutorial_New)
+
 Source: https://www.w3schools.com/python/scipy/scipy_intro.php
 
 <img width="1620" height="918" alt="image" src="https://github.com/user-attachments/assets/468a1b8a-5e06-4a6a-941c-7d9c891caf88" />
