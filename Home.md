@@ -8,7 +8,7 @@
 
 [Python Math Module-New](https://github.com/igheyas/PythonTutorial/wiki/Math-Module-New)
 
-# [Scipy Leaen_New](https://github.com/igheyas/PythonTutorial/wiki/SciPy-Tutorial_New)
+# [Scipy Learn_New](https://github.com/igheyas/PythonTutorial/wiki/SciPy-Tutorial_New)
 
 # Machine Learning
 
