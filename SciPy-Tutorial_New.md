@@ -3,3 +3,5 @@ Source: https://www.w3schools.com/python/scipy/index.php
 
 
 [SciPy Introduction](https://github.com/igheyas/PythonTutorial/wiki/SciPy-Introduction_New)
+
+[Getting_Started](https://github.com/igheyas/PythonTutorial/wiki/Getting-Started)
