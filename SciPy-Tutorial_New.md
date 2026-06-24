@@ -7,3 +7,5 @@ Source: https://www.w3schools.com/python/scipy/index.php
 [Getting_Started](https://github.com/igheyas/PythonTutorial/wiki/Getting-Started)
 
 [Scipy Constants](https://github.com/igheyas/PythonTutorial/wiki/SciPy-Constants)
+
+[Scipy Optimizers](https://www.w3schools.com/python/scipy/scipy_optimizers.php)
