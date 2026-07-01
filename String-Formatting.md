@@ -10,3 +10,7 @@
 ![image](https://github.com/user-attachments/assets/d80390d6-54da-4ce5-9f66-051728ce28b4)
 ![image](https://github.com/user-attachments/assets/c355b2d7-8e23-4bb0-a3f1-1f6ab2756834)
 ![image](https://github.com/user-attachments/assets/7ffaf671-f203-4351-bf76-986a7aac1b3f)
+
+# Practice
+<img width="1384" height="896" alt="image" src="https://github.com/user-attachments/assets/7b4dca63-c0b4-4632-ba55-7089365af58c" />
+<img width="1160" height="436" alt="image" src="https://github.com/user-attachments/assets/c998c834-c5d4-4bbe-9287-95cca3c81b64" />
