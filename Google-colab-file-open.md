@@ -10,6 +10,4 @@
 Once uploaded, the data will be appeared in left panel, click next to file where three vertical dot will appear--click right and copy path, then use path to read the file
 # If you want to run and open .py file in google colab
 
-<img width="1262" height="188" alt="image" src="https://github.com/user-attachments/assets/880fd385-5505-4eb8-a64c-1efff11acce2" />
-
-
+Upload. py file.
