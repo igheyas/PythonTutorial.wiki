@@ -8,3 +8,8 @@
 
 <img width="2548" height="1342" alt="image" src="https://github.com/user-attachments/assets/e9df8888-84a4-4cf1-b677-a492a2a66a88" />
 Once uploaded, the data will be appeared in left panel, click next to file where three vertical dot will appear--click right and copy path, then use path to read the file
+# If you want to run and open .py file in google colab
+
+<img width="1262" height="188" alt="image" src="https://github.com/user-attachments/assets/880fd385-5505-4eb8-a64c-1efff11acce2" />
+
+
